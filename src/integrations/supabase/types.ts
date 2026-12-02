@@ -27,6 +27,7 @@ export type Database = {
           solution: string
           timeframe: string
         }
+        ComputedFields: never
         Insert: {
           city: string
           created_at?: string
