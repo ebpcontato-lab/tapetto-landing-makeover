@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>pii-zü — Tapetes e Capachos personalizados no Rio de Janeiro</title>
-<meta name="description" content="Tapetes e Capachos personalizados com o logotipo da sua empresa, nome, cores ou desenho, produzidos na Kapazi, a maior fábrica da América Latina. Para empresas, condomínios, escolas e casas no Rio de Janeiro, com entrega em todo o Brasil.">
+<meta name="description" content="Tapetes e Capachos personalizados com o logotipo da sua empresa, nome, cores ou desenho, produzidos na Kapazi, maior fabricante de Tapetes personalizados da América Latina. Para empresas, condomínios, escolas e casas no Rio de Janeiro, com entrega em todo o Brasil.">
 <meta property="og:title" content="pii-zü — Tapetes e Capachos personalizados no Rio de Janeiro">
 <meta property="og:description" content="Tapetes e Capachos personalizados com a sua marca, produzidos na Kapazi. Orçamento sem compromisso no Rio de Janeiro e entrega em todo o Brasil.">
 <meta property="og:type" content="website">
@@ -1606,6 +1606,33 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .anexo b{color:#8A2A10}
 @media(min-width:861px){.bordas .bd-g{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}}
 @media(max-width:860px){.bordas .bd-g .bd-ph img{aspect-ratio:1/1!important}}
+/* 23/12/2026: Promoção de Verão — faixa abaixo do cabeçalho e bloco de medidas e preços */
+.promo-fx{display:block;background:var(--lar);color:#fff;text-align:center;padding:10px 18px;font-size:.92rem;font-weight:500;line-height:1.4}
+.promo-fx u{text-underline-offset:3px;white-space:nowrap}
+.promo-fx:hover{background:var(--lar2)}
+#promocao{padding:44px 0 48px}
+#promocao h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;text-align:center}
+#promocao h2 em{color:var(--lar)}
+.pv-l{max-width:680px;margin:12px auto 26px;text-align:center;color:var(--tx);font-weight:400}
+.pv-g{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.pv-g li{background:#fff;border:1px solid var(--lin);border-radius:10px;padding:18px 10px;text-align:center}
+.pv-g span{display:block;color:var(--tx);font-size:.95rem;font-weight:500}
+.pv-g b{display:block;font-size:1.75rem;line-height:1.25;color:var(--lar);white-space:nowrap}
+.pv-c{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.pv-c>div{background:var(--bg2);border:1px solid var(--lin);border-radius:10px;padding:20px 22px}
+.pv-c h3{font-size:1.02rem;font-weight:600;margin-bottom:8px}
+.pv-c ul{list-style:none}
+.pv-c li{position:relative;padding-left:24px;margin:6px 0;color:var(--tx);font-weight:400;line-height:1.5}
+.pv-c li:before{content:"✓";position:absolute;left:0;color:var(--lar);font-weight:700}
+.pv-b{text-align:center;margin-top:24px}
+.pv-n{text-align:center;margin-top:12px;font-size:.84rem;color:var(--tx2);font-weight:400}
+@media(max-width:860px){
+  #promocao{padding:30px 0 34px}
+  .pv-g{grid-template-columns:1fr;gap:8px}
+  .pv-g li{display:flex;align-items:center;justify-content:space-between;padding:11px 18px}
+  .pv-g span{font-size:1.02rem}.pv-g b{font-size:1.5rem}
+  .pv-c{grid-template-columns:1fr}
+}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -1699,12 +1726,15 @@ function piizuLead(extra){
   </div>
 </header>
 
+<!-- ===== PROMOÇÃO DE VERÃO: faixa (para encerrar a promoção, apagar esta faixa e a seção #promocao) ===== -->
+<a class="promo-fx" href="#promocao"><b>Promoção de Verão:</b> Tapete personalizado a partir de R$ 89. <u>Ver medidas e preços</u></a>
+
 <!-- ===== 01 HERO ===== -->
 <main class="hero" id="topo">
   <div class="wrap hero-g">
     <div>
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro</span><svg class="pill-aviao" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><span>para todo o Brasil</span></span></div>
-      <h1 class="fr rise d1">Seu Tapete ou Capacho personalizado produzido <em>na maior fábrica da América Latina.</em></h1>
+      <h1 class="fr rise d1">Seu Tapete ou Capacho personalizado produzido na Kapazi, <em>maior fabricante de Tapetes personalizados da América Latina.</em></h1>
       <div class="hero-dif2 rise d1">
         <p class="hd-t"><b>Nosso diferencial:</b> linhas <b>Alto Padrão e Premium</b>, direto da Indústria Kapazi. Aqui seu Tapete ou Capacho dura muito mais.</p>
       </div>
@@ -1729,13 +1759,50 @@ function piizuLead(extra){
 
 </main>
 
+<!-- ===== PROMOÇÃO DE VERÃO ===== -->
+<section id="promocao" aria-label="Promoção de Verão">
+  <div class="wrap">
+    <h2 class="fr">Promoção de Verão: <em>Tapete com a sua marca</em></h2>
+    <p class="pv-l">Vinil Gold, linha profissional Kapazi para médio tráfego, com o layout grátis.</p>
+    <ul class="pv-g">
+      <li><span>60x40 cm</span><b class="fr">R$ 89</b></li>
+      <li><span>80x40 cm</span><b class="fr">R$ 118</b></li>
+      <li><span>80x60 cm</span><b class="fr">R$ 178</b></li>
+      <li><span>120x60 cm</span><b class="fr">R$ 267</b></li>
+      <li><span>140x80 cm</span><b class="fr">R$ 415</b></li>
+    </ul>
+    <div class="pv-c">
+      <div>
+        <h3>Condições da promoção</h3>
+        <ul>
+          <li>Borda pintada e borda rebaixada, cortesia da casa</li>
+          <li>12 meses de garantia</li>
+          <li>A partir de 3x sem juros no cartão (parcela mínima de R$ 100) ou 7% de desconto no Pix</li>
+          <li>Produção e entrega em até 10 dias úteis após a aprovação do layout e o pagamento do sinal</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Frete grátis</h3>
+        <ul>
+          <li>Até 15 km do nosso endereço, na Freguesia, Jacarepaguá</li>
+          <li>Outras regiões do Rio: compras a partir de R$ 300</li>
+          <li>Grande Rio: compras a partir de R$ 500</li>
+        </ul>
+        <p class="pv-n" style="text-align:left">Somos distribuidora: só entregamos, não temos retirada.</p>
+      </div>
+    </div>
+    <div class="pv-b"><a href="#orcamento" class="b-lar">Quero o meu Tapete da promoção</a></div>
+    <p class="pv-n">Preços válidos só para as medidas anunciadas. Outras medidas: peça o orçamento.</p>
+  </div>
+</section>
+
 <!-- ===== AUTORIDADE (2ª dobra) ===== -->
 <section id="autoridade" class="aut aut3" aria-label="Por que a pii-zü">
   <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>cuidamos melhor do seu piso</em></h2>
   <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pode confiar, somos <b>Distribuidor Autorizado Indústria Kapazi - RJ</b>.</span></p>
   <div class="wrap aut-g" role="list">
     <div role="listitem"><b class="fr">48+ anos</b><span>líder no mercado de Tapetes e Capachos personalizados</span></div>
-    <div role="listitem" class="hn-n1"><b class="fr">Nº 1 da América Latina</b><span>Kapazi, a maior fábrica de Tapetes e Capachos</span></div>
+    <div role="listitem" class="hn-n1"><b class="fr">Nº 1 da América Latina</b><span>Kapazi, maior fabricante de Tapetes personalizados</span></div>
     <div role="listitem" class="hn-pers"><b class="fr">Com a sua marca</b><span>sob medida, entregue em todo o Brasil</span></div>
   </div>
   <figure class="fab"><img src="assets/img/fabrica-kapazi.webp" alt="Vista aérea da fábrica da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Fábrica da Indústria Kapazi: é daqui que sai o seu Tapete ou Capacho.</figcaption></figure>
@@ -1754,7 +1821,7 @@ function piizuLead(extra){
     <div class="head rv">
       <h2 class="fr">Escolha pelo tipo de <em>entrada</em></h2>
       <p class="mat-dupla">Sujeira de sólidos (Linha Vinil) ou sujeira e água (<b class="fr">Dupla Função</b>, que dura bem mais). Na dúvida, a gente indica o ideal no orçamento.</p>
-      <div class="vin-nota"><b>Por que só fabricamos no Vinil Gold e Vinil A/T?</b> Produzimos somente nessas duas linhas: Vinil <b class="nw">Gold</b> (médio tráfego) e Vinil <b class="nw">A/T</b> (alto tráfego), com matéria-prima virgem. Muitos fornecedores usam o Vinil Silver: custa menos, mas dura bem menos.</div>
+      <div class="vin-nota"><b>Por que só trabalhamos com Vinil Gold e Vinil A/T?</b> Oferecemos somente essas duas linhas: Vinil <b class="nw">Gold</b> (médio tráfego) e Vinil <b class="nw">A/T</b> (alto tráfego), com matéria-prima virgem. Muitos fornecedores usam o Vinil Silver: custa menos, mas dura bem menos.</div>
     </div>
 
     <!-- Compare os modelos — gerado pela lista COMPARA do script -->
@@ -2041,7 +2108,7 @@ function piizuLead(extra){
         </details>
         <details class="oi">
           <summary><h5><i>06</i><span>Qual o prazo de entrega e quanto custa?</span></h5></summary>
-          <p>Por ser feito sob encomenda, o prazo depende dos detalhes do seu Tapete ou Capacho: em média até 15 dias úteis, da fábrica Kapazi até a sua porta, para o Rio de Janeiro e todo o Brasil. O valor depende da medida, do material e do tipo de borda: mande no formulário que a gente responde, sem compromisso. E compensa: um modelo profissional de alta gramatura dura muito mais que um capacho genérico, que precisa ser trocado em poucos meses.</p>
+          <p>A produção e a entrega levam até 10 dias úteis após a aprovação do layout e o pagamento do sinal. Entregamos no Rio de Janeiro e em todo o Brasil. O valor depende da medida, do material e do tipo de borda: mande no formulário que a gente responde, sem compromisso. E compensa: um modelo profissional de alta gramatura dura muito mais que um capacho genérico, que precisa ser trocado em poucos meses.</p>
         </details>
         <details class="oi">
           <summary><h5><i>07</i><span>Quantos meses de garantia?</span></h5></summary>
@@ -2385,7 +2452,7 @@ function piizuLead(extra){
           <p>Seu Piso em Nossas Mãos...</p>
           <p><span class="nw">pii-zü</span> Pisos: cuidamos melhor do seu piso</p>
         </div>
-        <p>Produzidos na indústria Kapazi, a maior fábrica da América Latina. Comercializados e distribuídos pela <span class="nw">pii-zü</span> no Rio de Janeiro.<br>Entregamos em todo o Brasil.<br>Seu personalizado com atendimento personalizado.</p>
+        <p>Produzidos na Indústria Kapazi, maior fabricante de Tapetes personalizados da América Latina. Comercializados e distribuídos pela <span class="nw">pii-zü</span> no Rio de Janeiro.<br>Entregamos em todo o Brasil.<br>Seu personalizado com atendimento personalizado.</p>
       </div>
       <div>
         <h6>Contato</h6>
@@ -2401,7 +2468,7 @@ function piizuLead(extra){
     </div>
     <div class="ft-b">
       <span>© 2026 <span class="nw">pii-zü</span>. Todos os direitos reservados. <a href="privacidade.html" style="text-decoration:underline">Política de privacidade</a> · <a href="#" id="ckPrefs" style="text-decoration:underline">Preferências de cookies</a></span>
-      <span>Valores sob consulta, conforme medida, material e arte. Algumas imagens são ilustrativas.</span>
+      <span>Fora da promoção, valores sob consulta, conforme medida, material e arte. Algumas imagens são ilustrativas.</span>
     </div>
   </div>
 </footer>

@@ -36,8 +36,10 @@ export const Route = createFileRoute('/api/public/quotes')({
         window.count += 1;
         submissionWindows.set(caller, window);
 
-        const url = process.env['SUPABASE_URL'];
-        const key = process.env['SUPABASE_PUBLISHABLE_KEY'];
+        // The Cloudflare Worker has no SUPABASE_* runtime variables unless they are set in its
+        // dashboard; fall back to the same public values Vite embeds at build time.
+        const url = process.env['SUPABASE_URL'] || import.meta.env['VITE_SUPABASE_URL'];
+        const key = process.env['SUPABASE_PUBLISHABLE_KEY'] || import.meta.env['VITE_SUPABASE_PUBLISHABLE_KEY'];
         if (!url || !key) return Response.json({ error: 'Não foi possível registrar seu pedido. Tente novamente.' }, { status: 503, headers });
         // Use INSERT-only visitor permissions, never privileged credentials.
         const client = createClient<Database>(url, key, {
