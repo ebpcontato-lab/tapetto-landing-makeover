@@ -224,3 +224,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - "Escolha pelo tipo de acesso": a página usa "acesso" no lugar de "entrada". Exceções: slogan, "Tapete gasto na entrada?" e título/descrição do Google (cliente, 23/12).
 - Frase do topo: "com a sua logo, para o acesso à sua loja, condomínio, escola ou escritório." (cliente deixou a escolha com a gente, 23/12, 15h55).
 - Promoção: "Borda pintada e borda rebaixada, cortesia da casa. Criação de layout grátis." Logos: "Quem já confia e recepciona com Tapetes e Capachos pii-zü Pisos:" (cliente, 23/12, 16h).
+- Quatro frases do anúncio Tapete Verão Toldo na página (cliente, 23/12, 16h13): papelão ou saco de pano (.pv-ch, acima da promoção), "Traga a sua marca para a pii-zü Pisos" (abaixo do botão), "(borda protegida)" e "não temos loja".
