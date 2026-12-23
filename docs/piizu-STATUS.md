@@ -226,3 +226,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Promoção: "Borda pintada e borda rebaixada, cortesia da casa. Criação de layout grátis." Logos: "Quem já confia e recepciona com Tapetes e Capachos pii-zü Pisos:" (cliente, 23/12, 16h).
 - Quatro frases do anúncio Tapete Verão Toldo na página (cliente, 23/12, 16h13): papelão ou saco de pano (.pv-ch, acima da promoção), "Traga a sua marca para a pii-zü Pisos" (abaixo do botão), "(borda protegida)" e "não temos loja".
 - Quem entra por /piizu/?utm_source=instagram (link da bio) leva mensagem própria nos 3 links de WhatsApp; no formulário e no montador entra "Vim pelo Instagram da pii-zü." antes do pedido e "Origem: Instagram" no registro. Quem vem do Google (gclid) e os demais: mensagem de sempre.
+- Garantia nas dúvidas: Tapete da promoção e todos os Tapetes de Vinil (Gold e Alto Tráfego) têm 12 meses (cliente, 23/12, 16h25). Os 24 meses são do Conectado.
