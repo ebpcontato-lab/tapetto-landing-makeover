@@ -196,3 +196,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Foto do Hipermais saiu do site a pedido do cliente; Restaurante Barroco e Fort Academia também foram recusadas. A primeira do quadro é a da DentalUni, e a segunda a da T-Car limpa. São as duas finalistas; para inverter, trocar a ordem das duas primeiras em `#galTr` e o `preload`.
 - Carrossel do topo reduzido de 82 para 24 fotos, uma por cliente, com as fotos novas do cliente (`cli-*.webp`). As que saíram estão em `docs/piizu-fotos-guardadas.md`; nenhum arquivo foi apagado.
 - Fontes em woff2 no próprio site: a fonte dos títulos dava erro 404 no ar.
+
+## 23/12/2026: fotos eliminadas saem de "Escolha pelo tipo de entrada"
+- Essa parte usa a lista `COMPARA`, separada do carrossel do topo. Saíram dela as fotos que o cliente eliminou nas rodadas; Vinil Gold usa seis fotos aprovadas.
+- Fibra de Coco mostra só o texto e o botão de orçamento até chegar uma foto nova.

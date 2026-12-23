@@ -1580,6 +1580,7 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .aut-conf svg{width:26px;height:26px;flex:none}
 .aut-conf b{color:#8A2A10}
 
+#cmpGal:has(.vazio) .seta{visibility:hidden}
 /* 14/11: selo "Distribuidor autorizado" mais visível */
 .nav-garantia>span,.ft-garantia>span{color:#5a2a14!important;font-weight:700!important}
 @media(min-width:861px){.nav-garantia>span{font-size:.7rem!important}.nav-garantia .selo-ic{height:calc(var(--nh) * 1.12)!important;width:calc(var(--nh) * 1.12 * 24 / 33)!important}}
@@ -2896,19 +2897,18 @@ var COMPARA = [
   {id:'solidos', nome:'Função Única: Produzido no Vinil (PVC) — Retém sólidos.',
    modelos:[
     {nome:'Vinil Gold', tag:'“Tráfego médio”', itens:['Para entradas de circulação moderada'], fotos:[
-     {src:'assets/img/galeria/vinil-automar-flex.webp', alt:'Capacho de vinil Automar preto com borda Flex na recepção'},
-     {src:'assets/img/galeria/vinil-spazio.webp', alt:'Capacho de vinil rosa com a marca Spazio'},
-     {src:'assets/img/galeria/tratada-F055.webp', alt:'Capacho de vinil 7 Lakes'},
-     {src:'assets/img/galeria/tratada-F054.webp', alt:'Capacho de vinil Dubai Tower Residence Bem-Vindo'},
-     {src:'assets/img/galeria/tratada-F149.webp', alt:'Capacho de vinil Vias Semijoias'}
+     {src:'assets/img/galeria/tratada-T01.webp', alt:'Capacho de vinil vermelho Condomínio Rio Tejo no piso do elevador'},
+     {src:'assets/img/galeria/portfolio-153.webp', alt:'Capacho de vinil azul Del Paine no hall da escada'},
+     {src:'assets/img/galeria/cli-boomway.webp', alt:'Capachos de vinil BoomWay Fast Market na entrada do mercado'},
+     {src:'assets/img/galeria/portfolio-074.webp', alt:'Capacho de vinil Padaria e Confeitaria Yassu'},
+     {src:'assets/img/galeria/tratada-T03.webp', alt:'Capacho de vinil Grupo Rodoxisto na entrada envidraçada'},
+     {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'}
     ]},
     {nome:'Vinil A/T', tag:'Alto tráfego', itens:['Para entradas de grande circulação'], fotos:[
      {src:'assets/img/galeria/vinil-supermercado-acougue.webp', alt:'Capacho de vinil vermelho diante da vitrine refrigerada do supermercado'},
      {src:'assets/img/galeria/vinil-passarela-supermercado.webp', alt:'Passarela de vinil vermelho no corredor do supermercado'},
      {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
-     {src:'assets/img/galeria/tratada-F086.webp', alt:'Passadeira de vinil vermelha diante da vitrine do açougue'},
-     {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'},
-     {src:'assets/img/galeria/tratada-F174.webp', alt:'Passadeira de vinil vermelha Triunfo Supermercado'}
+     {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'}
     ]}
    ]},
   {id:'dupla', nome:'Dupla Função: Produzido em 4 opções — Retém sólidos e líquidos.',
@@ -2916,16 +2916,14 @@ var COMPARA = [
     {nome:'Cleankap', tag:'Personalizável', itens:['Personalizável com logo','27 cores','Fica rente ao chão e não enrosca na porta'], fotos:[
      {src:'assets/img/galeria/cleankap-satelite-flex.webp', alt:'Tapete Cleankap com satélite e borda Flex preta'},
      {src:'assets/img/galeria/cleankap-rio-da-vida.webp', alt:'Tapete Cleankap Rio da Vida na porta de vidro'},
-     {src:'assets/img/galeria/novo-cleankap-condominio-royal.webp', alt:'Tapete Cleankap Condomínio Royal na entrada envidraçada'},
+     {src:'assets/img/galeria/cli-condominio-royal.webp', alt:'Tapete Cleankap Condomínio Royal na entrada envidraçada'},
      {src:'assets/img/galeria/novo-cleankap-pesca-cia.webp', alt:'Tapete Cleankap Pesca e Cia na entrada da loja'},
      {src:'assets/img/galeria/novo-cleankap-bom-tom-sem-borda.webp', alt:'Tapete Cleankap Bom Tom Perfumaria'},
      {src:'assets/img/galeria/tratada-T43.webp', alt:'Tapete de amarelinha com fazendinha'},
      {src:'assets/img/galeria/tratada-F030.webp', alt:'Tapete infantil com astronauta na sala da escola'},
      {src:'assets/img/galeria/tratada-F100.webp', alt:'Tapete cinza Maple Bear Canadian School'},
-     {src:'assets/img/galeria/tratada-T17.webp', alt:'Tapete do Restaurante Barroco na entrada'},
      {src:'assets/img/galeria/tratada-F103.webp', alt:'Tapete amarelo Liderança Bar e Restaurante'},
-     {src:'assets/img/galeria/tratada-F058.webp', alt:'Tapetes Edifício Boing II no hall e no elevador'},
-     {src:'assets/img/galeria/tratada-F102.webp', alt:'Tapete Contabilidade Paulista na recepção'},
+     {src:'assets/img/galeria/cli-contabilidade-paulista.webp', alt:'Tapete Contabilidade Paulista na recepção'},
      {src:'assets/img/galeria/tratada-T30.webp', alt:'Tapete rosa Cibely Store'},
      {src:'assets/img/galeria/tratada-T37.webp', alt:'Tapete Sicoob Credicanoinhas'}
     ]},
@@ -2985,11 +2983,6 @@ var COMPARA = [
   {id:'coco', nome:'Capachos de Fibra de Coco',
    modelos:[
     {nome:'Capacho de Fibra de Coco', tag:'Fibra natural', itens:['Fibra natural de coco','Personalizável com logo ou texto'], fotos:[
-     {src:'assets/img/galeria/tratada-F005.webp', alt:'Capacho de fibra de coco com a marca Kapazi Cooperkap'},
-     {src:'assets/img/galeria/tratada-F118.webp', alt:'Capacho de fibra de coco Santa Juliana Padaria e Confeitaria'},
-     {src:'assets/img/galeria/tratada-F119.webp', alt:'Passadeira de fibra de coco Armazém Maria Granel'},
-     {src:'assets/img/galeria/tratada-F117.webp', alt:'Capacho de fibra de coco Capela São José Operário'},
-     {src:'assets/img/galeria/tratada-F268.webp', alt:'Capacho de fibra de coco Pardinho Artesanal'}
     ]}
    ]}
 ];
@@ -3016,7 +3009,7 @@ function cmpRender(){
       var on = X.id === CID && (CMID < 0 || CMID === k);
       var sel = X.id === CID && CMID === k;
       return '<button type="button" class="cmp-c g-' + esc(X.id) + (on ? ' on' : '') + (sel ? ' sel' : '') + '" data-g="' + esc(X.id) + '" data-k="' + k + '" aria-pressed="' + sel + '"><span class="tag">' + esc(M.tag) + '</span><b class="fr">' + esc(M.nome) + '</b><ul>' +
-        M.itens.map(function(t){ return '<li><i>◦</i><span>' + esc(t) + '</span></li>'; }).join('') + '</ul><span class="cmp-ver">Ver fotos →</span></button>';
+        M.itens.map(function(t){ return '<li><i>◦</i><span>' + esc(t) + '</span></li>'; }).join('') + '</ul>' + (M.fotos.length ? '<span class="cmp-ver">Ver fotos →</span>' : '') + '</button>';
     }).join('');
   }).join('');
   mod.style.removeProperty('--cmp-h');
@@ -3034,7 +3027,7 @@ function cmpRender(){
   cmpTr.setAttribute('aria-label', 'Fotos: ' + (CMID >= 0 ? C.modelos[CMID].nome : C.nome));
   cmpTr.innerHTML = fotos.length ? fotos.map(function(F){
     return '<div class="ph gal-it"><img src="' + esc(F.src) + '" alt="' + esc(F.alt) + '" width="864" height="1080" loading="lazy"></div>';
-  }).join('') : '<div class="ln-vazio">Fotos em breve.</div>';
+  }).join('') : '<div class="ln-vazio">' + C.modelos.map(function(M){ return '<b>' + esc(M.nome) + '</b><br>' + M.itens.map(esc).join('<br>'); }).join('<br>') + '</div>';
   cmpTr.classList.toggle('vazio', !fotos.length);
   cmpTr.scrollLeft = 0;
   cmpSetas();
