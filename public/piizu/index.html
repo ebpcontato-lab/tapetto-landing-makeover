@@ -3136,6 +3136,16 @@ lbSt.addEventListener('touchstart',function(e){if(e.touches.length===2){d0=dist(
 lbSt.addEventListener('touchmove',function(e){if(e.touches.length===2&&d0){e.preventDefault();var cx=(e.touches[0].clientX+e.touches[1].clientX)/2,cy=(e.touches[0].clientY+e.touches[1].clientY)/2;lbZoom(Math.max(1,z0*dist(e.touches)/d0),cx,cy)}},{passive:false});
 lbSt.addEventListener('touchend',function(e){if(e.touches.length<2)d0=0},{passive:true});})();
 
+/* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria.
+   Quem vem do Google (gclid) e todos os outros continuam com a mensagem de sempre. */
+var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
+var MSG_INSTAGRAM = 'Olá! Vim pelo Instagram da pii-zü e quero um orçamento da Promoção de Verão.';
+if(DO_INSTAGRAM){
+  document.querySelectorAll('a[href^="https://wa.me/5521998146495?text="]').forEach(function(a){
+    a.href = 'https://wa.me/5521998146495?text=' + encodeURIComponent(MSG_INSTAGRAM);
+  });
+}
+
 /* envio usado pelo formulário e pelo "Monte o seu Tapete".
    pedido = {id, prepara()}; prepara devolve {msg, payload} e pode esperar o logo subir. */
 window.piizuEnvia = async function(pedido){
@@ -3161,7 +3171,12 @@ window.piizuEnvia = async function(pedido){
   /* Todo envio vira contato: tenta registrar o pedido (até 8 s) e, com ou sem
      registro, dispara a conversão e leva o visitante ao WhatsApp com a mensagem pronta. */
   var P = await pedido.prepara(), payload = Object.assign({}, P.payload, {id: submissionId});
-  waUrl = 'https://wa.me/5521998146495?text=' + encodeURIComponent(P.msg);
+  var msg = P.msg;
+  if(DO_INSTAGRAM){
+    msg = msg.replace(/^Olá! /, 'Olá! Vim pelo Instagram da pii-zü. ');
+    payload.details = 'Origem: Instagram. ' + (payload.details || '');
+  }
+  waUrl = 'https://wa.me/5521998146495?text=' + encodeURIComponent(msg);
   var salvo = false;
   try{
     var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
