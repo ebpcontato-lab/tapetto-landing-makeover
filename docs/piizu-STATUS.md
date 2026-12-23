@@ -203,5 +203,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Credencial padrão, a pedido do cliente (23/12): "Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ". Nunca "licenciado Kapazi".
 - Saíram do rascunho: "instalação inclusa", "todo o Brasil", "5% a 7%" e as artes de anúncio usadas como foto.
 - Botão do WhatsApp com mensagem própria da grama; formulário grava o pedido com a espessura escolhida. Mesmas tags e conversões da página de tapetes, que não mudou.
-- A confirmar com o cliente: regra do frete da grama, preço para menos de 50 m², parcelamento, valores de instalação e data final da campanha.
+- Frete da grama (cliente, 23/12): grátis para Rio e Grande Rio a partir de 1 rolo; menos que isso, ou outras regiões, calculado pelo CEP.
+- Selos em `img/selos/` (Origem, Licenciado Cooperkap RJ com CNPJ, 12 meses, 5 anos na de 50 mm, Produção Sustentável), todos com a fita do selo de Origem. Slogans para residência distribuídos pela página.
+- A confirmar com o cliente: preço para menos de 50 m², parcelamento, valores de instalação e data final da campanha.
 - Para publicar depois do ok: tirar o `noindex`, incluir no `sitemap.xml` e fazer o merge.

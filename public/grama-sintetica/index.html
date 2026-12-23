@@ -397,18 +397,6 @@ footer{padding:64px 0 36px}
   .qd-box{order:0!important;margin:0!important}
 }
 .aut{background:var(--bg2);border-top:1px solid var(--lin);border-bottom:1px solid var(--lin)}
-.aut-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.aut-g>div{background:var(--bg);border:1px solid var(--lin);border-radius:12px;padding:28px 24px;display:flex;flex-direction:column}
-.aut-g b{display:block;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(1.5rem,2.1vw,2rem);line-height:1.1;color:var(--lar2)}
-.aut-g span{display:block;margin-top:12px;font-size:.95rem;line-height:1.6;color:var(--tx)}
-@media(max-width:1060px){
-  .aut-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-}
-@media(max-width:560px){
-  .aut-g{grid-template-columns:1fr;gap:12px}
-  .aut-g>div{padding:20px}
-  .aut-g b{font-size:1.45rem}
-}
 .ft-logos{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .ft-logos .logo{margin:0}
 .ft-parc{display:flex;align-items:center;padding-left:16px;border-left:1px solid var(--lin)}
@@ -494,10 +482,6 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 }
 .nav-in{justify-content:flex-start!important}
 .nav-in .nav-bt{margin-left:auto!important}
-.aut3 .aut-g{grid-template-columns:repeat(3,minmax(0,1fr))!important}
-@media(max-width:640px){
-  .aut3 .aut-g{grid-template-columns:1fr!important;gap:10px!important}
-}
 .obj1{grid-template-columns:minmax(0,820px)!important;justify-content:center}
 .frm label small{font-weight:400;opacity:.75}
 .cta-l p.cta-visita{margin:-6px 0 22px;font-size:clamp(.98rem,1.2vw,1.12rem);line-height:1.55;color:var(--tx);max-width:52ch}
@@ -687,14 +671,29 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .gr-us img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
 .gr-us h3{font-size:1.3rem;line-height:1.25;margin:12px 0 4px}
 .gr-us p{font-weight:400;line-height:1.5;color:var(--tx)}
+/* selos: todos com a mesma fita do selo de Origem */
+.gr-sl{display:flex;gap:18px}
+.gr-sl img{width:104px;height:auto}
+.gr-sl-topo{margin-top:26px}
+.gr-selos{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:22px;margin-bottom:26px}
+.gr-selos li{text-align:center}
+.gr-selos img{width:150px;height:auto;margin:0 auto 10px}
+.gr-selos span{display:block;max-width:200px;margin:0 auto;font-weight:400;line-height:1.45;color:var(--tx)}
+.gr-frase{margin-top:30px;text-align:center;font-style:italic;font-size:clamp(1.25rem,2.2vw,1.65rem);line-height:1.3;color:var(--lar)}
+.cta-l .gr-fixo{font-style:italic;font-size:1.35rem;line-height:1.3;color:var(--lar);margin:0 0 6px}
+.pv-c li b{font-weight:600;color:var(--tinta)}
 .gr-van{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 28px;list-style:none;margin-top:30px;padding-top:22px;border-top:1px solid var(--lin)}
 .gr-van li{position:relative;padding:4px 0 4px 26px;font-weight:400;color:var(--tx)}
 .gr-van li:before{content:"✓";position:absolute;left:0;color:var(--lar);font-weight:700}
-.aut .gr-av{text-align:center;margin-top:14px}
+.aut .gr-av{max-width:none;margin-left:auto;margin-right:auto;text-align:center;margin-top:14px}
 .frm .r2-2{grid-template-columns:1fr 1fr}
 @media(max-width:860px){
   .pv-g{grid-template-columns:1fr}
   .nav-garantia br{display:inline}
+  .gr-sl-topo{display:none}
+  .gr-selos{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 12px}
+  .gr-selos li{flex:0 0 calc(50% - 6px)}
+  .gr-selos img{width:128px}
   .pv-g a{display:block;padding:14px 14px 18px;text-align:center}
   .pv-g span,.pv-g b{text-align:center}
   .gr-corte{aspect-ratio:auto}
@@ -796,10 +795,11 @@ function piizuLead(extra){
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro e Grande Rio</span></span></div>
       <h1 class="fr rise d1">Grama sintética Kapazi: <em>quintal verde e macio o ano todo.</em></h1>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t">Seu quintal pode ser <b>o parque da família</b>, sem lama e sem depender de jardineiro. Visita técnica gratuita.</p>
+        <p class="hd-t">Seu quintal pode ser <b>o parque da família</b>, sem lama e sem depender de jardineiro. Visita técnica gratuita e <b>frete grátis no Rio e Grande Rio a partir de 1 rolo</b>.</p>
       </div>
       <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20grama%20sint%C3%A9tica." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#precos" class="hero-lk">Ver espessuras e preços</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
+      <div class="gr-sl gr-sl-topo"><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648"><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648"><img src="img/selos/garantia-12-meses.webp" alt="Selo 12 meses de garantia" width="600" height="648"></div>
     </div>
     <div class="qd-box rise d2" id="fotos">
       <div class="qd-linha">
@@ -850,13 +850,15 @@ function piizuLead(extra){
         <h3>Entrega e instalação</h3>
         <ul>
           <li>Entrega em até 5 dias úteis</li>
-          <li>Frete informado no orçamento, conforme o bairro</li>
+          <li><b>Frete grátis para o Rio e Grande Rio</b> a partir de 1 rolo</li>
+          <li>Menos de 1 rolo ou outras regiões: frete calculado pelo CEP</li>
           <li>Visita técnica gratuita para medir e orientar</li>
           <li>Instalação é um serviço à parte, orçado conforme o local</li>
         </ul>
       </div>
     </div>
     <div class="pv-b"><a href="#orcamento" class="b-lar">Quero o orçamento da minha grama</a></div>
+    <p class="gr-frase fr">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais.</p>
   </div>
 </section>
 
@@ -878,6 +880,7 @@ function piizuLead(extra){
       <li>Não propaga chamas</li>
       <li>Sem rega e sem poda</li>
     </ul>
+    <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução.</p>
   </div>
 </section>
 
@@ -897,11 +900,13 @@ function piizuLead(extra){
 <section id="autoridade" class="aut aut3" aria-label="Por que a pii-zü">
   <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>cuidamos melhor do seu piso</em></h2>
   <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Pode confiar, somos <b>distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>.</span></p>
-  <div class="wrap aut-g" role="list">
-    <div role="listitem"><b class="fr">48+ anos</b><span>de mercado da Indústria Kapazi</span></div>
-    <div role="listitem"><b class="fr">12 meses de garantia</b><span>nas linhas de 12, 20 e 30 mm; 5 anos na esportiva de 50 mm</span></div>
-    <div role="listitem"><b class="fr">Visita gratuita</b><span>um consultor técnico mede e orienta no local</span></div>
-  </div>
+  <ul class="wrap gr-selos">
+    <li><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648" loading="lazy"><span>Grama original da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
+    <li><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648" loading="lazy"><span>Consulte nosso CNPJ diretamente com a Kapazi</span></li>
+    <li><img src="img/selos/garantia-12-meses.webp" alt="Selo 12 meses de garantia" width="600" height="648" loading="lazy"><span>Nas linhas de 12, 20 e 30 mm</span></li>
+    <li><img src="img/selos/garantia-5-anos.webp" alt="Selo 5 anos de garantia" width="600" height="648" loading="lazy"><span>Na esportiva profissional de 50 mm</span></li>
+    <li><img src="img/selos/producao-sustentavel.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="648" loading="lazy"><span>Produção sustentável Kapazi</span></li>
+  </ul>
   <figure class="fab"><img src="/piizu/assets/img/fabrica-kapazi.webp" alt="Vista aérea da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Indústria Kapazi, a marca da sua grama.</figcaption></figure>
   <p class="wrap cli-av gr-av"><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações da pii-zü no Google</a></p>
 </section>
@@ -931,27 +936,31 @@ function piizuLead(extra){
           <p>Não. A instalação é um serviço à parte, orçado conforme o local: sobre contrapiso, sobre terra ou em parede. A visita técnica para medir e orientar é gratuita.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>05</i><span>Depois da chuva, empoça?</span></h5></summary>
+          <summary><h5><i>05</i><span>O frete é grátis?</span></h5></summary>
+          <p>É grátis para o Rio e Grande Rio a partir de 1 rolo. Em compras menores que 1 rolo, para qualquer região, o frete é calculado pelo CEP. Fora do Grande Rio, também calculamos pelo CEP.</p>
+        </details>
+        <details class="oi">
+          <summary><h5><i>06</i><span>Depois da chuva, empoça?</span></h5></summary>
           <p>A base da grama tem furos de drenagem, por onde a água escoa. Para isso funcionar bem, o piso de baixo precisa ter um bom caimento, que verificamos na visita técnica.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>06</i><span>É segura para crianças e pets?</span></h5></summary>
+          <summary><h5><i>07</i><span>É segura para crianças e pets?</span></h5></summary>
           <p>As fibras são macias, a superfície é antiderrapante e o material não propaga chamas. Com pets, basta recolher os resíduos e lavar com água e sabão neutro.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>07</i><span>Como é a manutenção no dia a dia?</span></h5></summary>
+          <summary><h5><i>08</i><span>Como é a manutenção no dia a dia?</span></h5></summary>
           <p>Não precisa regar nem podar. Retire as folhas com uma vassoura e, quando quiser, lave com água e sabão neutro.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>08</i><span>O sol desbota a grama?</span></h5></summary>
+          <summary><h5><i>09</i><span>O sol desbota a grama?</span></h5></summary>
           <p>Ela tem proteção UV, que ajuda a conservar o verde mesmo em área externa.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>09</i><span>Quanto tempo de garantia?</span></h5></summary>
+          <summary><h5><i>10</i><span>Quanto tempo de garantia?</span></h5></summary>
           <p>As linhas de 12, 20 e 30 mm têm <b>12 meses</b> de garantia. A esportiva de 50 mm tem <b>5 anos</b>.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>10</i><span>Quais são o prazo e o pagamento?</span></h5></summary>
+          <summary><h5><i>11</i><span>Quais são o prazo e o pagamento?</span></h5></summary>
           <p>A entrega da grama é feita em até 5 dias úteis. O pagamento é no Pix ou no cartão, a partir de 3x sem juros (parcela mínima de R$ 100). O preço no cartão é diferente do preço no Pix.</p>
         </details>
       </div>
@@ -965,6 +974,7 @@ function piizuLead(extra){
     <div class="cta">
       <div class="cta-l">
         <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
+        <p class="gr-fixo fr">Seu piso em nossas mãos</p>
         <h2 class="fr">Peça o orçamento da sua grama <em>sem compromisso</em></h2>
         <p class="cta-visita">Você também pode agendar uma <b>visita técnica</b> com um dos nossos especialistas, <b>sem custo</b>.</p>
         <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
@@ -980,8 +990,8 @@ function piizuLead(extra){
             <input id="fFone" type="tel" placeholder="(21) 90000-0000" maxlength="40" autocomplete="tel">
           </div>
           <div>
-            <label for="fBairro">Bairro / cidade</label>
-            <input id="fBairro" type="text" placeholder="Ex.: Tijuca, Rio" maxlength="120">
+            <label for="fBairro">CEP ou bairro</label>
+            <input id="fBairro" type="text" placeholder="Para calcular o frete" maxlength="120">
           </div>
         </div>
         <div class="row r2 r2-2">
@@ -1031,7 +1041,7 @@ function piizuLead(extra){
         <div class="ft-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100" loading="lazy"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186" loading="lazy"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
         <div class="ft-slogans">
           <p>Seu piso em nossas mãos</p>
-          <p><span class="nw">pii-zü</span> Pisos: cuidamos melhor do seu piso</p>
+          <p>Soluções para pisos</p>
         </div>
         <p><span class="nw">pii-zü</span> Pisos, distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ. Somos distribuidora: só entregamos, não temos retirada.</p>
       </div>
@@ -1249,7 +1259,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'Espessura: ' + esp + '\n' +
     'Nome: ' + nome + '\n' +
     'WhatsApp: ' + fone + '\n' +
-    'Bairro / cidade: ' + (bairro || 'não informado') + '\n' +
+    'CEP ou bairro: ' + (bairro || 'não informado') + '\n' +
     'Área: ' + (g('fArea') || 'ainda não medi') + '\n' +
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou mandar aqui as fotos do local.';
