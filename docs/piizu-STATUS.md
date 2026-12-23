@@ -222,4 +222,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Prazo dos itens personalizados (decisão do cliente, 23/12): "aproximadamente 10 dias úteis", não mais "até". Vale em Tapetes, /site e /condominios; grama não muda.
 - Topo e textos falam da entrada de "loja, condomínio, escola ou escritório" (ou "negócio ou condomínio"), não mais só de "sua entrada" (cliente, 23/12).
 - "Escolha pelo tipo de acesso": a página usa "acesso" no lugar de "entrada". Exceções: slogan, "Tapete gasto na entrada?" e título/descrição do Google (cliente, 23/12).
-- Frase do topo: "com a sua logo, do tamanho do acesso do seu condomínio, comércio, loja ou igreja." (cliente, 23/12, 15h55).
+- Frase do topo: "com a sua logo, para o acesso à sua loja, condomínio, escola ou escritório." (cliente deixou a escolha com a gente, 23/12, 15h55).
