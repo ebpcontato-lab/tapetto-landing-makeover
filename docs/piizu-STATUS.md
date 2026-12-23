@@ -197,6 +197,20 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Carrossel do topo reduzido de 82 para 24 fotos, uma por cliente, com as fotos novas do cliente (`cli-*.webp`). As que saíram estão em `docs/piizu-fotos-guardadas.md`; nenhum arquivo foi apagado.
 - Fontes em woff2 no próprio site: a fonte dos títulos dava erro 404 no ar.
 
+## 23/12/2026: Página da grama
+- `/grama-sintetica/` refeita no padrão visual da página de tapetes: topo com carrossel de 16 fotos, espessuras e preços, onde usar, como funciona, confiança, dúvidas, orçamento e rodapé. Sem `noindex` e no sitemap a partir da publicação.
+- Preços: os mesmos do anúncio no ar (Pix, por m², rolo de 50 m²): 12 mm R$ 42,90; 20 mm R$ 56,90; 30 mm R$ 85,90. A de 50 mm (rolo fechado de 120 m²) tem card próprio, a pedido do cliente: fibrilada R$ 76,90 e monofilamento R$ 90,90, os preços da arte dele de 08/12.
+- Credencial padrão, a pedido do cliente (23/12): "Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ". Nunca "licenciado Kapazi".
+- Saíram do rascunho: "instalação inclusa", "todo o Brasil", "5% a 7%" e as artes de anúncio usadas como foto.
+- Botão do WhatsApp com mensagem própria da grama; formulário grava o pedido com a espessura escolhida. Mesmas tags e conversões da página de tapetes, que não mudou.
+- Frete da grama (cliente, 23/12): grátis para Rio e Grande Rio a partir de 1 rolo; menos que isso, ou outras regiões, calculado pelo CEP.
+- Selos em `img/selos/` (Origem, Licenciado Cooperkap RJ com CNPJ, 12 meses, 5 anos na de 50 mm, Produção Sustentável), todos com a fita do selo de Origem. Slogans para residência distribuídos pela página.
+- Faixa abaixo da foto do topo 20% menor e inteira na primeira tela do notebook; "Pode confiar" com 100% de garantia de matéria-prima Kapazi (pedidos do cliente para a página de tapetes, aplicados aqui também).
+- Vídeos da Kapazi (cliente, 23/12): o das espessuras 12, 20 e 30 mm fica abaixo dos preços (`video/grama-espessuras*`, cortado aos 54,9 s, antes da tela preta com o Instagram da Kapazi). O segundo, sobre o prejuízo da grama barata, fica antes das dúvidas (`video/grama-qualidade*`, cortado aos 75,6 s, antes da tela do CapCut), com o botão do WhatsApp logo abaixo.
+- Quem chega com `?utm_source=instagram` leva mensagem própria no WhatsApp, como na página de tapetes.
+- A confirmar com o cliente: preço para menos de 50 m², parcelamento, valores de instalação e data final da campanha.
+- 23/12: publicada com o ok do cliente, sem `noindex` e com a página no `sitemap.xml`.
+
 ## 23/12/2026: fotos eliminadas saem de "Escolha pelo tipo de entrada"
 - Essa parte usa a lista `COMPARA`, separada do carrossel do topo. Saíram dela as fotos que o cliente eliminou nas rodadas; Vinil Gold usa seis fotos aprovadas.
 - Fibra de Coco mostra só o texto e o botão de orçamento até chegar uma foto nova.
