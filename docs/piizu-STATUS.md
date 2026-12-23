@@ -215,3 +215,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Faixa da foto do topo menor; foto e faixa cabem inteiras na primeira tela.
 - "Como funciona" e "Pode confiar" com os textos pedidos.
 - Saem dos modelos as fotos Cibely e Pesca e Cia (sugestão, ele ainda não confirmou).
+
+## 23/12/2026: "Ver medidas e preços" mostra o botão da promoção
+- Seção `#promocao` mais compacta: título, medidas, condições e o botão cabem na mesma tela de notebook. No celular e em janelas com menos de 560 px de altura, o botão fica logo abaixo das medidas. No celular, "Voltar ao topo" virou só a seta, para não cobrir o botão.
+- Logo da Cabeludo Embalagens na faixa de clientes.
