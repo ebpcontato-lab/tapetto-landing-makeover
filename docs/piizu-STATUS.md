@@ -185,3 +185,12 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - "maior fábrica" → "maior fabricante de Tapetes personalizados da América Latina"; prazo de personalizados 15 → 10 dias úteis após layout e sinal; "fabricamos/produzimos" → "trabalhamos/oferecemos".
 - /api/public/quotes: sem as variáveis SUPABASE_* no Cloudflare o pedido não era registrado (503); agora usa os valores públicos embutidos na publicação.
 - Botão e mensagem do WhatsApp e tags do Google/Meta não mudaram.
+
+## 23/12/2026 — Reestruturação da landing com base no curso (em prévia, aguardando ok do cliente)
+- Publicado às 8h37 (hora do Rio): Promoção de Verão. A reestruturação abaixo é uma publicação separada.
+- Nova ordem: topo, clientes, promoção, como funciona, autoridade, modelos, dúvidas, orçamento.
+- Topo com título sobre o produto e botão direto para o WhatsApp (mesmo link e mesma mensagem do botão verde).
+- Medidas da promoção clicáveis: levam ao formulário com a medida anotada na mensagem.
+- Fotos dos modelos logo abaixo de "Compare os modelos"; números internos das fotos desligados (FOTO_NUM=false).
+- Dúvidas novas: preço/pagamento e frete. Rodapé com CNPJ e bairro, sem links de Instagram e Facebook.
+- Fontes em woff2 no próprio site: a fonte dos títulos dava erro 404 no ar.
