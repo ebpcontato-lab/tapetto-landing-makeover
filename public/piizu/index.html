@@ -1600,6 +1600,8 @@ p.slog{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:300;fo
 .pv-c li{position:relative;padding-left:24px;margin:6px 0;color:var(--tx);font-weight:400;line-height:1.5}
 .pv-c li:before{content:"✓";position:absolute;left:0;color:var(--lar);font-weight:700}
 .pv-b{text-align:center;margin-top:24px}
+.pv-ch{max-width:1200px;margin:0 auto;padding:30px 24px 0;text-align:center;text-wrap:balance;font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.25;color:var(--tinta)}
+p.pv-tr{margin-top:16px}
 .pv-n{text-align:center;margin-top:12px;font-size:.84rem;color:var(--tx2);font-weight:400}
 @media(max-width:860px){
   #promocao{padding:30px 0 34px}
@@ -1646,7 +1648,7 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 }
 @media(max-width:860px),(max-height:559px){
   #promocao .wrap{display:flex;flex-direction:column}
-  #promocao .pv-b{order:1;margin:16px 0 4px}#promocao .pv-c{order:2}#promocao .wrap>.pv-n{order:3}#promocao .slog{order:4}
+  #promocao .pv-b{order:1;margin:16px 0 4px}#promocao p.pv-tr{order:1;margin:10px auto 6px}#promocao .pv-c{order:2}#promocao .wrap>.pv-n{order:3}#promocao .slog:not(.pv-tr){order:4}
 }
 @media(max-width:860px){
   #promocao{padding-top:16px!important}
@@ -1750,7 +1752,7 @@ function piizuLead(extra){
   </div>
 </header>
 
-<!-- ===== PROMOÇÃO DE VERÃO: faixa (para encerrar a promoção, apagar esta faixa e a seção #promocao) ===== -->
+<!-- ===== PROMOÇÃO DE VERÃO: faixa (para encerrar a promoção, apagar esta faixa, a seção #promocao e a frase .pv-ch logo acima dela) ===== -->
 <a class="promo-fx" href="#promocao"><b>Promoção de Verão:</b> Tapete personalizado a partir de R$ 89. <u>Ver medidas e preços</u></a>
 
 <!-- ===== 01 HERO ===== -->
@@ -1793,6 +1795,7 @@ function piizuLead(extra){
 </div>
 
 <!-- ===== PROMOÇÃO DE VERÃO ===== -->
+<p class="pv-ch fr">Ainda recepciona seu cliente com papelão ou saco de pano?</p>
 <section id="promocao" aria-label="Promoção de Verão">
   <div class="wrap">
     <h2 class="fr">Promoção de Verão: <em>Tapete com a sua marca</em></h2>
@@ -1808,7 +1811,7 @@ function piizuLead(extra){
       <div>
         <h3>Condições da promoção</h3>
         <ul>
-          <li>Borda pintada e borda rebaixada, cortesia da casa</li>
+          <li>Borda pintada e borda rebaixada (borda protegida), cortesia da casa</li>
           <li>12 meses de garantia</li>
           <li>A partir de 3x sem juros no cartão (parcela mínima de R$ 100) ou 7% de desconto no Pix</li>
           <li>Produção e entrega em aproximadamente 10 dias úteis após a aprovação do layout e o pagamento do sinal</li>
@@ -1821,10 +1824,11 @@ function piizuLead(extra){
           <li>Outras regiões do Rio: compras a partir de R$&nbsp;300</li>
           <li>Grande Rio: compras a partir de R$&nbsp;500</li>
         </ul>
-        <p class="pv-n" style="text-align:left">Somos distribuidora: só entregamos, não temos retirada.</p>
+        <p class="pv-n" style="text-align:left">Somos distribuidora, não temos loja. Não oferecemos retirada, só entrega.</p>
       </div>
     </div>
     <div class="pv-b"><a href="#orcamento" class="b-lar">Quero o meu Tapete da promoção</a></div>
+    <p class="slog pv-tr">Traga a sua marca para a <span class="nw">pii-zü</span> Pisos</p>
     <p class="pv-n">Preços válidos só para as medidas anunciadas. Outras medidas: peça o orçamento.</p>
     <p class="slog">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais</p>
   </div>
@@ -2084,7 +2088,7 @@ function piizuLead(extra){
         </details>
         <details class="oi">
           <summary><h5><i>09</i><span>O frete é grátis? Posso retirar?</span></h5></summary>
-          <p>O frete é grátis até 15 km do nosso endereço, na Freguesia, Jacarepaguá. Em outras regiões do Rio, em compras a partir de R$ 300; no Grande Rio, a partir de R$ 500. Fora do Grande Rio, o frete é calculado no orçamento. Somos distribuidora: só entregamos, não temos retirada.</p>
+          <p>O frete é grátis até 15 km do nosso endereço, na Freguesia, Jacarepaguá. Em outras regiões do Rio, em compras a partir de R$ 300; no Grande Rio, a partir de R$ 500. Fora do Grande Rio, o frete é calculado no orçamento. Somos distribuidora, não temos loja. Não oferecemos retirada, só entrega.</p>
         </details>
       </div>
     </div>
