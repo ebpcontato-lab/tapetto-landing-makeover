@@ -201,6 +201,14 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Essa parte usa a lista `COMPARA`, separada do carrossel do topo. Saíram dela as fotos que o cliente eliminou nas rodadas; Vinil Gold usa seis fotos aprovadas.
 - Fibra de Coco mostra só o texto e o botão de orçamento até chegar uma foto nova.
 
+## 23/12/2026 — Monte o seu Tapete (autoatendimento)
+- Os blocos "Escolha a cor", "Escolha a borda" e "Sua escolha" viraram um autoatendimento em tela cheia, um passo por tela (pedido do Seu Zecones, como nos totens de fast food): Tapete, cor, borda, medida, logo ou texto, dados e resumo. Sem pagamento. Arquivos: `assets/montador.js` e `assets/montador.css`; as cores continuam na lista `CORES` do `index.html`.
+- Bordas por linha conforme o catálogo; até duas no Vinil e no Cleankap. "Cortesia" só na borda pintada e na rebaixada, só no Vinil Gold. O preço só aparece nas medidas da Promoção de Verão, em Vinil Gold, com logo ou texto e sem outra borda. Um teste confere se os preços são iguais aos da seção `#promocao`.
+- O envio é o mesmo do formulário (`window.piizuEnvia`): registra o pedido, conta a mesma conversão e abre o WhatsApp. A mensagem começa com "Olá! Montei o meu Tapete no site da pii-zü e quero um orçamento."
+- Logo (JPG, PNG, WEBP ou PDF, até 5 MB) vai para `/api/public/logos`, com nome aleatório, sem lista e fora dos buscadores; a mensagem leva o link. **Depende da migração `0004_quote_logos_bucket` no Lovable Cloud.** Até lá, ou se o envio falhar, a mensagem diz "vou anexar aqui na conversa".
+- Aviso por e-mail: falta `LOVABLE_API_KEY` no Cloudflare e um domínio de envio verificado (hoje o código aponta para `notify.tapetto.com`, que não foi verificado).
+- No topo, "Monte o seu próprio pedido" abre o autoatendimento e "Pedir orçamento no WhatsApp" continua logo abaixo, com a mesma mensagem.
+
 ## 23/12/2026: selos, slogans e textos (prévia, aguarda ok do Zeca)
 - Quatro selos com a fita do selo de Origem (`public/piizu/assets/img/marca/selo-*.webp`) em "cuidamos melhor do seu piso"; três deles no topo, só em janelas com 860 px ou mais de altura. O de 12 meses leva asterisco (Waterkap Clássico e Antifadiga: 3 meses).
 - Slogans oficiais nas seções; "Seu piso em nossas mãos" em faixa própria antes do formulário.

@@ -29,6 +29,13 @@
       "when": 1793430000000,
       "tag": "0003_open_quote_solution",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797984000000,
+      "tag": "0004_quote_logos_bucket",
+      "breakpoints": true
     }
   ]
 }
