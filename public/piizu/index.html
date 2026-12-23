@@ -1501,7 +1501,7 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .qd-leg{font-family:Inter,system-ui,sans-serif!important;font-weight:800!important;font-size:clamp(1.12rem,1.6vw,1.45rem)!important;line-height:1.25;letter-spacing:-.01em;text-align:center;margin:12px 0 0;flex:none;white-space:normal!important;color:#fff!important;background:linear-gradient(135deg,#BF561C,#8A2A10);padding:12px 16px;border-radius:14px;box-shadow:0 8px 22px rgba(138,42,16,.35);text-transform:none}
 .qd-leg em{font-style:normal!important;color:#FFE1B8!important;font-weight:800}
 .qd-leg .gal-aviao{fill:#FFE1B8!important;width:.95em!important;height:.95em!important}
-@media(min-width:861px){.qd-box .quadro{height:min(560px,calc(100vh - 240px))!important}}
+@media(min-width:861px){.qd-box .quadro{height:min(560px,calc(100vh - 210px))!important}}
 #galeria[hidden]{display:none!important}
 .cmp-mod .cmp-c.g-coco,.cmp-mod .cmp-c.g-antifadiga,.cmp-mod .cmp-c.g-conectado{grid-column:1/-1!important}
 .qd-tela{position:relative}
@@ -1580,29 +1580,7 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .aut-conf svg{width:26px;height:26px;flex:none}
 .aut-conf b{color:#8A2A10}
 
-/* 23/12: faixa da foto do topo menor (não compete com a foto) */
-@media(min-width:861px){.qd-leg{font-size:clamp(.95rem,1.28vw,1.16rem)!important;padding:9px 14px!important;max-width:82%;margin-left:auto!important;margin-right:auto!important}}
-.aut .aut-conf>span{max-width:700px}
 #cmpGal:has(.vazio) .seta{visibility:hidden}
-/* 23/12: selos no padrão do selo de Origem e slogans oficiais */
-.selos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;margin-top:22px;margin-bottom:14px}
-.selos li{text-align:center}
-.selos div{position:relative;width:150px;margin:0 auto 10px}
-.selos img,.selos-topo img{display:block;width:100%;height:auto}
-.selos sup,.selos-topo sup{position:absolute;top:0;right:0;font-size:1.3rem;line-height:1;color:var(--tinta)}
-.selos li>span{display:block;max-width:210px;margin:0 auto;font-weight:400;line-height:1.45;color:var(--tx)}
-.selos-n{text-align:center;font-size:.9rem;font-weight:400;color:var(--tx);margin-bottom:28px}
-.selos-topo{display:flex;gap:18px;margin-top:22px}
-.selos-topo span{position:relative;width:104px}
-.selos-topo-n{font-size:.82rem;color:var(--tx);margin-top:8px}
-/* só entram no topo quando cabem inteiros na primeira tela */
-@media(max-width:1060px),(max-height:859px){.selos-topo,.selos-topo-n{display:none}}
-@media(max-width:700px){.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 12px}.selos li{flex:0 0 calc(50% - 6px)}.selos div{width:128px}}
-p.slog{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.25!important;color:var(--lar2)!important;text-align:center;margin:28px auto 0}
-#materiais .head p.slog-e{font-size:clamp(1.25rem,1.9vw,1.6rem)!important;font-weight:300;text-align:left;margin:0 0 10px}
-.faixa-slog{background:var(--lar2);color:#fff;text-align:center;padding:clamp(36px,5vw,64px) 0}
-.faixa-slog p{font-weight:300;font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;letter-spacing:-.02em;color:#fff;margin:0 0 10px;text-wrap:balance}
-.faixa-slog .wrap>span{font-size:1.05rem;color:#fff}
 /* 14/11: selo "Distribuidor autorizado" mais visível */
 .nav-garantia>span,.ft-garantia>span{color:#5a2a14!important;font-weight:700!important}
 @media(min-width:861px){.nav-garantia>span{font-size:.7rem!important}.nav-garantia .selo-ic{height:calc(var(--nh) * 1.12)!important;width:calc(var(--nh) * 1.12 * 24 / 33)!important}}
@@ -1755,7 +1733,7 @@ function piizuLead(extra){
 <header class="nav">
   <div class="nav-in">
     <a href="#topo" class="logo" aria-label="pii-zü — início"><img src="assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></a>
-    <span class="nav-parc"><img src="assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" width="400" height="186"></span>
+    <span class="nav-parc"><img src="assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span>
     <span class="nav-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span>
     <nav class="nav-l" id="navl" aria-label="Menu">
       <a href="#materiais">Opções de Matéria-Prima</a>
@@ -1783,8 +1761,6 @@ function piizuLead(extra){
       </div>
       <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20um%20dos%20produtos%20do%20portf%C3%B3lio%20da%20pii-z%C3%BC%20Solu%C3%A7%C3%B5es%20para%20Pisos." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#promocao" class="hero-lk">Ver medidas e preços da promoção</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
-      <div class="selos-topo"><span><img src="assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem, Indústria Kapazi" width="400" height="432" loading="lazy"></span><span><img src="assets/img/marca/selo-licenciado-cooperkap.webp" alt="Selo Distribuidor licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="400" height="432" loading="lazy"></span><span><img src="assets/img/marca/selo-garantia-12-meses.webp" alt="Selo 12 meses de garantia" width="400" height="432" loading="lazy"><sup>*</sup></span></div>
-      <p class="selos-topo-n">*Waterkap Clássico e Tapete Antifadiga: 3 meses.</p>
     </div>
 
     <div class="qd-box rise d2" id="fotos">
@@ -1843,7 +1819,6 @@ function piizuLead(extra){
         <p class="pv-n" style="text-align:left">Somos distribuidora: só entregamos, não temos retirada.</p>
       </div>
     </div>
-    <p class="slog">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais</p>
     <div class="pv-b"><a href="#orcamento" class="b-lar">Quero o meu Tapete da promoção</a></div>
     <p class="pv-n">Preços válidos só para as medidas anunciadas. Outras medidas: peça o orçamento.</p>
   </div>
@@ -1855,8 +1830,8 @@ function piizuLead(extra){
     <h2 class="fr cf-t">Como <em>funciona</em></h2>
     <ol class="cf">
             <li><span><b>Você manda</b> a foto do local, a medida e o seu logotipo.</span></li>
-            <li><span><b>Nossos consultores</b>, treinados pelos engenheiros da Indústria Kapazi, indicam o material e enviam a arte para você aprovar.</span></li>
-            <li><span><b>Todo o processo de produção</b> é feito na Indústria Kapazi, com maquinário automatizado, corte preciso a laser e impressão de última geração. Entregamos pronto para uso.</span></li>
+            <li><span><b>Nossos consultores</b>, treinados pela Kapazi, indicam o material e enviam a arte para você aprovar.</span></li>
+            <li><span><b>Todo processo de produção</b> é feito na Indústria Kapazi e entregamos pronto para uso.</span></li>
           </ol>
   </div>
 </section>
@@ -1864,15 +1839,8 @@ function piizuLead(extra){
 <!-- ===== AUTORIDADE ===== -->
 <section id="autoridade" class="aut aut3" aria-label="Por que a pii-zü">
   <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>cuidamos melhor do seu piso</em></h2>
-  <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pode confiar: somos <b>distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>. Você tem <b>100% de garantia</b> de comprar e receber matéria-prima Kapazi.</span></p>
+  <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pode confiar, somos <b>Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>.</span></p>
   <p class="wrap aut-dif"><b>Nosso diferencial:</b> linhas <b>Alto Padrão e Premium</b>, direto da Indústria Kapazi. Aqui seu Tapete ou Capacho dura muito mais.</p>
-  <ul class="wrap selos">
-    <li><div><img src="assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem, Indústria Kapazi" width="400" height="432" loading="lazy"></div><span>Tapete original da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
-    <li><div><img src="assets/img/marca/selo-licenciado-cooperkap.webp" alt="Selo Distribuidor licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="400" height="432" loading="lazy"></div><span>Consulte nosso CNPJ diretamente com a Kapazi</span></li>
-    <li><div><img src="assets/img/marca/selo-garantia-12-meses.webp" alt="Selo 12 meses de garantia" width="400" height="432" loading="lazy"><sup>*</sup></div><span>Contra defeitos de fabricação</span></li>
-    <li><div><img src="assets/img/marca/selo-producao-sustentavel.webp" alt="Selo Produção Sustentável Kapazi" width="400" height="432" loading="lazy"></div><span>Produção sustentável Kapazi</span></li>
-  </ul>
-  <p class="wrap selos-n">*Waterkap Clássico e Tapete Antifadiga: garantia de 3 meses.</p>
   <div class="wrap aut-g" role="list">
     <div role="listitem"><b class="fr">48+ anos</b><span>líder no mercado de Tapetes e Capachos personalizados</span></div>
     <div role="listitem" class="hn-n1"><b class="fr">Nº 1 da América Latina</b><span>Kapazi, maior fabricante de Tapetes personalizados</span></div>
@@ -1885,7 +1853,6 @@ function piizuLead(extra){
 <section id="materiais">
   <div class="wrap">
     <div class="head rv">
-      <p class="slog slog-e">A entrada é o cartão de visita do seu negócio</p>
       <h2 class="fr">Escolha pelo tipo de <em>entrada</em></h2>
       <p class="mat-dupla">Sujeira de sólidos (Linha Vinil) ou sujeira e água (<b class="fr">Dupla Função</b>, que dura bem mais). Na dúvida, a gente indica o ideal no orçamento.</p>
       <div class="vin-nota"><b>Por que só trabalhamos com Vinil Gold e Vinil A/T?</b> Oferecemos somente essas duas linhas: Vinil <b class="nw">Gold</b> (médio tráfego) e Vinil <b class="nw">A/T</b> (alto tráfego), com matéria-prima virgem. Muitos fornecedores usam o Vinil Silver: custa menos, mas dura bem menos.</div>
@@ -2013,7 +1980,7 @@ function piizuLead(extra){
 <section id="projetos" hidden aria-hidden="true">
   <div class="wrap">
     <div class="head rv">
-      <div class="mat-slogan sec-slogan">Seu piso em nossas mãos</div>
+      <div class="mat-slogan sec-slogan">Seu Piso em Nossas Mãos...</div>
       <h2 class="fr">Aqui na <span class="nw">pii-zü</span> sua escolha é <em>guiada e orientada</em> por nossos consultores técnicos, treinados por aqueles que desenvolveram as Soluções: <em>os engenheiros da Indústria Kapazi.</em></h2>
           </div>
 
@@ -2137,14 +2104,12 @@ function piizuLead(extra){
   </div>
 </section>
 
-<div class="faixa-slog"><div class="wrap"><p class="fr">Seu piso em nossas mãos</p><span><span class="nw">pii-zü</span> Pisos e Kapazi, a solução</span></div></div>
-
 <!-- ===== 12 CTA ===== -->
 <section id="orcamento">
   <div class="wrap">
     <div class="cta">
       <div class="cta-l rv">
-        <div class="ft-logos orc-logos"><div class="logo"><img src="assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
+        <div class="ft-logos orc-logos"><div class="logo"><img src="assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
         <h2 class="fr">Peça o orçamento do seu Tapete ou Capacho <em>sem compromisso</em></h2>
         <p class="cta-visita">Você também pode optar por agendar uma <b>visita técnica</b> com um dos nossos especialistas, <b>sem custo</b>.</p>
         <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
@@ -2457,11 +2422,12 @@ function piizuLead(extra){
   <div class="wrap">
     <div class="ft">
       <div>
-        <div class="ft-logos"><div class="logo"><img src="assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100" loading="lazy"></div><span class="ft-parc"><img src="assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" width="400" height="186" loading="lazy"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
+        <div class="ft-logos"><div class="logo"><img src="assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100" loading="lazy"></div><span class="ft-parc"><img src="assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186" loading="lazy"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
         <div class="ft-slogans">
-          <p>Seu piso em nossas mãos</p>
-          <p>Sua marca conversa melhor com a <span class="nw">pii-zü</span> Pisos</p>
-          <p>Soluções para pisos</p>
+          <p>Soluções para Pisos</p>
+          <p>Sua marca “conversa” melhor com a <span class="nw">pii-zü</span></p>
+          <p>Seu Piso em Nossas Mãos...</p>
+          <p><span class="nw">pii-zü</span> Pisos: cuidamos melhor do seu piso</p>
         </div>
         <p>Produzidos na Indústria Kapazi, maior fabricante de Tapetes personalizados da América Latina. Comercializados e distribuídos pela <span class="nw">pii-zü</span> no Rio de Janeiro.<br>Entregamos em todo o Brasil.<br>Seu personalizado com atendimento personalizado.</p>
       </div>
@@ -2951,12 +2917,14 @@ var COMPARA = [
      {src:'assets/img/galeria/cleankap-satelite-flex.webp', alt:'Tapete Cleankap com satélite e borda Flex preta'},
      {src:'assets/img/galeria/cleankap-rio-da-vida.webp', alt:'Tapete Cleankap Rio da Vida na porta de vidro'},
      {src:'assets/img/galeria/cli-condominio-royal.webp', alt:'Tapete Cleankap Condomínio Royal na entrada envidraçada'},
+     {src:'assets/img/galeria/novo-cleankap-pesca-cia.webp', alt:'Tapete Cleankap Pesca e Cia na entrada da loja'},
      {src:'assets/img/galeria/novo-cleankap-bom-tom-sem-borda.webp', alt:'Tapete Cleankap Bom Tom Perfumaria'},
      {src:'assets/img/galeria/tratada-T43.webp', alt:'Tapete de amarelinha com fazendinha'},
      {src:'assets/img/galeria/tratada-F030.webp', alt:'Tapete infantil com astronauta na sala da escola'},
      {src:'assets/img/galeria/tratada-F100.webp', alt:'Tapete cinza Maple Bear Canadian School'},
      {src:'assets/img/galeria/tratada-F103.webp', alt:'Tapete amarelo Liderança Bar e Restaurante'},
      {src:'assets/img/galeria/cli-contabilidade-paulista.webp', alt:'Tapete Contabilidade Paulista na recepção'},
+     {src:'assets/img/galeria/tratada-T30.webp', alt:'Tapete rosa Cibely Store'},
      {src:'assets/img/galeria/tratada-T37.webp', alt:'Tapete Sicoob Credicanoinhas'}
     ]},
     {nome:'Waterkap', tag:'Cores variadas', itens:['Mais de 12 cores','Não aplica logo'], fotos:[
