@@ -198,7 +198,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Fontes em woff2 no próprio site: a fonte dos títulos dava erro 404 no ar.
 
 ## 23/12/2026: Página da grama (PRÉVIA, aguardando ok do cliente para publicar)
-- `/grama-sintetica/` refeita no padrão visual da página de tapetes: topo com carrossel de 16 fotos, espessuras e preços, onde usar, como funciona, confiança, dúvidas, orçamento e rodapé. Continua com `noindex` e fora do sitemap.
+- `/grama-sintetica/` refeita no padrão visual da página de tapetes: topo com carrossel de 16 fotos, espessuras e preços, onde usar, como funciona, confiança, dúvidas, orçamento e rodapé. Sem `noindex` e no sitemap a partir da publicação.
 - Preços: os mesmos do anúncio no ar (Pix, por m², rolo de 50 m²): 12 mm R$ 42,90; 20 mm R$ 56,90; 30 mm R$ 85,90. A de 50 mm (rolo fechado de 120 m²) tem card próprio, a pedido do cliente: fibrilada R$ 76,90 e monofilamento R$ 90,90, os preços da arte dele de 08/12.
 - Credencial padrão, a pedido do cliente (23/12): "Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ". Nunca "licenciado Kapazi".
 - Saíram do rascunho: "instalação inclusa", "todo o Brasil", "5% a 7%" e as artes de anúncio usadas como foto.
@@ -209,7 +209,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Vídeos da Kapazi (cliente, 23/12): o das espessuras 12, 20 e 30 mm fica abaixo dos preços (`video/grama-espessuras*`, cortado aos 54,9 s, antes da tela preta com o Instagram da Kapazi). O segundo, sobre qualidade, já tem a seção `#video-qualidade` pronta, com `hidden` até o arquivo chegar.
 - Quem chega com `?utm_source=instagram` leva mensagem própria no WhatsApp, como na página de tapetes.
 - A confirmar com o cliente: preço para menos de 50 m², parcelamento, valores de instalação e data final da campanha.
-- Para publicar depois do ok: tirar o `noindex`, incluir no `sitemap.xml` e fazer o merge.
+- 23/12: `noindex` retirado e página incluída no `sitemap.xml` na branch. Falta só o segundo vídeo e o merge para publicar.
 
 ## 23/12/2026: fotos eliminadas saem de "Escolha pelo tipo de entrada"
 - Essa parte usa a lista `COMPARA`, separada do carrossel do topo. Saíram dela as fotos que o cliente eliminou nas rodadas; Vinil Gold usa seis fotos aprovadas.
