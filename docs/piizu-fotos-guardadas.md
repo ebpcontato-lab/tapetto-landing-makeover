@@ -1,7 +1,8 @@
 # Fotos guardadas (fora do carrossel da página)
 
-23/12/2026: o carrossel do topo passou de 82 para 24 fotos. Nenhum arquivo foi apagado: continuam em `public/piizu/`, para o Instagram e para futuras páginas. As primeiras 73 estavam visíveis no carrossel; as demais seguem só numa lista oculta da página (`todasFotos`), que não aparece para o visitante.
+23/12/2026: o carrossel do topo passou de 82 para 24 fotos. Nenhum arquivo foi apagado: continuam em `public/piizu/`, para o Instagram e para futuras páginas. As primeiras 74 estavam visíveis no carrossel; as demais seguem só numa lista oculta da página (`todasFotos`), que não aparece para o visitante.
 
+- `assets/img/galeria/loja-tcar-imports.webp` (tapete): Passarela com a marca T-Car Imports (carro amarelo)
 - `assets/img/galeria/tratada-T17.webp` (tapete): Tapete do Restaurante Barroco na entrada
 - `assets/img/galeria/portfolio-125.webp` (tapete): Tapete Fort Academia
 - `assets/img/galeria/portfolio-075.webp` (tapete): Tapete roxo Naturale Bem-Vindo na entrada

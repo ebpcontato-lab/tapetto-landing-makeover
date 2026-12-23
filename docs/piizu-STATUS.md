@@ -193,6 +193,6 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Medidas da promoção clicáveis: levam ao formulário com a medida anotada na mensagem.
 - Fotos dos modelos logo abaixo de "Compare os modelos"; números internos das fotos desligados (FOTO_NUM=false).
 - Dúvidas novas: preço/pagamento e frete. Rodapé com CNPJ, bairro e Instagram; Facebook volta depois de 29/12, quando o nome do perfil for corrigido.
-- Foto do Hipermais saiu do site a pedido do cliente; Restaurante Barroco e Fort Academia também foram recusadas. A primeira do quadro é a da DentalUni, provisória até ele escolher entre as cinco finalistas.
+- Foto do Hipermais saiu do site a pedido do cliente; Restaurante Barroco e Fort Academia também foram recusadas. A primeira do quadro é a da DentalUni, e a segunda a da T-Car limpa. São as duas finalistas; para inverter, trocar a ordem das duas primeiras em `#galTr` e o `preload`.
 - Carrossel do topo reduzido de 82 para 24 fotos, uma por cliente, com as fotos novas do cliente (`cli-*.webp`). As que saíram estão em `docs/piizu-fotos-guardadas.md`; nenhum arquivo foi apagado.
 - Fontes em woff2 no próprio site: a fonte dos títulos dava erro 404 no ar.
