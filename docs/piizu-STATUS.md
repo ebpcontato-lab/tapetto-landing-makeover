@@ -179,3 +179,9 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 14/11 (27): quadro reordenado: 19 fotos de tapete vermelho/rosa espalhadas a cada ~4 fotos (posições 1,5,10,14,18,23,27,32,36,40,45,49,53,58,62,67,71,75,80); demais na ordem anterior.
 - 14/11 (28): Search Console acusou "Erro de redirecionamento": piizu.com.br/piizu/index.html redireciona para /piizu/ (Cloudflare). Corrigido: canonical, og:url, sitemap e o 301 da raiz agora apontam para https://piizu.com.br/piizu/ (privacidade → /piizu/privacidade). Cliente reenviou sitemap.xml (lido OK) — ficaram 2 sitemaps errados na lista (/piizu/index.html e confirme., /piizu.com.br/sitemap.xml), inofensivos.
 - 17/11: criativo de vídeo Meta Ads (30 s) corrigido — título cortado no Feed; versões 9x16 e 4x5 em modelos/criativos-meta-ads.
+
+## 23/12/2026 — Promoção de Verão (aguardando ok do cliente para publicar)
+- Faixa abaixo do cabeçalho e seção #promocao depois do topo: 5 medidas com preço, condições e frete grátis. Para encerrar a promoção, apagar a faixa .promo-fx e a seção #promocao.
+- "maior fábrica" → "maior fabricante de Tapetes personalizados da América Latina"; prazo de personalizados 15 → 10 dias úteis após layout e sinal; "fabricamos/produzimos" → "trabalhamos/oferecemos".
+- /api/public/quotes: sem as variáveis SUPABASE_* no Cloudflare o pedido não era registrado (503); agora usa os valores públicos embutidos na publicação.
+- Botão e mensagem do WhatsApp e tags do Google/Meta não mudaram.
