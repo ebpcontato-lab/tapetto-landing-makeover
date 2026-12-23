@@ -710,6 +710,25 @@ footer .ft .ft-slogans p+p{margin-top:6px}
   .gr-van{grid-template-columns:1fr}
   .frm .gr-emp{grid-template-columns:1fr}
 }
+/* 23/12: vídeo da Indústria Kapazi; só baixa quando a pessoa toca no play */
+.gr-video{padding:40px 0}
+.vk{display:grid;grid-template-columns:270px minmax(0,460px);gap:48px;align-items:center;justify-content:center}
+.vk-q{position:relative;aspect-ratio:480/854;border-radius:14px;overflow:hidden;background:#1F1813;box-shadow:0 10px 30px rgba(31,24,19,.18)}
+.vk-q img,.vk-q video{display:block;width:100%;height:100%;object-fit:cover}
+.vk-q video{object-fit:contain}
+.vk-p{position:absolute;inset:0;width:100%;padding:0;border:0;background:none;cursor:pointer;color:#fff}
+.vk-p i{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:var(--lar);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(0,0,0,.4);transition:background .2s}
+.vk-p:hover i{background:var(--lar2)}
+.vk-p i svg{width:30px;height:30px;margin-left:5px}
+.vk-p span{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 14px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:.95rem;font-weight:500;text-align:center}
+.vk-p:focus-visible{outline:3px solid var(--lar);outline-offset:-5px}
+.vk-t h2{text-wrap:balance;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;margin-bottom:12px}.vk-t h2 em{color:var(--lar);display:block}
+.vk-t p{color:var(--tx);font-weight:400;line-height:1.55}
+@media(max-width:860px){
+  .gr-video{padding:28px 0}
+  .vk{grid-template-columns:min(270px,74vw);gap:16px}
+  .vk-t{grid-row:1;width:min(420px,88vw);justify-self:center;text-align:center}.vk-t h2{margin-bottom:8px}
+}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -870,6 +889,20 @@ function piizuLead(extra){
   </div>
 </section>
 
+<!-- ===== VÍDEO: ESPESSURAS ===== -->
+<section class="gr-video" id="video-espessuras" aria-label="Vídeo da Kapazi sobre as espessuras">
+  <div class="wrap vk">
+    <div class="vk-q" data-video="video/grama-espessuras">
+      <img src="video/grama-espessuras-capa.webp" alt="Apresentadora da Kapazi ao lado dos rolos de grama sintética" width="480" height="854" loading="lazy">
+      <button type="button" class="vk-p" aria-label="Assistir ao vídeo da Kapazi sobre as gramas de 12, 20 e 30 mm, 1 minuto, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><span>Assistir ao vídeo (1 min)</span></button>
+    </div>
+    <div class="vk-t">
+      <h2 class="fr">Quer conhecer a nossa qualidade? <em>Dê o play.</em></h2>
+      <p>Em 1 minuto, a Kapazi mostra de perto as gramas de 12, 20 e 30 mm e para que serve cada uma.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ===== ONDE USAR ===== -->
 <section id="usos" aria-label="Onde usar">
   <div class="wrap">
@@ -918,6 +951,18 @@ function piizuLead(extra){
   </ul>
   <figure class="fab"><img src="/piizu/assets/img/fabrica-kapazi.webp" alt="Vista aérea da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Indústria Kapazi, a marca da sua grama.</figcaption></figure>
   <p class="wrap cli-av gr-av"><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações da pii-zü no Google</a></p>
+</section>
+
+<!-- ===== VÍDEO: QUALIDADE (escondido até o arquivo chegar: colocar os arquivos em video/grama-qualidade*, incluir a capa e tirar o hidden) ===== -->
+<section class="gr-video" id="video-qualidade" aria-label="Vídeo da Kapazi sobre a qualidade da grama" hidden>
+  <div class="wrap vk">
+    <div class="vk-q" data-video="video/grama-qualidade">
+      <button type="button" class="vk-p" aria-label="Assistir ao vídeo da Kapazi sobre a qualidade da grama, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><span>Assistir ao vídeo</span></button>
+    </div>
+    <div class="vk-t">
+      <h2 class="fr">Quer saber por que investir numa grama de qualidade Kapazi, e não na mais barata? <em>Dê o play.</em></h2>
+    </div>
+  </div>
 </section>
 
 <!-- ===== DÚVIDAS ===== -->
@@ -1263,7 +1308,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
   var LUGAR = {'Condomínio':'cond', 'Creche ou escola':'esco', 'Empresa ou comércio':'come', 'Minha casa ou apartamento':'resi'};
   var sel = document.getElementById('fEsp'), esp = sel.options[sel.selectedIndex].text;
   var msg =
-    'Olá! Quero um orçamento pelo site da pii-zü.\n\n' +
+    (DO_INSTAGRAM ? 'Olá! Vim pelo Instagram da pii-zü. ' : 'Olá! ') + 'Quero um orçamento pelo site da pii-zü.\n\n' +
     'Produto: Grama sintética\n' +
     'Espessura: ' + esp + '\n' +
     'Nome: ' + nome + '\n' +
@@ -1273,7 +1318,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou mandar aqui as fotos do local.';
   /* O cadastro exige uma espessura: quem ainda não sabe entra como 20 mm, e a escolha real vai nos detalhes. */
-  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:('Página da grama. Espessura: ' + esp + '. Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:LUGAR[g('fFase')] || 'come', material:'per', product:sel.value || 'grama-20'};
+  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página da grama. Espessura: ' + esp + '. Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:LUGAR[g('fFase')] || 'come', material:'per', product:sel.value || 'grama-20'};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;
@@ -1368,6 +1413,32 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     })
     .catch(function(){ finish(true, false); });
 })();
+
+/* ===== Vídeos da Kapazi: nada é baixado antes do toque =====
+   O Safari (iPhone) só toca MP4 se o servidor entregar o arquivo em partes, e o Cloudflare entrega
+   inteiro: por isso ele recebe a versão dividida (lista.m3u8). Os outros navegadores usam o MP4. */
+document.querySelectorAll('.vk-q[data-video]').forEach(function(q){
+  q.querySelector('.vk-p').addEventListener('click', function(){
+    document.querySelectorAll('.vk-q video').forEach(function(o){ o.pause(); });
+    var v = document.createElement('video'), base = q.getAttribute('data-video'), ua = navigator.userAgent;
+    var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
+    (safari ? [['/lista.m3u8','application/vnd.apple.mpegurl'],['.mp4','video/mp4']] : [['.mp4','video/mp4']]).forEach(function(f){
+      var o = document.createElement('source'); o.src = base + f[0]; o.type = f[1]; v.appendChild(o);
+    });
+    v.controls = true; v.playsInline = true; v.setAttribute('playsinline','');
+    v.poster = base + '-capa.webp'; v.setAttribute('aria-label', q.closest('section').getAttribute('aria-label'));
+    q.replaceChildren(v); v.focus();
+    var p = v.play(); if(p && p.catch) p.catch(function(){});
+  });
+});
+
+/* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria; os outros, a de sempre. */
+var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
+if(DO_INSTAGRAM){
+  document.querySelectorAll('a[href^="https://wa.me/5521998146495?text="]').forEach(function(a){
+    a.href = 'https://wa.me/5521998146495?text=' + encodeURIComponent('Olá! Vim pelo Instagram da pii-zü e quero um orçamento de grama sintética.');
+  });
+}
 
 /* ============ conversão: clique nos botões que abrem o WhatsApp direto ============ */
 /* "Continuar pelo WhatsApp" (#fContinue) fica de fora: aparece depois do envio do
