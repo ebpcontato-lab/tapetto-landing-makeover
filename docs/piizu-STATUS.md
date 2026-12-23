@@ -212,3 +212,31 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 ## 23/12/2026: fotos eliminadas saem de "Escolha pelo tipo de entrada"
 - Essa parte usa a lista `COMPARA`, separada do carrossel do topo. Saíram dela as fotos que o cliente eliminou nas rodadas; Vinil Gold usa seis fotos aprovadas.
 - Fibra de Coco mostra só o texto e o botão de orçamento até chegar uma foto nova.
+
+## 23/12/2026 — Monte o seu Tapete (autoatendimento)
+- Os blocos "Escolha a cor", "Escolha a borda" e "Sua escolha" viraram um autoatendimento em tela cheia, um passo por tela (pedido do Seu Zecones, como nos totens de fast food): Tapete, cor, borda, medida, logo ou texto, dados e resumo. Sem pagamento. Arquivos: `assets/montador.js` e `assets/montador.css`; as cores continuam na lista `CORES` do `index.html`.
+- Bordas por linha conforme o catálogo; até duas no Vinil e no Cleankap. "Cortesia" só na borda pintada e na rebaixada, só no Vinil Gold. O preço só aparece nas medidas da Promoção de Verão, em Vinil Gold, com logo ou texto e sem outra borda. Um teste confere se os preços são iguais aos da seção `#promocao`.
+- O envio é o mesmo do formulário (`window.piizuEnvia`): registra o pedido, conta a mesma conversão e abre o WhatsApp. A mensagem começa com "Olá! Montei o meu Tapete no site da pii-zü e quero um orçamento."
+- Logo (JPG, PNG, WEBP ou PDF, até 5 MB) vai para `/api/public/logos`, com nome aleatório, sem lista e fora dos buscadores; a mensagem leva o link. **Depende da migração `0004_quote_logos_bucket` no Lovable Cloud.** Até lá, ou se o envio falhar, a mensagem diz "vou anexar aqui na conversa".
+- Aviso por e-mail: falta `LOVABLE_API_KEY` no Cloudflare e um domínio de envio verificado (hoje o código aponta para `notify.tapetto.com`, que não foi verificado).
+- No topo, "Monte o seu próprio pedido" abre o autoatendimento e "Pedir orçamento no WhatsApp" continua logo abaixo, com a mesma mensagem.
+
+## 23/12/2026: selos, slogans e textos (prévia, aguarda ok do Zeca)
+- Quatro selos com a fita do selo de Origem (`public/piizu/assets/img/marca/selo-*.webp`) em "cuidamos melhor do seu piso"; três deles no topo, só em janelas com 860 px ou mais de altura. O de 12 meses leva asterisco (Waterkap Clássico e Antifadiga: 3 meses).
+- Slogans oficiais nas seções; "Seu piso em nossas mãos" em faixa própria antes do formulário.
+- Faixa da foto do topo menor; foto e faixa cabem inteiras na primeira tela.
+- "Como funciona" e "Pode confiar" com os textos pedidos.
+- Saem dos modelos as fotos Cibely e Pesca e Cia (sugestão, ele ainda não confirmou).
+
+## 23/12/2026: "Ver medidas e preços" mostra o botão da promoção
+- Seção `#promocao` mais compacta: título, medidas, condições e o botão cabem na mesma tela de notebook. No celular e em janelas com menos de 560 px de altura, o botão fica logo abaixo das medidas. No celular, "Voltar ao topo" virou só a seta, para não cobrir o botão.
+- Logo da Cabeludo Embalagens na faixa de clientes.
+- Prazo dos itens personalizados (decisão do cliente, 23/12): "aproximadamente 10 dias úteis", não mais "até". Vale em Tapetes, /site e /condominios; grama não muda.
+- Topo e textos falam da entrada de "loja, condomínio, escola ou escritório" (ou "negócio ou condomínio"), não mais só de "sua entrada" (cliente, 23/12).
+- "Escolha pelo tipo de acesso": a página usa "acesso" no lugar de "entrada". Exceções: slogan, "Tapete gasto na entrada?" e título/descrição do Google (cliente, 23/12).
+- Frase do topo: "com a sua logo, para o acesso à sua loja, condomínio, escola ou escritório." (cliente deixou a escolha com a gente, 23/12, 15h55).
+- Promoção: "Borda pintada e borda rebaixada, cortesia da casa. Criação de layout grátis." Logos: "Quem já confia e recepciona com Tapetes e Capachos pii-zü Pisos:" (cliente, 23/12, 16h).
+- Quatro frases do anúncio Tapete Verão Toldo na página (cliente, 23/12, 16h13): papelão ou saco de pano (.pv-ch, acima da promoção), "Traga a sua marca para a pii-zü Pisos" (abaixo do botão), "(borda protegida)" e "não temos loja".
+- **23/12:** vídeo da Kapazi (`assets/video/kapazi/`) em `#video`, logo abaixo da promoção, ok do Zeca. Só baixa no toque. O Safari usa `lista.m3u8` (HLS), porque o Cloudflare não entrega MP4 em partes.
+- Quem entra por /piizu/?utm_source=instagram (link da bio) leva mensagem própria nos 3 links de WhatsApp; no formulário e no montador entra "Vim pelo Instagram da pii-zü." antes do pedido e "Origem: Instagram" no registro. Quem vem do Google (gclid) e os demais: mensagem de sempre.
+- Garantia nas dúvidas: Tapete da promoção e todos os Tapetes de Vinil (Gold e Alto Tráfego) têm 12 meses (cliente, 23/12, 16h25). Os 24 meses são do Conectado.
