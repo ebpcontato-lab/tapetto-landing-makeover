@@ -5,7 +5,7 @@
   var IMG = 'assets/img/';
   var LINHAS = [
     {id:'vinil-gold', txt:'Tráfego médio. Personalizado com o seu logo.', foto:'galeria/cli-boomway.webp'},
-    {id:'vinil-at', txt:'Alto tráfego, para entradas de grande circulação.', foto:'galeria/vinil-supermercado-acougue.webp'},
+    {id:'vinil-at', txt:'Alto tráfego, para acessos de grande circulação.', foto:'galeria/vinil-supermercado-acougue.webp'},
     {id:'cleankap', txt:'Retém sujeira e água. Personalizado com o seu logo.', foto:'galeria/cleankap-rio-da-vida.webp'},
     {id:'waterkap', txt:'Retém sujeira e água. Sem logo.', foto:'galeria/waterkap-passadeira-grafite.webp', semLogo:true},
     {id:'elite', txt:'Retém sujeira e água. O mais robusto da linha Waterkap. Sem logo.', foto:'galeria/elite-marrom-entrada.webp', semLogo:true},
@@ -96,7 +96,7 @@
             (l.foto ? '<img src="' + IMG + l.foto + '" alt="" loading="lazy">' : '<span class="mtd-sf" style="background:' + l.cor + '"></span>') +
             '<b>' + h(c.nome) + '</b><small>' + h(l.txt) + '</small></button>';
         }).join('') +
-        '<button type="button" class="mtd-c txt' + on(S.linha === NAO_SEI) + '" data-linha=""><b>Não sei, quero uma indicação</b><small>A gente indica o ideal para a sua entrada.</small></button></div>';
+        '<button type="button" class="mtd-c txt' + on(S.linha === NAO_SEI) + '" data-linha=""><b>Não sei, quero uma indicação</b><small>A gente indica o ideal para o seu acesso: loja, condomínio, escola ou escritório.</small></button></div>';
     },
     cor: function(){
       var c = S.linha === NAO_SEI ? cartela('vinil-gold') : S.linha;
