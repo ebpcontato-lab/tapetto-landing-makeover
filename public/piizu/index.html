@@ -1658,6 +1658,25 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .topo-float span{display:none}
   .pv-b a{padding-left:14px!important;padding-right:14px!important;font-size:.84rem!important}
 }
+/* 23/12: vídeo da Indústria Kapazi abaixo da promoção; só baixa quando a pessoa toca no play */
+#video{padding:40px 0}
+.vk{display:grid;grid-template-columns:270px minmax(0,460px);gap:48px;align-items:center;justify-content:center}
+.vk-q{position:relative;aspect-ratio:480/848;border-radius:14px;overflow:hidden;background:#1F1813;box-shadow:0 10px 30px rgba(31,24,19,.18)}
+.vk-q img,.vk-q video{display:block;width:100%;height:100%;object-fit:cover}
+.vk-q video{object-fit:contain}
+.vk-p{position:absolute;inset:0;width:100%;padding:0;border:0;background:none;cursor:pointer;color:#fff}
+.vk-p i{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:var(--lar);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(0,0,0,.4);transition:background .2s}
+.vk-p:hover i{background:var(--lar2)}
+.vk-p i svg{width:30px;height:30px;margin-left:5px}
+.vk-p span{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 14px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:.95rem;font-weight:500;text-align:center}
+.vk-p:focus-visible{outline:3px solid var(--lar);outline-offset:-5px}
+.vk-t h2{text-wrap:balance;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;margin-bottom:12px}.vk-t h2 em{color:var(--lar);display:block}
+.vk-t p{color:var(--tx);font-weight:400;line-height:1.55}
+@media(max-width:860px){
+  #video{padding:28px 0}
+  .vk{grid-template-columns:min(270px,74vw);gap:16px}
+  .vk-t{grid-row:1;width:min(420px,88vw);justify-self:center;text-align:center}.vk-t h2{margin-bottom:8px}
+}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -1831,6 +1850,20 @@ function piizuLead(extra){
     <p class="slog pv-tr">Traga a sua marca para a <span class="nw">pii-zü</span> Pisos</p>
     <p class="pv-n">Preços válidos só para as medidas anunciadas. Outras medidas: peça o orçamento.</p>
     <p class="slog">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais</p>
+  </div>
+</section>
+
+<!-- ===== VÍDEO DA INDÚSTRIA KAPAZI ===== -->
+<section id="video" aria-label="Vídeo da Indústria Kapazi">
+  <div class="wrap vk">
+    <div class="vk-q" id="vkQ">
+      <img src="assets/video/kapazi/tapete-vinil-capa.webp" alt="Pilha de Tapetes personalizados dentro da Indústria Kapazi" width="480" height="848" loading="lazy">
+      <button type="button" class="vk-p" id="vkP" aria-label="Assistir ao vídeo da Indústria Kapazi, 1 minuto, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><span>Assistir ao vídeo (1 min)</span></button>
+    </div>
+    <div class="vk-t">
+      <h2 class="fr">Não é qualquer fornecedor: <em>a <span class="nw">pii-zü</span> Pisos tem o respaldo da Indústria Kapazi</em></h2>
+      <p>Seu Tapete produzido na Kapazi, maior fabricante de Tapetes personalizados da América Latina.</p>
+    </div>
   </div>
 </section>
 
@@ -3280,6 +3313,24 @@ document.getElementById('fm').addEventListener('submit', async function(e){
       finish(loc === 'XX' || loc === 'T1' || EEA.indexOf(loc) !== -1, loc !== 'XX' && loc !== 'T1');
     })
     .catch(function(){ finish(true, false); });
+})();
+
+/* ===== Vídeo da Kapazi: nada é baixado antes do toque =====
+   O Safari (iPhone) só toca MP4 se o servidor entregar o arquivo em partes, e o Cloudflare entrega
+   inteiro: por isso ele recebe a versão dividida (lista.m3u8). Os outros navegadores usam o MP4. */
+(function(){
+  var b = document.getElementById('vkP'); if(!b) return;
+  b.addEventListener('click', function(){
+    var v = document.createElement('video'), base = 'assets/video/kapazi/tapete-vinil', ua = navigator.userAgent;
+    var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
+    (safari ? [['/lista.m3u8','application/vnd.apple.mpegurl'],['.mp4','video/mp4']] : [['.mp4','video/mp4']]).forEach(function(f){
+      var o = document.createElement('source'); o.src = base + f[0]; o.type = f[1]; v.appendChild(o);
+    });
+    v.controls = true; v.playsInline = true; v.setAttribute('playsinline','');
+    v.poster = base + '-capa.webp'; v.setAttribute('aria-label','Vídeo da Indústria Kapazi');
+    document.getElementById('vkQ').replaceChildren(v); v.focus();
+    var p = v.play(); if(p && p.catch) p.catch(function(){});
+  });
 })();
 
 /* ===== Promoção: tocar numa medida anota a medida na mensagem do formulário ===== */
