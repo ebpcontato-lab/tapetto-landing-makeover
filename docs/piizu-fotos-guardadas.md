@@ -1,0 +1,292 @@
+# Fotos guardadas (fora do carrossel da página)
+
+23/12/2026: o carrossel do topo passou de 82 para 24 fotos. Nenhum arquivo foi apagado: continuam em `public/piizu/`, para o Instagram e para futuras páginas. As primeiras 73 estavam visíveis no carrossel; as demais seguem só numa lista oculta da página (`todasFotos`), que não aparece para o visitante.
+
+- `assets/img/galeria/tratada-T17.webp` (tapete): Tapete do Restaurante Barroco na entrada
+- `assets/img/galeria/portfolio-125.webp` (tapete): Tapete Fort Academia
+- `assets/img/galeria/portfolio-075.webp` (tapete): Tapete roxo Naturale Bem-Vindo na entrada
+- `assets/img/galeria/tratada-F094.webp` (tapete): Tapete Lisfarma na entrada da farmácia
+- `assets/img/galeria/tratada-T10.webp` (tapete): Tapete amarelo Suco Prats
+- `assets/img/galeria/loja-restaurante-panela-de-ferro.webp` (tapete): Capacho com o logotipo do restaurante Panela de Ferro
+- `assets/img/galeria/tratada-F084.webp` (tapete): Tapetes JN Construção e Acabamento na loja
+- `assets/img/galeria/tratada-F228.webp` (tapete): Capacho laranja Padaria e Confeitaria São Francisco
+- `assets/img/galeria/tapete-super-essencias.webp` (tapete): Tapete Super Essências na entrada da loja
+- `assets/img/galeria/tratada-F029.webp` (tapete): Tapete infantil com amarelinha e a marca Ferju
+- `assets/img/galeria/tratada-F255.webp` (tapete): Capacho de vinil Subway
+- `assets/img/galeria/tratada-F229.webp` (tapete): Tapete Ótica Mix na loja
+- `assets/img/galeria/portfolio-119.webp` (tapete): Passadeira Unidas Seminovos diante do carro
+- `assets/img/galeria/tratada-F049.webp` (tapete): Tapete de amarelinha na loja de roupas
+- `assets/img/galeria/tratada-F030.webp` (tapete): Tapete infantil com astronauta na sala da escola
+- `assets/img/galeria/tratada-F262.webp` (tapete): Tapete Harley-Davidson
+- `assets/img/galeria/tratada-F048.webp` (tapete): Tapete iFix Soluções em Eletrônicos
+- `assets/img/galeria/portfolio-045.webp` (tapete): Tapete Toyota Barigui sob o carro no showroom
+- `assets/img/galeria/tratada-F223.webp` (tapete): Capacho de vinil Nissan Bonsai Motors
+- `assets/img/galeria/tratada-F102.webp` (tapete): Tapete Contabilidade Paulista na recepção
+- `assets/img/galeria/tratada-F176.webp` (tapete): Capacho de vinil Sua Marca Aqui
+- `assets/img/galeria/portfolio-033.webp` (tapete): Tapete vermelho com a marca Maple Bear
+- `assets/img/galeria/tratada-F260.webp` (tapete): Capacho de vinil redondo Olympikus
+- `assets/img/galeria/tratada-F225.webp` (tapete): Capacho de vinil Zé Neto e Cristiano
+- `assets/img/galeria/tratada-F256.webp` (tapete): Passadeira SE Elétricos e Hidráulicos
+- `assets/img/galeria/tratada-F039.webp` (tapete): Tapete azul com a marca Via sob as motos
+- `assets/img/galeria/tratada-F081.webp` (tapete): Tapete vermelho Honda de lançamento sob a moto
+- `assets/img/galeria/tratada-F042.webp` (tapete): Tapete com a marca RAM na concessionária
+- `assets/img/galeria/tratada-F085.webp` (tapete): Tapete redondo BYD sob o balcão da concessionária
+- `assets/img/galeria/tratada-F106.webp` (tapete): Tapete grande Afancar Multimarcas na loja de carros
+- `assets/img/galeria/portfolio-139.webp` (tapete): Tapete Carol Panificadora e Confeitaria na entrada
+- `assets/img/galeria/tratada-F059.webp` (tapete): Tapete Stemac na porta de vidro
+- `assets/img/galeria/tratada-F072.webp` (tapete): Passadeira longa Hertz FM no jardim
+- `assets/img/galeria/tratada-F226.webp` (tapete): Capacho de vinil verde Unimed Fernandópolis
+- `assets/img/galeria/tratada-T01.webp` (tapete): Tapete vermelho Condomínio Rio Tejo no piso do elevador
+- `assets/img/galeria/tratada-F170.webp` (tapete): Tapete Eufrásio Gourmet na varanda
+- `assets/img/galeria/tratada-F227.webp` (tapete): Capacho de vinil Leroy Merlin
+- `assets/img/galeria/tratada-F005.webp` (tapete): Capacho com a marca Kapazi Cooperkap
+- `assets/img/galeria/tratada-F055.webp` (tapete): Capacho de vinil 7 Lakes
+- `assets/img/galeria/portfolio-074.webp` (tapete): Tapete Padaria e Confeitaria Yassu
+- `assets/img/galeria/tratada-F051.webp` (tapete): Capacho de vinil cinza meia-lua Constance
+- `assets/img/galeria/tratada-F008.webp` (tapete): Capacho de vinil Carmel Vista Alta no piso do elevador
+- `assets/img/galeria/tratada-F054.webp` (tapete): Capacho de vinil Dubai Tower Residence Bem-Vindo
+- `assets/img/galeria/tratada-F028.webp` (tapete): Tapete de amarelinha colorida
+- `assets/img/galeria/tratada-F119.webp` (tapete): Passadeira Armazém Maria Granel
+- `assets/img/galeria/tratada-F117.webp` (tapete): Capacho Capela São José Operário
+- `assets/img/galeria/tratada-T19.webp` (tapete): Tapete Sales Agropecuária Sejam bem-vindos
+- `assets/img/galeria/tratada-F131.webp` (tapete): Tapete Marmitex na entrada
+- `assets/img/galeria/tratada-F133.webp` (tapete): Tapete Gastroclínica na porta de vidro
+- `assets/img/galeria/tratada-F136.webp` (tapete): Tapete Body Shape Gym
+- `assets/img/galeria/tratada-F148.webp` (tapete): Capacho de vinil Consultório Odontológico
+- `assets/img/galeria/vinil-spazio.webp` (tapete): Capacho de vinil rosa com a marca Spazio
+- `assets/img/galeria/tratada-F149.webp` (tapete): Capacho de vinil Vias Semijoias
+- `assets/img/galeria/tratada-F180.webp` (tapete): Tapete com logotipo dourado no auditório
+- `assets/img/galeria/tratada-F174.webp` (tapete): Passadeira de vinil vermelha Triunfo Supermercado
+- `assets/img/galeria/tratada-F210.webp` (tapete): Tapete Casa Elba Entretelas e Colarinhos
+- `assets/img/galeria/tratada-F115.webp` (tapete): Detalhe do Capacho de vinil verde-água Cosméticos
+- `assets/img/galeria/tratada-F268.webp` (tapete): Capacho Pardinho Artesanal
+- `assets/img/galeria/tratada-F254.webp` (tapete): Passadeira de vinil Sinta-se em Casa na escada
+- `assets/img/galeria/tratada-F222.webp` (tapete): Capacho de vinil vermelho Ducati Corse
+- `assets/img/galeria/tratada-F235.webp` (tapete): Capacho de vinil Bem-Vindo na porta da casa
+- `assets/img/galeria/cond-bella-ciao-residencial.webp` (tapete): Capacho com o logotipo do Bella Ciao Residencial na entrada do condomínio
+- `assets/img/galeria/tratada-F118.webp` (tapete): Capacho Santa Juliana Padaria e Confeitaria
+- `assets/img/galeria/vinil-automar-flex.webp` (tapete): Capacho de vinil Automar com borda Flex
+- `assets/img/galeria/tratada-T03.webp` (tapete): Capacho Grupo Rodoxisto na entrada envidraçada
+- `assets/img/galeria/tratada-T13.webp` (tapete): Tapete Vasto Restaurante na porta giratória
+- `assets/img/galeria/tratada-F086.webp` (tapete): Passadeira de vinil vermelha diante da vitrine do açougue
+- `assets/img/galeria/tratada-T23.webp` (tapete): Tapete AMZ Tropical na entrada amarela
+- `assets/img/galeria/tratada-T39.webp` (tapete): Tapete redondo SB Construtora
+- `assets/img/galeria/tratada-T49.webp` (tapete): Tapete redondo Cervejaria Cruzeiro
+- `assets/img/galeria/tratada-F111.webp` (tapete): Passadeira de vinil vermelha no corredor do supermercado
+- `assets/img/galeria/tratada-F058.webp` (tapete): Tapetes Edifício Boing II no hall e no elevador
+- `assets/img/galeria/tratada-F103.webp` (tapete): Tapete amarelo Liderança Bar e Restaurante
+- `assets/img/galeria/tapete-dentaluni-recepcao.webp` (tapete): Tapete com logotipo Dentaluni na recepção do escritório
+- `assets/img/galeria/tapete-escola-patio-6.webp` (tapete): Tapete com pista e amarelinha no pátio de escola
+- `assets/img/galeria/tapete-escola-patio-8.webp` (tapete): Tapete com pista de carrinhos sob o refeitório da escola
+- `assets/img/galeria/tapete-terra-raspador.webp` (tapete): Tapete Terra raspador retendo a sujeira da bota na entrada
+- `assets/img/galeria/wkap-textura.webp` (piso-piscina): Textura vazada e antiderrapante do piso W-Kap
+- `assets/img/galeria/piso-laminado-garagem.webp` (piso-laminado): Piso laminado emborrachado em garagem, rampa e rolo
+- `assets/img/galeria/piso-laminado-onibus.webp` (piso-laminado): Piso laminado emborrachado para ônibus em rolo e detalhe da textura
+- `assets/img/galeria/loja-drogaria-ultra-popular.webp` (tapete): Tapete vermelho com a marca Drogarias Ultra Popular na entrada da farmácia
+- `assets/img/galeria/escola-maple-bear-redondo.webp` (tapete): Tapetes redondos com o logotipo da escola Maple Bear na produção
+- `assets/img/galeria/loja-byd-concessionaria.webp` (tapete): Tapete redondo com a marca BYD sob o balcão da concessionária
+- `assets/img/galeria/sala-advocacia.webp` (tapete): Capacho com o logotipo de escritório de advocacia na porta
+- `assets/img/galeria/escola-saber-infantil.webp` (tapete): Capacho com o logotipo colorido da escola Saber Educação Infantil na entrada
+- `assets/img/galeria/cond-elevador-iporanga.webp` (tapete): Capacho com o nome do Condomínio Iporanga no piso do elevador
+- `assets/img/galeria/sala-bangu-offices.webp` (tapete): Tapete redondo com o logotipo do Bangu Offices na recepção
+- `assets/img/galeria/indu-polenghi-portaria.webp` (tapete): Capacho com a marca Polenghi na portaria da fábrica
+- `assets/img/galeria/casa-que-bom-que-voce-veio.webp` (tapete): Capacho Que bom que você veio na porta de casa
+- `assets/img/galeria/escola-amarelinha-fazenda.webp` (tapete): Tapete de amarelinha com tema de fazenda
+- `assets/img/galeria/sala-gastroclinica.webp` (tapete): Capacho com o logotipo da Gastroclínica na entrada da clínica
+- `assets/img/galeria/loja-autentica-moda.webp` (tapete): Capacho com a marca Autêntica Moda Feminina na porta da loja
+- `assets/img/galeria/play-playground-modular.webp` (piso-quadra): Playground sobre piso modular colorido em área externa
+- `assets/img/galeria/play-playground-letras.webp` (piso-quadra): Piso modular colorido com letras do alfabeto no playground
+- `assets/img/galeria/play-brinquedoteca-modular.webp` (piso-quadra): Brinquedoteca com piso modular colorido em xadrez
+- `assets/img/galeria/play-playground-xadrez.webp` (piso-quadra): Playground sobre piso modular verde com tabuleiro de xadrez
+- `assets/img/galeria/play-playground-colorido.webp` (piso-quadra): Playground sobre piso modular verde e laranja
+- `assets/img/galeria/capa-elevador-instalada-tapete.webp` (capa-elevador): Capa de proteção Liftkap instalada no elevador, com Capacho personalizado no piso
+- `assets/img/galeria/capa-elevador-instalada-cabine.webp` (capa-elevador): Cabine de elevador com as paredes protegidas pela capa Liftkap
+- `assets/img/galeria/capa-elevador-instalada-lateral.webp` (capa-elevador): Capa Liftkap protegendo a parede lateral e o corrimão do elevador
+- `assets/img/galeria/capa-elevador-textura.webp` (capa-elevador): Detalhe da textura e do acabamento da capa de proteção Liftkap
+- `assets/img/galeria/redondo-marluvas.webp` (tapete): Tapete redondo com a marca Marluvas
+- `assets/img/galeria/redondo-mkr-premium.webp` (tapete): Tapete com recorte especial e a marca MKR Premium na entrada
+- `assets/img/galeria/redondo-mandala.webp` (tapete): Tapete em formato de mandala, com recorte especial
+- `assets/img/galeria/grama-sintetica-academia.webp` (grama): Grama sintética no piso de academia
+- `assets/img/galeria/grama-sintetica-jardim.webp` (grama): Grama sintética com placas de pedra no jardim de entrada
+- `assets/img/galeria/portfolio-001.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-002.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-003.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-004.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-005.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-006.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-007.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-008.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-009.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-010.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-011.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-012.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-013.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-014.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-015.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-016.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-017.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-018.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-019.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-020.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-021.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-022.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-023.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-024.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-025.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-026.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-027.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-028.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-029.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-030.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-031.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-032.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-034.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-035.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-036.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-037.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-038.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-039.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-040.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-041.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-042.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-043.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-044.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-046.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-047.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-048.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-049.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-050.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-051.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-052.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-053.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-054.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-055.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-056.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-057.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-059.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-060.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-061.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-062.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-063.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-064.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-065.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-066.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-067.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-068.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-069.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-070.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-071.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-072.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-073.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-076.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-077.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-078.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-079.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-080.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-081.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-082.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-083.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-084.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-085.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-086.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-087.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-088.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-089.webp` (capa-elevador): Capa de proteção Liftkap instalada no elevador
+- `assets/img/galeria/portfolio-090.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-091.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-092.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-093.webp` (capa-elevador): Capa de proteção Liftkap instalada no elevador
+- `assets/img/galeria/portfolio-094.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-095.webp` (piso-quadra): Piso modular colorido instalado em playground ou quadra
+- `assets/img/galeria/portfolio-096.webp` (piso-quadra): Piso modular colorido instalado em playground ou quadra
+- `assets/img/galeria/portfolio-097.webp` (piso-quadra): Piso modular colorido instalado em playground ou quadra
+- `assets/img/galeria/portfolio-098.webp` (piso-quadra): Piso modular colorido instalado em playground ou quadra
+- `assets/img/galeria/portfolio-099.webp` (piso-quadra): Piso modular colorido instalado em playground ou quadra
+- `assets/img/galeria/portfolio-100.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-101.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-102.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-103.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-104.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-106.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-107.webp` (piso-piscina): Detalhe do piso W-Kap antiderrapante para áreas molhadas
+- `assets/img/galeria/portfolio-108.webp` (piso-piscina): Detalhe do piso W-Kap antiderrapante para áreas molhadas
+- `assets/img/galeria/portfolio-109.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-110.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-111.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-112.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-113.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-114.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-115.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-116.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-117.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-118.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-120.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-121.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-122.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-123.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-126.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-127.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-128.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-129.webp` (capa-elevador): Capa de proteção Liftkap instalada no elevador
+- `assets/img/galeria/portfolio-131.webp` (capa-elevador): Capa de proteção Liftkap instalada no elevador
+- `assets/img/galeria/portfolio-132.webp` (capa-elevador): Capa de proteção Liftkap instalada no elevador
+- `assets/img/galeria/portfolio-133.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-134.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-135.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-136.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-137.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-138.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-140.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-141.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-142.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-143.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-144.webp` (capa-elevador): Capa de proteção Liftkap instalada no elevador
+- `assets/img/galeria/portfolio-145.webp` (capa-elevador): Capa de proteção Liftkap instalada no elevador
+- `assets/img/galeria/portfolio-146.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-147.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-149.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-150.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-151.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-152.webp` (tapete): Tapete Restaurante e Churrascaria Rizzotto
+- `assets/img/galeria/portfolio-154.webp` (piso-vinilico): Piso vinílico com aparência de madeira instalado
+- `assets/img/galeria/portfolio-155.webp` (piso-vinilico): Piso vinílico com aparência de madeira instalado
+- `assets/img/galeria/portfolio-156.webp` (piso-vinilico): Piso vinílico com aparência de madeira instalado
+- `assets/img/galeria/portfolio-157.webp` (piso-vinilico): Piso vinílico com aparência de madeira instalado
+- `assets/img/galeria/portfolio-158.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-159.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-160.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-161.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-165.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/portfolio-167.webp` (piso-rubberkap): Piso emborrachado azul em playground coberto
+- `assets/img/galeria/portfolio-168.webp` (piso-rubberkap): Piso emborrachado azul sob os brinquedos do playground
+- `assets/img/galeria/portfolio-169.webp` (tapete): Tapete personalizado instalado em cliente pii-zü
+- `assets/img/galeria/tratada-F004.webp` (piso-piscina): Placa do piso modular W-Kap vazado
+- `assets/img/galeria/tratada-F011.webp` (piso-piscina): Placa azul do piso modular W-Kap
+- `assets/img/galeria/tratada-F012.webp` (piso-piscina): Placa preta do piso modular W-Kap
+- `assets/img/galeria/tratada-F013.webp` (piso-piscina): Placa bege do piso modular W-Kap
+- `assets/img/galeria/tratada-F033.webp` (piso-piscina): Rolo do piso vazado azul para áreas molhadas
+- `assets/img/galeria/tratada-F034.webp` (piso-piscina): Piso vazado azul na borda da piscina
+- `assets/img/galeria/tratada-F036.webp` (piso-piscina): Piso vazado azul cobrindo a borda da piscina
+- `assets/img/galeria/tratada-F194.webp` (capa-elevador): Capa de proteção Liftkap ao redor da botoeira do elevador
+- `assets/img/galeria/tratada-F195.webp` (capa-elevador): Capa de proteção Liftkap na parede do elevador
+- `assets/img/galeria/tratada-F204.webp` (capa-elevador): Capa de proteção Liftkap na cabine do elevador
+- `assets/img/galeria/tratada-F206.webp` (capa-elevador): Capa de proteção Liftkap com recorte para a botoeira
+- `assets/img/galeria/tratada-F218.webp` (piso-piscina): Embalagem do piso modular W-Kap Multiuso
+- `assets/img/galeria/tratada-F258.webp` (piso-rubberkap): Piso emborrachado no playground
+- `assets/img/galeria/tratada-F259.webp` (piso-rubberkap): Piso emborrachado colorido no playground
+- `assets/img/galeria/tratada-F263.webp` (piso-piscina): Cores do piso vazado para áreas molhadas
+- `assets/img/galeria/tratada-F264.webp` (piso-piscina): Piso vazado bege para áreas molhadas
+- `assets/img/galeria/tratada-F265.webp` (piso-piscina): Piso vazado azul para áreas molhadas
+- `assets/img/galeria/tratada-F266.webp` (piso-piscina): Piso vazado cinza para áreas molhadas
+- `assets/img/galeria/tratada-F270.webp` (piso-piscina): Piso vazado azul em rolo
+- `assets/img/galeria/tratada-F272.webp` (piso-piscina): Piso modular W-Kap no banheiro
+- `assets/img/galeria/tratada-F273.webp` (piso-piscina): Placas empilhadas do piso modular W-Kap
+- `assets/img/galeria/tratada-F274.webp` (piso-piscina): Piso modular W-Kap na borda da piscina
+- `assets/img/galeria/tratada-F276.webp` (piso-piscina): Piso vazado na lavanderia
+- `assets/img/galeria/tratada-F277.webp` (piso-piscina): Detalhe do piso vazado colmeia
+- `assets/img/galeria/tratada-F278.webp` (piso-piscina): Piso vazado colmeia preto
+- `assets/img/galeria/tratada-F279.webp` (piso-piscina): Rolos do piso vazado
+- `assets/img/galeria/tratada-F281.webp` (piso-piscina): Piso vazado preto
+- `assets/img/galeria/tratada-F283.webp` (piso-piscina): Piso vazado azul na borda da piscina
+- `assets/img/galeria/tratada-F284.webp` (piso-piscina): Detalhe do piso vazado cinza
+- `assets/img/galeria/tratada-F285.webp` (piso-piscina): Piso modular W-Kap azul na área da piscina
