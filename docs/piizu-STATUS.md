@@ -221,3 +221,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Logo da Cabeludo Embalagens na faixa de clientes.
 - Prazo dos itens personalizados (decisão do cliente, 23/12): "aproximadamente 10 dias úteis", não mais "até". Vale em Tapetes, /site e /condominios; grama não muda.
 - Topo e textos falam da entrada de "loja, condomínio, escola ou escritório" (ou "negócio ou condomínio"), não mais só de "sua entrada" (cliente, 23/12).
+- "Escolha pelo tipo de acesso": a página usa "acesso" no lugar de "entrada". Exceções: slogan, "Tapete gasto na entrada?" e título/descrição do Google (cliente, 23/12).
