@@ -208,3 +208,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Faixa abaixo da foto do topo 20% menor e inteira na primeira tela do notebook; "Pode confiar" com 100% de garantia de matéria-prima Kapazi (pedidos do cliente para a página de tapetes, aplicados aqui também).
 - A confirmar com o cliente: preço para menos de 50 m², parcelamento, valores de instalação e data final da campanha.
 - Para publicar depois do ok: tirar o `noindex`, incluir no `sitemap.xml` e fazer o merge.
+
+## 23/12/2026: fotos eliminadas saem de "Escolha pelo tipo de entrada"
+- Essa parte usa a lista `COMPARA`, separada do carrossel do topo. Saíram dela as fotos que o cliente eliminou nas rodadas; Vinil Gold usa seis fotos aprovadas.
+- Fibra de Coco mostra só o texto e o botão de orçamento até chegar uma foto nova.
