@@ -22,6 +22,7 @@
 <link rel="apple-touch-icon" href="assets/img/marca/apple-touch-icon.png">
 <meta name="theme-color" content="#22262A">
 
+<link rel="preload" as="image" href="assets/img/galeria/cli-dentaluni.webp" fetchpriority="high">
 <link href="assets/fonts/webfont-7dcbcfff.css" rel="stylesheet">
 <link href="assets/fonts/aHR0cHM6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3MyP2ZhbWlseT1GcmF1bmNlczppdGFsLG9wc3osd2dodEAwLDkuLjE0NCwzMDA7MSw5Li4xNDQsMzAwJmZhbWlseT1JbnRlcjp3Z2h0QDMwMDs0MDA7NTAwJmRpc3BsYXk9c3dhcA.css" rel="stylesheet">
 <!-- COR DA MARCA: edite --lar (cor principal), --lar2 (tom escuro da marca) e --madeira em :root logo abaixo -->
@@ -1633,6 +1634,26 @@ footer .ft .ft-slogans p+p{margin-top:6px}
   .pv-g span{font-size:1.02rem}.pv-g b{font-size:1.5rem}
   .pv-c{grid-template-columns:1fr}
 }
+/* 23/12/2026: reestruturação (curso): medida clicável, como funciona, diferencial */
+.pv-g li{padding:0!important;display:block!important}
+.pv-g a{display:block;padding:18px 10px;border-radius:10px;transition:background .2s}
+.pv-g a:hover{background:#fbf3ee}
+.pv-g i{display:block;font-style:normal;font-size:.82rem;font-weight:500;color:var(--lar);text-decoration:underline;text-underline-offset:3px;margin-top:4px}
+.hero-lk{color:var(--lar2);font-weight:500;font-size:.95rem;text-decoration:underline;text-underline-offset:4px;padding:8px 0}
+.cf-t{font-size:clamp(1.7rem,3.4vw,2.4rem);text-align:center;margin-bottom:20px}.cf-t em{color:var(--lar)}
+.cf{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cf li{counter-increment:p;display:flex;gap:14px;background:#fff;border:1px solid var(--lin);border-radius:10px;padding:18px;color:var(--tx);font-weight:400;line-height:1.5}
+.cf li:before{content:counter(p);flex:none;width:32px;height:32px;border-radius:50%;background:var(--lar);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:500}
+.cf b{color:var(--tinta);font-weight:600}
+.aut-dif{text-align:center;max-width:760px;margin:0 auto 18px;font-weight:400;color:var(--tx)}.aut-dif b{color:var(--lar2);font-weight:600}
+@media(max-width:860px){
+  .pv-g a{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:14px;padding:11px 16px}
+  .pv-g i{margin:0}
+  .pv-g span{text-align:left}
+  #materiais .mat-fotos{margin-top:16px}
+  .cf{grid-template-columns:1fr;gap:8px}
+  main.hero .hero-cta{gap:2px!important;justify-content:center!important}
+}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -1734,11 +1755,11 @@ function piizuLead(extra){
   <div class="wrap hero-g">
     <div>
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro</span><svg class="pill-aviao" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><span>para todo o Brasil</span></span></div>
-      <h1 class="fr rise d1">Seu Tapete ou Capacho personalizado produzido na Kapazi, <em>maior fabricante de Tapetes personalizados da América Latina.</em></h1>
+      <h1 class="fr rise d1">Tapetes e Capachos personalizados <em>com a sua logo, do tamanho da sua entrada.</em></h1>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t"><b>Nosso diferencial:</b> linhas <b>Alto Padrão e Premium</b>, direto da Indústria Kapazi. Aqui seu Tapete ou Capacho dura muito mais.</p>
+        <p class="hd-t">Produzidos na <b>Kapazi, maior fabricante de Tapetes personalizados da América Latina</b>. Layout grátis e visita técnica sem custo.</p>
       </div>
-      <div class="hero-cta rise d2"><a href="#orcamento" class="b-lar">Quero uma solução assim!</a></div>
+      <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20um%20dos%20produtos%20do%20portf%C3%B3lio%20da%20pii-z%C3%BC%20Solu%C3%A7%C3%B5es%20para%20Pisos." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#promocao" class="hero-lk">Ver medidas e preços da promoção</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
     </div>
 
@@ -1759,17 +1780,24 @@ function piizuLead(extra){
 
 </main>
 
+<!-- ===== CLIENTES (logos) — troque as imagens na lista CLIENTES do script ===== -->
+<div class="cli" aria-label="Clientes atendidos">
+  <div class="cli-t">Quem já recepciona os clientes com Tapetes e Capachos pii-zü:</div>
+  <div class="cli-mq"><div class="cli-tr" id="cliT"></div></div>
+  <p class="cli-av"><span class="str">★★★★★</span> Dezenas de clientes satisfeitos. <a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações no Google</a></p>
+</div>
+
 <!-- ===== PROMOÇÃO DE VERÃO ===== -->
 <section id="promocao" aria-label="Promoção de Verão">
   <div class="wrap">
     <h2 class="fr">Promoção de Verão: <em>Tapete com a sua marca</em></h2>
     <p class="pv-l">Vinil Gold, linha profissional Kapazi para médio tráfego, com o layout grátis.</p>
     <ul class="pv-g">
-      <li><span>60x40 cm</span><b class="fr">R$ 89</b></li>
-      <li><span>80x40 cm</span><b class="fr">R$ 118</b></li>
-      <li><span>80x60 cm</span><b class="fr">R$ 178</b></li>
-      <li><span>120x60 cm</span><b class="fr">R$ 267</b></li>
-      <li><span>140x80 cm</span><b class="fr">R$ 415</b></li>
+      <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 60x40 cm (R$ 89)"><span>60x40 cm</span><b class="fr">R$ 89</b><i>Pedir este</i></a></li>
+      <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 80x40 cm (R$ 118)"><span>80x40 cm</span><b class="fr">R$ 118</b><i>Pedir este</i></a></li>
+      <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 80x60 cm (R$ 178)"><span>80x60 cm</span><b class="fr">R$ 178</b><i>Pedir este</i></a></li>
+      <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 120x60 cm (R$ 267)"><span>120x60 cm</span><b class="fr">R$ 267</b><i>Pedir este</i></a></li>
+      <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 140x80 cm (R$ 415)"><span>140x80 cm</span><b class="fr">R$ 415</b><i>Pedir este</i></a></li>
     </ul>
     <div class="pv-c">
       <div>
@@ -1785,8 +1813,8 @@ function piizuLead(extra){
         <h3>Frete grátis</h3>
         <ul>
           <li>Até 15 km do nosso endereço, na Freguesia, Jacarepaguá</li>
-          <li>Outras regiões do Rio: compras a partir de R$ 300</li>
-          <li>Grande Rio: compras a partir de R$ 500</li>
+          <li>Outras regiões do Rio: compras a partir de R$&nbsp;300</li>
+          <li>Grande Rio: compras a partir de R$&nbsp;500</li>
         </ul>
         <p class="pv-n" style="text-align:left">Somos distribuidora: só entregamos, não temos retirada.</p>
       </div>
@@ -1796,10 +1824,23 @@ function piizuLead(extra){
   </div>
 </section>
 
-<!-- ===== AUTORIDADE (2ª dobra) ===== -->
+<!-- ===== COMO FUNCIONA ===== -->
+<section id="processo" aria-label="Como funciona">
+  <div class="wrap">
+    <h2 class="fr cf-t">Como <em>funciona</em></h2>
+    <ol class="cf">
+            <li><span><b>Você manda</b> a foto do local, a medida e o seu logotipo.</span></li>
+            <li><span><b>Nossos consultores</b>, treinados pela Kapazi, indicam o material e enviam a arte para você aprovar.</span></li>
+            <li><span><b>Todo processo de produção</b> é feito na Indústria Kapazi e entregamos pronto para uso.</span></li>
+          </ol>
+  </div>
+</section>
+
+<!-- ===== AUTORIDADE ===== -->
 <section id="autoridade" class="aut aut3" aria-label="Por que a pii-zü">
   <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>cuidamos melhor do seu piso</em></h2>
   <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pode confiar, somos <b>Distribuidor Autorizado Indústria Kapazi - RJ</b>.</span></p>
+  <p class="wrap aut-dif"><b>Nosso diferencial:</b> linhas <b>Alto Padrão e Premium</b>, direto da Indústria Kapazi. Aqui seu Tapete ou Capacho dura muito mais.</p>
   <div class="wrap aut-g" role="list">
     <div role="listitem"><b class="fr">48+ anos</b><span>líder no mercado de Tapetes e Capachos personalizados</span></div>
     <div role="listitem" class="hn-n1"><b class="fr">Nº 1 da América Latina</b><span>Kapazi, maior fabricante de Tapetes personalizados</span></div>
@@ -1807,13 +1848,6 @@ function piizuLead(extra){
   </div>
   <figure class="fab"><img src="assets/img/fabrica-kapazi.webp" alt="Vista aérea da fábrica da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Fábrica da Indústria Kapazi: é daqui que sai o seu Tapete ou Capacho.</figcaption></figure>
 </section>
-
-<!-- ===== CLIENTES (logos) — troque as imagens na lista CLIENTES do script ===== -->
-<div class="cli" aria-label="Clientes atendidos">
-  <div class="cli-t">Quem já recepciona os clientes com Tapetes e Capachos pii-zü:</div>
-  <div class="cli-mq"><div class="cli-tr" id="cliT"></div></div>
-  <p class="cli-av"><span class="str">★★★★★</span> Dezenas de clientes satisfeitos. <a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações no Google</a></p>
-</div>
 
 <!-- ===== 02 KILLER: SOLUÇÕES POR USO ===== -->
 <section id="materiais">
@@ -1830,6 +1864,16 @@ function piizuLead(extra){
       <div class="gal-tabs" id="cmpTop" role="group" aria-label="Tipos de retenção"></div>
       <div class="cmp-mod" id="cmpMod"></div>
 
+    </div>
+
+    <div class="mat-fotos rv">
+      <div class="gal" id="cmpGal">
+        <button type="button" class="seta esq" id="cmpPrev" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <div class="gal-tr" id="cmpTr" tabindex="0" aria-label="Fotos dos modelos"></div>
+
+        <button type="button" class="seta dir" id="cmpNext" aria-label="Próximas fotos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="pj-ft quero-ft"><a href="#orcamento" class="b-lar">Quero o meu orçamento</a></div>
     </div>
 
     <!-- Monte o seu Tapete: cor + borda + logo/medidas (13/11/2026) -->
@@ -1930,15 +1974,6 @@ function piizuLead(extra){
     </details>
 
 
-    <div class="mat-fotos rv">
-      <div class="gal" id="cmpGal">
-        <button type="button" class="seta esq" id="cmpPrev" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-        <div class="gal-tr" id="cmpTr" tabindex="0" aria-label="Fotos dos modelos"></div>
-
-        <button type="button" class="seta dir" id="cmpNext" aria-label="Próximas fotos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-      </div>
-      <div class="pj-ft quero-ft"><a href="#orcamento" class="b-lar">Quero uma solução assim!</a></div>
-    </div>
   </div>
 </section>
 
@@ -1966,7 +2001,7 @@ function piizuLead(extra){
           <div class="pj-al" id="pAl">—</div>
         </div>
         <div class="pj-ft pj-ft-foto">
-          <a href="#orcamento" class="b-lar">Quero uma solução assim!</a>
+          <a href="#orcamento" class="b-lar">Quero o meu orçamento</a>
         </div>
       </div>
     </div>
@@ -1986,93 +2021,35 @@ function piizuLead(extra){
     <div class="gal rv">
       <button type="button" class="seta esq" id="galPrev" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
       <div class="gal-tr" id="galTr" tabindex="0" aria-label="Galeria de fotos">
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tapete-hipermais-bem-vindo.webp" alt="Tapete Bem-Vindo com a marca Hipermais na frente dos caixas" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/loja-gracie-barra.webp" alt="Tapete azul com a marca Gracie Barra na entrada da academia" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T04.webp" alt="Passadeira longa com marcas de ferramentas e Leal no corredor da loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-075.webp" alt="Tapete roxo Naturale Bem-Vindo na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F094.webp" alt="Tapete Lisfarma na entrada da farmácia" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T10.webp" alt="Tapete amarelo Suco Prats" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/loja-smart-farma.webp" alt="Capacho azul com a marca Smart Farma" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/loja-restaurante-panela-de-ferro.webp" alt="Capacho com o logotipo do restaurante Panela de Ferro" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-125.webp" alt="Tapete Fort Academia" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T09.webp" alt="Tapete vermelho de lançamento sob a moto na concessionária Honda" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F084.webp" alt="Tapetes JN Construção e Acabamento na loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F228.webp" alt="Capacho laranja Padaria e Confeitaria São Francisco" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/loja-tcar-imports.webp" alt="Passarela com a marca T-Car Imports na loja de carros" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tapete-super-essencias.webp" alt="Tapete Super Essências na entrada da loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F029.webp" alt="Tapete infantil com amarelinha e a marca Ferju" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F255.webp" alt="Capacho de vinil Subway" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F229.webp" alt="Tapete Ótica Mix na loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-119.webp" alt="Passadeira Unidas Seminovos diante do carro" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F049.webp" alt="Tapete de amarelinha na loja de roupas" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F030.webp" alt="Tapete infantil com astronauta na sala da escola" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F262.webp" alt="Tapete Harley-Davidson" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F048.webp" alt="Tapete iFix Soluções em Eletrônicos" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-045.webp" alt="Tapete Toyota Barigui sob o carro no showroom" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F223.webp" alt="Capacho de vinil Nissan Bonsai Motors" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F102.webp" alt="Tapete Contabilidade Paulista na recepção" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F176.webp" alt="Capacho de vinil Sua Marca Aqui" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-033.webp" alt="Tapete vermelho com a marca Maple Bear" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F260.webp" alt="Capacho de vinil redondo Olympikus" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F225.webp" alt="Capacho de vinil Zé Neto e Cristiano" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F256.webp" alt="Passadeira SE Elétricos e Hidráulicos" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F039.webp" alt="Tapete azul com a marca Via sob as motos" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F081.webp" alt="Tapete vermelho Honda de lançamento sob a moto" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F042.webp" alt="Tapete com a marca RAM na concessionária" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F085.webp" alt="Tapete redondo BYD sob o balcão da concessionária" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F106.webp" alt="Tapete grande Afancar Multimarcas na loja de carros" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-139.webp" alt="Tapete Carol Panificadora e Confeitaria na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F059.webp" alt="Tapete Stemac na porta de vidro" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F072.webp" alt="Passadeira longa Hertz FM no jardim" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F226.webp" alt="Capacho de vinil verde Unimed Fernandópolis" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T01.webp" alt="Tapete vermelho Condomínio Rio Tejo no piso do elevador" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F170.webp" alt="Tapete Eufrásio Gourmet na varanda" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F227.webp" alt="Capacho de vinil Leroy Merlin" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F005.webp" alt="Capacho com a marca Kapazi Cooperkap" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F055.webp" alt="Capacho de vinil 7 Lakes" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-074.webp" alt="Tapete Padaria e Confeitaria Yassu" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F051.webp" alt="Capacho de vinil cinza meia-lua Constance" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F008.webp" alt="Capacho de vinil Carmel Vista Alta no piso do elevador" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F054.webp" alt="Capacho de vinil Dubai Tower Residence Bem-Vindo" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-148.webp" alt="Tapete rosa Catarinna’s Agro Pet na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F028.webp" alt="Tapete de amarelinha colorida" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F119.webp" alt="Passadeira Armazém Maria Granel" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F117.webp" alt="Capacho Capela São José Operário" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T19.webp" alt="Tapete Sales Agropecuária Sejam bem-vindos" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F131.webp" alt="Tapete Marmitex na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F133.webp" alt="Tapete Gastroclínica na porta de vidro" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F136.webp" alt="Tapete Body Shape Gym" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F148.webp" alt="Capacho de vinil Consultório Odontológico" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/vinil-spazio.webp" alt="Capacho de vinil rosa com a marca Spazio" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F149.webp" alt="Capacho de vinil Vias Semijoias" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F180.webp" alt="Tapete com logotipo dourado no auditório" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F182.webp" alt="Tapete Gula Gula Gastrobar" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F174.webp" alt="Passadeira de vinil vermelha Triunfo Supermercado" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F210.webp" alt="Tapete Casa Elba Entretelas e Colarinhos" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F115.webp" alt="Detalhe do Capacho de vinil verde-água Cosméticos" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F268.webp" alt="Capacho Pardinho Artesanal" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F254.webp" alt="Passadeira de vinil Sinta-se em Casa na escada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F222.webp" alt="Capacho de vinil vermelho Ducati Corse" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F235.webp" alt="Capacho de vinil Bem-Vindo na porta da casa" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cond-bella-ciao-residencial.webp" alt="Capacho com o logotipo do Bella Ciao Residencial na entrada do condomínio" width="864" height="1080" loading="lazy"></div>
-         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/novo-cleankap-condominio-royal.webp" alt="Tapete Condomínio Royal na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F118.webp" alt="Capacho Santa Juliana Padaria e Confeitaria" width="864" height="1080" loading="lazy"></div>
-         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/vinil-automar-flex.webp" alt="Capacho de vinil Automar com borda Flex" width="864" height="1080" loading="lazy"></div>
-         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T03.webp" alt="Capacho Grupo Rodoxisto na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T13.webp" alt="Tapete Vasto Restaurante na porta giratória" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F086.webp" alt="Passadeira de vinil vermelha diante da vitrine do açougue" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T17.webp" alt="Tapete do Restaurante Barroco na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T23.webp" alt="Tapete AMZ Tropical na entrada amarela" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T39.webp" alt="Tapete redondo SB Construtora" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T49.webp" alt="Tapete redondo Cervejaria Cruzeiro" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F111.webp" alt="Passadeira de vinil vermelha no corredor do supermercado" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F058.webp" alt="Tapetes Edifício Boing II no hall e no elevador" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F091.webp" alt="Tapete redondo Rockfeller Language Center" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-dentaluni.webp" alt="Tapete DentalUni no escritório" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-t-car-imports.webp" alt="Tapete grande T-Car Imports no salão da loja de carros" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/loja-bhs-passarela.webp" alt="Passadeira vermelha com a marca BHS no corredor da loja" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F103.webp" alt="Tapete amarelo Liderança Bar e Restaurante" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F059.webp" alt="Tapete Stemac na porta de vidro" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-cabeludo-embalagens.webp" alt="Passadeira Cabeludo Embalagens na calçada do comércio" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-condominio-royal.webp" alt="Tapete Condomínio Royal na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-conquista-supermercados.webp" alt="Tapete vermelho Conquista Supermercados na entrada" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-148.webp" alt="Tapete rosa Catarinna’s Agro Pet na entrada" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-contabilidade-paulista.webp" alt="Tapete Contabilidade Paulista na recepção" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-162.webp" alt="Tapete Fabuloso Burger na entrada da hamburgueria" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-casa-prata.webp" alt="Tapete Casa Prata na porta de vidro" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T04.webp" alt="Passadeira longa com marcas de ferramentas e Leal no corredor da loja" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F030.webp" alt="Tapete infantil com astronauta na sala da escola" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-dalpet.webp" alt="Tapete DalPet na entrada do escritório" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-boomway.webp" alt="Tapetes BoomWay Fast Market na entrada do mercado" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T13.webp" alt="Tapete Vasto Restaurante na porta giratória" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T01.webp" alt="Tapete vermelho Condomínio Rio Tejo no piso do elevador" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-153.webp" alt="Tapete Del Paine junto à escada" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-170.webp" alt="Passadeira Cantinho do Churrasco, Cerveja e Alegria" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-otica-aura.webp" alt="Tapete Ótica Aura na entrada da ótica" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-074.webp" alt="Tapete Padaria e Confeitaria Yassu" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-rosan.webp" alt="Capacho Rosan na entrada da loja" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F111.webp" alt="Passadeira de vinil vermelha no corredor do supermercado" width="864" height="1080" loading="lazy"></div>
+        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T03.webp" alt="Capacho Grupo Rodoxisto na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
       </div>
       <button type="button" class="seta dir" id="galNext" aria-label="Próximas fotos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
     </div>
-    <div class="pj-ft quero-ft"><a href="#orcamento" class="b-lar">Quero uma solução assim!</a></div>
+    <div class="pj-ft quero-ft"><a href="#orcamento" class="b-lar">Quero o meu orçamento</a></div>
   </div>
 </section>
 
@@ -2107,12 +2084,20 @@ function piizuLead(extra){
           <p>É simples: no dia a dia, basta aspirar ou sacudir. Para lavagem pesada, use só água e sabão neutro, e pode até usar lavadora de alta pressão na potência baixa, sem risco de descolar a arte. Para secar, não pendure: estenda na sombra, em uma rampa com boa inclinação. A secagem é rápida.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>06</i><span>Qual o prazo de entrega e quanto custa?</span></h5></summary>
-          <p>A produção e a entrega levam até 10 dias úteis após a aprovação do layout e o pagamento do sinal. Entregamos no Rio de Janeiro e em todo o Brasil. O valor depende da medida, do material e do tipo de borda: mande no formulário que a gente responde, sem compromisso. E compensa: um modelo profissional de alta gramatura dura muito mais que um capacho genérico, que precisa ser trocado em poucos meses.</p>
+          <summary><h5><i>06</i><span>Qual o prazo de entrega?</span></h5></summary>
+          <p>A produção e a entrega levam até 10 dias úteis após a aprovação do layout e o pagamento do sinal. Entregamos no Rio de Janeiro e em todo o Brasil.</p>
         </details>
         <details class="oi">
           <summary><h5><i>07</i><span>Quantos meses de garantia?</span></h5></summary>
           <p>Até <b>24 meses</b>, direto da Indústria Kapazi, contra defeitos de fabricação e vícios, a depender do modelo. Para valer por inteiro, o modelo tem que combinar com o movimento (fluxo) da entrada: linhas de tráfego médio e de alto tráfego. A gente indica o certo no orçamento.</p>
+        </details>
+        <details class="oi">
+          <summary><h5><i>08</i><span>Quanto custa e como posso pagar?</span></h5></summary>
+          <p>Na Promoção de Verão, o Tapete personalizado sai a partir de R$ 89 (60x40 cm). Em outras medidas, o valor depende do tamanho, do material e da borda: peça o orçamento, sem compromisso. O pagamento é a partir de 3x sem juros no cartão (parcela mínima de R$ 100) ou com 7% de desconto no Pix.</p>
+        </details>
+        <details class="oi">
+          <summary><h5><i>09</i><span>O frete é grátis? Posso retirar?</span></h5></summary>
+          <p>O frete é grátis até 15 km do nosso endereço, na Freguesia, Jacarepaguá. Em outras regiões do Rio, em compras a partir de R$ 300; no Grande Rio, a partir de R$ 500. Fora do Grande Rio, o frete é calculado no orçamento. Somos distribuidora: só entregamos, não temos retirada.</p>
         </details>
       </div>
     </div>
@@ -2127,15 +2112,7 @@ function piizuLead(extra){
         <div class="ft-logos orc-logos"><div class="logo"><img src="assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor Autorizado Indústria Kapazi - RJ" role="img" aria-label="Distribuidor Autorizado Indústria Kapazi - RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Distribuidor Autorizado <br>Indústria Kapazi - RJ</span></span></div>
         <h2 class="fr">Peça o orçamento do seu Tapete ou Capacho <em>sem compromisso</em></h2>
         <p class="cta-visita">Você também pode optar por agendar uma <b>visita técnica</b> com um dos nossos especialistas, <b>sem custo</b>.</p>
-        <div class="passos" id="processo">
-          <h3 class="fr">Como funciona</h3>
-          <ol>
-            <li><span><b>Você manda</b> a foto do local, a medida e o seu logotipo.</span></li>
-            <li><span><b>Nossos consultores</b>, treinados pela Kapazi, indicam o material e enviam a arte para você aprovar.</span></li>
-            <li><span><b>Todo processo de produção</b> é feito na Indústria Kapazi e entregamos pronto para uso.</span></li>
-          </ol>
-          <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
-        </div>
+        <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
       </div>
 
       <form class="frm rv" id="fm" novalidate>
@@ -2459,10 +2436,10 @@ function piizuLead(extra){
         <ul>
           <li><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20um%20dos%20produtos%20do%20portf%C3%B3lio%20da%20pii-z%C3%BC%20Solu%C3%A7%C3%B5es%20para%20Pisos." target="_blank" rel="noopener">Celular/WhatsApp (21) 99814-6495</a></li>
           <li><a href="mailto:comercial.piizu@gmail.com">comercial.piizu@gmail.com</a></li>
-          <li>Rio de Janeiro · RJ</li>
+          <li>Freguesia, Jacarepaguá · Rio de Janeiro · RJ</li>
+          <li>CNPJ 50.639.581/0001-84</li>
           <li><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Nosso perfil no Google</a></li>
           <li><a class="ft-social" href="https://www.instagram.com/piizu_pisos/" target="_blank" rel="noopener" aria-label="Instagram da pii-zü (@piizu_pisos)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>Instagram @piizu_pisos</span></a></li>
-          <li><a class="ft-social" href="https://www.facebook.com/piizupisos/" target="_blank" rel="noopener" aria-label="Facebook da pii-zü (piizupisos)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.1 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg><span>Facebook /piizupisos</span></a></li>
         </ul>
       </div>
     </div>
@@ -2716,7 +2693,7 @@ function pjRender(){
 pjRender();
 var MATS = [
   {id:'per', nome:'Personalizado', sub:'Tapete ou Capacho com a sua arte',
-   foto:'/__l5e/assets-v1/6dbcb5e4-3fc8-48a8-8364-537540840615/tapetto-cleankap-entrada.png',
+   foto:'assets/img/galeria/novo-cleankap-bom-tom-sem-borda.webp',
    alt:'Capacho Cleankap personalizado Oak Tree na entrada', rel:'Sua marca', pr:'Marcas e recepções', um:'Conforme a base', rp:'Sim', pz:'Total',
    n:'É a opção para quem quer o logotipo, o nome ou um desenho no Tapete. Indicamos o material de acordo com o lugar onde ele vai ficar, para a arte continuar bonita por muito tempo.'},
   {id:'cap', nome:'Capacho personalizado', sub:'sua marca na entrada, com proteção para o piso',
@@ -3301,6 +3278,13 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     .catch(function(){ finish(true, false); });
 })();
 
+/* ===== Promoção: tocar numa medida anota a medida na mensagem do formulário ===== */
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a[data-promo]'); if(!a) return;
+  var o = document.getElementById('fObs'), v = o.value.trim();
+  if(!v || v.indexOf('Promoção de Verão:') === 0) o.value = a.getAttribute('data-promo');
+});
+
 /* ============ conversão: clique nos botões que abrem o WhatsApp direto ============ */
 /* "Continuar pelo WhatsApp" (#fContinue) fica de fora: aparece depois do envio do
    formulário, que já contou a conversão. */
@@ -3467,7 +3451,7 @@ img.src=fs[0].s;img.alt=fs[0].a;ct.textContent='1 / '+fs.length;pk();pre(1);pre(
 /* ===== números nas fotos (06/11/2026) — para escolher quais fotos retirar.
    Para esconder os números, troque FOTO_NUM para false. ===== */
 (function(){
-  var FOTO_NUM = true;
+  var FOTO_NUM = false;
   if(!FOTO_NUM) return;
   var NUM = {"assets/img/galeria/tapete-loja-ferramentas.webp":1,"assets/img/galeria/tapete-super-essencias.webp":2,"assets/img/galeria/tapete-hipermais-bem-vindo.webp":3,"assets/img/galeria/tapete-dentaluni-recepcao.webp":4,"assets/img/galeria/tapete-escola-patio-6.webp":5,"assets/img/galeria/tapete-escola-patio-8.webp":6,"assets/img/galeria/capacho-elevador-unique.webp":7,"assets/img/galeria/waterkap-entrada.webp":8,"assets/img/galeria/tapete-firekap-extintor.webp":9,"assets/img/galeria/cleankap-logo-detalhe.webp":10,"assets/img/galeria/tapete-terra-raspador.webp":11,"assets/img/galeria/loja-drogaria-ultra-popular.webp":12,"assets/img/galeria/loja-churrascaria-tropeiro.webp":13,"assets/img/galeria/escola-maple-bear-redondo.webp":14,"assets/img/galeria/cond-bella-ciao-residencial.webp":15,"assets/img/galeria/loja-byd-concessionaria.webp":16,"assets/img/galeria/sala-advocacia.webp":17,"assets/img/galeria/loja-gracie-barra.webp":18,"assets/img/galeria/escola-saber-infantil.webp":19,"assets/img/galeria/cond-elevador-iporanga.webp":20,"assets/img/galeria/sala-bangu-offices.webp":21,"assets/img/galeria/loja-bhs-passarela.webp":22,"assets/img/galeria/indu-polenghi-portaria.webp":23,"assets/img/galeria/casa-que-bom-que-voce-veio.webp":24,"assets/img/galeria/escola-amarelinha-fazenda.webp":25,"assets/img/galeria/sala-gastroclinica.webp":26,"assets/img/galeria/loja-autentica-moda.webp":27,"assets/img/galeria/redondo-marluvas.webp":28,"assets/img/galeria/redondo-mkr-premium.webp":29,"assets/img/galeria/redondo-mandala.webp":30,"assets/img/galeria/portfolio-001.webp":31,"assets/img/galeria/portfolio-002.webp":32,"assets/img/galeria/portfolio-003.webp":33,"assets/img/galeria/portfolio-004.webp":34,"assets/img/galeria/portfolio-005.webp":35,"assets/img/galeria/portfolio-006.webp":36,"assets/img/galeria/portfolio-007.webp":37,"assets/img/galeria/portfolio-008.webp":38,"assets/img/galeria/portfolio-009.webp":39,"assets/img/galeria/portfolio-010.webp":40,"assets/img/galeria/portfolio-011.webp":41,"assets/img/galeria/portfolio-012.webp":42,"assets/img/galeria/portfolio-013.webp":43,"assets/img/galeria/portfolio-014.webp":44,"assets/img/galeria/portfolio-015.webp":45,"assets/img/galeria/portfolio-016.webp":46,"assets/img/galeria/portfolio-017.webp":47,"assets/img/galeria/portfolio-018.webp":48,"assets/img/galeria/portfolio-019.webp":49,"assets/img/galeria/portfolio-020.webp":50,"assets/img/galeria/portfolio-021.webp":51,"assets/img/galeria/portfolio-022.webp":52,"assets/img/galeria/portfolio-023.webp":53,"assets/img/galeria/portfolio-024.webp":54,"assets/img/galeria/portfolio-025.webp":55,"assets/img/galeria/portfolio-026.webp":56,"assets/img/galeria/portfolio-027.webp":57,"assets/img/galeria/portfolio-028.webp":58,"assets/img/galeria/portfolio-029.webp":59,"assets/img/galeria/portfolio-030.webp":60,"assets/img/galeria/portfolio-031.webp":61,"assets/img/galeria/portfolio-032.webp":62,"assets/img/galeria/portfolio-033.webp":63,"assets/img/galeria/portfolio-034.webp":64,"assets/img/galeria/portfolio-035.webp":65,"assets/img/galeria/portfolio-036.webp":66,"assets/img/galeria/portfolio-037.webp":67,"assets/img/galeria/portfolio-038.webp":68,"assets/img/galeria/portfolio-039.webp":69,"assets/img/galeria/portfolio-040.webp":70,"assets/img/galeria/portfolio-041.webp":71,"assets/img/galeria/portfolio-042.webp":72,"assets/img/galeria/portfolio-043.webp":73,"assets/img/galeria/portfolio-044.webp":74,"assets/img/galeria/portfolio-045.webp":75,"assets/img/galeria/portfolio-046.webp":76,"assets/img/galeria/portfolio-047.webp":77,"assets/img/galeria/portfolio-048.webp":78,"assets/img/galeria/portfolio-049.webp":79,"assets/img/galeria/portfolio-050.webp":80,"assets/img/galeria/portfolio-051.webp":81,"assets/img/galeria/portfolio-052.webp":82,"assets/img/galeria/portfolio-053.webp":83,"assets/img/galeria/portfolio-054.webp":84,"assets/img/galeria/portfolio-055.webp":85,"assets/img/galeria/portfolio-056.webp":86,"assets/img/galeria/portfolio-057.webp":87,"assets/img/galeria/portfolio-058.webp":88,"assets/img/galeria/portfolio-059.webp":89,"assets/img/galeria/portfolio-060.webp":90,"assets/img/galeria/portfolio-061.webp":91,"assets/img/galeria/portfolio-062.webp":92,"assets/img/galeria/portfolio-063.webp":93,"assets/img/galeria/portfolio-064.webp":94,"assets/img/galeria/portfolio-065.webp":95,"assets/img/galeria/portfolio-066.webp":96,"assets/img/galeria/portfolio-067.webp":97,"assets/img/galeria/portfolio-068.webp":98,"assets/img/galeria/portfolio-069.webp":99,"assets/img/galeria/portfolio-070.webp":100,"assets/img/galeria/portfolio-071.webp":101,"assets/img/galeria/portfolio-072.webp":102,"assets/img/galeria/portfolio-073.webp":103,"assets/img/galeria/portfolio-074.webp":104,"assets/img/galeria/portfolio-075.webp":105,"assets/img/galeria/portfolio-076.webp":106,"assets/img/galeria/portfolio-077.webp":107,"assets/img/galeria/portfolio-078.webp":108,"assets/img/galeria/portfolio-079.webp":109,"assets/img/galeria/portfolio-080.webp":110,"assets/img/galeria/portfolio-081.webp":111,"assets/img/galeria/portfolio-082.webp":112,"assets/img/galeria/portfolio-083.webp":113,"assets/img/galeria/portfolio-084.webp":114,"assets/img/galeria/portfolio-085.webp":115,"assets/img/galeria/portfolio-086.webp":116,"assets/img/galeria/portfolio-087.webp":117,"assets/img/galeria/portfolio-088.webp":118,"assets/img/galeria/portfolio-090.webp":119,"assets/img/galeria/portfolio-091.webp":120,"assets/img/galeria/portfolio-092.webp":121,"assets/img/galeria/portfolio-094.webp":122,"assets/img/galeria/portfolio-100.webp":123,"assets/img/galeria/portfolio-101.webp":124,"assets/img/galeria/portfolio-102.webp":125,"assets/img/galeria/portfolio-103.webp":126,"assets/img/galeria/portfolio-104.webp":127,"assets/img/galeria/portfolio-105.webp":128,"assets/img/galeria/portfolio-106.webp":129,"assets/img/galeria/portfolio-109.webp":130,"assets/img/galeria/portfolio-110.webp":131,"assets/img/galeria/portfolio-111.webp":132,"assets/img/galeria/portfolio-112.webp":133,"assets/img/galeria/portfolio-113.webp":134,"assets/img/galeria/portfolio-114.webp":135,"assets/img/galeria/portfolio-115.webp":136,"assets/img/galeria/portfolio-116.webp":137,"assets/img/galeria/portfolio-117.webp":138,"assets/img/galeria/portfolio-118.webp":139,"assets/img/galeria/portfolio-119.webp":140,"assets/img/galeria/portfolio-120.webp":141,"assets/img/galeria/portfolio-121.webp":142,"assets/img/galeria/portfolio-122.webp":143,"assets/img/galeria/portfolio-123.webp":144,"assets/img/galeria/portfolio-124.webp":145,"assets/img/galeria/portfolio-125.webp":146,"assets/img/galeria/portfolio-126.webp":147,"assets/img/galeria/portfolio-127.webp":148,"assets/img/galeria/portfolio-128.webp":149,"assets/img/galeria/portfolio-130.webp":150,"assets/img/galeria/portfolio-133.webp":151,"assets/img/galeria/portfolio-134.webp":152,"assets/img/galeria/portfolio-135.webp":153,"assets/img/galeria/portfolio-136.webp":154,"assets/img/galeria/portfolio-137.webp":155,"assets/img/galeria/portfolio-138.webp":156,"assets/img/galeria/portfolio-139.webp":157,"assets/img/galeria/portfolio-140.webp":158,"assets/img/galeria/portfolio-141.webp":159,"assets/img/galeria/portfolio-142.webp":160,"assets/img/galeria/portfolio-143.webp":161,"assets/img/galeria/portfolio-146.webp":162,"assets/img/galeria/portfolio-147.webp":163,"assets/img/galeria/portfolio-148.webp":164,"assets/img/galeria/portfolio-149.webp":165,"assets/img/galeria/portfolio-150.webp":166,"assets/img/galeria/portfolio-151.webp":167,"assets/img/galeria/portfolio-152.webp":168,"assets/img/galeria/portfolio-153.webp":169,"assets/img/galeria/portfolio-158.webp":170,"assets/img/galeria/portfolio-159.webp":171,"assets/img/galeria/portfolio-160.webp":172,"assets/img/galeria/portfolio-161.webp":173,"assets/img/galeria/portfolio-162.webp":174,"assets/img/galeria/portfolio-163.webp":175,"assets/img/galeria/portfolio-164.webp":176,"assets/img/galeria/portfolio-165.webp":177,"assets/img/galeria/portfolio-166.webp":178,"assets/img/galeria/portfolio-169.webp":179,"assets/img/galeria/portfolio-170.webp":180,"assets/img/galeria/vinil-lavier.webp":181,"assets/img/galeria/vinil-spazio.webp":182,"assets/img/galeria/vinil-supermercado-acougue.webp":183,"assets/img/galeria/vinil-passarela-supermercado.webp":184,"assets/img/galeria/waterkap-porta-arte.webp":185,"assets/img/galeria/duo-entrada-predio.webp":186,"assets/img/galeria/duo-entrada-loja.webp":187,"assets/img/galeria/capa-elevador-liftkap.webp":188,"assets/img/galeria/cond-edificio-antonio-fernandes.webp":189,"assets/img/galeria/cond-elevador-dulce-paiva.webp":190,"assets/img/galeria/cond-elevador-ed-rafael.webp":191,"assets/img/galeria/cond-elevador-liberal.webp":192,"assets/img/galeria/cond-elevador-garden-center.webp":193,"assets/img/galeria/cond-vivendas-do-bosque.webp":194,"assets/img/galeria/capa-elevador-instalada-tapete.webp":195,"assets/img/galeria/tapete-metamorfose-destaque.jpg":196,"assets/img/galeria/escola-fundo-do-mar.webp":197,"assets/img/galeria/escola-amarelinha-numeros.webp":198,"assets/img/galeria/escola-pista-amarelinha.webp":199,"assets/img/galeria/escola-tia-ires.webp":200,"assets/img/galeria/escola-maple-bear-capacho.webp":201,"assets/img/galeria/loja-supermercado-frates.webp":202,"assets/img/galeria/loja-restaurante-panela-de-ferro.webp":203,"assets/img/galeria/loja-smart-farma.webp":204,"assets/img/galeria/loja-hotel-metropolitan.webp":205,"assets/img/galeria/loja-casa-rafaello.webp":206,"assets/img/galeria/loja-sacolao-maranata.webp":207,"assets/img/galeria/loja-farmacia-bem.webp":208,"assets/img/galeria/loja-compacto-academia.webp":209,"assets/img/galeria/loja-wm-joias.webp":210,"assets/img/galeria/loja-tcar-imports.webp":211,"assets/img/galeria/loja-restaurante-napolitano.webp":212,"assets/img/galeria/loja-supermercado-hortifruti.webp":213,"assets/img/galeria/capacho-empresa.jpg":214,"assets/img/galeria/sala-cirurgiao-dentista.webp":215,"assets/img/galeria/sala-construtora-sb.webp":216,"assets/img/galeria/sala-agrinvest.webp":217,"assets/img/galeria/sala-jn-construcao.webp":218,"assets/img/galeria/sala-unica-imobiliaria.webp":219,"assets/img/galeria/sala-noelia-maia.webp":220,"assets/img/galeria/sala-tapete-redondo-colorido.webp":221,"assets/img/galeria/indu-wc-pre-fabricados.webp":222,"assets/img/galeria/indu-estacao-higienizacao.webp":223,"assets/img/galeria/indu-cleankap-maquina.webp":224,"assets/img/galeria/capacho-casa.jpg":225,"assets/img/galeria/casa-sala-tapete-colorido.webp":226,"assets/img/galeria/casa-quarto-tapete.webp":227,"assets/img/galeria/casa-sala-tapete-listrado.webp":228,"assets/img/galeria/casa-sala-tapete-geometrico.webp":229};
   for(var t=1;t<=49;t++) NUM['assets/img/galeria/tratada-T'+(t<10?'0':'')+t+'.webp'] = 229+t;
