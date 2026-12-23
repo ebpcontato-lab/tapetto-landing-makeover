@@ -10,7 +10,9 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ApiPublicLogosRouteImport } from './routes/api/public/logos'
 import { Route as ApiPublicQuotesRouteImport } from './routes/api/public/quotes'
+import { Route as ApiPublicLogosNameRouteImport } from './routes/api/public/logos.$name'
 import { Route as LovableEmailTransactionalPreviewRouteImport } from './routes/lovable/email/transactional/preview'
 
 const IndexRoute = IndexRouteImport.update({
@@ -18,10 +20,20 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicLogosRoute = ApiPublicLogosRouteImport.update({
+  id: '/api/public/logos',
+  path: '/api/public/logos',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiPublicQuotesRoute = ApiPublicQuotesRouteImport.update({
   id: '/api/public/quotes',
   path: '/api/public/quotes',
   getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicLogosNameRoute = ApiPublicLogosNameRouteImport.update({
+  id: '/$name',
+  path: '/$name',
+  getParentRoute: () => ApiPublicLogosRoute,
 } as any)
 const LovableEmailTransactionalPreviewRoute =
   LovableEmailTransactionalPreviewRouteImport.update({
@@ -32,34 +44,53 @@ const LovableEmailTransactionalPreviewRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/api/public/logos': typeof ApiPublicLogosRouteWithChildren
   '/api/public/quotes': typeof ApiPublicQuotesRoute
+  '/api/public/logos/$name': typeof ApiPublicLogosNameRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/api/public/logos': typeof ApiPublicLogosRouteWithChildren
   '/api/public/quotes': typeof ApiPublicQuotesRoute
+  '/api/public/logos/$name': typeof ApiPublicLogosNameRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/api/public/logos': typeof ApiPublicLogosRouteWithChildren
   '/api/public/quotes': typeof ApiPublicQuotesRoute
+  '/api/public/logos/$name': typeof ApiPublicLogosNameRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/api/public/quotes' | '/lovable/email/transactional/preview'
+  fullPaths:
+    | '/'
+    | '/api/public/logos'
+    | '/api/public/quotes'
+    | '/api/public/logos/$name'
+    | '/lovable/email/transactional/preview'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/api/public/quotes' | '/lovable/email/transactional/preview'
+  to:
+    | '/'
+    | '/api/public/logos'
+    | '/api/public/quotes'
+    | '/api/public/logos/$name'
+    | '/lovable/email/transactional/preview'
   id:
     | '__root__'
     | '/'
+    | '/api/public/logos'
     | '/api/public/quotes'
+    | '/api/public/logos/$name'
     | '/lovable/email/transactional/preview'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApiPublicLogosRoute: typeof ApiPublicLogosRouteWithChildren
   ApiPublicQuotesRoute: typeof ApiPublicQuotesRoute
   LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
 }
@@ -73,12 +104,26 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/logos': {
+      id: '/api/public/logos'
+      path: '/api/public/logos'
+      fullPath: '/api/public/logos'
+      preLoaderRoute: typeof ApiPublicLogosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/public/quotes': {
       id: '/api/public/quotes'
       path: '/api/public/quotes'
       fullPath: '/api/public/quotes'
       preLoaderRoute: typeof ApiPublicQuotesRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/api/public/logos/$name': {
+      id: '/api/public/logos/$name'
+      path: '/$name'
+      fullPath: '/api/public/logos/$name'
+      preLoaderRoute: typeof ApiPublicLogosNameRouteImport
+      parentRoute: typeof ApiPublicLogosRoute
     }
     '/lovable/email/transactional/preview': {
       id: '/lovable/email/transactional/preview'
@@ -90,8 +135,21 @@ declare module '@tanstack/react-router' {
   }
 }
 
+interface ApiPublicLogosRouteChildren {
+  ApiPublicLogosNameRoute: typeof ApiPublicLogosNameRoute
+}
+
+const ApiPublicLogosRouteChildren: ApiPublicLogosRouteChildren = {
+  ApiPublicLogosNameRoute: ApiPublicLogosNameRoute,
+}
+
+const ApiPublicLogosRouteWithChildren = ApiPublicLogosRoute._addFileChildren(
+  ApiPublicLogosRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApiPublicLogosRoute: ApiPublicLogosRouteWithChildren,
   ApiPublicQuotesRoute: ApiPublicQuotesRoute,
   LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,
 }
