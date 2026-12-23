@@ -192,5 +192,6 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Topo com título sobre o produto e botão direto para o WhatsApp (mesmo link e mesma mensagem do botão verde).
 - Medidas da promoção clicáveis: levam ao formulário com a medida anotada na mensagem.
 - Fotos dos modelos logo abaixo de "Compare os modelos"; números internos das fotos desligados (FOTO_NUM=false).
-- Dúvidas novas: preço/pagamento e frete. Rodapé com CNPJ e bairro, sem links de Instagram e Facebook.
+- Dúvidas novas: preço/pagamento e frete. Rodapé com CNPJ, bairro e Instagram; Facebook volta depois de 29/12, quando o nome do perfil for corrigido.
+- Foto do Hipermais saiu do site a pedido do cliente; a primeira do quadro é a do Restaurante Barroco (opção B: Fort Academia, portfolio-125).
 - Fontes em woff2 no próprio site: a fonte dos títulos dava erro 404 no ar.
