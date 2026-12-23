@@ -205,5 +205,6 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Botão do WhatsApp com mensagem própria da grama; formulário grava o pedido com a espessura escolhida. Mesmas tags e conversões da página de tapetes, que não mudou.
 - Frete da grama (cliente, 23/12): grátis para Rio e Grande Rio a partir de 1 rolo; menos que isso, ou outras regiões, calculado pelo CEP.
 - Selos em `img/selos/` (Origem, Licenciado Cooperkap RJ com CNPJ, 12 meses, 5 anos na de 50 mm, Produção Sustentável), todos com a fita do selo de Origem. Slogans para residência distribuídos pela página.
+- Faixa abaixo da foto do topo 20% menor e inteira na primeira tela do notebook; "Pode confiar" com 100% de garantia de matéria-prima Kapazi (pedidos do cliente para a página de tapetes, aplicados aqui também).
 - A confirmar com o cliente: preço para menos de 50 m², parcelamento, valores de instalação e data final da campanha.
 - Para publicar depois do ok: tirar o `noindex`, incluir no `sitemap.xml` e fazer o merge.
