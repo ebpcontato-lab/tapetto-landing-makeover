@@ -291,3 +291,15 @@
 - `assets/img/galeria/tratada-F283.webp` (piso-piscina): Piso vazado azul na borda da piscina
 - `assets/img/galeria/tratada-F284.webp` (piso-piscina): Detalhe do piso vazado cinza
 - `assets/img/galeria/tratada-F285.webp` (piso-piscina): Piso modular W-Kap azul na área da piscina
+
+## Tiradas em 23/12/2026 na revisão do cliente (carrossel com 15 até fechar 24)
+
+- `assets/img/galeria/cli-casa-prata.webp` (tapete): Tapete Casa Prata na porta de vidro. volta com o enquadramento aberto.
+- `assets/img/galeria/cli-jeny-confeitaria.webp` (tapete): Tapete Jeny Confeitaria Gourmet no salão. Fora por escolha do cliente.
+- `assets/img/galeria/tratada-T48.webp` (tapete): Tapete Ótica Aura na entrada da ótica. volta com o degrau retocado.
+- `assets/img/galeria/cli-dalpet.webp` (tapete): Tapete DalPet na entrada do escritório. volta sem a pessoa ao fundo.
+- `assets/img/galeria/novo-cleankap-condominio-royal.webp` (tapete): Tapete Condomínio Royal na entrada envidraçada. volta sem a marca embaixo.
+- `assets/img/galeria/tratada-T09.webp` (tapete): Tapete vermelho de lançamento sob a moto na concessionária Honda. Fora por escolha do cliente.
+- `assets/img/galeria/cli-rosan.webp` (tapete): Capacho Rosan na entrada da loja. volta com o enquadramento aberto.
+- `assets/img/galeria/loja-smart-farma.webp` (tapete): Capacho azul com a marca Smart Farma. Fora por escolha do cliente.
+- `assets/img/galeria/tratada-F182.webp` (tapete): Tapete Gula Gula Gastrobar. volta sem as colunas.
