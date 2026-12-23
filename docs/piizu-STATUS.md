@@ -200,3 +200,10 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 ## 23/12/2026: fotos eliminadas saem de "Escolha pelo tipo de entrada"
 - Essa parte usa a lista `COMPARA`, separada do carrossel do topo. Saíram dela as fotos que o cliente eliminou nas rodadas; Vinil Gold usa seis fotos aprovadas.
 - Fibra de Coco mostra só o texto e o botão de orçamento até chegar uma foto nova.
+
+## 23/12/2026: selos, slogans e textos (prévia, aguarda ok do Zeca)
+- Quatro selos com a fita do selo de Origem (`public/piizu/assets/img/marca/selo-*.webp`) em "cuidamos melhor do seu piso"; três deles no topo, só em janelas com 860 px ou mais de altura. O de 12 meses leva asterisco (Waterkap Clássico e Antifadiga: 3 meses).
+- Slogans oficiais nas seções; "Seu piso em nossas mãos" em faixa própria antes do formulário.
+- Faixa da foto do topo menor; foto e faixa cabem inteiras na primeira tela.
+- "Como funciona" e "Pode confiar" com os textos pedidos.
+- Saem dos modelos as fotos Cibely e Pesca e Cia (sugestão, ele ainda não confirmou).
