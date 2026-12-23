@@ -196,3 +196,11 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Foto do Hipermais saiu do site a pedido do cliente; Restaurante Barroco e Fort Academia também foram recusadas. A primeira do quadro é a da DentalUni, e a segunda a da T-Car limpa. São as duas finalistas; para inverter, trocar a ordem das duas primeiras em `#galTr` e o `preload`.
 - Carrossel do topo reduzido de 82 para 24 fotos, uma por cliente, com as fotos novas do cliente (`cli-*.webp`). As que saíram estão em `docs/piizu-fotos-guardadas.md`; nenhum arquivo foi apagado.
 - Fontes em woff2 no próprio site: a fonte dos títulos dava erro 404 no ar.
+
+## 23/12/2026: Página da grama (PRÉVIA, aguardando ok do cliente para publicar)
+- `/grama-sintetica/` refeita no padrão visual da página de tapetes: topo com carrossel de 16 fotos, espessuras e preços, onde usar, como funciona, confiança, dúvidas, orçamento e rodapé. Continua com `noindex` e fora do sitemap.
+- Preços: os mesmos do anúncio no ar (Pix, por m², rolo de 50 m²): 12 mm R$ 42,90; 20 mm R$ 56,90; 30 mm R$ 85,90. A de 50 mm fica só com "Pedir orçamento".
+- Saíram do rascunho: "instalação inclusa", "todo o Brasil", "5% a 7%" e as artes de anúncio usadas como foto.
+- Botão do WhatsApp com mensagem própria da grama; formulário grava o pedido com a espessura escolhida. Mesmas tags e conversões da página de tapetes, que não mudou.
+- A confirmar com o cliente: regra do frete da grama, preço para menos de 50 m², parcelamento, valores de instalação e data final da campanha.
+- Para publicar depois do ok: tirar o `noindex`, incluir no `sitemap.xml` e fazer o merge.
