@@ -1,6 +1,6 @@
 # Fotos guardadas (fora do carrossel da página)
 
-23/12/2026: o carrossel do topo passou de 82 para 24 fotos. Nenhum arquivo foi apagado: continuam em `public/piizu/`, para o Instagram e para futuras páginas. As primeiras 74 estavam visíveis no carrossel; as demais seguem só numa lista oculta da página (`todasFotos`), que não aparece para o visitante.
+23/12/2026: o carrossel do topo passou de 82 para 25 fotos, escolhidas pelo cliente em rodadas. Nenhum arquivo foi apagado: continuam em `public/piizu/`, para o Instagram e para futuras páginas. As últimas da lista seguem só numa lista oculta da página (`todasFotos`), que não aparece para o visitante.
 
 - `assets/img/galeria/loja-tcar-imports.webp` (tapete): Passarela com a marca T-Car Imports (carro amarelo)
 - `assets/img/galeria/tratada-T17.webp` (tapete): Tapete do Restaurante Barroco na entrada
@@ -17,12 +17,10 @@
 - `assets/img/galeria/tratada-F229.webp` (tapete): Tapete Ótica Mix na loja
 - `assets/img/galeria/portfolio-119.webp` (tapete): Passadeira Unidas Seminovos diante do carro
 - `assets/img/galeria/tratada-F049.webp` (tapete): Tapete de amarelinha na loja de roupas
-- `assets/img/galeria/tratada-F030.webp` (tapete): Tapete infantil com astronauta na sala da escola
 - `assets/img/galeria/tratada-F262.webp` (tapete): Tapete Harley-Davidson
 - `assets/img/galeria/tratada-F048.webp` (tapete): Tapete iFix Soluções em Eletrônicos
 - `assets/img/galeria/portfolio-045.webp` (tapete): Tapete Toyota Barigui sob o carro no showroom
 - `assets/img/galeria/tratada-F223.webp` (tapete): Capacho de vinil Nissan Bonsai Motors
-- `assets/img/galeria/tratada-F102.webp` (tapete): Tapete Contabilidade Paulista na recepção
 - `assets/img/galeria/tratada-F176.webp` (tapete): Capacho de vinil Sua Marca Aqui
 - `assets/img/galeria/portfolio-033.webp` (tapete): Tapete vermelho com a marca Maple Bear
 - `assets/img/galeria/tratada-F260.webp` (tapete): Capacho de vinil redondo Olympikus
@@ -34,15 +32,12 @@
 - `assets/img/galeria/tratada-F085.webp` (tapete): Tapete redondo BYD sob o balcão da concessionária
 - `assets/img/galeria/tratada-F106.webp` (tapete): Tapete grande Afancar Multimarcas na loja de carros
 - `assets/img/galeria/portfolio-139.webp` (tapete): Tapete Carol Panificadora e Confeitaria na entrada
-- `assets/img/galeria/tratada-F059.webp` (tapete): Tapete Stemac na porta de vidro
 - `assets/img/galeria/tratada-F072.webp` (tapete): Passadeira longa Hertz FM no jardim
 - `assets/img/galeria/tratada-F226.webp` (tapete): Capacho de vinil verde Unimed Fernandópolis
-- `assets/img/galeria/tratada-T01.webp` (tapete): Tapete vermelho Condomínio Rio Tejo no piso do elevador
 - `assets/img/galeria/tratada-F170.webp` (tapete): Tapete Eufrásio Gourmet na varanda
 - `assets/img/galeria/tratada-F227.webp` (tapete): Capacho de vinil Leroy Merlin
 - `assets/img/galeria/tratada-F005.webp` (tapete): Capacho com a marca Kapazi Cooperkap
 - `assets/img/galeria/tratada-F055.webp` (tapete): Capacho de vinil 7 Lakes
-- `assets/img/galeria/portfolio-074.webp` (tapete): Tapete Padaria e Confeitaria Yassu
 - `assets/img/galeria/tratada-F051.webp` (tapete): Capacho de vinil cinza meia-lua Constance
 - `assets/img/galeria/tratada-F008.webp` (tapete): Capacho de vinil Carmel Vista Alta no piso do elevador
 - `assets/img/galeria/tratada-F054.webp` (tapete): Capacho de vinil Dubai Tower Residence Bem-Vindo
@@ -67,15 +62,11 @@
 - `assets/img/galeria/cond-bella-ciao-residencial.webp` (tapete): Capacho com o logotipo do Bella Ciao Residencial na entrada do condomínio
 - `assets/img/galeria/tratada-F118.webp` (tapete): Capacho Santa Juliana Padaria e Confeitaria
 - `assets/img/galeria/vinil-automar-flex.webp` (tapete): Capacho de vinil Automar com borda Flex
-- `assets/img/galeria/tratada-T03.webp` (tapete): Capacho Grupo Rodoxisto na entrada envidraçada
-- `assets/img/galeria/tratada-T13.webp` (tapete): Tapete Vasto Restaurante na porta giratória
 - `assets/img/galeria/tratada-F086.webp` (tapete): Passadeira de vinil vermelha diante da vitrine do açougue
 - `assets/img/galeria/tratada-T23.webp` (tapete): Tapete AMZ Tropical na entrada amarela
 - `assets/img/galeria/tratada-T39.webp` (tapete): Tapete redondo SB Construtora
 - `assets/img/galeria/tratada-T49.webp` (tapete): Tapete redondo Cervejaria Cruzeiro
-- `assets/img/galeria/tratada-F111.webp` (tapete): Passadeira de vinil vermelha no corredor do supermercado
 - `assets/img/galeria/tratada-F058.webp` (tapete): Tapetes Edifício Boing II no hall e no elevador
-- `assets/img/galeria/tratada-F103.webp` (tapete): Tapete amarelo Liderança Bar e Restaurante
 - `assets/img/galeria/tapete-dentaluni-recepcao.webp` (tapete): Tapete com logotipo Dentaluni na recepção do escritório
 - `assets/img/galeria/tapete-escola-patio-6.webp` (tapete): Tapete com pista e amarelinha no pátio de escola
 - `assets/img/galeria/tapete-escola-patio-8.webp` (tapete): Tapete com pista de carrinhos sob o refeitório da escola
@@ -292,14 +283,20 @@
 - `assets/img/galeria/tratada-F284.webp` (piso-piscina): Detalhe do piso vazado cinza
 - `assets/img/galeria/tratada-F285.webp` (piso-piscina): Piso modular W-Kap azul na área da piscina
 
-## Tiradas em 23/12/2026 na revisão do cliente (carrossel com 15 até fechar 24)
 
-- `assets/img/galeria/cli-casa-prata.webp` (tapete): Tapete Casa Prata na porta de vidro. volta com o enquadramento aberto.
-- `assets/img/galeria/cli-jeny-confeitaria.webp` (tapete): Tapete Jeny Confeitaria Gourmet no salão. Fora por escolha do cliente.
-- `assets/img/galeria/tratada-T48.webp` (tapete): Tapete Ótica Aura na entrada da ótica. volta com o degrau retocado.
-- `assets/img/galeria/cli-dalpet.webp` (tapete): Tapete DalPet na entrada do escritório. volta sem a pessoa ao fundo.
-- `assets/img/galeria/novo-cleankap-condominio-royal.webp` (tapete): Tapete Condomínio Royal na entrada envidraçada. volta sem a marca embaixo.
-- `assets/img/galeria/tratada-T09.webp` (tapete): Tapete vermelho de lançamento sob a moto na concessionária Honda. Fora por escolha do cliente.
-- `assets/img/galeria/cli-rosan.webp` (tapete): Capacho Rosan na entrada da loja. volta com o enquadramento aberto.
-- `assets/img/galeria/loja-smart-farma.webp` (tapete): Capacho azul com a marca Smart Farma. Fora por escolha do cliente.
-- `assets/img/galeria/tratada-F182.webp` (tapete): Tapete Gula Gula Gastrobar. volta sem as colunas.
+## Estavam na primeira seleção e saíram na escolha do cliente
+
+- `assets/img/galeria/cli-jeny-confeitaria.webp` (tapete): Tapete Jeny Confeitaria Gourmet no salão
+- `assets/img/galeria/loja-gracie-barra.webp` (tapete): Tapete azul com a marca Gracie Barra na entrada da academia
+- `assets/img/galeria/tratada-T09.webp` (tapete): Tapete vermelho de lançamento sob a moto na concessionária Honda
+- `assets/img/galeria/loja-smart-farma.webp` (tapete): Capacho azul com a marca Smart Farma
+- `assets/img/galeria/cli-my-clinic.webp` (tapete): Capacho My Clinic na porta da clínica
+- `assets/img/galeria/tratada-F182.webp` (tapete): Tapete Gula Gula Gastrobar
+- `assets/img/galeria/cli-biruttao.webp` (tapete): Passadeira Biruttão Bar e Restaurante
+- `assets/img/galeria/tratada-F091.webp` (tapete): Tapete redondo Rockfeller Language Center
+
+## Originais das fotos retocadas que estão no carrossel
+
+- `assets/img/galeria/tratada-T48.webp` (tapete): Ótica Aura
+- `assets/img/galeria/novo-cleankap-condominio-royal.webp` (tapete): Condomínio Royal
+- `assets/img/galeria/tratada-F102.webp` (tapete): Contabilidade Paulista
