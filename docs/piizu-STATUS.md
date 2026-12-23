@@ -242,3 +242,11 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - **23/12:** vídeo da Kapazi (`assets/video/kapazi/`) em `#video`, logo abaixo da promoção, ok do Zeca. Só baixa no toque. O Safari usa `lista.m3u8` (HLS), porque o Cloudflare não entrega MP4 em partes.
 - Quem entra por /piizu/?utm_source=instagram (link da bio) leva mensagem própria nos 3 links de WhatsApp; no formulário e no montador entra "Vim pelo Instagram da pii-zü." antes do pedido e "Origem: Instagram" no registro. Quem vem do Google (gclid) e os demais: mensagem de sempre.
 - Garantia nas dúvidas: Tapete da promoção e todos os Tapetes de Vinil (Gold e Alto Tráfego) têm 12 meses (cliente, 23/12, 16h25). Os 24 meses são do Conectado.
+
+## 23/12/2026: Página do Playkap (prévia, aguarda ok do cliente)
+- `/playkap/` nova, no padrão da página da grama, com `noindex` e fora do sitemap até o ok. Ao publicar: tirar o `noindex`, incluir no `sitemap.xml` e ligar a partir das outras páginas.
+- "Vamos colorir de novo.": a pessoa pinta uma quadra, um playground ou uma área kids com as 17 cores; a escolha vai na mensagem do WhatsApp e no formulário. Frase do cliente, ainda não aprovada como lema.
+- Cores: as 17 da tabela Cooperkap de 11/2026. A ficha técnica antiga mostra 20 (com verde-neon, azul-royal, abóbora e gold, sem azul-petróleo). Tons aproximados; o azul-petróleo não aparece na ficha e foi estimado.
+- Dados da ficha técnica: placa 30 x 30 cm, 11 por m², polipropileno 100% virgem, anti-UV, garantia de 10 anos, laudos. A espessura fica fora da página: a ficha diz 13 mm e a tabela, 12 mm.
+- Sem preço. Frete e prazo aparecem como "no orçamento" até o cliente definir.
+- Fotos da pasta PLAYKAP do Drive, sem pessoas nem nome de escola. Selo de 10 anos feito com a mesma fita dos outros.
