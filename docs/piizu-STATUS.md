@@ -196,3 +196,8 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Foto do Hipermais saiu do site a pedido do cliente; Restaurante Barroco e Fort Academia também foram recusadas. A primeira do quadro é a da DentalUni, e a segunda a da T-Car limpa. São as duas finalistas; para inverter, trocar a ordem das duas primeiras em `#galTr` e o `preload`.
 - Carrossel do topo reduzido de 82 para 24 fotos, uma por cliente, com as fotos novas do cliente (`cli-*.webp`). As que saíram estão em `docs/piizu-fotos-guardadas.md`; nenhum arquivo foi apagado.
 - Fontes em woff2 no próprio site: a fonte dos títulos dava erro 404 no ar.
+
+## 23/12/2026: selos e slogans oficiais na página de Tapetes (aguarda ok do Zeca)
+- Quatro selos com a fita do selo de Origem (`public/piizu/assets/img/marca/selo-*.webp`): seção "cuidamos melhor do seu piso" e, só no computador, topo da página (três deles). Mesmas medidas da página da grama.
+- O selo de 12 meses leva asterisco: Waterkap Clássico e Antifadiga têm 3 meses.
+- Slogans oficiais distribuídos nas seções; "Seu piso em nossas mãos" em faixa própria antes do formulário.
