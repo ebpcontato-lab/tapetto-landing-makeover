@@ -75,7 +75,7 @@
   function cria(){
     raiz = document.createElement('div');
     raiz.className = 'mtd'; raiz.hidden = true;
-    raiz.setAttribute('role','dialog'); raiz.setAttribute('aria-modal','true'); raiz.setAttribute('aria-label','Monte o seu Tapete');
+    raiz.setAttribute('role','dialog'); raiz.setAttribute('aria-modal','true'); raiz.setAttribute('aria-label','Monte o seu próprio pedido');
     raiz.innerHTML = '<div class="mtd-cx"><div class="mtd-top"><div class="mtd-nav"><button type="button" data-a="volta">‹ Voltar</button><span aria-live="polite"></span><button type="button" data-a="fecha">Fechar</button></div><div class="mtd-bar"><i></i></div></div><div class="mtd-corpo"></div><div class="mtd-pe"><p></p><button type="button" class="mtd-ok" data-a="ok"></button></div></div>';
     document.body.appendChild(raiz);
     corpo = raiz.querySelector('.mtd-corpo'); pe = raiz.querySelector('.mtd-pe');
