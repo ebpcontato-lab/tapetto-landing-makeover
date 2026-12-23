@@ -38,4 +38,11 @@ describe('piizu Google Ads tag (AW-17662893947)', () => {
     expect(policy).not.toMatch(/tapetto/i);
     expect(policy).toContain('Preferências de cookies');
   });
+
+  it('keeps the default WhatsApp message in the HTML and swaps it only for Instagram visitors', () => {
+    const padrao = encodeURIComponent('Olá! Tenho interesse em um dos produtos do portfólio da pii-zü Soluções para Pisos.').replace('!', '%21');
+    expect(html.split(`href="https://wa.me/5521998146495?text=${padrao}"`).length - 1).toBe(3);
+    expect((html.match(/if\(DO_INSTAGRAM\)/g) || []).length).toBe(2);
+    expect(html).toContain('(gclid|gbraid|wbraid)');
+  });
 });
