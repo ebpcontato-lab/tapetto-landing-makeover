@@ -1583,7 +1583,7 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 /* 23/12: faixa da foto do topo menor (não compete com a foto) */
 @media(min-width:861px){.qd-leg{font-size:clamp(.95rem,1.28vw,1.16rem)!important;padding:9px 14px!important;max-width:82%;margin-left:auto!important;margin-right:auto!important}}
 .aut .aut-conf>span{max-width:700px}
-#cmpGal:has(.vazio) .seta{display:none}
+#cmpGal:has(.vazio) .seta{visibility:hidden}
 /* 23/12: selos no padrão do selo de Origem e slogans oficiais */
 .selos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;margin-top:22px;margin-bottom:14px}
 .selos li{text-align:center}
@@ -3041,7 +3041,7 @@ function cmpRender(){
       var on = X.id === CID && (CMID < 0 || CMID === k);
       var sel = X.id === CID && CMID === k;
       return '<button type="button" class="cmp-c g-' + esc(X.id) + (on ? ' on' : '') + (sel ? ' sel' : '') + '" data-g="' + esc(X.id) + '" data-k="' + k + '" aria-pressed="' + sel + '"><span class="tag">' + esc(M.tag) + '</span><b class="fr">' + esc(M.nome) + '</b><ul>' +
-        M.itens.map(function(t){ return '<li><i>◦</i><span>' + esc(t) + '</span></li>'; }).join('') + '</ul><span class="cmp-ver">' + (M.fotos.length ? 'Ver fotos →' : 'Fotos em breve') + '</span></button>';
+        M.itens.map(function(t){ return '<li><i>◦</i><span>' + esc(t) + '</span></li>'; }).join('') + '</ul>' + (M.fotos.length ? '<span class="cmp-ver">Ver fotos →</span>' : '') + '</button>';
     }).join('');
   }).join('');
   mod.style.removeProperty('--cmp-h');
@@ -3059,7 +3059,7 @@ function cmpRender(){
   cmpTr.setAttribute('aria-label', 'Fotos: ' + (CMID >= 0 ? C.modelos[CMID].nome : C.nome));
   cmpTr.innerHTML = fotos.length ? fotos.map(function(F){
     return '<div class="ph gal-it"><img src="' + esc(F.src) + '" alt="' + esc(F.alt) + '" width="864" height="1080" loading="lazy"></div>';
-  }).join('') : '<div class="ln-vazio">Fotos novas em breve. Peça exemplos no seu orçamento.</div>';
+  }).join('') : '<div class="ln-vazio">' + C.modelos.map(function(M){ return '<b>' + esc(M.nome) + '</b><br>' + M.itens.map(esc).join('<br>'); }).join('<br>') + '</div>';
   cmpTr.classList.toggle('vazio', !fotos.length);
   cmpTr.scrollLeft = 0;
   cmpSetas();
