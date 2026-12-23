@@ -220,3 +220,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Seção `#promocao` mais compacta: título, medidas, condições e o botão cabem na mesma tela de notebook. No celular e em janelas com menos de 560 px de altura, o botão fica logo abaixo das medidas. No celular, "Voltar ao topo" virou só a seta, para não cobrir o botão.
 - Logo da Cabeludo Embalagens na faixa de clientes.
 - Prazo dos itens personalizados (decisão do cliente, 23/12): "aproximadamente 10 dias úteis", não mais "até". Vale em Tapetes, /site e /condominios; grama não muda.
+- Topo e textos falam da entrada de "loja, condomínio, escola ou escritório" (ou "negócio ou condomínio"), não mais só de "sua entrada" (cliente, 23/12).

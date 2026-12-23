@@ -1628,6 +1628,10 @@ p.slog{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:300;fo
   .cf{grid-template-columns:1fr;gap:8px}
   main.hero .hero-cta{gap:2px!important;justify-content:center!important}
 }
+/* 23/12: título do topo mais longo sem empurrar os botões */
+main.hero h1 em{font-size:.8em;line-height:1.15;display:block;margin-top:.12em}
+@media(max-width:860px){main.hero h1 em{font-size:.86em}}
+@media(min-width:861px) and (max-height:800px){main.hero h1{margin:10px 0 10px}main.hero .hero-cta{gap:12px}main.hero .hero-cta .b-lar{padding-left:16px!important;padding-right:16px!important;font-size:.9rem!important}}
 /* 23/12: "Ver medidas e preços" mostra a promoção inteira, com o botão, na mesma tela */
 @media(min-width:861px){
   #promocao{padding-top:20px!important}
@@ -1754,9 +1758,9 @@ function piizuLead(extra){
   <div class="wrap hero-g">
     <div>
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro</span><svg class="pill-aviao" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><span>para todo o Brasil</span></span></div>
-      <h1 class="fr rise d1">Tapetes e Capachos personalizados <em>com a sua logo, do tamanho da sua entrada.</em></h1>
+      <h1 class="fr rise d1">Tapetes e Capachos personalizados <em>com a sua logo, para a entrada da sua loja, condomínio, escola ou escritório.</em></h1>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t">Produzidos na <b>Kapazi, maior fabricante de Tapetes personalizados da América Latina</b>. Layout grátis e visita técnica sem custo.</p>
+        <p class="hd-t">Sob medida, produzidos na <b>Kapazi, maior fabricante de Tapetes personalizados da América Latina</b>. Layout grátis e visita técnica sem custo.</p>
       </div>
       <div class="hero-cta rise d2"><button type="button" class="b-lar" data-montar>Monte o seu próprio pedido</button><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20um%20dos%20produtos%20do%20portf%C3%B3lio%20da%20pii-z%C3%BC%20Solu%C3%A7%C3%B5es%20para%20Pisos." target="_blank" rel="noopener" class="b-lar cta-wa">Pedir orçamento no WhatsApp</a><a href="#promocao" class="hero-lk">Ver medidas e preços da promoção</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
@@ -1911,7 +1915,7 @@ function piizuLead(extra){
             <div><dt>Espessura</dt><dd>14 mm</dd></div>
             <div><dt>Cores</dt><dd>Cinza Cristal, Cinza Ônix, Preto, Azul, Vermelho e Marrom</dd></div>
             <div><dt>Instalação</dt><dd>Sobre o piso ou embutido</dd></div>
-            <div><dt>Medida</dt><dd>Sob medida para a sua entrada</dd></div>
+            <div><dt>Medida</dt><dd>Sob medida para a entrada do seu negócio ou condomínio</dd></div>
             <div><dt>Garantia</dt><dd>2 anos contra defeitos de fabricação</dd></div>
           </dl>
         </div>
@@ -2048,14 +2052,14 @@ function piizuLead(extra){
       <div>
         <details class="oi">
           <summary><h5><i>01</i><span>Qual material aguenta o alto tráfego e a exposição ao tempo?</span></h5></summary>
-          <p>Depende da sua entrada: o <b>Vinil</b> (Gold ou A/T) é o ideal para áreas externas, sol, chuva e alto fluxo; os modelos <b>Dupla Função</b> são focados em áreas internas e seguram a umidade dos sapatos: Cleankap (fios de nylon), Waterkap e Tapete Duo (fios de polipropileno) e Waterkap Elite; e a <b>fibra de coco</b> fica linda em entradas cobertas, com estética rústica.</p>
+          <p>Depende da entrada do seu negócio ou condomínio: o <b>Vinil</b> (Gold ou A/T) é o ideal para áreas externas, sol, chuva e alto fluxo; os modelos <b>Dupla Função</b> são focados em áreas internas e seguram a umidade dos sapatos: Cleankap (fios de nylon), Waterkap e Tapete Duo (fios de polipropileno) e Waterkap Elite; e a <b>fibra de coco</b> fica linda em entradas cobertas, com estética rústica.</p>
         </details>
         <details class="oi">
           <summary><h5><i>02</i><span>O Tapete ou Capacho escorrega em pisos lisos ou causa tropeços?</span></h5></summary>
           <p>Não. A segurança é prioridade, principalmente em halls de mármore, porcelanato e em dias de chuva: nossos Tapetes e Capachos têm costado (base) antiderrapante, em borracha ou PVC, conforme o modelo. E as bordas Rebaixada e Flex (rampinha) ajudam a evitar tropeços.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>03</i><span>Fazem sob medida? Qual o tamanho ideal para a minha entrada?</span></h5></summary>
+          <summary><h5><i>03</i><span>Fazem sob medida? Qual o tamanho ideal para a entrada da minha loja, condomínio, escola ou escritório?</span></h5></summary>
           <p>Fazemos. Como vãos de portas comerciais e halls variam muito, oferecemos cortes personalizados, inclusive formatos especiais, e indicamos a metragem certa para reter a sujeira antes que as pessoas pisem no piso interno. Se preferir, fazemos visita técnica para medir.</p>
         </details>
         <details class="oi">
