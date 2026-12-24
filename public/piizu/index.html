@@ -1425,12 +1425,12 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .fic{margin-top:18px}
 .fic h3{font:300 clamp(1.5rem,2.4vw,2rem)/1.15 Fraunces,Georgia,serif;color:var(--tinta);margin:0 0 10px;text-align:center}
 .fic h3 em{color:var(--lar2)}
-.fic-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 14px;align-items:start}
+.fic-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 14px;align-items:start}
 .fic details{border:1px solid var(--lin);border-radius:8px;background:#fff}
-.fic summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:8px;padding:10px 14px;min-height:44px;box-sizing:border-box;font-size:1rem;color:var(--tinta)}
+.fic summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:8px;padding:14px 16px;min-height:54px;box-sizing:border-box;font-size:1.08rem;color:var(--tinta)}
 .fic summary::-webkit-details-marker{display:none}
 .fic summary b{font-weight:600}
-.fic summary span{font-size:.86rem;color:#8A2A10}
+.fic summary span{font-size:.92rem;color:#8A2A10}
 .fic summary:after{content:"+";margin-left:auto;color:#8A2A10;font-size:1.15rem;line-height:1}
 .fic details[open] summary:after{content:"\2212"}
 .fic dl{margin:0;padding:2px 14px 12px;display:grid;gap:7px;border-top:1px solid var(--lin);padding-top:10px}
@@ -2903,7 +2903,7 @@ var COMPARA = [
    ]}
 ];
 /* cartão: foto grande (abre as fotos do modelo), nome, um destaque e uma frase */
-var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos somente essas duas linhas: Vinil <b class="nw">Gold</b> (médio tráfego) e Vinil <b class="nw">A/T</b> (alto tráfego), com matéria-prima virgem. Muitos fornecedores usam o Vinil Silver: custa menos, mas dura bem menos.</p></details>';
+var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos as duas linhas de maior resistência: <b class="nw">Vinil Gold</b>, médio tráfego, e <b class="nw">Vinil A/T</b>, alto tráfego, produzidos com matéria-prima virgem. Alguns fornecedores costumam oferecer a linha Vinil Silver, que só serve para tráfego leve. Custa menos, mas dura bem menos.</p></details>';
 /* anota a escolha na mensagem do formulário, sem apagar o que a pessoa escreveu */
 window.anotaPedido = function(txt){
   var o = document.getElementById('fObs'), v = o.value.trim();
