@@ -1567,6 +1567,44 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .topo-float span{display:none}
   .pv-b a{padding-left:14px!important;padding-right:14px!important;font-size:.84rem!important}
 }
+/* 24/12: Tapete liso abaixo da Promoção de Verão; o vídeo só baixa quando a dobra aparece na tela */
+#tapete-liso{padding:36px 0 40px;background:var(--bg2);border-top:1px solid var(--lin);border-bottom:1px solid var(--lin)}
+.tl{display:grid;grid-template-columns:minmax(0,400px) minmax(0,560px);gap:44px;align-items:center;justify-content:center}
+.tl-v{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#E7D9C8;box-shadow:0 10px 30px rgba(31,24,19,.18)}
+.tl-v video{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.tl h2{font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.12;text-wrap:balance}.tl h2 em{color:var(--lar);display:block}
+.tl-p{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:10px 0 2px;color:var(--tx);font-weight:500}
+.tl-p b{font-size:2.3rem;line-height:1.1;color:var(--lar);white-space:nowrap}
+.tl-s{color:var(--tx);font-weight:400;line-height:1.45}
+.tl-n{margin:14px 0 8px;font-weight:500;color:var(--tinta);line-height:1.4}.tl-n b{color:var(--lar);font-weight:600}
+.tl-n span{display:block;font-weight:400}
+.tl-t li:last-child{grid-column:1/-1;justify-content:center;gap:0 14px}
+.tl-c{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}
+.tl-c button{aspect-ratio:1;border:1px solid rgba(31,24,19,.22);border-radius:8px;padding:0;cursor:pointer;background:url(assets/img/cores-liso.webp) calc(var(--i)*100%/22) 0/2300% 100% no-repeat}
+.tl-c button[aria-pressed=true]{box-shadow:0 0 0 2px var(--bg2),0 0 0 4px var(--lar)}
+.tl-c button:focus-visible{outline:3px solid var(--lar);outline-offset:3px}
+.tl-b{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.tl-b .b-lar,.tl-b button{min-height:50px;padding:12px 14px;font-size:.95rem;text-align:center;line-height:1.25}
+.tl-b button{border:1.5px solid var(--lar);border-radius:6px;background:#fff;color:var(--lar);font-weight:500;cursor:pointer}
+.tl-b button:hover{background:#fbf3ee}
+.tl-b button:after{content:"+";margin-left:8px}.tl-b button[aria-expanded=true]:after{content:"\2212"}
+.tl-t{grid-column:1/-1}
+.tl-t ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tl-t li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 8px;background:#fff;border:1px solid var(--lin);border-radius:8px;padding:9px 14px;color:var(--tx);font-weight:500}
+.tl-t li b{color:var(--lar);font-size:1.15rem;font-weight:600;white-space:nowrap}
+.tl-t p{margin-top:12px;text-align:center;font-size:.92rem;line-height:1.5;color:var(--tx);font-weight:400}
+@media(max-width:860px){
+  #tapete-liso{padding:26px 0 28px}
+  .tl{grid-template-columns:minmax(0,460px);gap:16px}
+  .tl-d{display:contents}
+  .tl-h{order:-1;text-align:center}.tl-p{justify-content:center}
+  .tl-n{margin-top:0}
+  .tl-c{grid-template-columns:repeat(6,1fr)}
+  .tl-b{margin-top:0}
+  .tl-t ul{grid-template-columns:1fr 1fr;gap:6px}
+  .tl-t li{padding:7px 12px}
+}
+@media(max-width:400px){.tl-b{grid-template-columns:1fr}}
 /* 23/12: vídeo da Indústria Kapazi abaixo da promoção; só baixa quando a pessoa toca no play */
 #video{padding:40px 0}
 .vk{display:grid;grid-template-columns:270px minmax(0,460px);gap:48px;align-items:center;justify-content:center}
@@ -1852,6 +1890,70 @@ function piizuLead(extra){
     <p class="slog pv-tr">Traga a sua marca para a <span class="nw">pii-zü</span> Pisos</p>
     <p class="pv-n">Preços válidos só para as medidas anunciadas. Outras medidas: peça o orçamento.</p>
     <p class="slog">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais</p>
+  </div>
+</section>
+
+<!-- ===== TAPETE LISO (para encerrar, apagar esta seção; o vídeo mostra os preços: trocar junto com a tabela) ===== -->
+<section id="tapete-liso" aria-label="Tapete liso">
+  <div class="wrap tl">
+    <div class="tl-v"><video id="tlV" muted loop playsinline preload="none" poster="assets/video/liso/tapete-liso-capa.webp" width="720" height="900" aria-label="Vídeo sem som: o rolo passa e o Tapete liso muda de cor"></video></div>
+    <div class="tl-d">
+      <div class="tl-h">
+        <h2 class="fr">Tapete liso, Vinil Gold, <em>linha profissional</em></h2>
+        <p class="tl-p">a partir de <b class="fr">R$&nbsp;59,90</b> 60x40 cm</p>
+        <p class="tl-s">Borda rebaixada, cortesia da casa: aumenta a vida útil do Tapete.</p>
+      </div>
+      <div>
+        <p class="tl-n">23 cores, todas pelo mesmo preço. <span>Toque e veja o nome: <b id="tlN" aria-live="polite">Vermelho Ferrari</b></span></p>
+        <div class="tl-c" id="tlC" role="group" aria-label="Cores do Tapete liso">
+          <button type="button" style="--i:0" aria-label="Vermelho Ferrari" aria-pressed="true"></button>
+          <button type="button" style="--i:1" aria-label="Amarelo" aria-pressed="false"></button>
+          <button type="button" style="--i:2" aria-label="Azul Royal" aria-pressed="false"></button>
+          <button type="button" style="--i:3" aria-label="Azul Marinho" aria-pressed="false"></button>
+          <button type="button" style="--i:4" aria-label="Bege" aria-pressed="false"></button>
+          <button type="button" style="--i:5" aria-label="Cinza" aria-pressed="false"></button>
+          <button type="button" style="--i:6" aria-label="Azul Marítimo" aria-pressed="false"></button>
+          <button type="button" style="--i:7" aria-label="Bordô" aria-pressed="false"></button>
+          <button type="button" style="--i:8" aria-label="Grafite" aria-pressed="false"></button>
+          <button type="button" style="--i:9" aria-label="Laranja" aria-pressed="false"></button>
+          <button type="button" style="--i:10" aria-label="Ouro" aria-pressed="false"></button>
+          <button type="button" style="--i:11" aria-label="Preto" aria-pressed="false"></button>
+          <button type="button" style="--i:12" aria-label="Pink" aria-pressed="false"></button>
+          <button type="button" style="--i:13" aria-label="Prata" aria-pressed="false"></button>
+          <button type="button" style="--i:14" aria-label="Marrom" aria-pressed="false"></button>
+          <button type="button" style="--i:15" aria-label="Verde Bandeira" aria-pressed="false"></button>
+          <button type="button" style="--i:16" aria-label="Verde Piscina" aria-pressed="false"></button>
+          <button type="button" style="--i:17" aria-label="Roxo" aria-pressed="false"></button>
+          <button type="button" style="--i:18" aria-label="Verde Floresta" aria-pressed="false"></button>
+          <button type="button" style="--i:19" aria-label="Vermelho" aria-pressed="false"></button>
+          <button type="button" style="--i:20" aria-label="Verde Limão" aria-pressed="false"></button>
+          <button type="button" style="--i:21" aria-label="Verde Musgo" aria-pressed="false"></button>
+          <button type="button" style="--i:22" aria-label="Branco" aria-pressed="false"></button>
+        </div>
+      </div>
+      <div class="tl-b">
+        <button type="button" id="tlB" aria-expanded="false" aria-controls="tlT">Ver dimensões e preços</button>
+        <a class="b-lar" href="https://api.whatsapp.com/send?phone=5521998146495&amp;text=Quero%20um%20tapete%20liso%20da%20linha%20profissional%20para%20o%20meu%20com%C3%A9rcio" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+      </div>
+    </div>
+    <div class="tl-t" id="tlT" hidden>
+      <ul>
+        <li><span>60x40 cm</span><b>R$&nbsp;59,90</b></li>
+        <li><span>80x40 cm</span><b>R$&nbsp;79,90</b></li>
+        <li><span>80x60 cm</span><b>R$&nbsp;119,90</b></li>
+        <li><span>100x40 cm</span><b>R$&nbsp;99,90</b></li>
+        <li><span>120x60 cm</span><b>R$&nbsp;179,90</b></li>
+        <li><span>120x80 cm</span><b>R$&nbsp;239,90</b></li>
+        <li><span>140x60 cm</span><b>R$&nbsp;199,90</b></li>
+        <li><span>160x60 cm</span><b>R$&nbsp;239,90</b></li>
+        <li><span>180x60 cm</span><b>R$&nbsp;259,90</b></li>
+        <li><span>200x60 cm</span><b>R$&nbsp;289,90</b></li>
+        <li><span>200x80 cm</span><b>R$&nbsp;389,90</b></li>
+        <li><span>250x80 cm</span><b>R$&nbsp;489,90</b></li>
+        <li><span>300x120 cm</span><b>R$&nbsp;879,90</b></li>
+      </ul>
+      <p>Garantia de 12 meses. Produção e entrega em aproximadamente 10 dias úteis.<br>Cartão, Pix e frete: as mesmas condições da Promoção de Verão, logo acima.</p>
+    </div>
   </div>
 </section>
 
@@ -3259,6 +3361,35 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     v.poster = base + '-capa.webp'; v.setAttribute('aria-label','Vídeo da Indústria Kapazi');
     document.getElementById('vkQ').replaceChildren(v); v.focus();
     var p = v.play(); if(p && p.catch) p.catch(function(){});
+  });
+})();
+
+/* ===== Tapete liso: vídeo, nome da cor e tabela =====
+   O link do WhatsApp usa api.whatsapp.com para não ser trocado pela mensagem do Instagram, acima. */
+(function(){
+  var v = document.getElementById('tlV'); if(!v) return;
+  var base = 'assets/video/liso/tapete-liso', ua = navigator.userAgent, parado = false;
+  var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
+  function toca(){
+    if(!v.getAttribute('src')) v.src = base + (safari ? '/lista.m3u8' : '.mp4');
+    var p = v.play(); if(p && p.catch) p.catch(function(){});
+  }
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
+  v.addEventListener('click', function(){ parado = !v.paused; if(parado) v.pause(); else toca(); });
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){
+    if(es[es.length-1].isIntersecting){ if(!parado) toca(); } else v.pause();
+  },{threshold:.25}).observe(v);
+  else v.controls = true, v.src = base + '.mp4';
+
+  document.getElementById('tlC').addEventListener('click', function(e){
+    var b = e.target.closest('button'); if(!b) return;
+    this.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x === b); });
+    document.getElementById('tlN').textContent = b.getAttribute('aria-label');
+  });
+  document.getElementById('tlB').addEventListener('click', function(){
+    var t = document.getElementById('tlT'); t.hidden = !t.hidden;
+    this.setAttribute('aria-expanded', !t.hidden);
+    this.textContent = t.hidden ? 'Ver dimensões e preços' : 'Fechar dimensões e preços';
   });
 })();
 
