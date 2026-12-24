@@ -268,3 +268,10 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - `#materiais`: "Escolha pelo tipo de acesso" e "Compare os modelos" viraram uma dobra só, com foto grande, pouco texto e "Quero este"; Dupla Função em destaque, depois Vinil Gold e A/T, depois Fibra de Coco, Conectado e Antifadiga (lista `COMPARA`).
 - Faixa "Seu piso em nossas mãos" bem mais fina; "Pode confiar" e dúvidas mais compactas no computador.
 - Visita técnica "com um dos nossos consultores técnicos", sem dizer que é grátis.
+
+## 24/12/2026 (2) — fotos dos modelos e fichas técnicas (pedido do Zeca às 4h02)
+
+- Saíram das fotos dos modelos (arquivos continuam no repositório): Cleankap Bom Tom, amarelinha (é Rubberkap), Contabilidade Paulista (também do carrossel) e Sicoob; Waterkap cartela de cores; Elite 2 fotos de amostras; Duo provador, entrada, F003 (repetida), F141 e F188; Antifadiga folder e arte.
+- Waterkap abre com o grafite; Fibra de Coco ganhou a MG Brasil com corte diagonal.
+- Faixas repetidas do Conectado e do Antifadiga deram lugar à "Ficha técnica" dos 9 modelos (lista `FICHAS`).
+- Guardar cartela Waterkap e amostras Elite para um espaço próprio de cores.

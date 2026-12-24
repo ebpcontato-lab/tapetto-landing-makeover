@@ -1421,39 +1421,23 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .qd-tela > .fnum{display:none}
 @media(max-width:700px){.aut-slogan em{display:block}}
 
-/* Tapete Antifadiga */
-.antif{margin-top:22px;border:1px solid var(--lin);border-radius:12px;background:#fff;padding:18px 20px;display:grid;gap:14px}
-.antif .af-cab .tag{display:inline-block;background:#F2C230;color:#1F1813;font:700 .7rem Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:10px}
-.antif h3{font-size:clamp(1.4rem,2.2vw,1.9rem);margin:6px 0 2px;color:var(--tinta)}
-.antif .af-sub{margin:0;color:var(--tx);font-size:1rem}
-.af-cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:start}
-.af-cols p{margin:0 0 8px;line-height:1.55;color:var(--tx)}
-.af-ls{margin:0 0 8px;padding-left:18px;line-height:1.6}
-.af-ft{margin:0;display:grid;gap:6px;background:var(--bg2);border-radius:10px;padding:12px 14px;border-left:4px solid #F2C230}
-.af-ft div{display:grid;grid-template-columns:90px 1fr;gap:8px;font-size:.94rem}
-.af-ft dt{font-weight:700;color:var(--tinta)}.af-ft dd{margin:0;color:var(--tx)}
-.af-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.af-g .af-ph{position:relative;display:block;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#f3f1ec}
-.af-g .af-ph img{width:100%;height:100%;object-fit:cover;display:block}
-#antifadiga .b-lar{justify-self:start}
-@media(max-width:860px){.af-cols{grid-template-columns:1fr}.af-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
-#materiais .antif{grid-column:1/-1}
-.af-bts{display:flex;flex-wrap:wrap;gap:10px}
-.b-out{border:2px solid #8A2A10;background:#fff;color:#8A2A10;border-radius:10px;padding:12px 18px;font:700 .95rem Inter,system-ui,sans-serif;cursor:pointer}
-.b-out:hover{background:#fff4ec}
-
-/* blocos recolhidos (14/11): conteúdo só abre ao tocar */
-.dobra{margin-top:14px;border:1px solid var(--lin);border-radius:12px;background:var(--bg2);overflow:hidden}
-.dobra>summary{list-style:none;cursor:pointer;display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 18px;font:700 1.08rem Inter,system-ui,sans-serif;color:var(--tinta)}
-.dobra>summary::-webkit-details-marker{display:none}
-.dobra>summary span:last-child{margin-left:auto;font:600 .9rem Inter,system-ui,sans-serif;color:#8A2A10}
-.dobra>summary span:last-child:after{content:" ▾"}
-.dobra[open]>summary span:last-child:after{content:" ▴"}
-.dobra>summary .tag{display:inline-block;background:#F2C230;color:#1F1813;font:700 .7rem Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:10px}
-.dobra .antif{margin:0!important;border:0!important;border-radius:0!important;border-top:1px solid var(--lin)!important}
-.dobra .antif .af-cab{display:none}
-#materiais .dobra{grid-column:1/-1}
-@media(max-width:700px){.dobra>summary{font-size:1rem;padding:12px 14px;gap:8px}.dobra>summary span:last-child{font-size:.82rem}}
+/* fichas técnicas dos modelos */
+.fic{margin-top:18px}
+.fic h3{font:300 clamp(1.5rem,2.4vw,2rem)/1.15 Fraunces,Georgia,serif;color:var(--tinta);margin:0 0 10px;text-align:center}
+.fic h3 em{color:var(--lar2)}
+.fic-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 14px;align-items:start}
+.fic details{border:1px solid var(--lin);border-radius:8px;background:#fff}
+.fic summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:8px;padding:10px 14px;min-height:44px;box-sizing:border-box;font-size:1rem;color:var(--tinta)}
+.fic summary::-webkit-details-marker{display:none}
+.fic summary b{font-weight:600}
+.fic summary span{font-size:.86rem;color:#8A2A10}
+.fic summary:after{content:"+";margin-left:auto;color:#8A2A10;font-size:1.15rem;line-height:1}
+.fic details[open] summary:after{content:"\2212"}
+.fic dl{margin:0;padding:2px 14px 12px;display:grid;gap:7px;border-top:1px solid var(--lin);padding-top:10px}
+.fic dl div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:8px;font-size:.96rem;line-height:1.4}
+.fic dt{font-weight:600;color:var(--tinta)}.fic dd{margin:0;color:var(--tx)}
+@media(max-width:1060px){.fic-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.fic-g{grid-template-columns:1fr}}
 .vin-nota{margin-top:12px;background:#fff8f2;border-left:4px solid #BF561C;border-radius:8px;padding:10px 14px;font-size:.96rem;line-height:1.5;color:var(--tx)}
 .vin-nota>b:first-child{display:block;color:#8A2A10;margin-bottom:2px}
 .aut-conf{display:flex;align-items:center;justify-content:center;gap:8px;margin:6px auto 14px;font-size:1.05rem;color:var(--tinta);text-align:center}
@@ -1930,65 +1914,8 @@ function piizuLead(extra){
       <button type="button" data-montar>Começar a montar</button>
     </div>
 
-    <!-- Tapete Antifadiga Kapazi (13/11/2026; fonte: ficha ET1CAD012 e folder Kapazi) -->
-    <details class="dobra rv" id="dConectado">
-      <summary><span class="tag">Corporativo</span> Tapete Conectado Kapazi <span>ver detalhes e fotos</span></summary>
-      <div class="antif" id="conectado">
-        <div class="af-cols">
-          <div>
-            <p>Tapete de alto padrão feito <b>sob medida</b>: réguas de alumínio com carpete, unidas por cabo de aço sobre perfil de borracha antiderrapante. Retém a sujeira dos sapatos, aguenta tráfego intenso e une resistência e sofisticação sem tirar a estética do ambiente.</p>
-            <p class="af-onde"><b>Ideal para:</b> ambientes internos corporativos e comerciais: shoppings, centros comerciais, condomínios de alto padrão, supermercados, igrejas e aeroportos.</p>
-            <p class="af-onde"><b>Importante:</b> instalar sobre piso totalmente nivelado. Limpeza com aspirador e pano úmido com sabão neutro, de preferência no local.</p>
-          </div>
-          <dl class="af-ft">
-            <div><dt>Material</dt><dd>Borracha, alumínio, aço e polipropileno</dd></div>
-            <div><dt>Espessura</dt><dd>14 mm</dd></div>
-            <div><dt>Cores</dt><dd>Cinza Cristal, Cinza Ônix, Preto, Azul, Vermelho e Marrom</dd></div>
-            <div><dt>Instalação</dt><dd>Sobre o piso ou embutido</dd></div>
-            <div><dt>Medida</dt><dd>Sob medida para o acesso ao seu negócio ou condomínio</dd></div>
-            <div><dt>Garantia</dt><dd>2 anos contra defeitos de fabricação</dd></div>
-          </dl>
-        </div>
-        <div class="af-bts">
-          <button type="button" class="b-out" id="conFotos">Ver fotos do Conectado (11)</button>
-          <a href="#orcamento" class="b-lar" id="conBtn">Quero orçamento do Conectado</a>
-        </div>
-      </div>
-    </details>
-    <details class="dobra af-dobra rv" id="dAntif">
-      <summary><span class="tag">Linha Antifadiga</span> Tapete Antifadiga Kapazi <span>ver ficha técnica e fotos</span></summary>
-    <div class="antif" id="antifadiga">
-      <div class="af-cab">
-        <span class="tag">Linha Antifadiga</span>
-        <h3 class="fr">Tapete <em>Antifadiga</em> Kapazi</h3>
-        <p class="af-sub">Ergonomia e conforto para quem trabalha muitas horas em pé.</p>
-      </div>
-      <div class="af-cols">
-        <div>
-          <p>Superfície em PVC antiderrapante (desenho chapa xadrez) sobre base em vinil. As faixas amarelas nas bordas sinalizam o tapete e, com as bordas chanfradas, ajudam a evitar tropeços e acidentes.</p>
-          <ul class="af-ls">
-            <li>Bordas chanfradas e faixas sinalizadoras amarelas</li>
-            <li>Alta durabilidade e conforto, resistente ao desgaste</li>
-            <li>Antiderrapante, fácil de limpar e não propaga chama</li>
-            <li>Ajuda no cumprimento da NR-17 (ergonomia no trabalho)</li>
-          </ul>
-          <p class="af-onde"><b>Onde usar:</b> recepções, oficinas mecânicas, cozinhas industriais e indústrias em geral. Não é indicado para áreas molhadas.</p>
-        </div>
-        <dl class="af-ft">
-          <div><dt>Material</dt><dd>100% PVC</dd></div>
-          <div><dt>Espessura</dt><dd>16,5 mm</dd></div>
-          <div><dt>Peso</dt><dd>6,8 kg/m²</dd></div>
-          <div><dt>Cor</dt><dd>Preto com faixas amarelas</dd></div>
-          <div><dt>Medidas</dt><dd>1,00 × 0,60 m · 1,20 × 0,80 m · 1,00 × 3,00 m</dd></div>
-          <div><dt>Garantia</dt><dd>3 meses</dd></div>
-        </dl>
-      </div>
-      <div class="af-bts">
-        <button type="button" class="b-out" id="afFotos">Ver fotos do Antifadiga (7)</button>
-        <a href="#orcamento" class="b-lar" id="afBtn">Quero orçamento do Antifadiga</a>
-      </div>
-    </div>
-    </details>
+    <!-- fichas técnicas de todos os modelos: lista FICHAS -->
+    <div class="fic rv" id="fichas"><h3>Ficha <em>técnica</em></h3><div class="fic-g" id="ficG"></div></div>
 
 
   </div>
@@ -2047,7 +1974,6 @@ function piizuLead(extra){
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-condominio-royal.webp" alt="Tapete Condomínio Royal na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-conquista-supermercados.webp" alt="Tapete vermelho Conquista Supermercados na entrada" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-148.webp" alt="Tapete rosa Catarinna’s Agro Pet na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-contabilidade-paulista.webp" alt="Tapete Contabilidade Paulista na recepção" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-162.webp" alt="Tapete Fabuloso Burger na entrada da hamburgueria" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-casa-prata.webp" alt="Tapete Casa Prata na porta de vidro" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T04.webp" alt="Passadeira longa com marcas de ferramentas e Leal no corredor da loja" width="864" height="1080" loading="lazy"></div>
@@ -2711,7 +2637,7 @@ function pjRender(){
 pjRender();
 var MATS = [
   {id:'per', nome:'Personalizado', sub:'Tapete ou Capacho com a sua arte',
-   foto:'assets/img/galeria/novo-cleankap-bom-tom-sem-borda.webp',
+   foto:'assets/img/galeria/cli-condominio-royal.webp',
    alt:'Capacho Cleankap personalizado Oak Tree na entrada', rel:'Sua marca', pr:'Marcas e recepções', um:'Conforme a base', rp:'Sim', pz:'Total',
    n:'É a opção para quem quer o logotipo, o nome ou um desenho no Tapete. Indicamos o material de acordo com o lugar onde ele vai ficar, para a arte continuar bonita por muito tempo.'},
   {id:'cap', nome:'Capacho personalizado', sub:'sua marca na entrada, com proteção para o piso',
@@ -2907,40 +2833,28 @@ var COMPARA = [
   {id:'dupla', nome:'Dupla Função', frase:'Retém sólidos e líquidos. Dura bem mais.',
    modelos:[
     {nome:'Cleankap', destaque:'Com a sua logo', texto:'27 cores. Fica rente ao chão e não enrosca na porta.', capa:'assets/img/galeria/cli-condominio-royal.webp', pos:'50% 100%', fotos:[
+     {src:'assets/img/galeria/cli-condominio-royal.webp', alt:'Tapete Cleankap Condomínio Royal na entrada envidraçada'},
      {src:'assets/img/galeria/cleankap-satelite-flex.webp', alt:'Tapete Cleankap com satélite e borda Flex preta'},
      {src:'assets/img/galeria/cleankap-rio-da-vida.webp', alt:'Tapete Cleankap Rio da Vida na porta de vidro'},
-     {src:'assets/img/galeria/cli-condominio-royal.webp', alt:'Tapete Cleankap Condomínio Royal na entrada envidraçada'},
-     {src:'assets/img/galeria/novo-cleankap-bom-tom-sem-borda.webp', alt:'Tapete Cleankap Bom Tom Perfumaria'},
-     {src:'assets/img/galeria/tratada-T43.webp', alt:'Tapete de amarelinha com fazendinha'},
      {src:'assets/img/galeria/tratada-F030.webp', alt:'Tapete infantil com astronauta na sala da escola'},
      {src:'assets/img/galeria/tratada-F100.webp', alt:'Tapete cinza Maple Bear Canadian School'},
-     {src:'assets/img/galeria/tratada-F103.webp', alt:'Tapete amarelo Liderança Bar e Restaurante'},
-     {src:'assets/img/galeria/cli-contabilidade-paulista.webp', alt:'Tapete Contabilidade Paulista na recepção'},
-     {src:'assets/img/galeria/tratada-T37.webp', alt:'Tapete Sicoob Credicanoinhas'}
+     {src:'assets/img/galeria/tratada-F103.webp', alt:'Tapete amarelo Liderança Bar e Restaurante'}
     ]},
-    {nome:'Waterkap', destaque:'12 cores', texto:'Cor lisa, não aplica logo.', capa:'assets/img/galeria/tratada-F022.webp', fotos:[
-     {src:'assets/img/galeria/tratada-F015.webp', alt:'Cartela de cores do Tapete Waterkap'},
+    {nome:'Waterkap', destaque:'12 cores', texto:'Cor lisa, não aplica logo.', capa:'assets/img/galeria/waterkap-grafite-corredor.webp', pos:'50% 60%', fotos:[
+     {src:'assets/img/galeria/waterkap-grafite-corredor.webp', alt:'Tapete Waterkap grafite em quadriculado no corredor de entrada'},
      {src:'assets/img/galeria/waterkap-passadeira-grafite.webp', alt:'Passadeira Waterkap grafite no corredor de entrada'},
-     {src:'assets/img/galeria/tratada-F022.webp', alt:'Passadeira Waterkap azul no corredor de vidro'},
-     {src:'assets/img/galeria/tratada-F178.webp', alt:'Tapete Waterkap grafite em quadriculado no corredor de entrada'}
+     {src:'assets/img/galeria/tratada-F022.webp', alt:'Passadeira Waterkap azul no corredor de vidro'}
     ]},
     {nome:'Waterkap Elite', destaque:'Premium', texto:'O mais robusto da linha. Preto, grafite e marrom.', capa:'assets/img/galeria/elite-hall-hotel.webp', pos:'50% 78%', fotos:[
-     {src:'assets/img/galeria/elite-amostras-cores.webp', alt:'Amostras do Tapete Waterkap Elite com desenho espinha de peixe'},
-     {src:'assets/img/galeria/elite-amostras-chevron.webp', alt:'Duas amostras do Tapete Waterkap Elite lado a lado'},
+     {src:'assets/img/galeria/elite-hall-hotel.webp', alt:'Tapete Waterkap Elite no hall de entrada'},
      {src:'assets/img/galeria/elite-marrom-entrada.webp', alt:'Tapete Waterkap Elite marrom com borda Flex na entrada do prédio'},
      {src:'assets/img/galeria/elite-preto-porta.webp', alt:'Tapete Waterkap Elite preto com borda Flex na porta'},
-     {src:'assets/img/galeria/elite-grafite-auditorio.webp', alt:'Tapete Waterkap Elite grafite na porta do auditório'},
-     {src:'assets/img/galeria/elite-hall-hotel.webp', alt:'Tapete Waterkap Elite no hall de entrada'}
+     {src:'assets/img/galeria/elite-grafite-auditorio.webp', alt:'Tapete Waterkap Elite grafite na porta do auditório'}
     ]},
     {nome:'Tapete Duo', destaque:'Cor única', texto:'Em dia de chuva, absorve até 4 litros por m².', capa:'assets/img/galeria/duo-elevador.webp', fotos:[
-     {src:'assets/img/galeria/duo-provador.webp', alt:'Tapete Duo sob medida no provador'},
      {src:'assets/img/galeria/duo-elevador.webp', alt:'Tapete Duo cobrindo o piso do elevador'},
-     {src:'assets/img/galeria/novo-duo-entrada.webp', alt:'Tapetes Duo cinza com borda na entrada'},
      {src:'assets/img/galeria/duo-entrada-predio.webp', alt:'Tapete Duo cinza na entrada de vidro de um prédio'},
-     {src:'assets/img/galeria/tratada-F003.webp', alt:'Tapete Duo listrado cinza no piso do elevador'},
      {src:'assets/img/galeria/tratada-F128.webp', alt:'Tapetes Duo pretos na entrada envidraçada'},
-     {src:'assets/img/galeria/tratada-F141.webp', alt:'Tapete Duo grande na entrada do prédio'},
-     {src:'assets/img/galeria/tratada-F188.webp', alt:'Passadeira Duo preta no corredor da loja'},
      {src:'assets/img/galeria/duo-entrada-loja.webp', alt:'Tapete Duo na porta de uma loja'}
     ]}
    ]},
@@ -2955,8 +2869,8 @@ var COMPARA = [
      {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'}
     ]},
     {nome:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/vinil-passarela-supermercado.webp', pos:'50% 100%', fotos:[
-     {src:'assets/img/galeria/vinil-supermercado-acougue.webp', alt:'Capacho de vinil vermelho diante da vitrine refrigerada do supermercado'},
      {src:'assets/img/galeria/vinil-passarela-supermercado.webp', alt:'Passarela de vinil vermelho no corredor do supermercado'},
+     {src:'assets/img/galeria/vinil-supermercado-acougue.webp', alt:'Capacho de vinil vermelho diante da vitrine refrigerada do supermercado'},
      {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
      {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'}
     ]}
@@ -2964,7 +2878,8 @@ var COMPARA = [
   {id:'outros', nome:'Para cada necessidade', frase:'',
    modelos:[
     {nome:'Capacho de Fibra de Coco', destaque:'Fibra natural', texto:'Personalizável com logo ou texto.', capa:'assets/img/galeria/fibra-coco-mg-brasil.webp', pos:'50% 70%', fotos:[
-     {src:'assets/img/galeria/fibra-coco-mg-brasil.webp', alt:'Capacho de fibra de coco MG Brasil na escada de entrada'}
+     {src:'assets/img/galeria/fibra-coco-mg-brasil.webp', alt:'Capacho de fibra de coco MG Brasil na escada de entrada'},
+     {src:'assets/img/galeria/fibra-coco-mg-brasil-recorte.webp', alt:'Capacho de fibra de coco MG Brasil com corte diagonal, sob medida, ao lado da escada'}
     ]},
     {nome:'Tapete Conectado', destaque:'Corporativo', texto:'Para shoppings, centros comerciais e condomínios de alto padrão.', capa:'assets/img/conectado/conectado-mercado-catracas.webp', pos:'50% 80%', fotos:[
      {src:'assets/img/conectado/conectado-mercado-catracas.webp', alt:'Tapete Conectado com moldura de alumínio na entrada do mercado, junto às catracas'},
@@ -2983,9 +2898,7 @@ var COMPARA = [
      {src:'assets/img/antifadiga/antifadiga-produto.webp', alt:'Tapete Antifadiga Kapazi preto com faixas amarelas, visto de cima'},
      {src:'assets/img/antifadiga/antifadiga-industria.webp', alt:'Tapete Antifadiga em uso na indústria'},
      {src:'assets/img/antifadiga/antifadiga-mecanica.webp', alt:'Tapete Antifadiga em uso na oficina mecânica'},
-     {src:'assets/img/antifadiga/antifadiga-recepcao.webp', alt:'Tapete Antifadiga em uso na recepção'},
-     {src:'assets/img/antifadiga/antifadiga-folder.webp', alt:'Folder do Tapete Antifadiga Kapazi com características e aplicações'},
-     {src:'assets/img/antifadiga/antifadiga-arte.webp', alt:'Arte Ergonomia e conforto ao seu ambiente, Tapete Antifadiga'}
+     {src:'assets/img/antifadiga/antifadiga-recepcao.webp', alt:'Tapete Antifadiga em uso na recepção'}
     ]}
    ]}
 ];
@@ -2996,6 +2909,21 @@ window.anotaPedido = function(txt){
   var o = document.getElementById('fObs'), v = o.value.trim();
   if(!v || /^(Promoção de Verão|Quero): [^\n]*$/.test(v)) o.value = txt;
 };
+/* fichas técnicas (fontes: fichas Kapazi e Tabela Cooperkap 11/2026) */
+var FICHAS = [
+  {nome:'Cleankap', linha:'Dupla Função', itens:[['Material','Superfície 100% poliamida, base 100% PVC antiderrapante'],['Espessura','8 mm'],['Peso','3,5 kg/m²'],['Cores','27 cores, com a sua logo'],['Onde usar','Halls, corredores e acessos de edifícios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Garantia','12 meses']]},
+  {nome:'Waterkap', linha:'Dupla Função', itens:[['Material','70% borracha e 30% polipropileno'],['Espessura','6 mm'],['Peso','2,5 kg/m²'],['Cores','12 cores lisas'],['Onde usar','Recepções de condomínios e comércios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Garantia','3 meses']]},
+  {nome:'Waterkap Elite', linha:'Dupla Função', itens:[['Material','79% PVC e 21% poliéster'],['Espessura','8 mm'],['Peso','4,4 kg/m²'],['Cores','Preto, grafite e marrom'],['Onde usar','Recepções de condomínios e comércios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Garantia','12 meses']]},
+  {nome:'Tapete Duo', linha:'Dupla Função', itens:[['Material','Superfície em polipropileno, base 100% PVC antiderrapante'],['Espessura','6 mm'],['Peso','3,5 kg/m²'],['Cor','Única: cinza risca de giz'],['Onde usar','Ambientes internos: hotéis, hospitais, bancos e shoppings'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Garantia','12 meses']]},
+  {nome:'Vinil Gold', linha:'Médio tráfego', itens:[['Material','100% PVC, base antiderrapante'],['Espessura','10 mm de trama (12 mm no total)'],['Peso','4,3 kg/m²'],['Onde usar','Áreas internas e externas'],['Limpeza','Sacudir ou aspirar; lavar com sabão neutro'],['Garantia','12 meses']]},
+  {nome:'Vinil A/T', linha:'Alto tráfego', itens:[['Material','100% PVC, base antiderrapante'],['Espessura','14 mm'],['Peso','6 kg/m²'],['Cores','Preto, grafite, cinza, vermelho e azul royal'],['Onde usar','Locais com alto fluxo de pessoas'],['Limpeza','Sacudir ou aspirar; lavar com sabão neutro'],['Garantia','12 meses']]},
+  {nome:'Capacho de Fibra de Coco', linha:'Fibra natural', itens:[['Material','Fibra de coco com base em PVC antiderrapante'],['Espessura','15 mm'],['Peso','6 kg/m²'],['Cores','Natural, com até 3 cores no layout'],['Limpeza','Lavar à mão com água e sabão neutro'],['Garantia','12 meses']]},
+  {nome:'Tapete Conectado', linha:'Linha Corporativa', itens:[['Material','Borracha, alumínio, aço e polipropileno'],['Espessura','14 mm'],['Cores','Cinza cristal, cinza ônix, preto, azul, vermelho e marrom'],['Instalação','Sobre o piso ou embutido, em piso nivelado'],['Onde usar','Shoppings, centros comerciais e condomínios de alto padrão'],['Limpeza','Aspirador e pano úmido com sabão neutro'],['Garantia','2 anos']]},
+  {nome:'Tapete Antifadiga', linha:'Linha Antifadiga', itens:[['Material','100% PVC, antiderrapante'],['Espessura','16,5 mm'],['Peso','6,8 kg/m²'],['Cor','Preto com faixas amarelas'],['Medidas','1,00 × 0,60 m, 1,20 × 0,80 m e 1,00 × 3,00 m'],['Onde usar','Recepções, oficinas, cozinhas industriais e indústrias. Não indicado para áreas molhadas'],['Norma','Ajuda no cumprimento da NR-17 (ergonomia)'],['Garantia','3 meses']]}
+];
+document.getElementById('ficG').innerHTML = FICHAS.map(function(f){
+  return '<details name="ficha"><summary><b>' + esc(f.nome) + '</b><span>' + esc(f.linha) + '</span></summary><dl>' + f.itens.map(function(x){ return '<div><dt>' + esc(x[0]) + '</dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl></details>';
+}).join('');
 var modelos = document.getElementById('modelos');
 modelos.innerHTML = COMPARA.map(function(X, g){
   return '<div class="md-g md-' + X.id + '"><h3>' + esc(X.nome) + '</h3>' + (X.frase ? '<p>' + esc(X.frase) + '</p>' : '') + '<div class="md-l">' + X.modelos.map(function(M, k){
@@ -3385,11 +3313,8 @@ var CORES = [
     {n:'Natural', hex:'#b08a55'}
   ], nota:'Fibra de coco: cor natural, com o logo ou texto aplicado por cima.'}
 ];
-(function(){var b=document.getElementById('afBtn');if(!b)return;b.addEventListener('click',function(){var fl=document.getElementById('fLinha');if(fl)fl.value='Tapete Antifadiga';var ob=document.getElementById('fObs');if(ob&&ob.value.indexOf('Antifadiga')<0)ob.value='Quero: Tapete Antifadiga. Medida: '+(ob.value?'\n'+ob.value:'');});})();
-(function(){var b=document.getElementById('afFotos');if(!b)return;var F=[{src:'assets/img/antifadiga/antifadiga-fabrica.webp',alt:'Tapete Antifadiga Kapazi preto com faixas amarelas na frente da máquina injetora, com operador em pé'},{src:'assets/img/antifadiga/antifadiga-produto.webp',alt:'Tapete Antifadiga Kapazi preto com faixas amarelas, visto de cima'},{src:'assets/img/antifadiga/antifadiga-industria.webp',alt:'Tapete Antifadiga em uso na indústria'},{src:'assets/img/antifadiga/antifadiga-mecanica.webp',alt:'Tapete Antifadiga em uso na oficina mecânica'},{src:'assets/img/antifadiga/antifadiga-recepcao.webp',alt:'Tapete Antifadiga em uso na recepção'},{src:'assets/img/antifadiga/antifadiga-folder.webp',alt:'Folder do Tapete Antifadiga Kapazi com características e aplicações'},{src:'assets/img/antifadiga/antifadiga-arte.webp',alt:'Arte Ergonomia e conforto ao seu ambiente, Tapete Antifadiga'}];b.addEventListener('click',function(){if(window.piizuLb)window.piizuLb(F,0);});})();
 document.querySelectorAll('[data-abre]').forEach(function(li){li.style.cursor='pointer';li.addEventListener('click',function(){var d=document.getElementById(li.dataset.abre);if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});}});});
 (function(){var e=document.querySelector('.hero-prova');if(!e)return;function fit(){e.style.fontSize='';if(innerWidth>860)return;var s=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>e.clientWidth+1&&s>9){s-=.25;e.style.setProperty('font-size',s+'px','important');}}fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);})();
-(function(){var F=[{src:'assets/img/conectado/conectado-mercado-catracas.webp',alt:'Tapete Conectado com moldura de alumínio na entrada do mercado, junto às catracas'},{src:'assets/img/conectado/conectado-detalhe-etiqueta.webp',alt:'Detalhe das faixas e da etiqueta Tapete Conectado Kapazi'},{src:'assets/img/conectado/conectado-hall-porcelanato.webp',alt:'Tapete Conectado embutido no porcelanato preto do hall'},{src:'assets/img/conectado/conectado-perfil-aluminio.webp',alt:'Perfis de alumínio e base de borracha do Tapete Conectado'},{src:'assets/img/conectado/conectado-mercado-caixa-eletronico.webp',alt:'Tapete Conectado na entrada do mercado, ao lado do caixa eletrônico'},{src:'assets/img/conectado/conectado-enrolado.webp',alt:'Tapete Conectado enrolado, mostrando que é flexível'},{src:'assets/img/conectado/conectado-porta-vidro.webp',alt:'Tapete Conectado embutido na entrada com porta de vidro'},{src:'assets/img/conectado/conectado-textura.webp',alt:'Textura das faixas felpudas entre os perfis de alumínio'},{src:'assets/img/conectado/conectado-passadeira-condominio.webp',alt:'Passadeira Tapete Conectado longa na entrada de condomínio'},{src:'assets/img/conectado/conectado-passadeira-emporio.webp',alt:'Passadeira Tapete Conectado na entrada do empório'},{src:'assets/img/conectado/conectado-folder.webp',alt:'Folder do Tapete Conectado Kapazi com cores, acabamentos e formas de instalação'}];var b=document.getElementById('conFotos');if(b)b.addEventListener('click',function(){if(window.piizuLb)window.piizuLb(F,0);});var o=document.getElementById('conBtn');if(o)o.addEventListener('click',function(){var fl=document.getElementById('fLinha');if(fl)fl.value='Tapete Conectado (corporativo, sob medida)';var ob=document.getElementById('fObs');if(ob&&ob.value.indexOf('Conectado')<0)ob.value='Quero: Tapete Conectado. Medida da entrada: '+(ob.value?'\n'+ob.value:'');});})();
 /* quadro de fotos do topo: usa as fotos da galeria */
 (function(){var q=document.getElementById('quadro');if(!q)return;
 var fs=[].slice.call(document.querySelectorAll('#galTr .gal-it img')).map(function(i){return{s:i.getAttribute('src'),a:i.getAttribute('alt')||''}});
@@ -3434,6 +3359,6 @@ img.src=fs[0].s;img.alt=fs[0].a;ct.textContent='1 / '+fs.length;pk();pre(1);pre(
   }).observe(document.body, {subtree:true, childList:true, attributes:true, attributeFilter:['src']});
 })();
 </script>
-<script src="assets/montador.js?v=3" defer></script>
+<script src="assets/montador.js?v=4" defer></script>
 </body>
 </html>
