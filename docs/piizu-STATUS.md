@@ -274,4 +274,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Saíram das fotos dos modelos (arquivos continuam no repositório): Cleankap Bom Tom, amarelinha (é Rubberkap), Contabilidade Paulista (também do carrossel) e Sicoob; Waterkap cartela de cores; Elite 2 fotos de amostras; Duo provador, entrada, F003 (repetida), F141 e F188; Antifadiga folder e arte.
 - Waterkap abre com o grafite; Fibra de Coco ganhou a MG Brasil com corte diagonal.
 - Faixas repetidas do Conectado e do Antifadiga deram lugar à "Ficha técnica" dos 9 modelos (lista `FICHAS`).
+- Ficha técnica com linhas de espessura normal; resposta do Vinil: "alguns fornecedores" no lugar de "muitos" (Zeca, 4h06).
 - Guardar cartela Waterkap e amostras Elite para um espaço próprio de cores.
