@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- PRÉVIA: página escondida do Google. Só tirar esta linha quando o Zeca aprovar a publicação. -->
 <title>Grama sintética Kapazi no Rio de Janeiro | pii-zü Pisos</title>
-<meta name="description" content="Grama sintética Kapazi de 12, 20, 30 e 50 mm para quintal, jardim, entorno de piscina, parquinho, condomínio e campo no Rio de Janeiro. A partir de R$ 42,90 o m² no Pix, no rolo de 50 m². Visita técnica gratuita.">
+<meta name="description" content="Grama sintética Kapazi de 12, 20, 30 e 50 mm para quintal, jardim, entorno de piscina, parquinho, condomínio e campo no Rio de Janeiro. A partir de R$ 42,90 o m² no Pix, no rolo de 50 m². Frete grátis no Rio e Grande Rio a partir de 1 rolo.">
 <meta property="og:title" content="Grama sintética Kapazi no Rio de Janeiro | pii-zü Pisos">
-<meta property="og:description" content="Grama sintética Kapazi de 12, 20, 30 e 50 mm para quintal, jardim, entorno de piscina, parquinho, condomínio e campo no Rio de Janeiro. A partir de R$ 42,90 o m² no Pix, no rolo de 50 m². Visita técnica gratuita.">
+<meta property="og:description" content="Grama sintética Kapazi de 12, 20, 30 e 50 mm para quintal, jardim, entorno de piscina, parquinho, condomínio e campo no Rio de Janeiro. A partir de R$ 42,90 o m² no Pix, no rolo de 50 m². Frete grátis no Rio e Grande Rio a partir de 1 rolo.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://piizu.com.br/grama-sintetica/">
 <meta property="og:url" content="https://piizu.com.br/grama-sintetica/">
@@ -667,12 +667,15 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .pv-g p{margin:10px auto 6px;max-width:260px;font-weight:400;line-height:1.45;color:var(--tx)}
 .pv-g i{font-size:.95rem}
 #usos{padding:44px 0 48px;background:var(--bg2)}
-#usos h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;text-align:center;margin-bottom:26px}
+#usos h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;text-align:center}
 #usos h2 em,.gr-van em{color:var(--lar)}
-.gr-us{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.gr-us{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .gr-us img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
 .gr-us h3{font-size:1.3rem;line-height:1.25;margin:12px 0 4px}
 .gr-us p{font-weight:400;line-height:1.5;color:var(--tx)}
+.qd-leg{text-wrap:balance}
+.cf-t{line-height:1.2}
+#processo .cf-t{margin-bottom:0}
 /* botões por projeto, acima da foto */
 .qd-perg{font-weight:600;color:var(--tinta);font-size:1rem;margin:0 0 8px;text-align:center}
 .qd-proj{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:12px}
@@ -731,8 +734,6 @@ footer .ft .ft-slogans p+p{margin-top:6px}
   .pv-g span,.pv-g b{text-align:center}
   .gr-corte{aspect-ratio:auto}
   .gr-us{grid-template-columns:1fr 1fr;gap:18px 12px}
-  .gr-us li:last-child{grid-column:1/-1}
-  .gr-us li:last-child img{aspect-ratio:4/3}
   .gr-us h3{font-size:1.12rem}
   .gr-van{grid-template-columns:1fr}
   .frm .gr-emp{grid-template-columns:1fr}
@@ -758,6 +759,36 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 }
 .vk-wa{grid-column:1;margin-top:-28px;text-align:center;justify-content:center;padding-left:12px!important;padding-right:12px!important}
 @media(max-width:860px){.vk-wa{margin-top:0}}
+/* vídeo cercado: texto à esquerda, vídeo no meio, chamada à direita */
+.vk-e{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.25;color:var(--tinta);text-wrap:balance}
+.vk-e b{font-weight:300;color:var(--lar);display:block}
+@media(min-width:861px){
+  .vk-3{grid-template-columns:minmax(0,1fr) 270px minmax(0,1fr)}
+  .vk-3 .vk-e{text-align:right}
+  .vk-3 .vk-wa{grid-column:2}
+}
+@media(max-width:860px){
+  .vk-3 .vk-t{grid-row:auto;order:-2}
+  .vk-3 .vk-e{order:-1;width:min(420px,88vw);justify-self:center;text-align:center;font-size:1.15rem}
+}
+/* grama esportiva */
+#esportiva{padding:48px 0}
+.esp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.esp-f{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.esp-f img{width:100%;height:100%;object-fit:cover;aspect-ratio:1;border-radius:10px}
+.esp-f img:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.esp-t h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.15;margin-bottom:14px}
+.esp-t h2 em{color:var(--lar)}
+.esp-t p{font-weight:400;line-height:1.55;color:var(--tx)}
+.esp-t b{color:var(--tinta);font-weight:600}
+.esp-t ul{list-style:none;margin:16px 0 24px}
+.esp-t li{position:relative;padding:4px 0 4px 26px;font-weight:400;color:var(--tx)}
+.esp-t li:before{content:"✓";position:absolute;left:0;color:var(--lar);font-weight:700}
+@media(max-width:860px){
+  #esportiva{padding:32px 0}
+  .esp{grid-template-columns:minmax(0,1fr);gap:20px}
+  .esp-t .b-lar{width:100%}
+}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -849,9 +880,9 @@ function piizuLead(extra){
   <div class="wrap hero-g">
     <div>
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro e Grande Rio</span></span></div>
-      <h1 class="fr rise d1">Grama sintética Kapazi: <em>quintal verde e macio o ano todo.</em></h1>
+      <h1 class="fr rise d1">Grama sintética Kapazi: <em>sua grama mais verde que a do vizinho, por muitos anos.</em></h1>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t">Seu quintal pode ser <b>o parque da família</b>, sem lama e sem depender de jardineiro. Visita técnica gratuita e <b>frete grátis no Rio e Grande Rio a partir de 1 rolo</b>.</p>
+        <p class="hd-t">Seu quintal pode ser <b>o parque da família</b>, sem lama e sem depender de jardineiro. <b>Frete grátis no Rio e Grande Rio a partir de 1 rolo</b>.</p>
       </div>
       <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20grama%20sint%C3%A9tica." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#precos" class="hero-lk">Ver espessuras e preços</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
@@ -869,7 +900,7 @@ function piizuLead(extra){
         <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/grama-terraco-mesas.webp"></div>
         <button type="button" class="seta dir" id="qdProx" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
-      <h2 class="fr gal-h2 qd-leg">Quintais, piscinas, parquinhos e campos <em>com grama Kapazi</em></h2>
+      <h2 class="fr gal-h2 qd-leg">Quintais, piscinas, parquinhos, decoração e paisagismo <em>com grama Kapazi</em></h2>
     </div>
   </div>
 </main>
@@ -878,7 +909,7 @@ function piizuLead(extra){
 <section id="precos" aria-label="Espessuras e preços">
   <div class="wrap">
     <h2 class="fr">Escolha a <em>espessura da sua grama</em></h2>
-    <p class="pv-l">Espessura é a altura dos fios: quanto mais alta, mais macia. As fotos estão na mesma escala, para você comparar.</p>
+    <p class="pv-l">Espessura é a altura dos fios: quanto mais alta, mais conforto. As fotos estão na mesma escala, para você comparar.</p>
     <ul class="pv-g">
       <li><a href="#orcamento" data-esp="grama-12">
         <div class="gr-corte"><img src="img/espessura-12mm.webp" alt="Grama sintética Kapazi de 12 mm vista de lado" width="596" height="88" loading="lazy"></div>
@@ -916,10 +947,10 @@ function piizuLead(extra){
       <div>
         <h3>Entrega e instalação</h3>
         <ul>
-          <li>Entrega em até 5 dias úteis</li>
+          <li>Entrega em aproximadamente 5 dias úteis</li>
           <li><b>Frete grátis para o Rio e Grande Rio</b> a partir de 1 rolo</li>
           <li>Menos de 1 rolo ou outras regiões: frete calculado pelo CEP</li>
-          <li>Visita técnica gratuita para medir e orientar</li>
+          <li>Consulte a gratuidade da visita técnica, para orientações e medidas</li>
           <li>Instalação é um serviço à parte, orçado conforme o local</li>
         </ul>
       </div>
@@ -938,7 +969,7 @@ function piizuLead(extra){
     </div>
     <div class="vk-t">
       <h2 class="fr">Quer conhecer a nossa qualidade? <em>Dê o play.</em></h2>
-      <p>Em 1 minuto, a Kapazi mostra de perto as gramas de 12, 20 e 30 mm e para que serve cada uma.</p>
+      <p>Em 1 minuto, a Kapazi mostra de perto as gramas de 12, 20 e 30 mm e ajuda você a fazer a melhor escolha para o seu projeto.</p>
     </div>
   </div>
 </section>
@@ -946,12 +977,12 @@ function piizuLead(extra){
 <!-- ===== ONDE USAR ===== -->
 <section id="usos" aria-label="Onde usar">
   <div class="wrap">
-    <h2 class="fr">Onde a grama <em>fica bem</em></h2>
+    <h2 class="fr">Ambientes com <em>grama sintética</em></h2>
+    <p class="pv-l">O verde é o ano todo. O vizinho aprecia, e você não tem trabalho.</p>
     <ul class="gr-us">
       <li><img src="img/grama-quintal-cerca-branca.webp" alt="Quintal com grama sintética e cerca branca" width="864" height="1080" loading="lazy"><h3 class="fr">Quintal e jardim</h3><p>Verde o ano todo, sem lama e sem depender de jardineiro.</p></li>
       <li><img src="img/grama-piscina-noite.webp" alt="Piscina à noite com grama sintética em volta" width="864" height="1080" loading="lazy"><h3 class="fr">Entorno de piscina</h3><p>A água escoa pela base, sem formar poças nem lama.</p></li>
       <li><img src="img/grama-parquinho-amarelinha.webp" alt="Parquinho de condomínio com grama sintética" width="864" height="1080" loading="lazy"><h3 class="fr">Parquinhos e condomínios</h3><p>A chuva parou, a brincadeira volta.</p></li>
-      <li><img src="img/grama-campo-society.webp" alt="Campo society com grama sintética" width="864" height="1080" loading="lazy"><h3 class="fr">Campo e quadra</h3><p>Grama esportiva profissional de 50 mm, para futebol society.</p></li>
       <li><img src="img/grama-parede-corredor.webp" alt="Corredor com parede de grama sintética e quadros" width="533" height="666" loading="lazy"><h3 class="fr">Paisagismo e decoração</h3><p>Paredes, varandas e ambientes internos com o verde da grama.</p></li>
     </ul>
     <ul class="gr-van">
@@ -962,19 +993,42 @@ function piizuLead(extra){
       <li>Não propaga chamas</li>
       <li>Sem rega e sem poda</li>
     </ul>
-    <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução.</p>
+    <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, soluções...</p>
+  </div>
+</section>
+
+<!-- ===== ESPORTIVA ===== -->
+<!-- Para acrescentar fotos de campo: mais <img> dentro de .esp-f; a primeira fica grande. -->
+<section id="esportiva" aria-label="Grama esportiva profissional">
+  <div class="wrap esp">
+    <div class="esp-f">
+      <img src="img/grama-campo-society.webp" alt="Campo de futebol society com grama sintética" width="864" height="1080" loading="lazy">
+    </div>
+    <div class="esp-t">
+      <h2 class="fr">Campo e quadra pedem <em>grama esportiva profissional</em></h2>
+      <p>Futebol de adulto exige mais da grama. Para isso existe a de <b>50 mm</b>, feita para campo e quadra. Para a criançada bater bola em casa, as de 20 e 30 mm dão conta.</p>
+      <ul>
+        <li><b>Fibrilada:</b> R$ 76,90 por m² no Pix</li>
+        <li><b>Monofilamento:</b> R$ 90,90 por m² no Pix</li>
+        <li>Rolo fechado de 4 x 30 m (120 m²)</li>
+        <li>5 anos de garantia</li>
+      </ul>
+      <a href="#orcamento" class="b-lar" data-esp="grama-50">Quero grama para campo ou quadra</a>
+    </div>
   </div>
 </section>
 
 <!-- ===== COMO FUNCIONA ===== -->
-<section id="processo" aria-label="Como funciona">
+<section id="processo" aria-label="Como solicitar o orçamento">
   <div class="wrap">
-    <h2 class="fr cf-t">Como <em>funciona</em></h2>
+    <h2 class="fr cf-t">É simples <em>solicitar seu orçamento</em></h2>
+    <p class="pv-l">Veja o passo a passo.</p>
     <ol class="cf">
       <li><span><b>Você manda</b> as fotos do local e a medida aproximada, em metros.</span></li>
       <li><span><b>Nossos consultores</b>, treinados pelos engenheiros da Indústria Kapazi, indicam a espessura e enviam o orçamento.</span></li>
-      <li><span><b>Entregamos</b> em até 5 dias úteis. Se quiser, orçamos também a instalação.</span></li>
+      <li><span><b>Entregamos</b> em aproximadamente 5 dias úteis. Se quiser, orçamos também a instalação.</span></li>
     </ol>
+    <div class="pv-b"><a href="#orcamento" class="b-lar">Solicitar meu orçamento</a></div>
   </div>
 </section>
 
@@ -982,7 +1036,7 @@ function piizuLead(extra){
 <section id="autoridade" class="aut aut3" aria-label="Por que a pii-zü">
   <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>cuidamos melhor do seu piso</em></h2>
   <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Pode confiar: somos <b>distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>.</span></p>
-  <p class="wrap gr-conf">Você tem <b>100% de garantia</b> de comprar e receber matéria-prima Kapazi.</p>
+  <p class="wrap gr-conf">Você com <b>100% de garantia</b> de comprar e receber matéria-prima Kapazi.</p>
   <ul class="wrap gr-selos">
     <li><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648" loading="lazy"><span>Grama nacional da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
     <li><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648" loading="lazy"><span>Consulte nosso CNPJ diretamente com a Kapazi</span></li>
@@ -996,7 +1050,8 @@ function piizuLead(extra){
 
 <!-- ===== VÍDEO: QUALIDADE ===== -->
 <section class="gr-video" id="video-qualidade" aria-label="Vídeo da Kapazi sobre a qualidade da grama">
-  <div class="wrap vk">
+  <div class="wrap vk vk-3">
+    <p class="vk-e fr"><b>1 minuto e 15</b> que podem salvar você de um prejuízo e de um péssimo investimento.</p>
     <div class="vk-q" data-video="video/grama-qualidade">
       <img src="video/grama-qualidade-capa.webp" alt="Apresentador com camisa da Kapazi Cooperkap" width="480" height="854" loading="lazy">
       <button type="button" class="vk-p" aria-label="Assistir ao vídeo da Kapazi sobre a qualidade da grama, 1 minuto e 15 segundos, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><span>Assistir ao vídeo (1 min 15 s)</span></button>
@@ -1018,7 +1073,7 @@ function piizuLead(extra){
       <div>
         <details class="oi">
           <summary><h5><i>01</i><span>Qual espessura é a certa para mim?</span></h5></summary>
-          <p>A de <b>12 mm</b> é para decoração e paisagismo. As de <b>20 e 30 mm</b> são para áreas recreativas: têm fios mais altos e dão mais conforto para as crianças. A de <b>50 mm</b> é a grama esportiva profissional, para campo e quadra. Na dúvida, nossos consultores indicam na visita técnica gratuita.</p>
+          <p>A de <b>12 mm</b> é para decoração e paisagismo. As de <b>20 e 30 mm</b> são para áreas recreativas: têm fios mais altos e dão mais conforto para as crianças. A de <b>50 mm</b> é a grama esportiva profissional, para campo e quadra. Na dúvida, nossos consultores indicam a melhor para o seu projeto.</p>
         </details>
         <details class="oi">
           <summary><h5><i>02</i><span>Na grama de 50 mm, qual a diferença entre fibrilada e monofilamento?</span></h5></summary>
@@ -1030,7 +1085,7 @@ function piizuLead(extra){
         </details>
         <details class="oi">
           <summary><h5><i>04</i><span>A instalação está inclusa?</span></h5></summary>
-          <p>Não. A instalação é um serviço à parte, orçado conforme o local: sobre contrapiso, sobre terra ou em parede. A visita técnica para medir e orientar é gratuita.</p>
+          <p>Não. A instalação é um serviço à parte, orçado conforme o local: sobre contrapiso, sobre terra ou em parede. Consulte a gratuidade da visita técnica, para orientações e medidas.</p>
         </details>
         <details class="oi">
           <summary><h5><i>05</i><span>O frete é grátis?</span></h5></summary>
@@ -1058,7 +1113,7 @@ function piizuLead(extra){
         </details>
         <details class="oi">
           <summary><h5><i>11</i><span>Quais são o prazo e o pagamento?</span></h5></summary>
-          <p>A entrega da grama é feita em até 5 dias úteis. O pagamento é no Pix ou no cartão, a partir de 3x sem juros. O preço no cartão é diferente do preço no Pix.</p>
+          <p>A entrega da grama é feita em aproximadamente 5 dias úteis. O pagamento é no Pix ou no cartão, a partir de 3x sem juros. O preço no cartão é diferente do preço no Pix.</p>
         </details>
       </div>
     </div>
@@ -1072,8 +1127,8 @@ function piizuLead(extra){
       <div class="cta-l">
         <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-grama.webp" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
         <p class="gr-fixo fr">Seu piso em nossas mãos</p>
-        <h2 class="fr">Peça o orçamento da sua grama <em>sem compromisso</em></h2>
-        <p class="cta-visita">Você também pode agendar uma <b>visita técnica</b> com um dos nossos especialistas, <b>sem custo</b>.</p>
+        <h2 class="fr">Peça o orçamento <em>da sua grama</em></h2>
+        <p class="cta-visita">Você também pode agendar uma <b>visita técnica</b> com um dos nossos especialistas, para orientações e medidas. Consulte a gratuidade.</p>
         <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
       </div>
       <form class="frm" id="fm" novalidate>
