@@ -281,3 +281,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 
 - 24/12 (publicado a pedido do cliente) — `/grama-sintetica/`: frete grátis para Rio e Grande Rio passa a valer a partir do 2º rolo fechado (era 1 rolo). Com 1 rolo ou rolo aberto, um dos consultores técnicos informa o frete, pelo CEP. Fora do Grande Rio, calculado pelo CEP.
 - 24/12, 18h35 (publicado com ok do cliente, 18h30) — `/piizu/`: frete grátis com pedido mínimo de R$ 200 até 15 km; outras regiões do Rio e Grande Rio, pedido mínimo a partir de R$ 300 (consulte seu CEP); Região Serrana, dos Lagos e Sul Fluminense por transportadora. 7% no Pix só pagando 100% à vista.
+- 24/12, 19h (publicado a pedido do cliente, 18h56) — `/piizu/`, `/site/` e `/condominios/`: "maior fabricante" → "a maior fábrica de Tapetes personalizados da América Latina" (frase padrão nova, inclusive na descrição do Google).
