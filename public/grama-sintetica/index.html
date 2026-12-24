@@ -690,6 +690,12 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .gr-selos li{text-align:center}
 .gr-selos img{width:150px;height:auto;margin:0 auto 10px}
 .gr-selos span{display:block;max-width:200px;margin:0 auto;font-weight:400;line-height:1.45;color:var(--tx)}
+.gr-desc{margin-top:26px;padding:20px 22px;border-radius:12px;background:#fff;border:2px solid var(--lar);text-align:center}
+.gr-desc h3{font-size:1.35rem;line-height:1.25;margin:0 0 12px}
+.gr-desc ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:640px;margin:0 auto}
+.gr-desc b{display:block;font-size:clamp(1.9rem,4vw,2.5rem);line-height:1.1;color:var(--lar)}
+.gr-desc span{display:block;font-weight:400;line-height:1.3;color:var(--tx)}
+.gr-desc p{margin-top:12px;font-weight:400;color:var(--tx)}
 .gr-frase{margin-top:30px;text-align:center;font-style:italic;font-size:clamp(1.25rem,2.2vw,1.65rem);line-height:1.3;color:var(--lar)}
 .cta-l .gr-fixo{font-style:italic;font-size:1.35rem;line-height:1.3;color:var(--lar);margin:0 0 6px}
 .pv-c li b{font-weight:600;color:var(--tinta)}
@@ -856,17 +862,26 @@ function piizuLead(extra){
     <ul class="pv-g">
       <li><a href="#orcamento" data-esp="grama-12">
         <div class="gr-corte"><img src="img/espessura-12mm.webp" alt="Grama sintética Kapazi de 12 mm vista de lado" width="596" height="88" loading="lazy"></div>
-        <span>12 mm</span><em class="gr-ln">Linha Essencial</em><b class="fr">R$ 42,90</b><small>por m² no Pix, no rolo de 50 m²</small><p>Decoração, paisagismo e áreas de brincar</p><i>Quero esta</i></a></li>
+        <span>12 mm</span><em class="gr-ln">Linha Essencial</em><b class="fr">R$ 42,90</b><small>por m² no Pix, no rolo de 50 m²</small><p>Decoração e paisagismo</p><i>Quero esta</i></a></li>
       <li><a href="#orcamento" data-esp="grama-20">
         <div class="gr-corte"><img src="img/espessura-20mm.webp" alt="Grama sintética Kapazi de 20 mm vista de lado" width="596" height="130" loading="lazy"></div>
-        <span>20 mm</span><em class="gr-ln">Premium Extra Soft</em><b class="fr">R$ 56,90</b><small>por m² no Pix, no rolo de 50 m²</small><p>Fios mais altos, toque macio para a família</p><i>Quero esta</i></a></li>
+        <span>20 mm</span><em class="gr-ln">Premium Extra Soft</em><b class="fr">R$ 56,90</b><small>por m² no Pix, no rolo de 50 m²</small><p>Área recreativa, com mais conforto para as crianças</p><i>Quero esta</i></a></li>
       <li><a href="#orcamento" data-esp="grama-30">
         <div class="gr-corte"><img src="img/espessura-30mm.webp" alt="Grama sintética Kapazi de 30 mm vista de lado" width="596" height="276" loading="lazy"></div>
-        <span>30 mm</span><em class="gr-ln">Premium Extra Soft</em><b class="fr">R$ 85,90</b><small>por m² no Pix, no rolo de 50 m²</small><p>Bem alta e confortável para as crianças</p><i>Quero esta</i></a></li>
+        <span>30 mm</span><em class="gr-ln">Premium Extra Soft</em><b class="fr">R$ 85,90</b><small>por m² no Pix, no rolo de 50 m²</small><p>Área recreativa, com fios bem altos e ainda mais conforto</p><i>Quero esta</i></a></li>
       <li><a href="#orcamento" data-esp="grama-50">
         <div class="gr-corte"><img src="img/espessura-50mm.webp" alt="Grama sintética Kapazi de 50 mm vista de lado" width="508" height="390" loading="lazy"></div>
         <span>50 mm</span><em class="gr-ln">Esportiva profissional</em><b class="fr">R$ 76,90</b><small>por m² no Pix, no rolo de 120 m²</small><p>Fibrilada, para campo e quadra. Em monofilamento, R$ 90,90</p><i>Quero esta</i></a></li>
     </ul>
+    <div class="gr-desc">
+      <h3>Desconto progressivo no Pix</h3>
+      <ul>
+        <li><b class="fr">8%</b><span>a partir de 2 rolos</span></li>
+        <li><b class="fr">15%</b><span>a partir de 5 rolos</span></li>
+        <li><b class="fr">20%</b><span>a partir de 8 rolos</span></li>
+      </ul>
+      <p>Para rolo fechado de 12, 20, 30 e 50 mm.</p>
+    </div>
     <div class="pv-c">
       <div>
         <h3>Como comprar</h3>
@@ -874,7 +889,7 @@ function piizuLead(extra){
           <li>12, 20 e 30 mm: rolo de 2 x 25 m (50 m²)</li>
           <li>50 mm: rolo de 4 x 30 m (120 m²), vendido só fechado</li>
           <li>Precisa de menos que um rolo? As de 12, 20 e 30 mm saem a partir de 10 m², com valor no orçamento</li>
-          <li>No cartão, a partir de 3x sem juros (parcela mínima de R$ 100)</li>
+          <li>No cartão, a partir de 3x sem juros</li>
           <li>Garantia de 12 meses; na esportiva de 50 mm, 5 anos</li>
         </ul>
       </div>
@@ -948,7 +963,7 @@ function piizuLead(extra){
   <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Pode confiar: somos <b>distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>.</span></p>
   <p class="wrap gr-conf">Você tem <b>100% de garantia</b> de comprar e receber matéria-prima Kapazi.</p>
   <ul class="wrap gr-selos">
-    <li><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648" loading="lazy"><span>Grama original da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
+    <li><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648" loading="lazy"><span>Grama nacional da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
     <li><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648" loading="lazy"><span>Consulte nosso CNPJ diretamente com a Kapazi</span></li>
     <li><img src="img/selos/garantia-12-meses.webp" alt="Selo 12 meses de garantia" width="600" height="648" loading="lazy"><span>Nas linhas de 12, 20 e 30 mm</span></li>
     <li><img src="img/selos/garantia-5-anos.webp" alt="Selo 5 anos de garantia" width="600" height="648" loading="lazy"><span>Na esportiva profissional de 50 mm</span></li>
@@ -982,7 +997,7 @@ function piizuLead(extra){
       <div>
         <details class="oi">
           <summary><h5><i>01</i><span>Qual espessura é a certa para mim?</span></h5></summary>
-          <p>A de <b>12 mm</b> atende bem decoração, paisagismo e áreas de brincar. As de <b>20 e 30 mm</b> têm fios mais altos e são mais confortáveis para sentar e brincar. A de <b>50 mm</b> é a grama esportiva profissional, para campo. Na dúvida, nossos consultores indicam na visita técnica gratuita.</p>
+          <p>A de <b>12 mm</b> é para decoração e paisagismo. As de <b>20 e 30 mm</b> são para áreas recreativas: têm fios mais altos e dão mais conforto para as crianças. A de <b>50 mm</b> é a grama esportiva profissional, para campo e quadra. Na dúvida, nossos consultores indicam na visita técnica gratuita.</p>
         </details>
         <details class="oi">
           <summary><h5><i>02</i><span>Na grama de 50 mm, qual a diferença entre fibrilada e monofilamento?</span></h5></summary>
@@ -1022,7 +1037,7 @@ function piizuLead(extra){
         </details>
         <details class="oi">
           <summary><h5><i>11</i><span>Quais são o prazo e o pagamento?</span></h5></summary>
-          <p>A entrega da grama é feita em até 5 dias úteis. O pagamento é no Pix ou no cartão, a partir de 3x sem juros (parcela mínima de R$ 100). O preço no cartão é diferente do preço no Pix.</p>
+          <p>A entrega da grama é feita em até 5 dias úteis. O pagamento é no Pix ou no cartão, a partir de 3x sem juros. O preço no cartão é diferente do preço no Pix.</p>
         </details>
       </div>
     </div>

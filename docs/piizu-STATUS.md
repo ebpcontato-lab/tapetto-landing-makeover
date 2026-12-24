@@ -252,3 +252,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Fotos da pasta PLAYKAP do Drive, sem pessoas nem nome de escola. Selo de 10 anos feito com a mesma fita dos outros.
 
 - **24/12/2026 — Logo com textura** (escolha do Zeca em 24/12, 0h17): na página de tapetes a parte cobre do logo tem a trama do vinil tingida no cobre da marca (`piizu-pisos-horizontal-vinil-cobre.webp`); na página da grama, a textura da grama de 50 mm (`piizu-pisos-horizontal-grama.webp`). Topo, orçamento e rodapé. Letras do balão em branco para dar leitura. O vinil laranja fica para outras situações. Ícone da aba e imagem de compartilhamento não mudaram. O logo liso `piizu-pisos-horizontal-cobre.svg` continua no repositório.
+
+- 24/12 — `/grama-sintetica/`: quadro "Desconto progressivo no Pix" (8% a partir de 2 rolos, 15% a partir de 5, 20% a partir de 8; para rolo fechado de 12, 20, 30 e 50 mm), abaixo dos preços, e "Grama nacional da Indústria Kapazi" no lugar de "Grama original". 12 mm só decoração e paisagismo; 20 e 30 mm para área recreativa. No cartão, "a partir de 3x sem juros", sem parcela mínima (os R$ 100 são só da promoção de tapetes).
