@@ -275,5 +275,6 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Waterkap abre com o grafite; Fibra de Coco ganhou a MG Brasil com corte diagonal.
 - Faixas repetidas do Conectado e do Antifadiga deram lugar à "Ficha técnica" dos 9 modelos (lista `FICHAS`).
 - Ficha técnica com linhas de espessura normal; resposta do Vinil: "alguns fornecedores" no lugar de "muitos" (Zeca, 4h06).
+- Cartões dos modelos (Zeca, 4h13 a 4h15): foto maior, parte branca menor, setinhas dos dois lados, dedo no celular e "Clique para ampliar e ver as N fotos".
 - Cleankap com 11 fotos (Zeca, 4h10): entraram DentalUni, BHS, T-Car, Conquista, Fabuloso e Leal; saiu o Liderança, que é vinil (segue no carrossel). A confirmar com ele: Vasto, Ótica Aura, Yassu e Casa Prata.
 - Guardar cartela Waterkap e amostras Elite para um espaço próprio de cores.
