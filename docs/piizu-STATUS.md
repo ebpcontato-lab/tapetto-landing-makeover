@@ -250,3 +250,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Dados da ficha técnica: placa 30 x 30 cm, 11 por m², polipropileno 100% virgem, anti-UV, garantia de 10 anos, laudos. A espessura fica fora da página: a ficha diz 13 mm e a tabela, 12 mm.
 - Sem preço. Frete e prazo aparecem como "no orçamento" até o cliente definir.
 - Fotos da pasta PLAYKAP do Drive, sem pessoas nem nome de escola. Selo de 10 anos feito com a mesma fita dos outros.
+
+- **24/12/2026 — Logo com textura** (escolha do Zeca em 24/12, 0h17): na página de tapetes a parte cobre do logo tem a trama do vinil tingida no cobre da marca (`piizu-pisos-horizontal-vinil-cobre.webp`); na página da grama, a textura da grama de 50 mm (`piizu-pisos-horizontal-grama.webp`). Topo, orçamento e rodapé. Letras do balão em branco para dar leitura. O vinil laranja fica para outras situações. Ícone da aba e imagem de compartilhamento não mudaram. O logo liso `piizu-pisos-horizontal-cobre.svg` continua no repositório.
