@@ -669,14 +669,30 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 #usos{padding:44px 0 48px;background:var(--bg2)}
 #usos h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;text-align:center;margin-bottom:26px}
 #usos h2 em,.gr-van em{color:var(--lar)}
-.gr-us{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gr-us{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .gr-us img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
 .gr-us h3{font-size:1.3rem;line-height:1.25;margin:12px 0 4px}
 .gr-us p{font-weight:400;line-height:1.5;color:var(--tx)}
+/* botões por projeto, acima da foto */
+.qd-perg{font-weight:600;color:var(--tinta);font-size:1rem;margin:0 0 8px;text-align:center}
+.qd-proj{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:12px}
+.qd-proj button{flex:none;min-height:40px;padding:0 15px;border-radius:20px;border:1px solid var(--lin2);background:#fff;color:var(--tinta);font:500 .9rem Inter,system-ui,sans-serif;white-space:nowrap;cursor:pointer}
+.qd-proj button:hover{border-color:var(--lar)}
+.qd-proj button[aria-pressed="true"]{background:var(--lar);border-color:var(--lar);color:#fff}
+@media(max-width:860px){
+  .qd-perg{margin-bottom:6px}
+  .qd-proj{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px 10px;padding:0 20px}
+  .qd-proj::-webkit-scrollbar{display:none}
+}
+@media(min-width:861px){
+  .qd-perg{display:none}
+  .qd-proj{gap:5px;margin-bottom:10px}
+  .qd-proj button{min-height:34px;padding:0 8px;font-size:.82rem}
+}
 /* faixa da foto: mesma medida da página de tapetes, inteira na primeira tela do notebook */
 @media(min-width:861px){
   .qd-leg{font-size:clamp(.95rem,1.28vw,1.16rem)!important;padding:9px 14px!important;max-width:94%;margin-left:auto!important;margin-right:auto!important}
-  .qd-box .quadro{height:min(560px,calc(100vh - 240px))!important}
+  .qd-box .quadro{height:min(560px,calc(100vh - 284px))!important}
 }
 @media(max-height:610px){.gr-sl-topo{display:none!important}}
 .gr-conf{margin-top:-4px;text-align:center;font-size:1.05rem;font-weight:400;color:var(--tx)}
@@ -715,6 +731,8 @@ footer .ft .ft-slogans p+p{margin-top:6px}
   .pv-g span,.pv-g b{text-align:center}
   .gr-corte{aspect-ratio:auto}
   .gr-us{grid-template-columns:1fr 1fr;gap:18px 12px}
+  .gr-us li:last-child{grid-column:1/-1}
+  .gr-us li:last-child img{aspect-ratio:4/3}
   .gr-us h3{font-size:1.12rem}
   .gr-van{grid-template-columns:1fr}
   .frm .gr-emp{grid-template-columns:1fr}
@@ -840,13 +858,15 @@ function piizuLead(extra){
       <div class="gr-sl gr-sl-topo"><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648"><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648"><img src="img/selos/garantia-12-meses.webp" alt="Selo 12 meses de garantia" width="600" height="648"></div>
     </div>
     <div class="qd-box rise d2" id="fotos">
+      <p class="qd-perg">Qual é o seu projeto?</p>
+      <div class="qd-proj" id="qdProj" role="group" aria-label="Escolha o seu projeto"><button type="button" data-p="" aria-pressed="true">Todas</button><button type="button" data-p="piscina" aria-pressed="false">Piscina</button><button type="button" data-p="parquinho" aria-pressed="false">Parquinho</button><button type="button" data-p="quintal" aria-pressed="false">Quintal</button><button type="button" data-p="frente" aria-pressed="false">Frente e jardim</button><button type="button" data-p="decoracao" aria-pressed="false">Paisagismo e decoração</button><button type="button" data-p="perto" aria-pressed="false">De perto</button></div>
       <div class="qd-linha">
         <button type="button" class="seta esq" id="qdAnt" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-        <div class="quadro" id="quadro" aria-roledescription="carrossel" aria-label="Fotos de grama sintética instalada">
+        <div class="quadro" id="quadro" aria-roledescription="carrossel" aria-label="Fotos de grama sintética">
           <div class="qd-tela"><img id="qdImg" src="img/grama-piscina-palmeira.webp" alt="Grama sintética no quintal, no entorno da piscina" width="864" height="1080"></div>
-          <div class="qd-cont" id="qdCont" aria-live="polite">1 / 16</div>
+          <div class="qd-cont" id="qdCont" aria-live="polite">1 / 52</div>
         </div>
-        <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/grama-parquinho-amarelinha.webp"></div>
+        <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/grama-terraco-mesas.webp"></div>
         <button type="button" class="seta dir" id="qdProx" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
       <h2 class="fr gal-h2 qd-leg">Quintais, piscinas, parquinhos e campos <em>com grama Kapazi</em></h2>
@@ -932,6 +952,7 @@ function piizuLead(extra){
       <li><img src="img/grama-piscina-noite.webp" alt="Piscina à noite com grama sintética em volta" width="864" height="1080" loading="lazy"><h3 class="fr">Entorno de piscina</h3><p>A água escoa pela base, sem formar poças nem lama.</p></li>
       <li><img src="img/grama-parquinho-amarelinha.webp" alt="Parquinho de condomínio com grama sintética" width="864" height="1080" loading="lazy"><h3 class="fr">Parquinhos e condomínios</h3><p>A chuva parou, a brincadeira volta.</p></li>
       <li><img src="img/grama-campo-society.webp" alt="Campo society com grama sintética" width="864" height="1080" loading="lazy"><h3 class="fr">Campo e quadra</h3><p>Grama esportiva profissional de 50 mm, para futebol society.</p></li>
+      <li><img src="img/grama-parede-corredor.webp" alt="Corredor com parede de grama sintética e quadros" width="533" height="666" loading="lazy"><h3 class="fr">Paisagismo e decoração</h3><p>Paredes, varandas e ambientes internos com o verde da grama.</p></li>
     </ul>
     <ul class="gr-van">
       <li>Fibras macias, com textura natural</li>
@@ -1199,34 +1220,83 @@ cabeProva();
 window.addEventListener('resize', cabeProva);
 if(document.fonts && document.fonts.ready) document.fonts.ready.then(cabeProva);
 
-/* fotos do topo: s = recorte em pé do carrossel, g = foto inteira ao ampliar */
+/* fotos do topo: s = recorte em pé do carrossel, g = foto inteira ao ampliar, p = projeto (botões acima da foto) */
 var FOTOS_GRAMA = [
-  {s:'img/grama-piscina-palmeira.webp',g:'img/grama-piscina-palmeira.webp',a:"Grama sintética no quintal, no entorno da piscina"},
-  {s:'img/grama-parquinho-amarelinha.webp',g:'img/grama-parquinho-amarelinha-inteira.webp',a:"Parquinho de condomínio com grama sintética e amarelinha"},
-  {s:'img/grama-quintal-cerca-branca.webp',g:'img/grama-quintal-cerca-branca.webp',a:"Quintal com grama sintética, canteiros e cerca branca"},
-  {s:'img/grama-parquinho-tobogas.webp',g:'img/grama-parquinho-tobogas.webp',a:"Parquinho com tobogãs sobre grama sintética"},
-  {s:'img/grama-piscina-noite.webp',g:'img/grama-piscina-noite-inteira.webp',a:"Grama sintética no entorno de piscina iluminada à noite"},
-  {s:'img/grama-parquinho-madeira.webp',g:'img/grama-parquinho-madeira-inteira.webp',a:"Parquinho de madeira com grama sintética e canteiro de flores"},
-  {s:'img/grama-jardim-pisantes.webp',g:'img/grama-jardim-pisantes-inteira.webp',a:"Jardim com grama sintética entre as placas de piso"},
-  {s:'img/grama-area-kids-coberta.webp',g:'img/grama-area-kids-coberta-inteira.webp',a:"Área kids coberta com grama sintética"},
-  {s:'img/grama-quintal-pergolado.webp',g:'img/grama-quintal-pergolado.webp',a:"Quintal com pergolado e grama sintética"},
-  {s:'img/grama-frente-de-casa.webp',g:'img/grama-frente-de-casa.webp',a:"Frente de casa com faixas de grama sintética"},
-  {s:'img/grama-parquinho-escorregador.webp',g:'img/grama-parquinho-escorregador.webp',a:"Escorregador amarelo sobre grama sintética"},
-  {s:'img/grama-parede-verde.webp',g:'img/grama-parede-verde.webp',a:"Parede revestida com grama sintética"},
-  {s:'img/grama-quintal-deck.webp',g:'img/grama-quintal-deck-inteira.webp',a:"Área de estar com deck de madeira e grama sintética"},
-  {s:'img/grama-condominio-balanco.webp',g:'img/grama-condominio-balanco.webp',a:"Área de lazer de condomínio com grama sintética"},
+  {s:'img/grama-piscina-palmeira.webp',g:'img/grama-piscina-palmeira.webp',a:"Grama sintética no quintal, no entorno da piscina",p:'piscina'},
+  {s:'img/grama-terraco-mesas.webp',g:'img/grama-terraco-mesas-inteira.webp',a:"Terraço com mesas de madeira e grama sintética",p:'decoracao'},
+  {s:'img/grama-quintal-cerca-branca.webp',g:'img/grama-quintal-cerca-branca.webp',a:"Quintal com grama sintética, canteiros e cerca branca",p:'quintal'},
+  {s:'img/grama-parquinho-amarelinha.webp',g:'img/grama-parquinho-amarelinha-inteira.webp',a:"Parquinho de condomínio com grama sintética e amarelinha",p:'parquinho'},
+  {s:'img/grama-frente-de-casa.webp',g:'img/grama-frente-de-casa.webp',a:"Frente de casa com faixas de grama sintética",p:'frente'},
+  {s:'img/grama-parede-sala-de-jogos.webp',g:'img/grama-parede-sala-de-jogos-inteira.webp',a:"Sala de jogos com parede de grama sintética",p:'decoracao'},
+  {s:'img/grama-perto-fios.webp',g:'img/grama-perto-fios-inteira.webp',a:"Fios da grama sintética vistos de perto",p:'perto'},
+  {s:'img/grama-quintal-pergolado-madeira.webp',g:'img/grama-quintal-pergolado-madeira-inteira.webp',a:"Quintal com pergolado de madeira e grama sintética",p:'quintal'},
+  {s:'img/grama-piscina-gramado-verde.webp',g:'img/grama-piscina-gramado-verde-inteira.webp',a:"Gramado sintético bem verde na beira da piscina",p:'piscina'},
+  {s:'img/grama-area-kids-coberta.webp',g:'img/grama-area-kids-coberta-inteira.webp',a:"Área kids coberta com grama sintética",p:'parquinho'},
+  {s:'img/grama-decoracao-parede-quadros.webp',g:'img/grama-decoracao-parede-quadros-inteira.webp',a:"Parede de grama sintética com quadros",p:'decoracao'},
+  {s:'img/grama-quintal-murado.webp',g:'img/grama-quintal-murado-inteira.webp',a:"Quintal murado com grama sintética",p:'quintal'},
+  {s:'img/grama-frente-palmeiras.webp',g:'img/grama-frente-palmeiras-inteira.webp',a:"Frente de casa com palmeiras e grama sintética",p:'frente'},
+  {s:'img/grama-academia.webp',g:'img/grama-academia.webp',a:"Academia com piso de grama sintética"},
+  {s:'img/grama-parede-corredor.webp',g:'img/grama-parede-corredor-inteira.webp',a:"Corredor com parede de grama sintética e quadros",p:'decoracao'},
+  {s:'img/grama-piscina-vista-de-cima.webp',g:'img/grama-piscina-vista-de-cima-inteira.webp',a:"Piscina grande com grama sintética em toda a volta",p:'piscina'},
+  {s:'img/grama-parquinho-casa-na-arvore.webp',g:'img/grama-parquinho-casa-na-arvore-inteira.webp',a:"Casa na árvore com escorregador e grama sintética",p:'parquinho'},
+  {s:'img/grama-decoracao-escada.webp',g:'img/grama-decoracao-escada-inteira.webp',a:"Escada iluminada com parede de grama sintética",p:'decoracao'},
+  {s:'img/grama-quintal-pergolado.webp',g:'img/grama-quintal-pergolado.webp',a:"Quintal com pergolado e grama sintética",p:'quintal'},
+  {s:'img/grama-perto-parquinho.webp',g:'img/grama-perto-parquinho-inteira.webp',a:"Grama sintética de perto, com parquinho ao fundo",p:'perto'},
+  {s:'img/grama-piscina-degraus.webp',g:'img/grama-piscina-degraus-inteira.webp',a:"Degraus de grama sintética ao lado da piscina",p:'piscina'},
+  {s:'img/grama-jardim-cicas.webp',g:'img/grama-jardim-cicas-inteira.webp',a:"Jardim com cicas e grama sintética",p:'frente'},
+  {s:'img/grama-shopping.webp',g:'img/grama-shopping-inteira.webp',a:"Shopping com grama sintética no piso",p:'decoracao'},
+  {s:'img/grama-parquinho-balanco-colorido.webp',g:'img/grama-parquinho-balanco-colorido-inteira.webp',a:"Parquinho colorido com balanço sobre grama sintética",p:'parquinho'},
+  {s:'img/grama-quintal-deck.webp',g:'img/grama-quintal-deck-inteira.webp',a:"Área de estar com deck de madeira e grama sintética",p:'quintal'},
+  {s:'img/grama-piscina-muro-de-pedra.webp',g:'img/grama-piscina-muro-de-pedra-inteira.webp',a:"Grama sintética em volta de piscina com muro de pedra",p:'piscina'},
+  {s:'img/grama-decoracao-quarto-quadros.webp',g:'img/grama-decoracao-quarto-quadros-inteira.webp',a:"Quarto com grama sintética e quadros atrás da cama",p:'decoracao'},
+  {s:'img/grama-quintal-banco.webp',g:'img/grama-quintal-banco-inteira.webp',a:"Quintal com banco de madeira e grama sintética",p:'quintal'},
+  {s:'img/grama-parquinho-madeira.webp',g:'img/grama-parquinho-madeira-inteira.webp',a:"Parquinho de madeira com grama sintética e canteiro de flores",p:'parquinho'},
+  {s:'img/grama-parede-verde.webp',g:'img/grama-parede-verde.webp',a:"Parede revestida com grama sintética",p:'decoracao'},
+  {s:'img/grama-frente-pisantes.webp',g:'img/grama-frente-pisantes-inteira.webp',a:"Grama sintética entre as placas de piso até a porta",p:'frente'},
+  {s:'img/grama-piscina-noite.webp',g:'img/grama-piscina-noite-inteira.webp',a:"Grama sintética no entorno de piscina iluminada à noite",p:'piscina'},
+  {s:'img/grama-perto-area-kids.webp',g:'img/grama-perto-area-kids-inteira.webp',a:"Grama sintética de perto na área kids",p:'perto'},
+  {s:'img/grama-quintal-area-gourmet.webp',g:'img/grama-quintal-area-gourmet-inteira.webp',a:"Quintal com grama sintética até a área gourmet",p:'quintal'},
+  {s:'img/grama-decoracao-poltrona.webp',g:'img/grama-decoracao-poltrona-inteira.webp',a:"Canto de leitura com parede de grama sintética",p:'decoracao'},
+  {s:'img/grama-quadra-recreativa.webp',g:'img/grama-quadra-recreativa-inteira.webp',a:"Quadra recreativa com grama sintética no corredor",p:'parquinho'},
+  {s:'img/grama-piscina-area-gourmet.webp',g:'img/grama-piscina-area-gourmet-inteira.webp',a:"Gramado sintético entre a piscina e a área gourmet",p:'piscina'},
+  {s:'img/grama-jardim-interno.webp',g:'img/grama-jardim-interno-inteira.webp',a:"Jardim interno de prédio com grama sintética",p:'decoracao'},
+  {s:'img/grama-terraco-mata.webp',g:'img/grama-terraco-mata-inteira.webp',a:"Terraço com grama sintética e mata ao fundo",p:'quintal'},
+  {s:'img/grama-jardim-flores.webp',g:'img/grama-jardim-flores-inteira.webp',a:"Jardim com flores, pedras brancas e grama sintética",p:'frente'},
   {s:'img/grama-campo-society.webp',g:'img/grama-campo-society.webp',a:"Campo de futebol society com grama sintética"},
-  {s:'img/grama-academia.webp',g:'img/grama-academia.webp',a:"Academia com piso de grama sintética"}
+  {s:'img/grama-decoracao-quarto.webp',g:'img/grama-decoracao-quarto-inteira.webp',a:"Quarto com parede de grama sintética",p:'decoracao'},
+  {s:'img/grama-parquinho-cama-elastica.webp',g:'img/grama-parquinho-cama-elastica-inteira.webp',a:"Área kids com cama elástica e grama sintética",p:'parquinho'},
+  {s:'img/grama-piscina-cerca-branca.webp',g:'img/grama-piscina-cerca-branca-inteira.webp',a:"Grama sintética em área de piscina com cerca branca",p:'piscina'},
+  {s:'img/grama-quintal-palmeirinhas.webp',g:'img/grama-quintal-palmeirinhas-inteira.webp',a:"Quintal grande com grama sintética",p:'quintal'},
+  {s:'img/grama-perto-cerca-branca.webp',g:'img/grama-perto-cerca-branca-inteira.webp',a:"Grama sintética de perto no quintal",p:'perto'},
+  {s:'img/grama-parede-churrasqueira.webp',g:'img/grama-parede-churrasqueira-inteira.webp',a:"Área da churrasqueira com parede de grama sintética",p:'decoracao'},
+  {s:'img/grama-jardim-buxinhos.webp',g:'img/grama-jardim-buxinhos-inteira.webp',a:"Cantinho de jardim com buxinhos e grama sintética",p:'frente'},
+  {s:'img/grama-parquinho-balanco-de-perto.webp',g:'img/grama-parquinho-balanco-de-perto-inteira.webp',a:"Grama sintética de perto, embaixo do balanço",p:'parquinho'},
+  {s:'img/grama-piscina-entrada-da-casa.webp',g:'img/grama-piscina-entrada-da-casa-inteira.webp',a:"Grama sintética entre a casa e a piscina",p:'piscina'},
+  {s:'img/grama-quintal-vasos.webp',g:'img/grama-quintal-vasos-inteira.webp',a:"Cantinho do quintal com vasos e grama sintética",p:'quintal'},
+  {s:'img/grama-decoracao-escada-suspensa.webp',g:'img/grama-decoracao-escada-suspensa-inteira.webp',a:"Escada suspensa com parede de grama sintética",p:'decoracao'}
 ];
 var img = document.getElementById('qdImg'), cont = document.getElementById('qdCont'), peek = document.getElementById('qdPeekImg'), quadro = document.getElementById('quadro'), k = 0;
-function foto(n){ return FOTOS_GRAMA[(n + FOTOS_GRAMA.length) % FOTOS_GRAMA.length]; }
+var lista = FOTOS_GRAMA;
+function foto(n){ return lista[(n + lista.length) % lista.length]; }
 function ir(n){
-  k = (n + FOTOS_GRAMA.length) % FOTOS_GRAMA.length;
+  k = (n + lista.length) % lista.length;
   img.src = foto(k).s; img.alt = foto(k).a;
-  cont.textContent = (k + 1) + ' / ' + FOTOS_GRAMA.length;
+  cont.textContent = (k + 1) + ' / ' + lista.length;
   peek.src = foto(k + 1).s;
   new Image().src = foto(k - 1).s;
 }
+/* botões por projeto: a pessoa vê só as fotos do projeto dela */
+var projetos = document.querySelectorAll('#qdProj button');
+projetos.forEach(function(b){
+  b.addEventListener('click', function(){
+    var p = b.getAttribute('data-p');
+    projetos.forEach(function(o){ o.setAttribute('aria-pressed', o === b); });
+    lista = p ? FOTOS_GRAMA.filter(function(f){ return f.p === p; }) : FOTOS_GRAMA;
+    var fila = b.parentNode;
+    fila.scrollTo({left: b.offsetLeft - (fila.clientWidth - b.offsetWidth) / 2, behavior: 'smooth'});
+    ir(0);
+  });
+});
 document.getElementById('qdAnt').onclick = function(){ ir(k - 1); };
 document.getElementById('qdProx').onclick = document.getElementById('qdPeek').onclick = function(){ ir(k + 1); };
 quadro.tabIndex = 0;
@@ -1243,7 +1313,7 @@ quadro.addEventListener('touchend', function(e){
   if(Math.abs(d) > 40) ir(d < 0 ? k + 1 : k - 1);
 });
 img.style.cursor = 'zoom-in';
-img.addEventListener('click', function(){ window.piizuLb(FOTOS_GRAMA.map(function(f){ return {src:f.g, alt:f.a}; }), k); });
+img.addEventListener('click', function(){ window.piizuLb(lista.map(function(f){ return {src:f.g, alt:f.a}; }), k); });
 
 /* tocar numa espessura já deixa ela marcada no formulário */
 document.querySelectorAll('[data-esp]').forEach(function(a){
