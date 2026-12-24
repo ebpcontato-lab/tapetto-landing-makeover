@@ -9,7 +9,7 @@
     {id:'cleankap', txt:'Retém sujeira e água. Personalizado com o seu logo.', foto:'galeria/cleankap-rio-da-vida.webp'},
     {id:'waterkap', txt:'Retém sujeira e água. Sem logo.', foto:'galeria/waterkap-passadeira-grafite.webp', semLogo:true},
     {id:'elite', txt:'Retém sujeira e água. O mais robusto da linha Waterkap. Sem logo.', foto:'galeria/elite-marrom-entrada.webp', semLogo:true},
-    {id:'duo', txt:'Retém sujeira e água. Cinza com listras, sem logo.', foto:'galeria/novo-duo-entrada.webp', semLogo:true},
+    {id:'duo', txt:'Retém sujeira e água. Cinza com listras, sem logo.', foto:'galeria/duo-elevador.webp', semLogo:true},
     {id:'conectado', txt:'Réguas de alumínio com carpete, para ambiente corporativo.', foto:'conectado/conectado-porta-vidro.webp', semLogo:true},
     {id:'coco', txt:'Fibra natural, com o seu logo ou texto.', cor:'#b08a55'}
   ];
