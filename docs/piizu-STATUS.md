@@ -278,3 +278,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Cartões dos modelos (Zeca, 4h13 a 4h15): foto maior, parte branca menor, setinhas dos dois lados, dedo no celular e "Clique para ampliar e ver as N fotos".
 - Cleankap com 11 fotos (Zeca, 4h10): entraram DentalUni, BHS, T-Car, Conquista, Fabuloso e Leal; saiu o Liderança, que é vinil (segue no carrossel). A confirmar com ele: Vasto, Ótica Aura, Yassu e Casa Prata.
 - Guardar cartela Waterkap e amostras Elite para um espaço próprio de cores.
+
+- 24/12 (publicado a pedido do cliente) — `/grama-sintetica/`: frete grátis para Rio e Grande Rio passa a valer a partir do 2º rolo fechado (era 1 rolo). Com 1 rolo ou rolo aberto, um dos consultores técnicos informa o frete, pelo CEP. Fora do Grande Rio, calculado pelo CEP.
