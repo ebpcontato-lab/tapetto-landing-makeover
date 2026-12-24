@@ -1607,7 +1607,15 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 .md-f{position:relative;display:block;width:100%;padding:0;border:0;background:#e6ddd1;cursor:zoom-in;overflow:hidden;aspect-ratio:1/1}
 .md-f img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transition:transform .35s}
 .md-f:hover img{transform:scale(1.03)}
-.md-f span{position:absolute;left:10px;top:10px;background:rgba(31,24,19,.82);color:#fff;font:600 .92rem/1 Inter,system-ui,sans-serif;padding:8px 12px;border-radius:20px}
+.md-f span{position:absolute;left:8px;right:8px;top:8px;width:fit-content;max-width:calc(100% - 16px);margin:0 auto;display:flex;align-items:center;gap:7px;text-align:left;text-wrap:balance;background:rgba(31,24,19,.84);color:#fff;font:600 .9rem/1.2 Inter,system-ui,sans-serif;padding:7px 12px;border-radius:18px}
+.md-f span svg{width:16px;height:16px;flex:none}
+/* a foto passa ali mesmo pelas setinhas; o toque nela abre a tela inteira */
+.md-v{position:relative;display:flex;touch-action:pan-y}
+.md-s{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.9);color:var(--tinta);display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 5px rgba(0,0,0,.28)}
+.md-s svg{width:18px;height:18px}
+.md-s:hover{background:#fff}
+.md-s:focus-visible{outline:3px solid var(--lar);outline-offset:1px}
+.md-s.ant{left:8px}.md-s.prox{right:8px}
 .md-f:focus-visible{outline:3px solid var(--lar);outline-offset:-4px}
 .md-t{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:16px 18px 18px}
 .md-t h4{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.65rem;line-height:1.1}
@@ -1622,11 +1630,17 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .md-outros .md-l{grid-template-columns:repeat(3,minmax(0,1fr))}
   .md-outros .md-f{aspect-ratio:4/3}
   .md-vinil .md-l{grid-template-columns:1fr 1fr}
-  .md-vinil .md-c{flex-direction:row}
-  .md-vinil .md-f{width:48%;flex:none;aspect-ratio:4/5}
-  .md-vinil .md-t{justify-content:center;padding:20px 24px}
-  .md-vinil .md-t .b-lar{margin-top:6px}
-  .md-vinil h4{font-size:2rem}
+  .md-vinil .md-f{aspect-ratio:5/4}
+  .md-vinil .md-t{display:grid;grid-template-columns:1fr auto;column-gap:16px;align-items:center;padding:12px 18px 14px}
+  .md-vinil .md-t>*{grid-column:1}
+  .md-vinil .md-t strong{margin-top:3px}
+  .md-vinil .md-t p{margin:2px 0 0}
+  .md-vinil .md-t .b-lar{grid-column:2;grid-row:1/span 3;margin:0}
+  .md-dupla .md-f{aspect-ratio:4/5}
+  .md-dupla .md-t{padding:11px 14px 14px}
+  .md-dupla .md-t strong{margin-top:3px}
+  .md-dupla .md-t p{margin:2px 0 10px}
+  .md-dupla .md-t .b-lar{padding:10px 18px}
 }
 @media(min-width:861px) and (max-width:1060px){.md-dupla .md-l{grid-template-columns:1fr 1fr}.md-dupla .md-f{aspect-ratio:4/3}}
 @media(max-width:860px){
@@ -1634,21 +1648,18 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .md-g h3,.md-g>p{padding:0 4px}
   .md-g>p{margin-bottom:14px}
   .md-l{gap:12px}
-  .md-c{flex-direction:row;min-height:200px}
-  .md-f{width:44%;flex:none;aspect-ratio:auto}
-  .md-f img{position:absolute;inset:0}
-  .md-f span{left:6px;top:6px;font-size:.86rem;padding:7px 10px}
-  .md-t{padding:14px 12px 14px 14px}
-  .md-t h4{font-size:1.5rem}
-  .md-t p{font-size:1.02rem;line-height:1.36;margin-bottom:12px}
-  .md-t .b-lar{padding:11px 16px;width:auto}
-  .md-dupla .md-c{display:block}
-  .md-dupla .md-f{width:100%;aspect-ratio:4/3}
-  .md-dupla .md-t{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center;padding:14px 16px 16px}
-  .md-dupla .md-t h4{font-size:1.75rem}
-  .md-dupla .md-t>*{grid-column:1}
-  .md-dupla .md-t p{font-size:1.08rem;margin-bottom:0}
-  .md-dupla .md-t .b-lar{grid-column:2;grid-row:1/span 3;margin:0}
+  .md-s{width:34px;height:34px}
+  .md-c{display:block}
+  .md-v{width:100%}
+  .md-f{aspect-ratio:1/1}
+  .md-outros .md-f{aspect-ratio:4/3}
+  .md-t{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center;padding:10px 14px 12px}
+  .md-t h4{font-size:1.6rem}
+  .md-t strong{margin-top:3px}
+  .md-t>*{grid-column:1}
+  .md-t p{font-size:1.05rem;margin:2px 0 0}
+  .md-t .b-lar{grid-column:2;grid-row:1/span 3;margin:0;padding:11px 16px;white-space:nowrap}
+  @media(max-width:350px){.md-t{grid-template-columns:1fr}.md-t .b-lar{grid-column:1;grid-row:auto;margin-top:10px;justify-self:start}}
 }
 /* faixa do slogan bem fina, numa linha no computador */
 .faixa-slog{padding:12px 0}
@@ -2873,7 +2884,7 @@ var COMPARA = [
      {src:'assets/img/galeria/tratada-T03.webp', alt:'Capacho de vinil Grupo Rodoxisto na entrada envidraçada'},
      {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'}
     ]},
-    {nome:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/vinil-passarela-supermercado.webp', pos:'50% 100%', fotos:[
+    {nome:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/vinil-passarela-supermercado.webp', pos:'50% 30%', fotos:[
      {src:'assets/img/galeria/vinil-passarela-supermercado.webp', alt:'Passarela de vinil vermelho no corredor do supermercado'},
      {src:'assets/img/galeria/vinil-supermercado-acougue.webp', alt:'Capacho de vinil vermelho diante da vitrine refrigerada do supermercado'},
      {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
@@ -2930,18 +2941,46 @@ document.getElementById('ficG').innerHTML = FICHAS.map(function(f){
   return '<details name="ficha"><summary><b>' + esc(f.nome) + '</b><span>' + esc(f.linha) + '</span></summary><dl>' + f.itens.map(function(x){ return '<div><dt>' + esc(x[0]) + '</dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl></details>';
 }).join('');
 var modelos = document.getElementById('modelos');
+function SETA(d){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>'; }
+var LUPA = SETA('M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4M11 8v6M8 11h6');
+function modeloDe(f){ return COMPARA[+f.getAttribute('data-g')].modelos[+f.getAttribute('data-k')]; }
+/* passa a foto dentro do cartão; no fim volta ao começo */
+function passaFoto(v, d){
+  var f = v.querySelector('.md-f'), M = modeloDe(f), n = M.fotos.length;
+  if(n < 2) return;
+  var i = (+f.getAttribute('data-i') + d + n) % n, F = M.fotos[i];
+  f.setAttribute('data-i', i);
+  f.style.setProperty('--pos', F.src === M.capa && M.pos ? M.pos : '50% 60%');
+  f.querySelector('img').src = F.src;
+  new Image().src = M.fotos[(i + d + n) % n].src;
+}
 modelos.innerHTML = COMPARA.map(function(X, g){
   return '<div class="md-g md-' + X.id + '"><h3>' + esc(X.nome) + '</h3>' + (X.frase ? '<p>' + esc(X.frase) + '</p>' : '') + '<div class="md-l">' + X.modelos.map(function(M, k){
     var n = M.fotos.length;
-    return '<article class="md-c"><button type="button" class="md-f" data-g="' + g + '" data-k="' + k + '" aria-label="Ver fotos: ' + esc(M.nome) + '"' + (M.pos ? ' style="--pos:' + M.pos + '"' : '') + '><img src="' + esc(M.capa) + '" alt="" loading="lazy"><span>' + (n > 1 ? 'Ver ' + n + ' fotos' : 'Ver foto') + '</span></button>' +
+    return '<article class="md-c"><div class="md-v"><button type="button" class="md-f" data-g="' + g + '" data-k="' + k + '" data-i="' + Math.max(0, M.fotos.findIndex(function(F){ return F.src === M.capa; })) + '" aria-label="Ampliar fotos: ' + esc(M.nome) + '"' + (M.pos ? ' style="--pos:' + M.pos + '"' : '') + '><img src="' + esc(M.capa) + '" alt="" loading="lazy"><span>' + LUPA + (n > 1 ? 'Clique para ampliar e ver as ' + n + ' fotos' : 'Clique para ampliar') + '</span></button>' +
+      (n > 1 ? '<button type="button" class="md-s ant" data-passo="-1" aria-label="Foto anterior: ' + esc(M.nome) + '">' + SETA('M15 18l-6-6 6-6') + '</button><button type="button" class="md-s prox" data-passo="1" aria-label="Próxima foto: ' + esc(M.nome) + '">' + SETA('M9 6l6 6-6 6') + '</button>' : '') + '</div>' +
       '<div class="md-t"><h4>' + esc(M.nome) + '</h4><strong>' + esc(M.destaque) + '</strong><p>' + esc(M.texto) + '</p><a href="#orcamento" class="b-lar" data-linha="' + esc(M.nome) + '">Quero este</a></div></article>';
   }).join('') + '</div>' + (X.id === 'vinil' ? NOTA_VINIL : '') + '</div>';
 }).join('');
+/* no celular, o dedo também passa a foto */
+var toqueX = null, toqueY = 0, arrastou = false;
+modelos.addEventListener('touchstart', function(e){
+  arrastou = false;
+  toqueX = e.touches.length === 1 && e.target.closest('.md-v') ? e.touches[0].clientX : null; toqueY = e.touches[0].clientY;
+}, {passive:true});
+modelos.addEventListener('touchend', function(e){
+  if(toqueX === null) return;
+  var dx = e.changedTouches[0].clientX - toqueX, dy = e.changedTouches[0].clientY - toqueY;
+  toqueX = null;
+  if(Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)){ arrastou = true; passaFoto(e.target.closest('.md-v'), dx < 0 ? 1 : -1); }
+}, {passive:true});
 modelos.addEventListener('click', function(e){
+  var s = e.target.closest('.md-s');
+  if(s){ passaFoto(s.parentNode, +s.getAttribute('data-passo')); return; }
   var f = e.target.closest('.md-f'), a = e.target.closest('[data-linha]');
   if(f){
-    var M = COMPARA[+f.getAttribute('data-g')].modelos[+f.getAttribute('data-k')];
-    window.piizuLb(M.fotos, Math.max(0, M.fotos.findIndex(function(F){ return F.src === M.capa; })));
+    if(arrastou){ arrastou = false; return; }
+    window.piizuLb(modeloDe(f).fotos, +f.getAttribute('data-i'));
   }
   /* "Quero este" já deixa o modelo escolhido no formulário e na mensagem */
   if(a){
