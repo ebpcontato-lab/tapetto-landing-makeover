@@ -728,54 +728,16 @@ footer{padding:38px 0 26px}
 .gal-tr.vazio{display:block}
 .ln-vazio{border:1px dashed var(--lin2);border-radius:8px;padding:28px 20px;text-align:center;font-size:.86rem;color:var(--tx2);background:var(--bg2)}
 /* dobra 2: compare os modelos */
-.cmp-box{border:1px solid var(--lin);border-radius:8px;background:var(--bg2);padding:18px 20px}
-.cmp-t{font-family:'Fraunces',Georgia,serif;font-size:1.3rem;color:var(--tinta);margin-bottom:12px}
-.cmp-p{font-size:.86rem;color:var(--tx);line-height:1.7;margin:2px 0 12px}
-.cmp-mod{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:14px}
-.cmp-c{border:1px solid var(--lin);border-radius:8px;background:var(--bg);padding:12px 14px}
-.cmp-c b{display:block;font-size:1.15rem;font-weight:400;color:var(--tinta);margin:8px 0 6px}
-.cmp-c ul{list-style:none;display:grid;gap:4px}
-.cmp-c li{display:grid;grid-template-columns:auto 1fr;gap:8px;font-size:.8rem;color:var(--tx);line-height:1.5}
-.cmp-c li i{font-style:normal;color:var(--lar)}
-#cmpTr{grid-auto-columns:min(calc((100% - 48px)/4),260px)}
-@media(max-width:860px){#cmpTr{grid-auto-columns:calc((100% - 16px)/2)}}
-@media(max-width:560px){.cmp-box{padding:14px 12px}.cmp-mod{gap:8px}.cmp-c{padding:10px}.cmp-c b{font-size:1rem}.cmp-c li{font-size:.74rem}#cmpTr{grid-auto-columns:80%}
-  #cmpTop{display:grid;grid-template-columns:1fr 1fr;gap:6px}#cmpTop .ab{white-space:normal;text-align:center;padding:7px 6px;font-size:.76rem;line-height:1.25}}
 /* dobra 2: modelos um sobre o outro e fotos ao lado; no computador a dobra cabe abaixo do cabeçalho */
-.cmp-mod{grid-template-columns:1fr}
 @media(min-width:861px){
   #materiais{padding-top:20px}
   #materiais .head{margin-bottom:12px}
   #materiais .head h2{font-size:clamp(1.8rem,2.7vw,2.4rem)}
   #materiais .head p{font-size:.86rem;line-height:1.65;margin-top:6px}
-  .cmp-box{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:24px;row-gap:6px;align-items:start;padding:10px 18px}
-  .cmp-t{grid-column:1;grid-row:1;margin:0;align-self:center;font-size:1.15rem}
-  #cmpTop{grid-column:2;grid-row:1;margin:0;justify-content:flex-end}
-  .cmp-p{grid-column:1/-1;grid-row:2;margin:0;font-size:.82rem}
-  .cmp-mod{grid-column:1;grid-row:3;gap:5px;margin:0}
-  .cmp-c{display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:2px;align-items:center;padding:6px 12px}
-  .cmp-c .tag{grid-column:1;grid-row:1;font-size:.58rem;padding:2px 7px}
-  .cmp-c b{grid-column:2;grid-row:1;margin:0;font-size:1.05rem}
-  .cmp-c ul{grid-column:1/-1;grid-row:2;display:grid;gap:0}
-  .cmp-c li{font-size:.75rem;line-height:1.45}
-  #cmpGal{grid-column:2;grid-row:3}
-  #cmpTr{grid-auto-columns:min(calc((100% - 16px)/2),calc((var(--dobra) - 350px)*.8))}
   #materiais .of-note{margin-top:8px}
 }
 /* dobra 2: lista única com os cinco modelos, separados por tipo de contenção */
-.cmp-gr{grid-column:1/-1;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tx2);margin:4px 0 -2px}
-.cmp-gr.on{color:var(--lar2);font-weight:600}
-.cmp-c.on{border-color:var(--lar)}
 @media(min-width:1061px){
-  .cmp-mod{grid-row:2/span 2;grid-template-columns:repeat(6,minmax(0,1fr));align-content:start}
-  .cmp-mod .cmp-c{grid-column:span 3;display:block;padding:6px 10px}
-  .cmp-mod .cmp-c.g-dupla{grid-column:span 2}
-  .cmp-mod .cmp-c .tag{display:inline-block;margin-bottom:2px}
-  .cmp-mod .cmp-c b{display:block;margin:0 0 2px;font-size:1rem}
-  .cmp-mod .cmp-c li{font-size:.72rem;line-height:1.35}
-  #cmpGal{grid-row:2/span 2;align-self:center}
-  #cmpTr{grid-auto-columns:min(calc((100% - 16px)/2),calc((var(--dobra) - 400px)*.8))}
-  .cmp-mod .cmp-ver{margin-top:2px}
   #materiais .head{max-width:none;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);column-gap:40px;align-items:end}
   #materiais .head .kick{grid-column:1/-1}
   #materiais .head h2{grid-column:1}
@@ -785,12 +747,6 @@ footer{padding:38px 0 26px}
   #materiais .of-note{margin-top:4px}
   #materiais .head{margin-bottom:10px}
 }
-@media(max-width:1060px){.cmp-mod .cmp-c .tag{display:inline-block;margin-right:8px;vertical-align:middle}.cmp-mod .cmp-c b{display:inline;margin:0;vertical-align:middle}.cmp-mod .cmp-c ul{margin-top:6px}.cmp-mod{gap:6px}}
-.cmp-mod button.cmp-c{font:inherit;text-align:left;cursor:pointer;width:100%;color:inherit;transition:border-color .15s,box-shadow .15s,background .15s}
-.cmp-mod button.cmp-c:hover{border-color:var(--lar)}
-.cmp-c.sel{background:#fff;box-shadow:0 0 0 2px var(--lar) inset}
-.cmp-ver{display:block;margin-top:4px;font-size:.66rem;letter-spacing:.06em;color:var(--lar2);font-weight:600}
-.cmp-c.sel .cmp-ver{visibility:hidden}
 /* dobra 3: cartões que filtram as fotos por modelo */
 .ln-c.clic{cursor:pointer;transition:border-color .15s,background .15s}
 .ln-c.clic:hover{border-color:var(--lar)}
@@ -827,7 +783,7 @@ footer{padding:38px 0 26px}
 #fStatus.ok{display:block;margin-top:12px;padding:12px 14px;border-radius:8px;background:rgba(18,140,62,.08);border:1px solid rgba(18,140,62,.35);color:#0f6b31;font-weight:600;font-size:.9rem;line-height:1.5}
 /* faixas de fotos: só fotos inteiras, centralizadas entre as setas */
 .gal>.gal-tr{justify-self:center;width:100%}
-@media(max-width:560px){.gal-tr,#cmpTr,#lnTr,#galTr{grid-auto-columns:100% !important}}
+@media(max-width:560px){.gal-tr,#lnTr,#galTr{grid-auto-columns:100% !important}}
 /* faixa de números: 48 anos, Nº 1 e Sob medida lado a lado também no celular */
 @media(max-width:1060px){
   .faixa-in{grid-template-columns:repeat(3,1fr)}
@@ -1084,7 +1040,6 @@ footer{padding:38px 0 26px}
 /* Nossas linhas: título e explicação juntos, um embaixo do outro; "Dupla Função" em negrito */
 #materiais .head{display:block!important;max-width:none}
 #materiais .head p{margin-top:10px!important;font-size:.95rem;line-height:1.6}
-#cmpTop .ab:last-child,.cmp-gr:nth-of-type(2),.cmp-mod .cmp-gr~.cmp-gr{font-weight:700}
 
 /* menu (06/11/2026): 4 itens + botão de orçamento */
 .nav-l .nav-orc{display:none}
@@ -1120,7 +1075,6 @@ footer{padding:38px 0 26px}
 #materiais .head p.mat-linhas{font-weight:700;color:var(--tinta)}
 
 /* as duas abas abaixo de "Compare os modelos" em negrito */
-#cmpTop .ab,.cmp-gr{font-weight:700!important}
 
 /* Nossas linhas: slogan, título e lista das cinco linhas */
 .mat-slogan{font-weight:700;color:var(--lar2);font-size:clamp(1rem,1.3vw,1.15rem);margin-top:10px}
@@ -1136,30 +1090,15 @@ footer{padding:38px 0 26px}
 .mat-slogan{font-family:'Fraunces',Georgia,serif!important;font-style:italic;font-weight:300!important;color:var(--lar2);font-size:clamp(1.25rem,1.7vw,1.6rem)!important;line-height:1.15;letter-spacing:-.01em}
 @media(max-width:860px){.mat-slogan{font-size:1.2rem!important}}
 
-/* Compare os modelos: os cinco cartões do mesmo tamanho, todos com "Ver fotos" */
-@media(min-width:1061px){.cmp-mod{grid-template-columns:repeat(12,minmax(0,1fr))!important}.cmp-mod .cmp-c,.cmp-mod .cmp-c.g-dupla{grid-column:span 4!important}.cmp-mod .cmp-c.g-molhadas{grid-column:span 12!important}#materiais{padding-top:28px!important;padding-bottom:56px!important}.cmp-mod{row-gap:6px!important}.cmp-mod .cmp-c{padding:5px 8px!important;min-height:0!important}.cmp-mod .cmp-c .tag{margin:0 0 1px!important;font-size:.56rem!important;padding:1px 6px!important}.cmp-mod .cmp-c b{font-size:.95rem!important;margin:0!important;line-height:1.25}.cmp-mod .cmp-c .cmp-ver{padding-top:1px!important;margin-top:0!important}.cmp-gr{margin:2px 0 -3px!important}#materiais .mat-slogan{margin:4px 0 10px!important}#materiais .mat-ls{gap:3px}#materiais .mat-ls li{line-height:1.38}#materiais .cmp-box .cmp-t{margin:4px 0 4px!important}}
-.cmp-c.sel .cmp-ver{visibility:visible}
-@media(min-width:1061px){
-  .cmp-mod .cmp-c,.cmp-mod .cmp-c.g-dupla{grid-column:span 2}
-  .cmp-mod .cmp-c{display:flex!important;flex-direction:column;min-height:var(--cmp-h,0px)}
-  .cmp-mod .cmp-c .cmp-ver{margin-top:auto;padding-top:4px}
-}
-@media(max-width:1060px){.cmp-mod .cmp-c{min-height:var(--cmp-h,0px);align-content:center}}
+@media(min-width:1061px){#materiais{padding-top:28px!important;padding-bottom:56px!important}#materiais .mat-slogan{margin:4px 0 10px!important}#materiais .mat-ls{gap:3px}#materiais .mat-ls li{line-height:1.38}}
 
 /* ===== enxugar (06/11 tarde): menos dobras ===== */
-/* Compare os modelos: cartões só com nome e Ver fotos (os detalhes estão na lista acima) */
-.cmp-mod .cmp-c ul{display:none!important}
-@media(max-width:1060px){.cmp-mod{grid-template-columns:1fr 1fr!important}.cmp-mod .cmp-gr{grid-column:1/-1}.cmp-mod .cmp-c{min-height:0!important;padding:8px 10px}}
 /* Soluções: sem a ficha técnica (personalização / uso / formato) */
 #pSp{display:none!important}
 /* rodapé em duas colunas */
 @media(min-width:861px){.ft{grid-template-columns:1.4fr 1fr!important}}
 @media(max-width:860px){.ft{grid-template-columns:1fr!important;gap:20px!important}}
 
-/* Compare os modelos: sem as duas abas de cima; um quadro de fotos só, maior */
-#cmpTop{display:none!important}
-#cmpTr{grid-auto-columns:100%!important}
-@media(min-width:1061px){#cmpGal{max-width:min(100%,calc((var(--dobra) - 230px) * .8 + 112px));justify-self:center}}
 /* botão "Quero uma solução assim!" abaixo dos quadros de fotos */
 .quero-ft{display:flex;justify-content:center;margin-top:14px}
 .qd-box .quero-ft{margin-top:10px;flex:none}
@@ -1179,20 +1118,9 @@ footer .ft p{font-size:.84rem}
 #pjFoto .ph > .fnum{top:40px}
 
 /* Nossas Soluções Variadas (computador): fotos + botão na coluna da direita, do alto da seção */
-@media(min-width:1061px){
-  #materiais .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:36px;align-items:start}
-  #materiais .head{grid-column:1;grid-row:1;margin-bottom:10px}
-  #materiais .cmp-box{grid-column:1;grid-row:2;display:block;background:none;border:0;padding:0}
-  #materiais .cmp-box .cmp-t{margin:6px 0 8px!important}
-  #materiais .cmp-box .cmp-mod{display:grid!important}
-  #materiais .mat-fotos{grid-column:2;grid-row:1/span 2;align-self:start;display:flex;flex-direction:column;align-items:center}
-  #cmpGal{width:100%;max-width:min(100%,calc((var(--dobra) - 150px) * .8 + 112px))!important;margin:4px auto 0}
-  #cmpTr{grid-auto-columns:100%!important}
-}
 
 /* botões "Quero uma solução assim!" logo abaixo das fotos, centralizados nelas */
 .quero-ft,.pj-ft-foto{display:flex!important;justify-content:center!important;border-top:0!important;padding:0!important;margin-top:12px}
-.mat-fotos .quero-ft{width:100%}
 #galeria .quero-ft{margin-top:14px}
 @media(min-width:1061px){.pj-g .pj-ft-foto{grid-column:1;grid-row:2;padding:0 0 16px!important}.pj-g .pj-info{grid-row:1/span 2}}
 @media(max-width:1060px){.pj-g .pj-ft-foto{padding:12px 0 16px!important;margin:0}}
@@ -1416,10 +1344,10 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 /* 13/11: no celular os quadros de fotos não têm setas — passa com o dedo.
    Galeria e Ver fotos mostram a pontinha da foto seguinte como sinal de arrastar. */
 @media(max-width:860px){
-  .qd-linha .seta,.gal>.seta,#cmpGal>.seta{display:none!important}
+  .qd-linha .seta,.gal>.seta{display:none!important}
   .qd-linha{gap:0!important}
-  .gal,#cmpGal{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
-  #galTr,#cmpTr{grid-auto-columns:86%!important;column-gap:10px!important}
+  .gal{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+  #galTr{grid-auto-columns:86%!important;column-gap:10px!important}
 }
 
 /* 13/11: rodapé — três logos na mesma altura, alinhados (pii-zü cobre/preto, Kapazi Cooperkap, selo) */
@@ -1474,8 +1402,8 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 
 
 /* 13/11 (c25): computador sem pontinha, setas pequenas; celular: pontinha também no primeiro quadro */
-@media(min-width:861px){.gal>.seta,#cmpGal>.seta,.qd-linha .seta{width:30px!important;height:30px!important}
-  .gal>.seta svg,#cmpGal>.seta svg,.qd-linha .seta svg{width:14px!important;height:14px!important}
+@media(min-width:861px){.gal>.seta,.qd-linha .seta{width:30px!important;height:30px!important}
+  .gal>.seta svg,.qd-linha .seta svg{width:14px!important;height:14px!important}
   .qd-peek{display:none}}
 @media(max-width:860px){.qd-peek{display:block;flex:0 0 26px;margin-left:8px;align-self:stretch;border-radius:12px 0 0 12px;overflow:hidden;opacity:.85;cursor:pointer}
   .qd-peek img{width:200px;max-width:none;height:100%;object-fit:cover;object-position:left center;display:block}}
@@ -1488,7 +1416,6 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .qd-leg .gal-aviao{fill:#FFE1B8!important;width:.95em!important;height:.95em!important}
 @media(min-width:861px){.qd-box .quadro{height:min(560px,calc(100vh - 240px))!important}}
 #galeria[hidden]{display:none!important}
-.cmp-mod .cmp-c.g-coco,.cmp-mod .cmp-c.g-antifadiga,.cmp-mod .cmp-c.g-conectado{grid-column:1/-1!important}
 .qd-tela{position:relative}
 .qd-tela:after{content:"";position:absolute;right:10px;top:10px;z-index:3;width:34px;height:34px;border-radius:50%;background:rgba(31,24,19,.62) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6'/%3E%3Cpath d='M20 20l-4.5-4.5M11 8.5v5M8.5 11h5'/%3E%3C/svg%3E") center/18px no-repeat;opacity:.85;pointer-events:none}
 .qd-tela > .fnum{display:none}
@@ -1536,7 +1463,6 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 /* 23/12: faixa da foto do topo menor (não compete com a foto) */
 @media(min-width:861px){.qd-leg{font-size:clamp(.95rem,1.28vw,1.16rem)!important;padding:9px 14px!important;max-width:82%;margin-left:auto!important;margin-right:auto!important}}
 .aut .aut-conf>span{max-width:700px}
-#cmpGal:has(.vazio) .seta{visibility:hidden}
 /* 23/12: selos no padrão do selo de Origem e slogans oficiais */
 .selos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;margin-top:22px;margin-bottom:14px}
 .selos li{text-align:center}
@@ -1626,7 +1552,6 @@ p.pv-tr{margin-top:16px}
   .pv-g a{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:14px;padding:11px 16px}
   .pv-g i{margin:0}
   .pv-g span{text-align:left}
-  #materiais .mat-fotos{margin-top:16px}
   .cf{grid-template-columns:1fr;gap:8px}
   main.hero .hero-cta{gap:2px!important;justify-content:center!important}
 }
@@ -1676,6 +1601,88 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   #video{padding:28px 0}
   .vk{grid-template-columns:min(270px,74vw);gap:16px}
   .vk-t{grid-row:1;width:min(420px,88vw);justify-self:center;text-align:center}.vk-t h2{margin-bottom:8px}
+}
+/* 24/12: modelos em cartões grandes, por grupo; Dupla Função em destaque */
+:root{--sec-y:clamp(34px,4vw,52px)}
+#materiais{padding-top:var(--sec-y)!important}
+#materiais .head{text-align:center;margin:0 auto 22px;max-width:860px}
+#materiais .head p.slog-e{text-align:center;margin:0 0 6px}
+#materiais .head h2{font-size:clamp(2rem,4vw,3rem)!important;line-height:1.1}
+#materiais .head p.slog-r{margin:0 0 12px}
+#materiais .head p.md-aj{font-size:1.1rem!important;line-height:1.45;color:var(--tx);margin:8px 0 0!important;font-weight:400}
+.md-g{margin:0 0 20px;padding:26px 28px 28px;border-radius:16px;background:var(--bg2);border:1px solid var(--lin)}
+.md-g h3{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.1;color:var(--tinta)}
+.md-g>p{font-size:clamp(1.12rem,1.5vw,1.3rem);line-height:1.4;color:var(--tx);font-weight:400;margin:6px 0 18px}
+.md-l{display:grid;gap:18px}
+.md-g h3+.md-l{margin-top:16px}
+.md-dupla{background:var(--lar2);border-color:var(--lar2)}
+.md-dupla h3{color:#fff;font-size:clamp(2.2rem,4.2vw,3.3rem)}
+.md-dupla>p{color:#fbe9dd}
+.md-c{display:flex;flex-direction:column;background:#fff;border-radius:12px;overflow:hidden;color:var(--tinta)}
+.md-g:not(.md-dupla) .md-c{border:1px solid var(--lin)}
+.md-f{position:relative;display:block;width:100%;padding:0;border:0;background:#e6ddd1;cursor:zoom-in;overflow:hidden;aspect-ratio:1/1}
+.md-f img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transition:transform .35s}
+.md-f:hover img{transform:scale(1.03)}
+.md-f span{position:absolute;left:10px;top:10px;background:rgba(31,24,19,.82);color:#fff;font:600 .92rem/1 Inter,system-ui,sans-serif;padding:8px 12px;border-radius:20px}
+.md-f:focus-visible{outline:3px solid var(--lar);outline-offset:-4px}
+.md-t{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:16px 18px 18px}
+.md-t h4{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.65rem;line-height:1.1}
+.md-t strong{font-size:1.08rem;font-weight:700;color:var(--lar2);margin-top:6px}
+.md-t p{font-size:1.05rem;line-height:1.42;color:#463b32;font-weight:400;margin:4px 0 14px}
+.md-t .b-lar{margin-top:auto;font-size:1rem;padding:12px 20px}
+.md-g .vin-nota{margin-top:18px}
+.vin-nota summary{cursor:pointer;font-weight:600;font-size:1.05rem;color:#8A2A10}
+.vin-nota p{margin-top:8px;font-size:1.02rem;line-height:1.5}
+@media(min-width:861px){
+  .md-dupla .md-l{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .md-outros .md-l{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .md-outros .md-f{aspect-ratio:4/3}
+  .md-vinil .md-l{grid-template-columns:1fr 1fr}
+  .md-vinil .md-c{flex-direction:row}
+  .md-vinil .md-f{width:48%;flex:none;aspect-ratio:4/5}
+  .md-vinil .md-t{justify-content:center;padding:20px 24px}
+  .md-vinil .md-t .b-lar{margin-top:6px}
+  .md-vinil h4{font-size:2rem}
+}
+@media(min-width:861px) and (max-width:1060px){.md-dupla .md-l{grid-template-columns:1fr 1fr}.md-dupla .md-f{aspect-ratio:4/3}}
+@media(max-width:860px){
+  .md-g{padding:20px 14px 14px;margin-bottom:14px}
+  .md-g h3,.md-g>p{padding:0 4px}
+  .md-g>p{margin-bottom:14px}
+  .md-l{gap:12px}
+  .md-c{flex-direction:row;min-height:200px}
+  .md-f{width:44%;flex:none;aspect-ratio:auto}
+  .md-f img{position:absolute;inset:0}
+  .md-f span{left:6px;top:6px;font-size:.86rem;padding:7px 10px}
+  .md-t{padding:14px 12px 14px 14px}
+  .md-t h4{font-size:1.5rem}
+  .md-t p{font-size:1.02rem;line-height:1.36;margin-bottom:12px}
+  .md-t .b-lar{padding:11px 16px;width:auto}
+  .md-dupla .md-c{display:block}
+  .md-dupla .md-f{width:100%;aspect-ratio:4/3}
+  .md-dupla .md-t{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center;padding:14px 16px 16px}
+  .md-dupla .md-t h4{font-size:1.75rem}
+  .md-dupla .md-t>*{grid-column:1}
+  .md-dupla .md-t p{font-size:1.08rem;margin-bottom:0}
+  .md-dupla .md-t .b-lar{grid-column:2;grid-row:1/span 3;margin:0}
+}
+/* faixa do slogan bem fina, numa linha no computador */
+.faixa-slog{padding:12px 0}
+.faixa-slog .wrap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 18px}
+.faixa-slog p{font-size:clamp(1.35rem,2.2vw,1.7rem);line-height:1.2;letter-spacing:0;margin:0}
+.faixa-slog .wrap>span{font-size:1rem}
+#objecoes .head{text-align:center;max-width:none;margin-bottom:20px}
+/* foto da fábrica ao lado dos números; dúvidas em duas colunas */
+@media(min-width:861px){
+  .aut-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:24px;margin-top:26px}
+  #objecoes .obj1{max-width:none}
+  #objecoes .obj1>div{columns:2;column-gap:40px}
+  #objecoes .oi{break-inside:avoid}
+  .aut3 .aut-2 .aut-g{grid-template-columns:1fr!important;gap:12px;margin:0;padding:0}
+  .aut-2 .aut-g>div{padding:16px 22px;justify-content:center}
+  .aut-2 .aut-g span{margin-top:4px;font-size:1.05rem;line-height:1.4;font-weight:400}
+  .aut .aut-2 .fab{max-width:none;margin:0;padding:0;display:flex;flex-direction:column}
+  .aut .aut-2 .fab img{flex:1;min-height:0;aspect-ratio:auto}
 }
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
@@ -1781,7 +1788,7 @@ function piizuLead(extra){
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro</span><svg class="pill-aviao" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><span>para todo o Brasil</span></span></div>
       <h1 class="fr rise d1">Tapetes e Capachos personalizados <em>com a sua logo, para o acesso à sua loja, condomínio, escola ou escritório.</em></h1>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t">Sob medida, produzidos na <b>Kapazi, maior fabricante de Tapetes personalizados da América Latina</b>. Layout grátis e visita técnica sem custo.</p>
+        <p class="hd-t">Sob medida, produzidos na <b>Kapazi, maior fabricante de Tapetes personalizados da América Latina</b>. Layout grátis e visita técnica.</p>
       </div>
       <div class="hero-cta rise d2"><button type="button" class="b-lar" data-montar>Monte o seu próprio pedido</button><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20um%20dos%20produtos%20do%20portf%C3%B3lio%20da%20pii-z%C3%BC%20Solu%C3%A7%C3%B5es%20para%20Pisos." target="_blank" rel="noopener" class="b-lar cta-wa">Pedir orçamento no WhatsApp</a><a href="#promocao" class="hero-lk">Ver medidas e preços da promoção</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
@@ -1891,12 +1898,14 @@ function piizuLead(extra){
     <li><div><img src="assets/img/marca/selo-producao-sustentavel.webp" alt="Selo Produção Sustentável Kapazi" width="400" height="432" loading="lazy"></div><span>Produção sustentável Kapazi</span></li>
   </ul>
   <p class="wrap selos-n">*Waterkap Clássico e Tapete Antifadiga: garantia de 3 meses.</p>
-  <div class="wrap aut-g" role="list">
+  <div class="wrap aut-2">
+  <div class="aut-g" role="list">
     <div role="listitem"><b class="fr">48+ anos</b><span>líder no mercado de Tapetes e Capachos personalizados</span></div>
     <div role="listitem" class="hn-n1"><b class="fr">Nº 1 da América Latina</b><span>Kapazi, maior fabricante de Tapetes personalizados</span></div>
     <div role="listitem" class="hn-pers"><b class="fr">Com a sua marca</b><span>sob medida, entregue em todo o Brasil</span></div>
   </div>
   <figure class="fab"><img src="assets/img/fabrica-kapazi.webp" alt="Vista aérea da fábrica da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Fábrica da Indústria Kapazi: é daqui que sai o seu Tapete ou Capacho.</figcaption></figure>
+  </div>
 </section>
 
 <!-- ===== 02 KILLER: SOLUÇÕES POR USO ===== -->
@@ -1906,27 +1915,11 @@ function piizuLead(extra){
       <p class="slog slog-e">A entrada é o cartão de visita do seu negócio e condomínio</p>
       <p class="slog-r">Tapete gasto na entrada? Está na hora de renovar.</p>
       <h2 class="fr">Escolha pelo tipo de <em>acesso</em></h2>
-      <p class="mat-dupla">Sujeira de sólidos (Linha Vinil) ou sujeira e água (<b class="fr">Dupla Função</b>, que dura bem mais). Na dúvida, a gente indica o ideal no orçamento.</p>
-      <div class="vin-nota"><b>Por que só trabalhamos com Vinil Gold e Vinil A/T?</b> Oferecemos somente essas duas linhas: Vinil <b class="nw">Gold</b> (médio tráfego) e Vinil <b class="nw">A/T</b> (alto tráfego), com matéria-prima virgem. Muitos fornecedores usam o Vinil Silver: custa menos, mas dura bem menos.</div>
+      <p class="md-aj">Na dúvida, a gente indica o ideal no orçamento.</p>
     </div>
 
-    <!-- Compare os modelos — gerado pela lista COMPARA do script -->
-    <div class="cmp-box rv">
-      <div class="cmp-t">Compare os modelos</div>
-      <div class="gal-tabs" id="cmpTop" role="group" aria-label="Tipos de retenção"></div>
-      <div class="cmp-mod" id="cmpMod"></div>
-
-    </div>
-
-    <div class="mat-fotos rv">
-      <div class="gal" id="cmpGal">
-        <button type="button" class="seta esq" id="cmpPrev" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-        <div class="gal-tr" id="cmpTr" tabindex="0" aria-label="Fotos dos modelos"></div>
-
-        <button type="button" class="seta dir" id="cmpNext" aria-label="Próximas fotos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-      </div>
-      <div class="pj-ft quero-ft"><a href="#orcamento" class="b-lar">Quero o meu orçamento</a></div>
-    </div>
+    <!-- Modelos por grupo: gerados pela lista COMPARA do script -->
+    <div id="modelos"></div>
 
     <!-- Monte o seu Tapete: autoatendimento em tela cheia (assets/montador.js) -->
     <div class="monte rv" id="monte">
@@ -2137,7 +2130,7 @@ function piizuLead(extra){
       <div class="cta-l rv">
         <div class="ft-logos orc-logos"><div class="logo"><img src="assets/img/marca/piizu-pisos-horizontal-vinil-cobre.webp" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
         <h2 class="fr">Peça o orçamento do seu Tapete ou Capacho <em>sem compromisso</em></h2>
-        <p class="cta-visita">Você também pode optar por agendar uma <b>visita técnica</b> com um dos nossos especialistas, <b>sem custo</b>.</p>
+        <p class="cta-visita">Você também pode optar por agendar uma <b>visita técnica</b> com um dos nossos consultores técnicos.</p>
         <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
       </div>
 
@@ -2905,41 +2898,15 @@ function faixaGira(tr, d){
   if(d > 0) tr.appendChild(its[0]); else tr.insertBefore(its[its.length - 1], tr.firstChild);
   if(!RM){ tr.classList.remove('gira'); void tr.offsetWidth; tr.classList.add('gira'); }
 }
-function faixaPasso(tr, d){
-  if(faixaCabe(tr)){ faixaGira(tr, d); return; }
-  var it = tr.querySelector('.gal-it:not([hidden])');
-  var w = it ? it.getBoundingClientRect().width + parseFloat(getComputedStyle(tr).columnGap || 16) : tr.clientWidth;
-  var fim = tr.scrollWidth - tr.clientWidth - 4;
-  if(d > 0 && tr.scrollLeft >= fim) tr.scrollTo({left:0});
-  else if(d < 0 && tr.scrollLeft <= 4) tr.scrollTo({left:tr.scrollWidth});
-  else tr.scrollBy({left:d * w});
-}
 
 /* =========================================================
    COMPARA — dobra 2: tipos de contenção, modelos e fotos.
    Para acrescentar fotos, inclua {src, alt} em fotos.
    ========================================================= */
 var COMPARA = [
-  {id:'solidos', nome:'Função Única: Produzido no Vinil (PVC) — Retém sólidos.',
+  {id:'dupla', nome:'Dupla Função', frase:'Retém sólidos e líquidos. Dura bem mais.',
    modelos:[
-    {nome:'Vinil Gold', tag:'“Tráfego médio”', itens:['Para acessos de circulação moderada'], fotos:[
-     {src:'assets/img/galeria/tratada-T01.webp', alt:'Capacho de vinil vermelho Condomínio Rio Tejo no piso do elevador'},
-     {src:'assets/img/galeria/portfolio-153.webp', alt:'Capacho de vinil azul Del Paine no hall da escada'},
-     {src:'assets/img/galeria/cli-boomway.webp', alt:'Capachos de vinil BoomWay Fast Market na entrada do mercado'},
-     {src:'assets/img/galeria/portfolio-074.webp', alt:'Capacho de vinil Padaria e Confeitaria Yassu'},
-     {src:'assets/img/galeria/tratada-T03.webp', alt:'Capacho de vinil Grupo Rodoxisto na entrada envidraçada'},
-     {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'}
-    ]},
-    {nome:'Vinil A/T', tag:'Alto tráfego', itens:['Para acessos de grande circulação'], fotos:[
-     {src:'assets/img/galeria/vinil-supermercado-acougue.webp', alt:'Capacho de vinil vermelho diante da vitrine refrigerada do supermercado'},
-     {src:'assets/img/galeria/vinil-passarela-supermercado.webp', alt:'Passarela de vinil vermelho no corredor do supermercado'},
-     {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
-     {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'}
-    ]}
-   ]},
-  {id:'dupla', nome:'Dupla Função: Produzido em 4 opções — Retém sólidos e líquidos.',
-   modelos:[
-    {nome:'Cleankap', tag:'Personalizável', itens:['Personalizável com logo','27 cores','Fica rente ao chão e não enrosca na porta'], fotos:[
+    {nome:'Cleankap', destaque:'Com a sua logo', texto:'27 cores. Fica rente ao chão e não enrosca na porta.', capa:'assets/img/galeria/cli-condominio-royal.webp', pos:'50% 100%', fotos:[
      {src:'assets/img/galeria/cleankap-satelite-flex.webp', alt:'Tapete Cleankap com satélite e borda Flex preta'},
      {src:'assets/img/galeria/cleankap-rio-da-vida.webp', alt:'Tapete Cleankap Rio da Vida na porta de vidro'},
      {src:'assets/img/galeria/cli-condominio-royal.webp', alt:'Tapete Cleankap Condomínio Royal na entrada envidraçada'},
@@ -2951,13 +2918,13 @@ var COMPARA = [
      {src:'assets/img/galeria/cli-contabilidade-paulista.webp', alt:'Tapete Contabilidade Paulista na recepção'},
      {src:'assets/img/galeria/tratada-T37.webp', alt:'Tapete Sicoob Credicanoinhas'}
     ]},
-    {nome:'Waterkap', tag:'Cores variadas', itens:['Mais de 12 cores','Não aplica logo'], fotos:[
+    {nome:'Waterkap', destaque:'12 cores', texto:'Cor lisa, não aplica logo.', capa:'assets/img/galeria/tratada-F022.webp', fotos:[
      {src:'assets/img/galeria/tratada-F015.webp', alt:'Cartela de cores do Tapete Waterkap'},
      {src:'assets/img/galeria/waterkap-passadeira-grafite.webp', alt:'Passadeira Waterkap grafite no corredor de entrada'},
      {src:'assets/img/galeria/tratada-F022.webp', alt:'Passadeira Waterkap azul no corredor de vidro'},
      {src:'assets/img/galeria/tratada-F178.webp', alt:'Tapete Waterkap grafite em quadriculado no corredor de entrada'}
     ]},
-    {nome:'Waterkap Elite', tag:'Premium', itens:['O mais robusto da linha','Mais denso, pesado e resistente','Preto, grafite e marrom, com borda Flex'], fotos:[
+    {nome:'Waterkap Elite', destaque:'Premium', texto:'O mais robusto da linha. Preto, grafite e marrom.', capa:'assets/img/galeria/elite-hall-hotel.webp', pos:'50% 78%', fotos:[
      {src:'assets/img/galeria/elite-amostras-cores.webp', alt:'Amostras do Tapete Waterkap Elite com desenho espinha de peixe'},
      {src:'assets/img/galeria/elite-amostras-chevron.webp', alt:'Duas amostras do Tapete Waterkap Elite lado a lado'},
      {src:'assets/img/galeria/elite-marrom-entrada.webp', alt:'Tapete Waterkap Elite marrom com borda Flex na entrada do prédio'},
@@ -2965,7 +2932,7 @@ var COMPARA = [
      {src:'assets/img/galeria/elite-grafite-auditorio.webp', alt:'Tapete Waterkap Elite grafite na porta do auditório'},
      {src:'assets/img/galeria/elite-hall-hotel.webp', alt:'Tapete Waterkap Elite no hall de entrada'}
     ]},
-    {nome:'Tapete Duo', tag:'Cor única', itens:['Não personalizável com logo','Cor única'], fotos:[
+    {nome:'Tapete Duo', destaque:'Cor única', texto:'Em dia de chuva, absorve até 4 litros por m².', capa:'assets/img/galeria/duo-elevador.webp', fotos:[
      {src:'assets/img/galeria/duo-provador.webp', alt:'Tapete Duo sob medida no provador'},
      {src:'assets/img/galeria/duo-elevador.webp', alt:'Tapete Duo cobrindo o piso do elevador'},
      {src:'assets/img/galeria/novo-duo-entrada.webp', alt:'Tapetes Duo cinza com borda na entrada'},
@@ -2977,9 +2944,29 @@ var COMPARA = [
      {src:'assets/img/galeria/duo-entrada-loja.webp', alt:'Tapete Duo na porta de uma loja'}
     ]}
    ]},
-  {id:'conectado', nome:'Tapete Conectado (corporativo)',
+  {id:'vinil', nome:'Vinil', frase:'Retém a sujeira sólida. Com a sua logo e 12 meses de garantia.',
    modelos:[
-    {nome:'Tapete Conectado', tag:'Corporativo', itens:['Réguas de alumínio com carpete que retém a sujeira','Para shoppings, centros comerciais e condomínios de alto padrão'], fotos:[
+    {nome:'Vinil Gold', destaque:'Médio tráfego', texto:'Para acessos de circulação moderada.', capa:'assets/img/galeria/tratada-T01.webp', fotos:[
+     {src:'assets/img/galeria/tratada-T01.webp', alt:'Capacho de vinil vermelho Condomínio Rio Tejo no piso do elevador'},
+     {src:'assets/img/galeria/portfolio-153.webp', alt:'Capacho de vinil azul Del Paine no hall da escada'},
+     {src:'assets/img/galeria/cli-boomway.webp', alt:'Capachos de vinil BoomWay Fast Market na entrada do mercado'},
+     {src:'assets/img/galeria/portfolio-074.webp', alt:'Capacho de vinil Padaria e Confeitaria Yassu'},
+     {src:'assets/img/galeria/tratada-T03.webp', alt:'Capacho de vinil Grupo Rodoxisto na entrada envidraçada'},
+     {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'}
+    ]},
+    {nome:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/vinil-passarela-supermercado.webp', pos:'50% 100%', fotos:[
+     {src:'assets/img/galeria/vinil-supermercado-acougue.webp', alt:'Capacho de vinil vermelho diante da vitrine refrigerada do supermercado'},
+     {src:'assets/img/galeria/vinil-passarela-supermercado.webp', alt:'Passarela de vinil vermelho no corredor do supermercado'},
+     {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
+     {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'}
+    ]}
+   ]},
+  {id:'outros', nome:'Para cada necessidade', frase:'',
+   modelos:[
+    {nome:'Capacho de Fibra de Coco', destaque:'Fibra natural', texto:'Personalizável com logo ou texto.', capa:'assets/img/galeria/fibra-coco-mg-brasil.webp', pos:'50% 70%', fotos:[
+     {src:'assets/img/galeria/fibra-coco-mg-brasil.webp', alt:'Capacho de fibra de coco MG Brasil na escada de entrada'}
+    ]},
+    {nome:'Tapete Conectado', destaque:'Corporativo', texto:'Para shoppings, centros comerciais e condomínios de alto padrão.', capa:'assets/img/conectado/conectado-mercado-catracas.webp', pos:'50% 80%', fotos:[
      {src:'assets/img/conectado/conectado-mercado-catracas.webp', alt:'Tapete Conectado com moldura de alumínio na entrada do mercado, junto às catracas'},
      {src:'assets/img/conectado/conectado-detalhe-etiqueta.webp', alt:'Detalhe das faixas e da etiqueta Tapete Conectado Kapazi'},
      {src:'assets/img/conectado/conectado-hall-porcelanato.webp', alt:'Tapete Conectado embutido no porcelanato preto do hall'},
@@ -2990,11 +2977,8 @@ var COMPARA = [
      {src:'assets/img/conectado/conectado-textura.webp', alt:'Textura das faixas felpudas entre os perfis de alumínio'},
      {src:'assets/img/conectado/conectado-passadeira-condominio.webp', alt:'Passadeira Tapete Conectado longa na entrada de condomínio'},
      {src:'assets/img/conectado/conectado-passadeira-emporio.webp', alt:'Passadeira Tapete Conectado na entrada do empório'}
-    ]}
-   ]},
-  {id:'antifadiga', nome:'Tapete Antifadiga',
-   modelos:[
-    {nome:'Tapete Antifadiga', tag:'Ergonômico', itens:['Conforto para quem trabalha em pé','Preto com faixas amarelas'], fotos:[
+    ]},
+    {nome:'Tapete Antifadiga', destaque:'Ergonômico', texto:'Conforto para quem trabalha em pé.', capa:'assets/img/antifadiga/antifadiga-fabrica.webp', pos:'35% 100%', fotos:[
      {src:'assets/img/antifadiga/antifadiga-fabrica.webp', alt:'Tapete Antifadiga Kapazi preto com faixas amarelas na frente da máquina injetora, com operador em pé'},
      {src:'assets/img/antifadiga/antifadiga-produto.webp', alt:'Tapete Antifadiga Kapazi preto com faixas amarelas, visto de cima'},
      {src:'assets/img/antifadiga/antifadiga-industria.webp', alt:'Tapete Antifadiga em uso na indústria'},
@@ -3003,63 +2987,36 @@ var COMPARA = [
      {src:'assets/img/antifadiga/antifadiga-folder.webp', alt:'Folder do Tapete Antifadiga Kapazi com características e aplicações'},
      {src:'assets/img/antifadiga/antifadiga-arte.webp', alt:'Arte Ergonomia e conforto ao seu ambiente, Tapete Antifadiga'}
     ]}
-   ]},
-  {id:'coco', nome:'Capachos de Fibra de Coco',
-   modelos:[
-    {nome:'Capacho de Fibra de Coco', tag:'Fibra natural', itens:['Fibra natural de coco','Personalizável com logo ou texto'], fotos:[
-    ]}
    ]}
 ];
-/* CID = tipo de contenção escolhido; CMID = modelo escolhido (-1 = todos do tipo) */
-var CID = COMPARA[0].id, CMID = 0, cmpTr = document.getElementById('cmpTr');
-function cmpSetas(){ document.getElementById('cmpGal').classList.remove('sem-setas'); /* setas sempre visíveis */ faixaEncaixa(cmpTr, 1); }
-function cmpRender(){
-  var C = null;
-  for(var i=0;i<COMPARA.length;i++){ if(COMPARA[i].id===CID) C = COMPARA[i]; }
-  var top = document.getElementById('cmpTop');
-  top.innerHTML = '';
-  COMPARA.forEach(function(X){
-    var b = document.createElement('button');
-    b.type = 'button'; b.className = 'ab' + (X.id === CID && CMID < 0 ? ' on' : '');
-    b.setAttribute('aria-pressed', X.id === CID && CMID < 0 ? 'true' : 'false');
-    b.textContent = X.nome;
-    b.addEventListener('click', function(){ CID = X.id; CMID = -1; cmpRender(); });
-    top.appendChild(b);
-  });
-  /* todos os modelos aparecem juntos; clicar num modelo mostra só as fotos dele */
-  var mod = document.getElementById('cmpMod');
-  mod.innerHTML = COMPARA.map(function(X){
-    return '<div class="cmp-gr' + (X.id === CID ? ' on' : '') + '">' + esc(X.nome) + '</div>' + X.modelos.map(function(M, k){
-      var on = X.id === CID && (CMID < 0 || CMID === k);
-      var sel = X.id === CID && CMID === k;
-      return '<button type="button" class="cmp-c g-' + esc(X.id) + (on ? ' on' : '') + (sel ? ' sel' : '') + '" data-g="' + esc(X.id) + '" data-k="' + k + '" aria-pressed="' + sel + '"><span class="tag">' + esc(M.tag) + '</span><b class="fr">' + esc(M.nome) + '</b><ul>' +
-        M.itens.map(function(t){ return '<li><i>◦</i><span>' + esc(t) + '</span></li>'; }).join('') + '</ul>' + (M.fotos.length ? '<span class="cmp-ver">Ver fotos →</span>' : '') + '</button>';
-    }).join('');
-  }).join('');
-  mod.style.removeProperty('--cmp-h');
-  requestAnimationFrame(function(){ var mx = 0; mod.querySelectorAll('.cmp-c').forEach(function(c){ mx = Math.max(mx, c.offsetHeight); }); if(mx && window.innerWidth > 1060) mod.style.setProperty('--cmp-h', mx + 'px'); });
-  mod.querySelectorAll('.cmp-c').forEach(function(b){
-    b.addEventListener('click', function(){
-      CID = b.getAttribute('data-g'); CMID = +b.getAttribute('data-k'); cmpRender();
-      var nm = (COMPARA.filter(function(X){ return X.id === CID; })[0] || {modelos:[]}).modelos[CMID];
-      var fl = document.getElementById('fLinha');
-      if(nm && fl) [].forEach.call(fl.options, function(o){ if(o.text.indexOf(nm.nome) === 0) fl.value = o.text; });
-      if(window.innerWidth <= 1060) document.getElementById('cmpGal').scrollIntoView({behavior: RM ? 'auto' : 'smooth', block:'center'});
-    });
-  });
-  var fotos = CMID >= 0 ? C.modelos[CMID].fotos : [].concat.apply([], C.modelos.map(function(M){ return M.fotos; }));
-  cmpTr.setAttribute('aria-label', 'Fotos: ' + (CMID >= 0 ? C.modelos[CMID].nome : C.nome));
-  cmpTr.innerHTML = fotos.length ? fotos.map(function(F){
-    return '<div class="ph gal-it"><img src="' + esc(F.src) + '" alt="' + esc(F.alt) + '" width="864" height="1080" loading="lazy"></div>';
-  }).join('') : '<div class="ln-vazio">' + C.modelos.map(function(M){ return '<b>' + esc(M.nome) + '</b><br>' + M.itens.map(esc).join('<br>'); }).join('<br>') + '</div>';
-  cmpTr.classList.toggle('vazio', !fotos.length);
-  cmpTr.scrollLeft = 0;
-  cmpSetas();
-}
-cmpRender();
-window.addEventListener('resize', cmpSetas);
-document.getElementById('cmpPrev').addEventListener('click', function(){ faixaPasso(cmpTr, -1); });
-document.getElementById('cmpNext').addEventListener('click', function(){ faixaPasso(cmpTr, 1); });
+/* cartão: foto grande (abre as fotos do modelo), nome, um destaque e uma frase */
+var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos somente essas duas linhas: Vinil <b class="nw">Gold</b> (médio tráfego) e Vinil <b class="nw">A/T</b> (alto tráfego), com matéria-prima virgem. Muitos fornecedores usam o Vinil Silver: custa menos, mas dura bem menos.</p></details>';
+/* anota a escolha na mensagem do formulário, sem apagar o que a pessoa escreveu */
+window.anotaPedido = function(txt){
+  var o = document.getElementById('fObs'), v = o.value.trim();
+  if(!v || /^(Promoção de Verão|Quero): [^\n]*$/.test(v)) o.value = txt;
+};
+var modelos = document.getElementById('modelos');
+modelos.innerHTML = COMPARA.map(function(X, g){
+  return '<div class="md-g md-' + X.id + '"><h3>' + esc(X.nome) + '</h3>' + (X.frase ? '<p>' + esc(X.frase) + '</p>' : '') + '<div class="md-l">' + X.modelos.map(function(M, k){
+    var n = M.fotos.length;
+    return '<article class="md-c"><button type="button" class="md-f" data-g="' + g + '" data-k="' + k + '" aria-label="Ver fotos: ' + esc(M.nome) + '"' + (M.pos ? ' style="--pos:' + M.pos + '"' : '') + '><img src="' + esc(M.capa) + '" alt="" loading="lazy"><span>' + (n > 1 ? 'Ver ' + n + ' fotos' : 'Ver foto') + '</span></button>' +
+      '<div class="md-t"><h4>' + esc(M.nome) + '</h4><strong>' + esc(M.destaque) + '</strong><p>' + esc(M.texto) + '</p><a href="#orcamento" class="b-lar" data-linha="' + esc(M.nome) + '">Quero este</a></div></article>';
+  }).join('') + '</div>' + (X.id === 'vinil' ? NOTA_VINIL : '') + '</div>';
+}).join('');
+modelos.addEventListener('click', function(e){
+  var f = e.target.closest('.md-f'), a = e.target.closest('[data-linha]');
+  if(f){
+    var M = COMPARA[+f.getAttribute('data-g')].modelos[+f.getAttribute('data-k')];
+    window.piizuLb(M.fotos, Math.max(0, M.fotos.findIndex(function(F){ return F.src === M.capa; })));
+  }
+  /* "Quero este" já deixa o modelo escolhido no formulário e na mensagem */
+  if(a){
+    var fl = document.getElementById('fLinha'), nome = a.getAttribute('data-linha');
+    [].some.call(fl.options, function(o){ if(o.text === nome || o.text.indexOf(nome + ' (') === 0){ fl.value = o.text; return true; } });
+    anotaPedido('Quero: ' + nome);
+  }
+});
 document.addEventListener('click', function(e){
   var a = e.target.closest && e.target.closest('[data-produto]');
   if(a) escolheProduto(a.getAttribute('data-produto'));
@@ -3336,8 +3293,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
 /* ===== Promoção: tocar numa medida anota a medida na mensagem do formulário ===== */
 document.addEventListener('click', function(e){
   var a = e.target.closest && e.target.closest('a[data-promo]'); if(!a) return;
-  var o = document.getElementById('fObs'), v = o.value.trim();
-  if(!v || v.indexOf('Promoção de Verão:') === 0) o.value = a.getAttribute('data-promo');
+  window.anotaPedido(a.getAttribute('data-promo'));
 });
 
 /* ============ conversão: clique nos botões que abrem o WhatsApp direto ============ */
