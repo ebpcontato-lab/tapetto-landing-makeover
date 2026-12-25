@@ -1567,6 +1567,44 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .topo-float span{display:none}
   .pv-b a{padding-left:14px!important;padding-right:14px!important;font-size:.84rem!important}
 }
+/* 24/12: Promoção de Verão com cartaz: sol girando e o toldo trocando de cor */
+@font-face{font-family:'Inter Verao';src:url(assets/fonts/inter-display-black-verao.woff2) format('woff2');font-weight:900;font-display:swap}
+#promocao{background:linear-gradient(#FFE3A0,#FFF1CF 45%,var(--bg))}
+.vr{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:36px;align-items:center}
+.vr-p{border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(120,40,0,.28);background:#c90d10}
+.vr-t{position:relative;overflow:hidden;padding:20px 24px 22px;background:linear-gradient(#c90d10 40%,#e5480f 78%,#ffa51f)}
+#promocao .vr-t h2{position:relative;font-family:'Inter Verao','Inter',sans-serif;font-weight:900;font-size:1.5rem;line-height:1.05;letter-spacing:-.01em;color:#fff;text-align:left}
+#promocao .vr-t h2 b{display:block;font-weight:900;font-size:4.3rem;line-height:.98;letter-spacing:-.03em;text-transform:uppercase;color:#ffd21f}
+#promocao .vr-t h2 b{margin-top:.1em}
+.vr-t h2 b span{position:absolute;opacity:0}
+#promocao .vr-t h2 em{font-style:normal;color:#fff}
+.vr-s{position:absolute;right:20px;top:50%;width:150px;height:150px;margin-top:-78px;fill:#ffc91f}
+.vr-s g{animation:vrGira 40s linear infinite}
+.vr-c{position:relative;overflow:hidden;aspect-ratio:1080/928}
+.vr-c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vr-c img+img{opacity:0;animation:vrTroca 9s ease-in-out infinite}
+.vr-c:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(255,236,170,.5) 50%,transparent 58%);transform:translateX(-100%);animation:vrLuz 4.5s ease-in-out infinite}
+@keyframes vrGira{to{transform:rotate(360deg)}}
+@keyframes vrTroca{0%,40%{opacity:0}50%,90%{opacity:1}100%{opacity:0}}
+@keyframes vrLuz{0%,55%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){.vr-s g,.vr-c img+img,.vr-c:after{animation:none}}
+.vr-d .pv-ch{padding:0;margin:0 0 8px;font-size:clamp(1.35rem,2.1vw,1.75rem)}
+.vr-d .pv-l{margin:0 auto 14px}
+#promocao .vr-d .pv-g{grid-template-columns:1fr;gap:7px}
+#promocao .vr-d .pv-g a{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:16px;padding:7px 18px}
+#promocao .pv-g li{border-color:#f3c667}
+#promocao .pv-c{margin-top:22px}
+#promocao .pv-g span{text-align:left;white-space:nowrap}#promocao .pv-g i{margin:0;white-space:nowrap}
+#promocao .pv-g b,#promocao .pv-g i{color:#b80c0e}
+#promocao .pv-b .b-lar{background:#c90d10}#promocao .pv-b .b-lar:hover{background:#a5080b}
+@media(max-width:860px){
+  .vr{grid-template-columns:minmax(0,520px);justify-content:center;gap:18px}
+  .vr-t{padding:16px 18px 18px}
+  #promocao .vr-t h2{font-size:clamp(1.1rem,5.4vw,1.5rem)}
+  #promocao .vr-t h2 b{font-size:min(14vw,4.3rem)}
+  #promocao .vr-t h2 em{font-size:min(4.3vw,1.5rem)}
+  .vr-s{width:min(25vw,136px);height:min(25vw,136px);right:12px;top:12px;margin-top:0}
+}
 /* 24/12: Tapete liso abaixo da Promoção de Verão; o vídeo só baixa quando a dobra aparece na tela */
 #tapete-liso{padding:36px 0 40px;background:var(--bg2);border-top:1px solid var(--lin);border-bottom:1px solid var(--lin)}
 .tl{display:grid;grid-template-columns:minmax(0,400px) minmax(0,560px);gap:44px;align-items:center;justify-content:center}
@@ -1607,6 +1645,7 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .tl-t ul{grid-template-columns:1fr 1fr;gap:6px}
   .tl-t li{padding:7px 12px}
 }
+@media(max-width:360px){#promocao .vr-d .pv-g a{gap:10px;padding:7px 12px}}
 @media(max-width:400px){.tl-b{grid-template-columns:1fr}}
 /* 23/12: vídeo da Indústria Kapazi abaixo da promoção; só baixa quando a pessoa toca no play */
 #video{padding:40px 0}
@@ -1814,7 +1853,7 @@ function piizuLead(extra){
   </div>
 </header>
 
-<!-- ===== PROMOÇÃO DE VERÃO: faixa (para encerrar a promoção, apagar esta faixa, a seção #promocao e a frase .pv-ch logo acima dela) ===== -->
+<!-- ===== PROMOÇÃO DE VERÃO: faixa (para encerrar a promoção, apagar esta faixa e a seção #promocao) ===== -->
 <a class="promo-fx" href="#promocao"><b>Promoção de Verão:</b> Tapete personalizado a partir de R$ 89. <u>Ver medidas e preços</u></a>
 
 <!-- ===== 01 HERO ===== -->
@@ -1849,18 +1888,22 @@ function piizuLead(extra){
 
 </main>
 
-<!-- ===== CLIENTES (logos) — troque as imagens na lista CLIENTES do script ===== -->
-<div class="cli" aria-label="Clientes atendidos">
-  <div class="cli-t">Quem já confia e recepciona com Tapetes e Capachos <span class="nw">pii-zü</span> Pisos:</div>
-  <div class="cli-mq"><div class="cli-tr" id="cliT"></div></div>
-  <p class="cli-av"><span class="str">★★★★★</span> Dezenas de clientes satisfeitos. <a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações no Google</a></p>
-</div>
-
 <!-- ===== PROMOÇÃO DE VERÃO ===== -->
-<p class="pv-ch fr">Ainda recepciona seu cliente com papelão ou saco de pano?</p>
 <section id="promocao" aria-label="Promoção de Verão">
   <div class="wrap">
-    <h2 class="fr">Promoção de Verão: <em>Tapete com a sua marca</em></h2>
+    <div class="vr">
+    <div class="vr-p">
+      <div class="vr-t">
+        <svg class="vr-s" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="50"/><g><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(0.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(22.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(45.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(67.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(90.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(112.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(135.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(157.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(180.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(202.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(225.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(247.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(270.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(292.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(315.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(337.5)"/></g></svg>
+        <h2>Promoção de <b>Verão<span>:</span></b> <em>Tapete com a sua marca</em></h2>
+      </div>
+      <div class="vr-c">
+        <img src="assets/img/verao/toldo-vermelho.webp" alt="Tapete vermelho escrito Sua Marca Aqui na porta de um comércio com toldo vermelho, a partir de R$ 89 no tamanho 60x40 cm" width="1080" height="928" loading="lazy">
+        <img src="assets/img/verao/toldo-preto.webp" alt="O mesmo Tapete na cor preta, com toldo preto" width="1080" height="928" loading="lazy">
+      </div>
+    </div>
+    <div class="vr-d">
+    <p class="pv-ch fr">Ainda recepciona seu cliente com papelão ou saco de pano?</p>
     <p class="pv-l">Vinil Gold, linha profissional Kapazi para médio tráfego. Borda pintada e borda rebaixada, cortesia da casa. Criação de layout grátis.</p>
     <ul class="pv-g">
       <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 60x40 cm (R$ 89)"><span>60x40 cm</span><b class="fr">R$ 89</b><i>Pedir este</i></a></li>
@@ -1869,6 +1912,10 @@ function piizuLead(extra){
       <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 120x60 cm (R$ 267)"><span>120x60 cm</span><b class="fr">R$ 267</b><i>Pedir este</i></a></li>
       <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 140x80 cm (R$ 415)"><span>140x80 cm</span><b class="fr">R$ 415</b><i>Pedir este</i></a></li>
     </ul>
+    <div class="pv-b"><a href="#orcamento" class="b-lar">Quero o meu Tapete da promoção</a></div>
+    <p class="slog pv-tr">Traga a sua marca para a <span class="nw">pii-zü</span> Pisos</p>
+    </div>
+    </div>
     <div class="pv-c">
       <div>
         <h3>Condições da promoção</h3>
@@ -1889,8 +1936,6 @@ function piizuLead(extra){
         <p class="pv-n" style="text-align:left">Somos distribuidora, não temos loja. Não oferecemos retirada, só entrega.</p>
       </div>
     </div>
-    <div class="pv-b"><a href="#orcamento" class="b-lar">Quero o meu Tapete da promoção</a></div>
-    <p class="slog pv-tr">Traga a sua marca para a <span class="nw">pii-zü</span> Pisos</p>
     <p class="pv-n">Preços válidos só para as medidas anunciadas. Outras medidas: peça o orçamento.</p>
     <p class="slog">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais</p>
   </div>
@@ -1960,6 +2005,13 @@ function piizuLead(extra){
     </div>
   </div>
 </section>
+
+<!-- ===== CLIENTES (logos) — troque as imagens na lista CLIENTES do script ===== -->
+<div class="cli" aria-label="Clientes atendidos">
+  <div class="cli-t">Quem já confia e recepciona com Tapetes e Capachos <span class="nw">pii-zü</span> Pisos:</div>
+  <div class="cli-mq"><div class="cli-tr" id="cliT"></div></div>
+  <p class="cli-av"><span class="str">★★★★★</span> Dezenas de clientes satisfeitos. <a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações no Google</a></p>
+</div>
 
 <!-- ===== VÍDEO DA INDÚSTRIA KAPAZI ===== -->
 <section id="video" aria-label="Vídeo da Indústria Kapazi">
