@@ -1678,6 +1678,20 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .vk{grid-template-columns:min(270px,74vw);gap:16px}
   .vk-t{grid-row:1;width:min(420px,88vw);justify-self:center;text-align:center}.vk-t h2{margin-bottom:8px}
 }
+/* vídeo no meio: texto à esquerda, título à direita */
+.vk-e{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.2;color:var(--tinta);text-wrap:balance}
+.vk-e b{font-weight:inherit;color:var(--lar)}
+.vk-e small{display:block;margin-top:10px;font-family:inherit;font-size:.62em;line-height:1.4;text-wrap:balance}
+.vk-e strong{display:block;margin-top:16px;font-weight:inherit;color:var(--lar)}
+@media(min-width:861px){
+  .vk-3{grid-template-columns:minmax(0,1fr) 270px minmax(0,1fr)}
+  .vk-3 .vk-e{text-align:right}
+}
+@media(max-width:860px){
+  .vk-3 .vk-t{grid-row:auto;order:-2}
+  .vk-3 .vk-e{order:-1;width:min(420px,88vw);justify-self:center;text-align:center}
+  .vk-e small{margin-top:6px}.vk-e strong{margin-top:10px}
+}
 /* 24/12: modelos em cartões grandes, por grupo; Dupla Função em destaque */
 :root{--sec-y:clamp(34px,4vw,52px)}
 #materiais{padding-top:var(--sec-y)!important}
@@ -2033,14 +2047,14 @@ function piizuLead(extra){
 
 <!-- ===== VÍDEO DA INDÚSTRIA KAPAZI ===== -->
 <section id="video" aria-label="Vídeo da Indústria Kapazi">
-  <div class="wrap vk">
+  <div class="wrap vk vk-3">
+    <p class="vk-e fr">Seu Tapete produzido por quem mais conhece do assunto: <b>Kapazi,</b> <small>a maior fábrica de Tapetes personalizados da América Latina.</small> <strong>Dê o play e confira.</strong></p>
     <div class="vk-q" id="vkQ">
       <img src="assets/video/kapazi/tapete-vinil-capa.webp" alt="Pilha de Tapetes personalizados dentro da Indústria Kapazi" width="480" height="848" loading="lazy">
       <button type="button" class="vk-p" id="vkP" aria-label="Assistir ao vídeo da Indústria Kapazi, 1 minuto, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><span>Assistir ao vídeo (1 min)</span></button>
     </div>
     <div class="vk-t">
       <h2 class="fr">Não é qualquer fornecedor: <em>a <span class="nw">pii-zü</span> Pisos tem o respaldo da Indústria Kapazi</em></h2>
-      <p>Seu Tapete produzido na Kapazi, a maior fábrica de Tapetes personalizados da América Latina.</p>
     </div>
   </div>
 </section>
