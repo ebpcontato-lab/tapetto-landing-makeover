@@ -34,6 +34,18 @@ export function logoContentType(name: string): string | null {
   return extension ? TYPES[extension] : null;
 }
 
+/** Public values of the site's storage and the visitor's headers for it, or null if missing. */
+export function logoStorage(): { url: string; headers: Record<string, string> } | null {
+  const url = process.env["SUPABASE_URL"] || import.meta.env["VITE_SUPABASE_URL"];
+  const key =
+    process.env["SUPABASE_PUBLISHABLE_KEY"] || import.meta.env["VITE_SUPABASE_PUBLISHABLE_KEY"];
+  if (!url || !key) return null;
+  return {
+    url: `${url}/storage/v1/object`,
+    headers: { apikey: key, ...(key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` }) },
+  };
+}
+
 /** Reads a request body, giving up as soon as it passes the limit. */
 export async function readLimited(
   body: ReadableStream<Uint8Array> | null,
