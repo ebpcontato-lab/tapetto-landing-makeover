@@ -1605,14 +1605,15 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   #promocao .vr-t h2 em{font-size:min(4.3vw,1.5rem)}
   .vr-s{width:min(25vw,136px);height:min(25vw,136px);right:12px;top:12px;margin-top:0}
 }
-/* 24/12: Tapete liso abaixo da Promoção de Verão; o vídeo só baixa no toque do play */
+/* 24/12: Tapete liso abaixo da Promoção de Verão; o vídeo só baixa quando a dobra aparece na tela */
 #tapete-liso{padding:36px 0 40px;background:var(--bg2);border-top:1px solid var(--lin);border-bottom:1px solid var(--lin)}
 .tl{display:grid;grid-template-columns:minmax(0,400px) minmax(0,560px);gap:44px;align-items:center;justify-content:center}
 .tl-v{border-radius:14px;overflow:hidden;background:#E7D9C8;box-shadow:0 10px 30px rgba(31,24,19,.18)}
 .tl-v video{display:block;width:100%;height:auto;aspect-ratio:10/13;object-fit:cover;cursor:pointer}
-.tl-v #tlS{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;border:0;background:var(--tinta);color:#fff;font-size:1rem;font-weight:500;cursor:pointer}
+.tl-v #tlS{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;border:0;background:var(--tinta);color:#fff;font-size:1rem;font-weight:500;cursor:pointer}
 .tl-v #tlS:hover{background:#000}.tl-v #tlS:focus-visible{outline:3px solid var(--lar);outline-offset:-4px}
-.tl-v .on,.tl-v [aria-pressed=true] .off{display:none}.tl-v [aria-pressed=true] .on{display:inline}
+.tl-v #tlS.sem{background:var(--lar);font-size:1.12rem;font-weight:700}.tl-v #tlS.sem:hover{background:var(--lar2)}.tl-v #tlS.sem:focus-visible{outline-color:#fff}
+.tl-v .off,.tl-v .sem .on{display:none}.tl-v .sem .off{display:inline}
 /* play grande no meio do vídeo: mesmo desenho na página da grama */
 .vp-q{position:relative}
 .vp{position:absolute;inset:0;width:100%;border:0;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(20,14,10,.2);color:#fff;cursor:pointer;padding-top:9%}
@@ -1955,9 +1956,9 @@ function piizuLead(extra){
 <!-- ===== TAPETE LISO (para encerrar, apagar esta seção; o vídeo mostra os preços: trocar junto com a tabela) ===== -->
 <section id="tapete-liso" aria-label="Tapete liso">
   <div class="wrap tl">
-    <div class="tl-v"><div class="vp-q"><video id="tlV" playsinline preload="none" poster="assets/video/liso/tapete-liso-capa.webp" width="720" height="936" aria-label="Vídeo: o rolo passa e o Tapete liso muda de cor"></video>
-      <button type="button" class="vp" id="tlP" aria-label="Assistir ao vídeo do Tapete liso, 31 segundos, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
-      <button type="button" id="tlS" aria-pressed="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som (31 segundos)</span></button></div>
+    <div class="tl-v"><div class="vp-q"><video id="tlV" muted loop playsinline preload="none" poster="assets/video/liso/tapete-liso-capa.webp" width="720" height="936" aria-label="Vídeo: o rolo passa e o Tapete liso muda de cor"></video>
+      <button type="button" class="vp" id="tlP" aria-label="Assistir ao vídeo do Tapete liso, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
+      <button type="button" id="tlS" class="sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
     <div class="tl-d">
       <div class="tl-h">
         <h2 class="fr">Tapete liso, Vinil Gold, <em>linha profissional</em></h2>
@@ -3436,33 +3437,46 @@ document.getElementById('fm').addEventListener('submit', async function(e){
    O link do WhatsApp usa api.whatsapp.com para não ser trocado pela mensagem do Instagram, acima. */
 (function(){
   var v = document.getElementById('tlV'); if(!v) return;
-  /* Parado na capa, com o play grande. No toque começa do início e com som; ao pausar ou sair da tela o play volta. */
-  var base = 'assets/video/liso/tapete-liso', ua = navigator.userAgent;
+  /* Igual ao vídeo da página da grama: começa sozinho e mudo quando aparece na tela. Onde o aparelho segura
+     o vídeo (economia de bateria ou de dados), fica a capa com o play grande.
+     O primeiro play começa do início e com som; depois disso, só continua de onde parou. */
+  var base = 'assets/video/liso/tapete-liso', ua = navigator.userAgent, parado = false, ouviu = false;
   var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
   var bp = document.getElementById('tlP'), bs = document.getElementById('tlS');
-  function mostra(){
-    var capa = !v.getAttribute('src') || v.paused;
-    bp.hidden = !capa;
-    bs.setAttribute('aria-pressed', !v.muted);
-    bs.querySelector('span').textContent = capa ? 'Assistir com som (31 segundos)' : v.muted ? 'Ligar o som' : 'Desligar o som';
-  }
   function toca(){
     if(!v.getAttribute('src')) v.src = base + (safari ? '/lista.m3u8' : '.mp4');
-    v.muted = false;
-    var p = v.play(); if(p && p.catch) p.catch(mostra);
-    bs.focus({preventScroll:true});
+    var p = v.play(); if(p && p.catch) p.catch(function(){ if(v.paused){ bp.hidden = false; barra(); } });
   }
-  bp.addEventListener('click', toca);
-  bs.addEventListener('click', function(){ if(v.paused) toca(); else v.muted = !v.muted; });
-  v.addEventListener('click', function(){ if(v.paused) toca(); else v.pause(); });
-  ['play','pause','volumechange'].forEach(function(e){ v.addEventListener(e, mostra); });
-  /* no fim, volta para a capa */
-  v.addEventListener('ended', function(){ v.removeAttribute('src'); v.load(); v.muted = false; mostra(); });
-  /* outro vídeo da página começou: este para */
-  document.addEventListener('play', function(e){ if(e.target !== v) v.pause(); }, true);
+  function comSom(){
+    parado = false;
+    if(!ouviu){ ouviu = true; if(v.currentTime) v.currentTime = 0; }
+    v.muted = false; toca();
+  }
+  function barra(){
+    bs.className = v.muted ? 'sem' : '';
+    bs.querySelector('span').textContent = !v.muted ? 'Desligar o som' : bp.hidden ? 'Ligar o som' : 'Assistir com som';
+  }
+  bp.addEventListener('click', comSom);
+  bs.addEventListener('click', function(){
+    if(!v.muted) v.muted = true;
+    else if(!bp.hidden) comSom();
+    else { ouviu = true; v.muted = false; }
+  });
+  v.addEventListener('click', function(){ parado = true; v.pause(); });
+  v.addEventListener('volumechange', barra);
+  /* o play só some quando o vídeo anda de verdade */
+  v.addEventListener('playing', function(){ bp.hidden = true; barra(); });
+  v.addEventListener('pause', function(){ bp.hidden = false; barra(); });
+  /* um vídeo por vez na página */
+  document.addEventListener('play', function(e){
+    if(e.target !== v){ parado = true; v.pause(); }
+    else document.querySelectorAll('.vk-q video').forEach(function(o){ o.pause(); });
+  }, true);
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){
-    if(!es[es.length-1].isIntersecting) v.pause();
-  },{threshold:.1}).observe(v);
+    if(!es[es.length-1].isIntersecting) v.pause(); else if(!parado) toca();
+  },{threshold:.25}).observe(v);
+  barra();
 
   document.getElementById('tlC').addEventListener('click', function(e){
     var b = e.target.closest('button'); if(!b) return;
