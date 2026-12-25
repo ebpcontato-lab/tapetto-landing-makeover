@@ -290,3 +290,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 24/12, 23h50 (publicado com ok do cliente, 23h36) — `/grama-sintetica/`: no vídeo da promoção, a cena "Terraço" virou "Área de lazer". O arquivo mudou de nome (`grama-area-de-lazer`) para o navegador não tocar o antigo guardado; a cada troca de vídeo, usar um nome novo.
 
 - 25/12 (publicado) — `/grama-sintetica/`: vídeo da promoção sem a casinha amarela na cena Futebol, como o cliente já tinha pedido para a foto do campo (`grama-promocao-v3`).
+
+- 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: vídeo final da promoção (`grama-promocao-v7`, 39 s), com capa nova. No celular fica a capa com o play grande "Dê o play." e o vídeo só começa no toque, com som; no computador começa sozinho e mudo, com "Ligar o som" em destaque. Textos: "Eficiência no sistema de drenagem" e "proporcionando eficiência na drenagem".
