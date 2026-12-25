@@ -840,9 +840,14 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 /* grama esportiva */
 #esportiva{padding:48px 0}
 .esp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
-.esp-f{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.esp-f{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .esp-f img{width:100%;height:100%;object-fit:cover;aspect-ratio:1;border-radius:10px}
-.esp-f img:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.esp-f>img:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.esp-f img{display:block;cursor:zoom-in}
+.esp-f figure{position:relative;margin:0}
+.esp-f figure img{aspect-ratio:16/9}
+.esp-f figcaption{position:absolute;left:8px;top:8px;padding:3px 12px;border-radius:14px;background:#3a332e;color:#fff;font-size:.88rem;font-weight:500}
+.esp-f figcaption.dep{background:var(--lar)}
 .esp-t h2{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.15;margin-bottom:14px}
 .esp-t h2 em{color:var(--lar)}
 .esp-t p{font-weight:400;line-height:1.55;color:var(--tx)}
@@ -962,7 +967,7 @@ function piizuLead(extra){
         <button type="button" class="seta esq" id="qdAnt" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <div class="quadro" id="quadro" aria-roledescription="carrossel" aria-label="Fotos de grama sintética">
           <div class="qd-tela"><img id="qdImg" src="img/grama-piscina-palmeira.webp" alt="Grama sintética no quintal, no entorno da piscina" width="864" height="1080"></div>
-          <div class="qd-cont" id="qdCont" aria-live="polite">1 / 48</div>
+          <div class="qd-cont" id="qdCont" aria-live="polite">1 / 52</div>
         </div>
         <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/grama-terraco-mesas.webp"></div>
         <button type="button" class="seta dir" id="qdProx" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
@@ -1115,6 +1120,10 @@ function piizuLead(extra){
   <div class="wrap esp">
     <div class="esp-f">
       <img src="img/grama-campo-profissional.webp" alt="Campo de futebol society com grama sintética" width="864" height="1080" loading="lazy">
+      <figure><img src="img/grama-quadra-antes.webp" alt="Antes: quadra com o piso desgastado. Foto: Kapazi" width="1240" height="692" loading="lazy"><figcaption>Antes</figcaption></figure>
+      <figure><img src="img/grama-quadra-depois.webp" alt="Depois: a mesma quadra com grama sintética esportiva. Foto: Kapazi" width="1240" height="692" loading="lazy"><figcaption class="dep">Depois</figcaption></figure>
+      <img src="img/grama-campo-linhas.webp" alt="Campo com grama sintética profissional de 50 mm e linhas brancas. Foto: Kapazi" width="1080" height="1080" loading="lazy">
+      <img src="img/grama-campo-chuteira.webp" alt="Chuteira na grama sintética profissional de 50 mm, de perto. Foto: Kapazi" width="1080" height="1080" loading="lazy">
     </div>
     <div class="esp-t">
       <h2 class="fr">Campo e quadra pedem <em>grama profissional</em></h2>
@@ -1376,17 +1385,21 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(cabeProva);
 var FOTOS_GRAMA = [
   {s:'img/grama-piscina-palmeira.webp',g:'img/grama-piscina-palmeira.webp',a:"Grama sintética no quintal, no entorno da piscina",p:'piscina'},
   {s:'img/grama-terraco-mesas.webp',g:'img/grama-terraco-mesas-inteira.webp',a:"Terraço com mesas de madeira e grama sintética",p:'decoracao'},
+  {s:'img/grama-piscina-espreguicadeiras.webp',g:'img/grama-piscina-espreguicadeiras-inteira.webp',a:"Grama sintética no entorno da piscina, com espreguiçadeiras. Foto: Kapazi",p:'piscina'},
   {s:'img/grama-quintal-cerca-branca.webp',g:'img/grama-quintal-cerca-branca.webp',a:"Quintal com grama sintética, canteiros e cerca branca",p:'quintal'},
   {s:'img/grama-parquinho-amarelinha.webp',g:'img/grama-parquinho-amarelinha-inteira.webp',a:"Parquinho de condomínio com grama sintética e amarelinha",p:'parquinho'},
+  {s:'img/grama-paisagismo-antes-depois.webp',g:'img/grama-paisagismo-antes-depois-inteira.webp',a:"Antes e depois: jardim com grama sintética e escorregador. Foto: Kapazi",p:'decoracao',inteira:true},
   {s:'img/grama-frente-de-casa.webp',g:'img/grama-frente-de-casa.webp',a:"Frente de casa com faixas de grama sintética",p:'frente'},
   {s:'img/grama-parede-sala-de-jogos.webp',g:'img/grama-parede-sala-de-jogos-inteira.webp',a:"Sala de jogos com parede de grama sintética",p:'decoracao'},
   {s:'img/grama-perto-fios.webp',g:'img/grama-perto-fios-inteira.webp',a:"Fios da grama sintética vistos de perto",p:'perto'},
+  {s:'img/grama-quintal-pisantes-piscina.webp',g:'img/grama-quintal-pisantes-piscina-inteira.webp',a:"Quintal com grama sintética, pisantes e piscina. Foto: Kapazi",p:'quintal'},
   {s:'img/grama-quintal-pergolado-madeira.webp',g:'img/grama-quintal-pergolado-madeira-inteira.webp',a:"Quintal com pergolado de madeira e grama sintética",p:'quintal'},
   {s:'img/grama-piscina-gramado-verde.webp',g:'img/grama-piscina-gramado-verde-inteira.webp',a:"Gramado sintético bem verde na beira da piscina",p:'piscina'},
   {s:'img/grama-area-kids-coberta.webp',g:'img/grama-area-kids-coberta-inteira.webp',a:"Área kids coberta com grama sintética",p:'parquinho'},
   {s:'img/grama-quintal-murado.webp',g:'img/grama-quintal-murado-inteira.webp',a:"Quintal murado com grama sintética",p:'quintal'},
   {s:'img/grama-academia.webp',g:'img/grama-academia.webp',a:"Academia com piso de grama sintética"},
   {s:'img/grama-parede-corredor.webp',g:'img/grama-parede-corredor-inteira.webp',a:"Corredor com parede de grama sintética e quadros",p:'decoracao'},
+  {s:'img/grama-piscina-jardim-tropical.webp',g:'img/grama-piscina-jardim-tropical-inteira.webp',a:"Grama sintética na beira da piscina, com jardim tropical. Foto: Kapazi",p:'piscina'},
   {s:'img/grama-piscina-vista-de-cima.webp',g:'img/grama-piscina-vista-de-cima-inteira.webp',a:"Piscina grande com grama sintética em toda a volta",p:'piscina'},
   {s:'img/grama-parquinho-casa-na-arvore.webp',g:'img/grama-parquinho-casa-na-arvore-inteira.webp',a:"Casa na árvore com escorregador e grama sintética",p:'parquinho'},
   {s:'img/grama-decoracao-escada.webp',g:'img/grama-decoracao-escada-inteira.webp',a:"Escada iluminada com parede de grama sintética",p:'decoracao'},
@@ -1463,6 +1476,10 @@ quadro.addEventListener('touchend', function(e){
 });
 img.style.cursor = 'zoom-in';
 img.addEventListener('click', function(){ window.piizuLb(lista.map(function(f){ return {src:f.g, alt:f.a}; }), k); });
+
+/* fotos de campo e quadra: tocar amplia */
+var campo = Array.prototype.slice.call(document.querySelectorAll('.esp-f img'));
+campo.forEach(function(im, n){ im.addEventListener('click', function(){ window.piizuLb(campo.map(function(f){ return {src:f.getAttribute('src'), alt:f.alt}; }), n); }); });
 
 /* tocar numa espessura já deixa ela marcada no formulário */
 document.querySelectorAll('[data-esp]').forEach(function(a){

@@ -306,3 +306,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 25/12 (publicado a pedido do cliente): `/grama-sintetica/` e `/playkap/` com o mesmo modelo de selos dos Tapetes, 2 com fita nas pontas (Origem e Licenciado) e os do centro sem fita (`*-sem-fita.webp`). O topo passou de 3 para 4 selos. Na grama, embaixo, continua também o de 5 anos (50 mm).
 
 - 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: cards das espessuras em degraus (classe `pv-deg`; tirar a classe volta ao original), mostruário 12/20/30 mm no fim de "De perto", foto do shopping só em "Todas", selo de 5 anos no topo, com as legendas "Grama 12, 20 e 30 mm" e "Grama 50 mm", ampulheta com cifrão em "seu investimento dura mais" e textos ditados pelo cliente.
+
+- 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: 9 fotos oficiais do site da Kapazi (K7, K8, K10 a K16), com "Foto: Kapazi" na descrição. Antes e depois do jardim numa imagem só no carrossel; antes e depois da quadra e duas da 50 mm na seção de campo e quadra, que agora ampliam ao toque.
