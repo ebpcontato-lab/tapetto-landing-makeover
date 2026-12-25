@@ -24,6 +24,12 @@ describe('Wet-area flooring page', () => {
     }
   });
 
+  it('sends the audiences the database does not list inside the details', () => {
+    expect(html).toContain('<option>Hospital ou clínica</option>');
+    expect(html).toContain("place:(/^(Hospital|Hotel)/.test(g('fFase')) ? 'Empresa ou comércio' : g('fFase'))");
+    expect(html).toContain("Local: ' + g('fFase')");
+  });
+
   it('only references images that exist', () => {
     const files = new Set([...html.matchAll(/["'](img\/[\w./-]+\.(?:webp|jpg))["']/g)].map((m) => m[1]));
     expect(files.size).toBeGreaterThan(30);
