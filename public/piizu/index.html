@@ -3441,7 +3441,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
      Computador: começa sozinho e mudo quando aparece na tela; se o navegador segurar, fica o play.
      O primeiro play começa do início e com som; depois disso, só continua de onde parou. */
   var base = 'assets/video/liso/tapete-liso', ua = navigator.userAgent, parado = false, ouviu = false;
-  var pc = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var cel = /Android|iPhone|iPad|Mobile/.test(ua) || matchMedia('(pointer: coarse)').matches;
   var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
   var bp = document.getElementById('tlP'), bs = document.getElementById('tlS');
   function toca(){
@@ -3468,14 +3468,19 @@ document.getElementById('fm').addEventListener('submit', async function(e){
   /* o play só some quando o vídeo anda de verdade */
   v.addEventListener('playing', function(){ bp.hidden = true; barra(); });
   v.addEventListener('pause', function(){ bp.hidden = false; barra(); });
+  /* no celular não repete: no fim, volta para a capa */
+  if(cel){
+    v.loop = false;
+    v.addEventListener('ended', function(){ parado = true; ouviu = false; v.removeAttribute('src'); v.load(); v.muted = true; bp.hidden = false; barra(); });
+  }
   /* um vídeo por vez na página */
   document.addEventListener('play', function(e){
     if(e.target !== v){ parado = true; v.pause(); }
     else document.querySelectorAll('.vk-q video').forEach(function(o){ o.pause(); });
   }, true);
-  if(!pc || matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
+  if(cel || matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){
-    if(!es[es.length-1].isIntersecting){ v.pause(); if(!pc) parado = true; } else if(!parado) toca();
+    if(!es[es.length-1].isIntersecting){ v.pause(); if(cel) parado = true; } else if(!parado) toca();
   },{threshold:.25}).observe(v);
   barra();
 
