@@ -817,6 +817,8 @@ footer{padding:38px 0 26px}
 .qd-tela,.qd-tela img{position:absolute;inset:0;width:100%;height:100%}
 .qd-tela img{object-fit:cover;transition:opacity .35s}
 .qd-tela img.qd-sai{opacity:0}
+.qd-tela img.qd-int{object-fit:contain}
+.qd-fundo{position:absolute;inset:-24px;background:#1F1813 center/cover;filter:blur(18px) brightness(.75)}
 .qd-cont{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;font-size:.78rem;padding:4px 10px;border-radius:20px;z-index:2;letter-spacing:.03em}
 @media(min-width:861px){.hero-g{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:40px;align-items:start}.qd-box{position:sticky;top:90px}.quadro{aspect-ratio:auto;height:min(600px,calc(100vh - 150px))}}
 @media(max-width:860px){.qd-box{order:8;margin:18px 0 10px}}
@@ -1741,11 +1743,6 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .md-outros .md-f{aspect-ratio:4/5}
   .md-vinil .md-l{grid-template-columns:1fr 1fr}
   .md-vinil .md-f{aspect-ratio:1/1}
-  .md-pers .md-c{flex-direction:row}
-  .md-pers .md-v{flex:0 0 62%}
-  .md-pers .md-f{aspect-ratio:5/4}
-  .md-pers .md-t{justify-content:center;padding:28px 34px}
-  .md-pers .md-t .b-lar{margin-top:18px}
   .md-vinil .md-t{display:grid;grid-template-columns:1fr auto;column-gap:16px;align-items:center;padding:12px 18px 14px}
   .md-vinil .md-t>*{grid-column:1}
   .md-vinil .md-t strong{margin-top:3px}
@@ -1767,7 +1764,7 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .md-c{display:block}
   .md-v{width:100%}
   .md-f{aspect-ratio:1/1}
-  .md-outros .md-f,.md-pers .md-f{aspect-ratio:4/5}
+  .md-outros .md-f{aspect-ratio:4/5}
   .md-t{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center;padding:10px 14px 12px}
   .md-t h4{font-size:1.6rem}
   .md-t strong{margin-top:3px}
@@ -1910,7 +1907,7 @@ function piizuLead(extra){
       <div class="qd-linha">
         <button type="button" class="seta esq" id="qdAnt" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <div class="quadro" id="quadro" aria-roledescription="carrossel" aria-label="Fotos de Tapetes e Capachos instalados">
-          <div class="qd-tela"><img id="qdImg" alt="" width="864" height="1080"></div>
+          <div class="qd-tela"><div class="qd-fundo" id="qdFundo" aria-hidden="true"></div><img id="qdImg" alt="" width="864" height="1080"></div>
           <div class="qd-cont" id="qdCont" aria-live="polite"></div>
         </div>
         <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg"></div>
@@ -2161,45 +2158,6 @@ function piizuLead(extra){
 <!-- ===== 04 MATERIAIS ===== -->
 
 <!-- ===== MAIS PRODUTOS — gerado pela lista NICHOS do script ===== -->
-
-<!-- ===== GALERIA ===== -->
-<section id="galeria" hidden aria-hidden="true">
-  <div class="wrap">
-    <div class="head rv">
-
-    </div>
-    <div class="gal rv">
-      <button type="button" class="seta esq" id="galPrev" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-      <div class="gal-tr" id="galTr" tabindex="0" aria-label="Galeria de fotos">
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-dentaluni.webp" alt="Tapete DentalUni no escritório" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-t-car-imports.webp" alt="Tapete grande T-Car Imports no salão da loja de carros" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/loja-bhs-passarela.webp" alt="Passadeira vermelha com a marca BHS no corredor da loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F103.webp" alt="Tapete amarelo Liderança Bar e Restaurante" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F059.webp" alt="Tapete Stemac na porta de vidro" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-cabeludo-embalagens.webp" alt="Passadeira Cabeludo Embalagens na calçada do comércio" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-condominio-royal.webp" alt="Tapete Condomínio Royal na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-conquista-supermercados.webp" alt="Tapete vermelho Conquista Supermercados na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-162.webp" alt="Tapete Fabuloso Burger na entrada da hamburgueria" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-casa-prata.webp" alt="Tapete Casa Prata na porta de vidro" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T04.webp" alt="Passadeira longa com marcas de ferramentas e Leal no corredor da loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F030.webp" alt="Tapete infantil com astronauta na sala da escola" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-dalpet.webp" alt="Tapete DalPet na entrada do escritório" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-boomway.webp" alt="Tapetes BoomWay Fast Market na entrada do mercado" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T13.webp" alt="Tapete Vasto Restaurante na porta giratória" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T01.webp" alt="Tapete vermelho Condomínio Rio Tejo no piso do elevador" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-153.webp" alt="Tapete Del Paine junto à escada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-170.webp" alt="Passadeira Cantinho do Churrasco, Cerveja e Alegria" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-otica-aura.webp" alt="Tapete Ótica Aura na entrada da ótica" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-rosan.webp" alt="Capacho Rosan na entrada da loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F111.webp" alt="Passadeira de vinil vermelha no corredor do supermercado" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T03.webp" alt="Capacho Grupo Rodoxisto na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
-      </div>
-      <button type="button" class="seta dir" id="galNext" aria-label="Próximas fotos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-    </div>
-    <div class="pj-ft quero-ft"><a href="#orcamento" class="b-lar">Quero o meu orçamento</a></div>
-  </div>
-</section>
-
 
 <!-- ===== 10 OBJEÇÕES ===== -->
 <section id="objecoes">
@@ -3005,28 +2963,6 @@ function escolheProduto(id){
 }
 
 /* mais produtos: abas por nicho, fotos no formato da galeria e cartões de modelos */
-/* setas de uma faixa de fotos: passam um cartão; no fim volta ao começo */
-/* faixas de fotos: mostram só fotos inteiras (sem pedaço da próxima); max = limite de fotos lado a lado */
-function faixaEncaixa(tr, max){
-  tr.style.maxWidth = '';
-  var it = tr.querySelector('.gal-it:not([hidden])');
-  if(!it) return;
-  var g = parseFloat(getComputedStyle(tr).columnGap) || 0, W = tr.clientWidth, w = it.getBoundingClientRect().width;
-  if(!w) return;
-  var n = Math.max(1, Math.floor((W + g + 1) / (w + g)));
-  if(max) n = Math.min(n, max);
-  tr.style.maxWidth = Math.floor(n * w + (n - 1) * g) + 'px';
-}
-/* quando todas as fotos já cabem na tela, as setas trocam a ordem das fotos (gira a fila) */
-function faixaCabe(tr){ return tr.scrollWidth <= tr.clientWidth + 4; }
-function faixaQtd(tr){ return tr.querySelectorAll('.gal-it:not([hidden])').length; }
-function faixaGira(tr, d){
-  var its = tr.querySelectorAll('.gal-it:not([hidden])');
-  if(its.length < 2) return;
-  if(d > 0) tr.appendChild(its[0]); else tr.insertBefore(its[its.length - 1], tr.firstChild);
-  if(!RM){ tr.classList.remove('gira'); void tr.offsetWidth; tr.classList.add('gira'); }
-}
-
 /* =========================================================
    COMPARA — dobra 2: tipos de contenção, modelos e fotos.
    Para acrescentar fotos, inclua {src, alt} em fotos.
@@ -3151,15 +3087,45 @@ var COMPARA = [
      {src:'assets/img/galeria/sel-60.webp', alt:'Tapete Antifadiga preto com faixas amarelas, inclinado'},
      {src:'assets/img/galeria/sel-61.webp', alt:'Tapete Antifadiga preto com faixas amarelas, de frente'}
     ]}
-   ]},
-  {id:'pers', nome:'Tapetes personalizados', frase:'',
-   modelos:[
-    {nome:'Tapete personalizado', destaque:'Com a sua marca', texto:'Clique na foto para ampliar.', capa:'assets/img/galeria/sel-63.webp', fotos:[
-     {src:'assets/img/galeria/sel-63.webp', alt:'Tapete redondo com pata no pet shop'},
-     {src:'assets/img/galeria/sel-58.webp', alt:'Tapete Toyota na área infantil da concessionária'}
-    ]}
    ]}
 ];
+/* =========================================================
+   TOPO — ordem do carrossel da primeira dobra, com os modelos misturados.
+   As fotos vêm da lista COMPARA: a que sair de lá sai daqui também, e a que
+   entrar lá sem estar nesta ordem vai para o fim. SEM_MODELO só aparece aqui.
+   ========================================================= */
+var SEM_MODELO = [
+  {src:'assets/img/galeria/sel-63.webp', alt:'Tapete redondo com pata no pet shop'},
+  {src:'assets/img/galeria/sel-58.webp', alt:'Tapete Toyota na área infantil da concessionária'}
+];
+var TOPO = [
+  'galeria/cli-dentaluni', 'galeria/tratada-T01', 'galeria/cli-t-car-imports', 'conectado/conectado-mercado-catracas', 'galeria/loja-bhs-passarela',
+  'galeria/tratada-F103', 'galeria/tratada-F022', 'galeria/cli-condominio-royal', 'galeria/fibra-coco-mg-brasil', 'galeria/tratada-T13',
+  'galeria/tratada-F010', 'galeria/sel-134', 'galeria/portfolio-153', 'galeria/duo-elevador', 'galeria/tratada-T04',
+  'galeria/cli-dalpet', 'galeria/sel-141', 'galeria/elite-marrom-entrada', 'galeria/portfolio-162', 'galeria/sel-58',
+  'galeria/tratada-F100', 'galeria/cli-cabeludo-embalagens', 'galeria/sel-73', 'galeria/sel-135', 'galeria/tratada-T03',
+  'conectado/conectado-mercado-caixa-eletronico', 'galeria/cli-otica-aura', 'galeria/sel-183', 'galeria/sel-46', 'galeria/tratada-F111',
+  'galeria/tratada-F030', 'galeria/sel-63', 'galeria/tratada-F059', 'conectado/conectado-passadeira-condominio', 'galeria/cli-conquista-supermercados',
+  'galeria/duo-entrada-predio', 'galeria/sel-179', 'galeria/sel-136', 'galeria/sel-28', 'galeria/sel-1',
+  'galeria/cli-casa-prata', 'galeria/cli-boomway', 'antifadiga/antifadiga-fabrica', 'galeria/sel-68', 'galeria/portfolio-170',
+  'galeria/waterkap-passadeira-grafite', 'galeria/sel-137', 'galeria/sel-31', 'galeria/sel-151', 'galeria/sel-66',
+  'galeria/tratada-F128', 'galeria/sel-35', 'conectado/conectado-hall-porcelanato', 'galeria/sel-70', 'galeria/fibra-coco-mg-brasil-recorte',
+  'galeria/sel-146', 'galeria/sel-138', 'galeria/sel-76', 'galeria/sel-184', 'galeria/sel-71',
+  'galeria/duo-entrada-loja', 'conectado/conectado-passadeira-emporio', 'galeria/cli-rosan', 'galeria/elite-grafite-auditorio', 'galeria/sel-51',
+  'galeria/sel-145', 'galeria/sel-74', 'conectado/conectado-porta-vidro', 'galeria/sel-56', 'galeria/sel-72',
+  'galeria/sel-139', 'galeria/sel-147', 'galeria/sel-60', 'galeria/sel-47', 'antifadiga/antifadiga-industria',
+  'galeria/sel-9', 'galeria/sel-140', 'conectado/conectado-detalhe-etiqueta', 'galeria/sel-143', 'antifadiga/antifadiga-mecanica',
+  'galeria/sel-11', 'galeria/sel-185', 'conectado/conectado-perfil-aluminio', 'galeria/sel-148', 'galeria/sel-144',
+  'antifadiga/antifadiga-recepcao', 'galeria/sel-54', 'conectado/conectado-enrolado', 'galeria/sel-149', 'galeria/sel-61',
+  'galeria/sel-12', 'conectado/conectado-textura', 'galeria/sel-150', 'galeria/sel-59', 'galeria/sel-14'
+];
+/* lista pronta para o carrossel do topo (script no fim da página) */
+window.piizuTopo = (function(){
+  function lugar(f){ var i = TOPO.indexOf(f.src.replace('assets/img/', '').replace('.webp', '')); return i < 0 ? TOPO.length : i; }
+  var todas = SEM_MODELO.slice();
+  COMPARA.forEach(function(X){ X.modelos.forEach(function(M){ todas = todas.concat(M.fotos); }); });
+  return todas.sort(function(a, b){ return lugar(a) - lugar(b); }).map(function(f){ return {s:f.src, a:f.alt}; });
+})();
 /* cartão: foto grande (abre as fotos do modelo), nome, um destaque e uma frase */
 var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos as duas linhas de maior resistência: <b class="nw">Vinil Gold</b>, médio tráfego, e <b class="nw">Vinil A/T</b>, alto tráfego, produzidos com matéria-prima virgem. Alguns fornecedores costumam oferecer a linha Vinil Silver, que só serve para tráfego leve. Custa menos, mas dura bem menos.</p></details>';
 /* anota a escolha na mensagem do formulário, sem apagar o que a pessoa escreveu */
@@ -3237,30 +3203,9 @@ document.addEventListener('click', function(e){
 });
 
 
-/* galeria: setas passam as fotos; no fim volta ao começo *//* galeria: setas passam as fotos; no fim volta ao começo */
-var galTr = document.getElementById('galTr');
-function galPasso(d){
-  if(faixaCabe(galTr)){ faixaGira(galTr, d); return; }
-  var it = galTr.querySelector('.gal-it');
-  var w = it ? it.getBoundingClientRect().width + parseFloat(getComputedStyle(galTr).columnGap || 16) : galTr.clientWidth;
-  var fim = galTr.scrollWidth - galTr.clientWidth - 4;
-  if(d > 0 && galTr.scrollLeft >= fim) galTr.scrollTo({left:0});
-  else if(d < 0 && galTr.scrollLeft <= 4) galTr.scrollTo({left:galTr.scrollWidth});
-  else galTr.scrollBy({left:d * w});
-}
-function galSetas(){ galTr.parentNode.classList.remove('sem-setas'); /* setas sempre visíveis */ faixaEncaixa(galTr); }
-window.addEventListener('resize', galSetas);
-galSetas();
-document.getElementById('galPrev').addEventListener('click', function(){ galPasso(-1); });
-document.getElementById('galNext').addEventListener('click', function(){ galPasso(1); });
-galTr.addEventListener('keydown', function(e){
-  if(e.key === 'ArrowLeft'){ e.preventDefault(); galPasso(-1); }
-  else if(e.key === 'ArrowRight'){ e.preventDefault(); galPasso(1); }
-});
-
 /* visualizador de fotos: zoom + setas */
 var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbSt = document.getElementById('lbSt'), lbCap = document.getElementById('lbCap');
-var FOTOS = [], fi = 0, zoom = 1, px = 0, py = 0, ultimoFoco = null;
+var FOTOS = [], semConta = false, fi = 0, zoom = 1, px = 0, py = 0, ultimoFoco = null;
 function lbTransf(){ lbImg.style.transform = 'translate(' + px + 'px,' + py + 'px) scale(' + zoom + ')'; lb.classList.toggle('zoom', zoom > 1); }
 function lbZoom(z, cx, cy){
   if(z <= 1){ zoom = 1; px = 0; py = 0; lbTransf(); return; }
@@ -3275,11 +3220,11 @@ function lbZoom(z, cx, cy){
 function lbMostra(){
   var f = FOTOS[fi];
   lbImg.src = f.src; lbImg.alt = f.alt;
-  lbCap.textContent = (f.alt ? f.alt + ' · ' : '') + (fi + 1) + ' / ' + FOTOS.length;
+  lbCap.textContent = semConta ? f.alt : (f.alt ? f.alt + ' · ' : '') + (fi + 1) + ' / ' + FOTOS.length;
   lbZoom(1);
 }
 function lbAbre(img){
-  FOTOS = []; var vistos = {};
+  FOTOS = []; semConta = false; var vistos = {};
   document.querySelectorAll('.ph > img').forEach(function(im){
     if(im.style.display === 'none' || im.closest('[hidden]') || vistos[im.currentSrc || im.src]) return;
     vistos[im.currentSrc || im.src] = 1;
@@ -3294,7 +3239,7 @@ function lbAbre(img){
 }
 function lbFecha(){ lb.hidden = true; document.body.style.overflow = ''; if(ultimoFoco) ultimoFoco.focus(); }
 function lbPasso(d){ fi = (fi + d + FOTOS.length) % FOTOS.length; lbMostra(); }
-window.piizuLb = function(lista, i){ FOTOS = lista; fi = i || 0; ultimoFoco = document.activeElement; lb.hidden = false; document.body.style.overflow = 'hidden'; lbMostra(); document.getElementById('lbX').focus(); };
+window.piizuLb = function(lista, i, muitas){ FOTOS = lista; semConta = !!muitas; fi = i || 0; ultimoFoco = document.activeElement; lb.hidden = false; document.body.style.overflow = 'hidden'; lbMostra(); document.getElementById('lbX').focus(); };
 document.addEventListener('click', function(e){
   var ph = e.target.closest && e.target.closest('.ph.zm');
   if(ph && !e.target.closest('.seta')){ var im = ph.querySelector('img'); if(im) lbAbre(im); }
@@ -3664,13 +3609,17 @@ var CORES = [
 ];
 document.querySelectorAll('[data-abre]').forEach(function(li){li.style.cursor='pointer';li.addEventListener('click',function(){var d=document.getElementById(li.dataset.abre);if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});}});});
 (function(){var e=document.querySelector('.hero-prova');if(!e)return;function fit(){e.style.fontSize='';if(innerWidth>860)return;var s=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>e.clientWidth+1&&s>9){s-=.25;e.style.setProperty('font-size',s+'px','important');}}fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);})();
-/* quadro de fotos do topo: usa as fotos da galeria */
+/* quadro de fotos do topo: todas as fotos de Tapete da página, na ordem de TOPO; só baixa a da vez e as vizinhas */
 (function(){var q=document.getElementById('quadro');if(!q)return;
-var fs=[].slice.call(document.querySelectorAll('#galTr .gal-it img')).map(function(i){return{s:i.getAttribute('src'),a:i.getAttribute('alt')||''}});
+var fs=window.piizuTopo||[];
 if(!fs.length){q.style.display='none';return}
-var img=document.getElementById('qdImg'),ct=document.getElementById('qdCont'),k=0,cache={};
+var img=document.getElementById('qdImg'),ct=document.getElementById('qdCont'),fundo=document.getElementById('qdFundo'),k=0,cache={};
+img.addEventListener('load',cabe);
 function pre(n){var f=fs[(n+fs.length)%fs.length];if(!cache[f.s]){cache[f.s]=new Image();cache[f.s].src=f.s}}
-function ir(n){k=(n+fs.length)%fs.length;var f=fs[k];img.classList.add('qd-sai');setTimeout(function(){img.src=f.s;img.alt=f.a;img.onload=function(){img.classList.remove('qd-sai')};if(img.complete)img.classList.remove('qd-sai')},150);ct.textContent=(k+1)+' / '+fs.length;pk();pre(k+1);pre(k-1)}
+function ir(n){k=(n+fs.length)%fs.length;var f=fs[k];img.classList.add('qd-sai');setTimeout(function(){img.src=f.s;img.alt=f.a;img.onload=function(){img.classList.remove('qd-sai')};if(img.complete)img.classList.remove('qd-sai')},150);etq();pk();pre(k+1);pre(k-1)}
+/* foto que não é 4:5 aparece inteira, sobre a própria foto desfocada */
+function cabe(){var p=img.naturalWidth/img.naturalHeight,s=p<.74||p>.86;img.classList.toggle('qd-int',s);fundo.style.backgroundImage=s?'url("'+img.getAttribute('src')+'")':''}
+function etq(){ct.textContent=/ilustrativa|^Arte /.test(fs[k].a)?'Imagem ilustrativa':'';ct.hidden=!ct.textContent}
 function pk(){var e=document.getElementById('qdPeekImg');if(e)e.src=fs[(k+1)%fs.length].s}
 var pq=document.getElementById('qdPeek');if(pq)pq.onclick=function(){ir(k+1)};
 document.getElementById('qdAnt').onclick=function(){ir(k-1)};
@@ -3678,8 +3627,8 @@ document.getElementById('qdProx').onclick=function(){ir(k+1)};
 q.tabIndex=0;q.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')ir(k-1);if(e.key==='ArrowRight')ir(k+1)});
 var x0=null;q.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
 q.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)ir(d<0?k+1:k-1);x0=null});
-img.style.cursor='zoom-in';img.addEventListener('click',function(){if(window.piizuLb)window.piizuLb(fs.map(function(f){return{src:f.s,alt:f.a}}),k);});
-img.src=fs[0].s;img.alt=fs[0].a;ct.textContent='1 / '+fs.length;pk();pre(1);pre(-1)})();
+img.style.cursor='zoom-in';img.addEventListener('click',function(){if(window.piizuLb)window.piizuLb(fs.map(function(f){return{src:f.s,alt:f.a}}),k,true);});
+img.src=fs[0].s;img.alt=fs[0].a;etq();pk()})();
 
 /* ===== números nas fotos (06/11/2026) — para escolher quais fotos retirar.
    Para esconder os números, troque FOTO_NUM para false. ===== */
