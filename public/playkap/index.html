@@ -918,7 +918,7 @@ function piizuLead(extra){
     <h2 class="fr">Onde o Playkap <em>fica bem</em></h2>
     <ul class="gr-us">
       <li><div class="us-q" data-fotos="quadras" role="group" aria-roledescription="carrossel" aria-label="Fotos de quadras poliesportivas">
-        <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/quadra-laranja-verde.webp" alt="Quadra de futsal e basquete com piso Playkap laranja e verde" width="864" height="1080" loading="lazy"></button>
+        <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/quadra-azul-laranja.webp" alt="Quadra com piso Playkap azul, faixa laranja e linha amarela" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de quadras poliesportivas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <button type="button" class="seta dir" aria-label="Próxima foto de quadras poliesportivas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
@@ -1236,18 +1236,18 @@ var FOTOS_TOPO = [
   {s:'img/playground-xadrez.webp',a:"Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde"},
   {s:'img/escola-faixas-xadrez.webp',a:"Pátio de escola com faixas coloridas e xadrez no piso Playkap"},
   {s:'img/brinquedoteca.webp',a:"Brinquedoteca com piso modular em várias cores"},
-  {s:'img/quadra-laranja-verde.webp',a:"Quadra de futsal e basquete com piso Playkap laranja e verde"},
+  {s:'img/quadra-azul-laranja.webp',a:"Quadra com piso Playkap azul, faixa laranja e linha amarela"},
   {s:'img/playground-flores.webp',a:"Playground ao ar livre com piso Playkap verde e flores coloridas"},
   {s:'img/patio-alfabeto.webp',a:"Pátio com piso Playkap azul-marinho e alfabeto colorido"},
   {s:'img/area-kids-flores.webp',a:"Área kids com letras e flores no piso Playkap azul"},
-  {s:'img/quadra-azul-laranja.webp',a:"Quadra com piso Playkap azul, faixa laranja e linha amarela"},
+  {s:'img/quadra-amarela-azul.webp',a:"Quadra ao ar livre com piso Playkap amarelo e azul"},
   {s:'img/playground-pista-gira-gira.webp',a:"Playground com pista, amarelinha e gira-gira no piso Playkap"},
   {s:'img/escola-vogais.webp',a:"Pátio com vogais coloridas e miniquadra no piso Playkap verde"},
-  {s:'img/quadra-amarela-azul.webp',a:"Quadra ao ar livre com piso Playkap amarelo e azul"},
+  {s:'img/quadra-laranja-azul-verde-predios.webp',a:"Quadra entre prédios com piso Playkap laranja, azul e verde"},
   {s:'img/playground-celeste.webp',a:"Playground com balanços e escorregador com piso Playkap azul-celeste"},
   {s:'img/patio-alfabeto-amarelinha.webp',a:"Pátio com alfabeto, vogais e amarelinha no piso Playkap"},
   {s:'img/playground-casinha.webp',a:"Área kids coberta com piso Playkap verde, borda vermelha e números coloridos"},
-  {s:'img/quadra-noite-azul-verde.webp',a:"Quadra à noite com piso Playkap azul-marinho, azul-celeste e verde"}
+  {s:'img/quadra-azul-verde.webp',a:"Quadra ao ar livre com piso Playkap azul e verde-claro"}
 ];
 var img = document.getElementById('qdImg'), cont = document.getElementById('qdCont'), peek = document.getElementById('qdPeekImg'), quadro = document.getElementById('quadro'), k = 0;
 function foto(n){ return FOTOS_TOPO[(n + FOTOS_TOPO.length) % FOTOS_TOPO.length]; }
@@ -1279,33 +1279,21 @@ img.addEventListener('click', function(){ window.piizuLb(FOTOS_TOPO.map(function
 /* fotos dos cartões "Onde usar": cada um passa as suas */
 var FOTOS_USOS = {
   quadras: [
-    {src:'img/quadra-laranja-verde.webp', alt:"Quadra de futsal e basquete com piso Playkap laranja e verde"},
-    {src:'img/quadra-laranja-verde-azul.webp', alt:"Quadra poliesportiva coberta com piso Playkap laranja, verde e azul"},
-    {src:'img/quadra-noite-azul-verde.webp', alt:"Quadra à noite com piso Playkap azul-marinho, azul-celeste e verde"},
     {src:'img/quadra-azul-laranja.webp', alt:"Quadra com piso Playkap azul, faixa laranja e linha amarela"},
+    {src:'img/quadra-laranja-verde-azul.webp', alt:"Quadra poliesportiva coberta com piso Playkap laranja, verde e azul"},
     {src:'img/quadra-amarela-azul.webp', alt:"Quadra ao ar livre com piso Playkap amarelo e azul"},
-    {src:'img/quadra-azul-vermelha.webp', alt:"Quadra com piso Playkap azul, vermelho e cinza"},
-    {src:'img/quadra-tons-de-azul.webp', alt:"Quadra coberta com piso Playkap em três tons de azul"},
-    {src:'img/quadra-verde-clara-azul.webp', alt:"Quadra com piso Playkap verde-claro e azul"},
-    {src:'img/quadra-tres-azuis-verde.webp', alt:"Quadra entre prédios com piso Playkap em tons de azul"},
-    {src:'img/quadra-vermelha-azul.webp', alt:"Quadra ao ar livre com piso Playkap vermelho e azul"},
-    {src:'img/quadra-laranja-grafite.webp', alt:"Quadra à noite com piso Playkap grafite, laranja e cinza"},
-    {src:'img/quadra-azul-laranja-verde-coberta.webp', alt:"Quadra coberta com piso Playkap azul, laranja e verde"},
-    {src:'img/quadra-azul-linhas-amarelas.webp', alt:"Quadra com piso Playkap azul e linhas brancas e amarelas"},
     {src:'img/quadra-laranja-verde-lateral.webp', alt:"Quadra com piso Playkap laranja e verde, vista da lateral"},
-    {src:'img/quadra-celeste-vermelha.webp', alt:"Quadra com piso Playkap azul e vermelho"},
-    {src:'img/quadra-tiffany-azul.webp', alt:"Quadra com piso Playkap Tiffany e azul"},
-    {src:'img/quadra-verde-azul-muro.webp', alt:"Quadra com piso Playkap verde e azul entre muros"},
-    {src:'img/quadra-azul-anil.webp', alt:"Quadra ao ar livre com piso Playkap azul"},
-    {src:'img/quadra-noite-azul-vermelha.webp', alt:"Quadra à noite com piso Playkap azul e vermelho"},
-    {src:'img/quadra-azul-anil-vermelha.webp', alt:"Quadra coberta com piso Playkap azul e borda vermelha"},
-    {src:'img/quadra-noite-verde-azul.webp', alt:"Quadra ao ar livre, à noite, com piso Playkap verde e azul"},
+    {src:'img/quadra-coberta-vermelha-laranja-roxa.webp', alt:"Quadra coberta com piso Playkap vermelho, laranja e roxo"},
     {src:'img/quadra-azul-verde.webp', alt:"Quadra ao ar livre com piso Playkap azul e verde-claro"},
-    {src:'img/quadra-amarela-verde-azul.webp', alt:"Quadra coberta com piso Playkap amarelo, verde e azul"},
+    {src:'img/quadra-laranja-azul-verde-predios.webp', alt:"Quadra entre prédios com piso Playkap laranja, azul e verde"},
+    {src:'img/quadra-tiffany-azul.webp', alt:"Quadra com piso Playkap Tiffany e azul"},
     {src:'img/quadra-azul-marinho-laranja.webp', alt:"Quadra com piso Playkap azul-marinho e laranja"},
-    {src:'img/quadra-azul-borda-vermelha.webp', alt:"Quadra com piso Playkap azul e borda vermelha"},
-    {src:'img/quadra-noite-azul-marinho.webp', alt:"Quadra à noite com piso Playkap azul-marinho"},
-    {src:'img/quadra-coberta-azul-vermelha.webp', alt:"Quadra coberta com piso Playkap azul e vermelho"},
+    {src:'img/quadra-laranja-grafite.webp', alt:"Quadra à noite com piso Playkap grafite, laranja e cinza"},
+    {src:'img/quadra-verde-azul-condominio.webp', alt:"Quadra de condomínio com piso Playkap verde e azul"},
+    {src:'img/quadra-noite-verde-azul.webp', alt:"Quadra ao ar livre, à noite, com piso Playkap verde e azul"},
+    {src:'img/quadra-verde-clara-azul-marinho.webp', alt:"Quadra ao ar livre com piso Playkap verde-claro e azul-marinho"},
+    {src:'img/quadra-verde-azul-muro.webp', alt:"Quadra com piso Playkap verde e azul entre muros"},
+    {src:'img/quadra-noite-azul-vermelha.webp', alt:"Quadra à noite com piso Playkap azul e vermelho"},
     {src:'img/quadra-verde-piso-de-perto.webp', alt:"Placas de Playkap verde de perto, em uma quadra"}
   ],
   playgrounds: [
