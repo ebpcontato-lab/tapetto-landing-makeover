@@ -219,7 +219,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Os blocos "Escolha a cor", "Escolha a borda" e "Sua escolha" viraram um autoatendimento em tela cheia, um passo por tela (pedido do Seu Zecones, como nos totens de fast food): Tapete, cor, borda, medida, logo ou texto, dados e resumo. Sem pagamento. Arquivos: `assets/montador.js` e `assets/montador.css`; as cores continuam na lista `CORES` do `index.html`.
 - Bordas por linha conforme o catálogo; até duas no Vinil e no Cleankap. "Cortesia" só na borda pintada e na rebaixada, só no Vinil Gold. O preço só aparece nas medidas da Promoção de Verão, em Vinil Gold, com logo ou texto e sem outra borda. Um teste confere se os preços são iguais aos da seção `#promocao`.
 - O envio é o mesmo do formulário (`window.piizuEnvia`): registra o pedido, conta a mesma conversão e abre o WhatsApp. A mensagem começa com "Olá! Montei o meu Tapete no site da pii-zü e quero um orçamento."
-- Logo (JPG, PNG, WEBP ou PDF, até 5 MB) vai para `/api/public/logos`, com nome aleatório, sem lista e fora dos buscadores; a mensagem leva o link. **Depende da migração `0004_quote_logos_bucket` no Lovable Cloud.** Até lá, ou se o envio falhar, a mensagem diz "vou anexar aqui na conversa".
+- Logo (JPG, PNG, WEBP ou PDF, até 5 MB) vai para `/api/public/logos`, com nome aleatório, em espaço privado, sem lista e fora dos buscadores; a mensagem leva o link, que abre por 90 dias. **Depende da migração `0004_quote_logos_bucket` no Lovable Cloud.** Até lá, ou se o envio falhar, a mensagem diz "vou anexar aqui na conversa".
 - Aviso por e-mail: falta `LOVABLE_API_KEY` no Cloudflare e um domínio de envio verificado (hoje o código aponta para `notify.tapetto.com`, que não foi verificado).
 - No topo, "Monte o seu próprio pedido" abre o autoatendimento e "Pedir orçamento no WhatsApp" continua logo abaixo, com a mesma mensagem.
 
@@ -292,3 +292,11 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 25/12 (publicado) — `/grama-sintetica/`: vídeo da promoção sem a casinha amarela na cena Futebol, como o cliente já tinha pedido para a foto do campo (`grama-promocao-v3`).
 
 - 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: vídeo final da promoção (`grama-promocao-v7`, 39 s), com capa nova. No celular fica a capa com o play grande "Dê o play." e o vídeo só começa no toque, com som; no computador começa sozinho e mudo, com "Ligar o som" em destaque. Textos: "Eficiência no sistema de drenagem" e "proporcionando eficiência na drenagem".
+
+## 25/12/2026: carrossel do topo com todas as fotos (publicado com ok do cliente)
+- O carrossel da primeira dobra usa todas as fotos da lista `COMPARA`, na ordem de `TOPO`, com os modelos misturados. Foto que sai de `COMPARA` sai também do topo; foto nova fora de `TOPO` vai para o fim. Toyota entrou em Tapetes Vinil Gold (a legenda diz só "vinil") e pet shop em Cleankap.
+- Só baixa a foto da vez e as vizinhas. Sem contador. Foto que não é 4:5 aparece inteira, sobre ela mesma desfocada; imagem de anúncio leva a etiqueta "Imagem ilustrativa".
+- Saíram a dobra "Tapetes personalizados" e a galeria escondida (`galTr`), que só servia de lista.
+- 101 fotos escolhidas pelo cliente. Em cada modelo, Tapete inteiro primeiro e fotos de perto por último.
+- Vídeo da Indústria com texto dos dois lados (48 anos), "Como funciona" novo, selos com fita nas pontas e sem fita no centro, faixa "O seu Tapete está gasto..." e igreja nos textos.
+- Montador: aviso "Falta o seu logo!" até a migração `0004` ser aplicada; tirar depois do teste no ar.
