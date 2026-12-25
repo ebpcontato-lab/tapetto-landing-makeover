@@ -302,4 +302,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Montador: aviso "Falta o seu logo!" até a migração `0004` ser aplicada; tirar depois do teste no ar.
 
 - 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: "nacional" passa a valer só para 12, 20 e 30 mm, em dois textos e no vídeo da promoção (`grama-promocao-v8`: cena do futebol e tela final).
-- 25/12 (publicado a pedido do cliente): quadro Duo começa pela foto do Rio Business Center e vai dos Tapetes maiores para os menores; fotos de perto no fim.
+- 25/12 (publicado a pedido do cliente): quadro Duo começa pela foto do Rio Business Center e vai dos Tapetes maiores para os menores; fotos de perto no fim. Depois, a pedido dele: banca de jornal em 2º, passadeiras grandes em sequência, pequenas e elevadores no fim.
