@@ -704,7 +704,13 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .gr-sl{display:flex;gap:18px;align-items:center}
 .gr-sl img{width:104px;height:auto}
 .gr-sl-topo{margin-top:26px}
-@media(max-height:700px){.gr-sl-topo{margin-top:12px}.gr-sl-topo img{width:80px}}
+.gr-sl-topo{gap:14px}
+.gr-sl-topo em{font-style:normal}
+.gr-sl-topo>*{flex:0 1 96px;width:96px;min-width:0}
+.gr-sl-topo span{position:relative;display:block}
+.gr-sl-topo span img{display:block;width:100%}
+.gr-sl-topo small{position:absolute;top:100%;left:-6px;right:-6px;margin-top:5px;text-align:center;font-size:.78rem;line-height:1.2;font-weight:500;color:var(--tinta)}
+@media(max-height:700px){.gr-sl-topo{margin-top:12px}.gr-sl-topo>*{flex-basis:80px}.gr-sl-topo em{display:none}}
 .gr-selos{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:22px;margin-bottom:26px}
 .gr-selos li{text-align:center}
 .gr-selos div{width:150px;margin:0 auto 10px}
@@ -948,7 +954,7 @@ function piizuLead(extra){
       </div>
       <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20grama%20sint%C3%A9tica." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#precos" class="hero-lk">Ver espessuras e preços</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
-      <div class="gr-sl gr-sl-topo"><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648"><img src="img/selos/garantia-12-meses-sem-fita.webp" alt="Selo 12 meses de garantia" width="600" height="520"><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520"><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648"></div>
+      <div class="gr-sl gr-sl-topo"><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648"><span><img src="img/selos/garantia-12-meses-sem-fita.webp" alt="Selo 12 meses de garantia" width="600" height="520"><small>12, 20 e 30 mm</small></span><span><img src="img/selos/garantia-5-anos-sem-fita.webp" alt="Selo 5 anos de garantia" width="600" height="520"><small>50 mm<em>, profissional</em></small></span><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520"><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648"></div>
     </div>
     <div class="qd-box rise d2" id="fotos">
       <p class="qd-perg">Qual é o seu projeto?</p>
