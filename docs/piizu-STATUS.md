@@ -302,3 +302,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Montador: aviso "Falta o seu logo!" até a migração `0004` ser aplicada; tirar depois do teste no ar.
 
 - 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: "nacional" passa a valer só para 12, 20 e 30 mm, em dois textos e no vídeo da promoção (`grama-promocao-v8`: cena do futebol e tela final).
+
+- 25/12 (NÃO publicado, em prévia, espera ok do cliente) — `/pisos-area-molhada/`: página nova dos pisos S-Kap, W-Kap, H-Kap e Acquakap, montada a partir da página do Playkap. Cada modelo tem link próprio (`#s-kap`, `#w-kap`, `#h-kap`, `#acquakap`), carrossel, paleta em trama real e WhatsApp com o nome e a cor. Em aberto, e por isso fora do texto: garantia do S-Kap e do H-Kap, espessura do Acquakap, origem e preços. O nome do produto `piso-piscina` no formulário de `/piizu/` deixou de citar só o W-Kap.
