@@ -287,3 +287,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 24/12, 22h45 (publicado com ok do cliente, 22h41) — `/piizu/`: Promoção de Verão com cartaz (sol girando, toldo vermelho e preto trocando sozinhos); nova dobra `#tapete-liso` logo abaixo (vídeo mudo com botão de som, 23 cores, 13 dimensões, WhatsApp com mensagem própria); logos dos clientes desceram para depois do Tapete liso. Os preços do liso aparecem no HTML e no vídeo: trocar os dois juntos.
 
 - 24/12, 23h50 (publicado com ok do cliente, 23h36) — `/grama-sintetica/`: no vídeo da promoção, a cena "Terraço" virou "Área de lazer". O arquivo mudou de nome (`grama-area-de-lazer`) para o navegador não tocar o antigo guardado; a cada troca de vídeo, usar um nome novo.
+
+- 25/12 (publicado) — `/grama-sintetica/`: vídeo da promoção sem a casinha amarela na cena Futebol, como o cliente já tinha pedido para a foto do campo (`grama-promocao-v3`).
