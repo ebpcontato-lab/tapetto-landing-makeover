@@ -738,6 +738,34 @@ footer .ft .ft-slogans p+p{margin-top:6px}
   .gr-van{grid-template-columns:1fr}
   .frm .gr-emp{grid-template-columns:1fr}
 }
+/* 24/12: vídeo da grama no rolo, acima dos preços; só baixa quando a dobra aparece na tela */
+#grama-no-rolo{padding:40px 0 44px;background:linear-gradient(160deg,#17702F,#0C3F1C);color:#fff}
+.gn{display:grid;grid-template-columns:minmax(0,430px) minmax(0,520px);gap:48px;align-items:center;justify-content:center}
+.gn-v{border-radius:14px;overflow:hidden;background:#10251A;box-shadow:0 12px 34px rgba(0,0,0,.35)}
+.gn-v video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;cursor:pointer}
+.gn-v button{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;border:0;background:#10251A;color:#fff;font-size:1rem;font-weight:500;cursor:pointer}
+.gn-v button:hover{background:#000}.gn-v button:focus-visible,.gn .gn-w:focus-visible{outline:3px solid #C6F432;outline-offset:-4px}
+.gn-v .on,.gn-v [aria-pressed=true] .off{display:none}.gn-v [aria-pressed=true] .on{display:inline}
+.gn h2{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.1;color:#fff;text-wrap:balance}.gn h2 em{color:#C6F432;display:block}
+.gn-s{margin-top:12px;font-size:1.12rem;line-height:1.45;font-weight:400;text-wrap:balance}
+.gn-p{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin-top:14px;font-weight:500}
+.gn-p b{font-size:2.5rem;line-height:1.1;color:#C6F432;white-space:nowrap}
+.gn ul{list-style:none;margin-top:16px;display:grid;gap:9px}
+.gn li{position:relative;padding-left:28px;line-height:1.45;font-weight:400}
+.gn li:before{content:"\2713";position:absolute;left:0;color:#C6F432;font-weight:700}
+.gn li b{font-weight:600}
+.gn .gn-w{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin-top:20px;padding:12px 26px;border-radius:6px;background:#C6F432;color:#10251A;font-weight:600;text-align:center;text-decoration:none}
+.gn .gn-w:hover{background:#fff}
+.gn-l{display:inline-block;margin:20px 0 0 20px;color:#fff;text-decoration:underline;text-underline-offset:3px}
+.gn small{display:block;margin-top:14px;font-size:.86rem;line-height:1.4;opacity:.9}
+@media(max-width:860px){
+  #grama-no-rolo{padding:28px 0 30px}
+  .gn{grid-template-columns:minmax(0,460px);gap:18px}
+  .gn-d{display:contents}
+  .gn-h{order:-1;text-align:center}.gn-p{justify-content:center}
+  .gn ul{margin-top:0}
+  .gn .gn-w{width:100%;margin-top:18px}.gn-l{display:block;margin:14px 0 0;text-align:center}
+}
 /* 23/12: vídeo da Indústria Kapazi; só baixa quando a pessoa toca no play */
 .gr-video{padding:40px 0}
 .vk{display:grid;grid-template-columns:270px minmax(0,460px);gap:48px;align-items:center;justify-content:center}
@@ -906,6 +934,32 @@ function piizuLead(extra){
   </div>
 </main>
 
+<!-- ===== GRAMA NO ROLO (o vídeo mostra os preços: trocar junto com a tabela) ===== -->
+<section id="grama-no-rolo" aria-label="Vídeo da grama sintética Kapazi">
+  <div class="wrap gn">
+    <div class="gn-v"><video id="gnV" muted loop playsinline preload="none" poster="video/grama-no-rolo-capa.webp" width="720" height="900" aria-label="Vídeo: o rolo de grama sintética passa e o espaço muda"></video>
+      <button type="button" id="gnS" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Ligar o som</span></button></div>
+    <div class="gn-d">
+      <div class="gn-h">
+        <h2 class="fr">Saia da lama! <em>Grama Sintética Kapazi</em></h2>
+        <p class="gn-s">Sua grama pode ser mais verde que a do vizinho, por anos seguidos.</p>
+        <p class="gn-p">Produção nacional, a partir de <b class="fr">R$&nbsp;42,90</b> o m² no Pix</p>
+      </div>
+      <div>
+        <ul>
+          <li><b>Choveu? A brincadeira continua.</b> Sem lama, sem poças, sem escorregões.*</li>
+          <li><b>Excelente sistema de drenagem</b> no costado (a base da grama): drena 100% da água em 45 segundos</li>
+          <li><b>Proteção UV</b> contra ressecamento e desbotamento</li>
+          <li>Verde o ano todo, sem poda e sem precisar regar</li>
+          <li>Antiderrapante e não propaga chamas</li>
+        </ul>
+        <a class="gn-w" href="https://api.whatsapp.com/send?phone=5521998146495&amp;text=Quero%20a%20grama%20sint%C3%A9tica%20do%20v%C3%ADdeo%20para%20o%20meu%20espa%C3%A7o" target="_blank" rel="noopener">Pedir no WhatsApp</a><a class="gn-l" href="#precos">Ver espessuras e preços</a>
+        <small>*Com instalação adequada, proporcionando boa drenagem.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== ESPESSURAS E PREÇOS ===== -->
 <section id="precos" aria-label="Espessuras e preços">
   <div class="wrap">
@@ -1000,6 +1054,21 @@ function piizuLead(extra){
   </div>
 </section>
 
+<!-- ===== VÍDEO: QUALIDADE ===== -->
+<section class="gr-video" id="video-qualidade" aria-label="Vídeo da Kapazi sobre a qualidade da grama">
+  <div class="wrap vk vk-3">
+    <p class="vk-e fr"><b>1 minuto e 15</b> que podem salvar você da frustração de uma grama ruim, que desgasta rápido e ainda dá mais manutenção. Dê o play.</p>
+    <div class="vk-q" data-video="video/grama-qualidade">
+      <img src="video/grama-qualidade-capa.webp" alt="Apresentador com camisa da Kapazi Cooperkap" width="480" height="854" loading="lazy">
+      <button type="button" class="vk-p" aria-label="Assistir ao vídeo da Kapazi sobre a qualidade da grama, 1 minuto e 15 segundos, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><span>Assistir ao vídeo (1 min 15 s)</span></button>
+    </div>
+    <div class="vk-t">
+      <h2 class="fr">Quer saber por que investir numa grama de qualidade Kapazi, e não na mais barata? <em>Dê o play.</em></h2>
+    </div>
+    <a class="b-lar vk-wa" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20grama%20sint%C3%A9tica." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+  </div>
+</section>
+
 <!-- ===== ESPORTIVA ===== -->
 <!-- Para acrescentar fotos de campo: mais <img> dentro de .esp-f; a primeira fica grande. -->
 <section id="esportiva" aria-label="Grama profissional para campo e quadra">
@@ -1049,21 +1118,6 @@ function piizuLead(extra){
   </ul>
   <figure class="fab"><img src="/piizu/assets/img/fabrica-kapazi.webp" alt="Vista aérea da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Indústria Kapazi, a marca da sua grama.</figcaption></figure>
   <p class="wrap cli-av gr-av"><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações da pii-zü no Google</a></p>
-</section>
-
-<!-- ===== VÍDEO: QUALIDADE ===== -->
-<section class="gr-video" id="video-qualidade" aria-label="Vídeo da Kapazi sobre a qualidade da grama">
-  <div class="wrap vk vk-3">
-    <p class="vk-e fr"><b>1 minuto e 15</b> que podem salvar você da frustração de uma grama ruim, que desgasta rápido e ainda dá mais manutenção. Dê o play.</p>
-    <div class="vk-q" data-video="video/grama-qualidade">
-      <img src="video/grama-qualidade-capa.webp" alt="Apresentador com camisa da Kapazi Cooperkap" width="480" height="854" loading="lazy">
-      <button type="button" class="vk-p" aria-label="Assistir ao vídeo da Kapazi sobre a qualidade da grama, 1 minuto e 15 segundos, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><span>Assistir ao vídeo (1 min 15 s)</span></button>
-    </div>
-    <div class="vk-t">
-      <h2 class="fr">Quer saber por que investir numa grama de qualidade Kapazi, e não na mais barata? <em>Dê o play.</em></h2>
-    </div>
-    <a class="b-lar vk-wa" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20grama%20sint%C3%A9tica." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
-  </div>
 </section>
 
 <!-- ===== DÚVIDAS ===== -->
@@ -1576,6 +1630,36 @@ document.querySelectorAll('.vk-q[data-video]').forEach(function(q){
     var p = v.play(); if(p && p.catch) p.catch(function(){});
   });
 });
+
+/* ===== Grama no rolo: começa mudo quando aparece na tela; o som só liga no toque =====
+   O link do WhatsApp usa api.whatsapp.com para não ser trocado pela mensagem do Instagram, abaixo. */
+(function(){
+  var v = document.getElementById('gnV'), bs = document.getElementById('gnS'); if(!v) return;
+  var base = 'video/grama-no-rolo', ua = navigator.userAgent, parado = false;
+  var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
+  function toca(){
+    if(!v.firstChild) (safari ? [['/lista.m3u8','application/vnd.apple.mpegurl'],['.mp4','video/mp4']] : [['.mp4','video/mp4']]).forEach(function(f){
+      var o = document.createElement('source'); o.src = base + f[0]; o.type = f[1]; v.appendChild(o);
+    });
+    var p = v.play();
+    /* o celular pode recusar o som quando a dobra volta à tela: segue mudo */
+    if(p && p.catch) p.catch(function(e){ if(!v.muted && e.name === 'NotAllowedError'){ som(false); v.play().catch(function(){}); } });
+  }
+  function som(liga){
+    v.muted = !liga;
+    bs.setAttribute('aria-pressed', liga);
+    bs.querySelector('span').textContent = liga ? 'Desligar o som' : 'Ligar o som';
+  }
+  bs.addEventListener('click', function(){ var liga = v.muted; som(liga); if(liga){ parado = false; toca(); } });
+  /* outro vídeo da página começou: o som deste desliga */
+  document.addEventListener('play', function(e){ if(e.target !== v && !v.muted) som(false); }, true);
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
+  v.addEventListener('click', function(){ parado = !v.paused; if(parado) v.pause(); else toca(); });
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){
+    if(es[es.length-1].isIntersecting){ if(!parado) toca(); } else v.pause();
+  },{threshold:.25}).observe(v);
+  else v.controls = true, v.src = base + '.mp4';
+})();
 
 /* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria; os outros, a de sempre. */
 var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
