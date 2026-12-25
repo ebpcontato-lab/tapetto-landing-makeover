@@ -1699,8 +1699,8 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 .md-f{position:relative;display:block;width:100%;padding:0;border:0;background:#e6ddd1;cursor:zoom-in;overflow:hidden;aspect-ratio:1/1}
 .md-f img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transition:transform .35s}
 .md-f:hover img{transform:scale(1.03)}
-.md-f span{position:absolute;left:8px;right:8px;top:8px;width:fit-content;max-width:calc(100% - 16px);margin:0 auto;display:flex;align-items:center;gap:7px;text-align:left;text-wrap:balance;background:rgba(31,24,19,.84);color:#fff;font:600 .9rem/1.2 Inter,system-ui,sans-serif;padding:7px 12px;border-radius:18px}
-.md-f span svg{width:16px;height:16px;flex:none}
+.md-f span{position:absolute;right:10px;top:10px;width:46px;height:46px;display:grid;place-items:center;background:rgba(31,24,19,.84);color:#fff;border-radius:50%}
+.md-f span svg{width:26px;height:26px}
 /* a foto passa ali mesmo pelas setinhas; o toque nela abre a tela inteira */
 .md-v{position:relative;display:flex;touch-action:pan-y}
 .md-s{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.9);color:var(--tinta);display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 5px rgba(0,0,0,.28)}
@@ -1721,8 +1721,8 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .md-dupla .md-l{grid-template-columns:repeat(4,minmax(0,1fr))}
   .md-outros .md-l{grid-template-columns:repeat(3,minmax(0,1fr))}
   .md-outros .md-f{aspect-ratio:4/5}
-  .md-vinil .md-l{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .md-vinil .md-f{aspect-ratio:4/5}
+  .md-vinil .md-l{grid-template-columns:1fr 1fr}
+  .md-vinil .md-f{aspect-ratio:1/1}
   .md-pers .md-c{flex-direction:row}
   .md-pers .md-v{flex:0 0 62%}
   .md-pers .md-f{aspect-ratio:5/4}
@@ -1937,7 +1937,7 @@ function piizuLead(extra){
       <div>
         <h3>Condições da promoção</h3>
         <ul>
-          <li>Borda pintada e borda rebaixada (borda protegida), cortesia da casa</li>
+          <li>Borda pintada e borda rebaixada (borda de proteção), cortesia da casa</li>
           <li>12 meses de garantia</li>
           <li>A partir de 3x sem juros no cartão (parcela mínima de R$ 100) ou 7% de desconto no Pix, pagando 100% à vista</li>
           <li>Produção e entrega em aproximadamente 10 dias úteis após a aprovação do layout e o pagamento do sinal</li>
@@ -3028,7 +3028,19 @@ var COMPARA = [
      {src:'assets/img/galeria/sel-14.webp', alt:'Pátio de escola com tapete de pista e amarelinha'},
      {src:'assets/img/galeria/sel-28.webp', alt:'Tapete Cris Mazzonetto'},
      {src:'assets/img/galeria/sel-46.webp', alt:'Tapete Cleankap LA Music Kids recortado no formato do logo'},
-     {src:'assets/img/galeria/sel-179.webp', alt:'Tapete Cleankap RAM no showroom'}
+     {src:'assets/img/galeria/sel-179.webp', alt:'Tapete Cleankap RAM no showroom'},
+     {src:'assets/img/galeria/cli-otica-aura.webp', alt:'Tapete Cleankap Ótica Aura'},
+     {src:'assets/img/galeria/sel-134.webp', alt:'Tapete Cleankap sob medida Lagune Barra Hotel'},
+     {src:'assets/img/galeria/sel-135.webp', alt:'Tapete Cleankap O Boticário'},
+     {src:'assets/img/galeria/sel-141.webp', alt:'Tapete Cleankap Residencial La Défense'},
+     {src:'assets/img/galeria/tratada-T13.webp', alt:'Tapete Cleankap Vasto Restaurante na porta giratória'},
+     {src:'assets/img/galeria/cli-casa-prata.webp', alt:'Tapete Cleankap Casa Prata na porta de vidro'},
+     {src:'assets/img/galeria/sel-137.webp', alt:'Tapete Cleankap Flamboyant no elevador'},
+     {src:'assets/img/galeria/sel-138.webp', alt:'Tapete Cleankap Casa Raruz no elevador'},
+     {src:'assets/img/galeria/sel-66.webp', alt:'Amarelinha com jogo da velha em Cleankap'},
+     {src:'assets/img/galeria/sel-68.webp', alt:'Passadeira Cleankap com amarelinha Domingo’s'},
+     {src:'assets/img/galeria/sel-70.webp', alt:'Tapete Cleankap Ducati Corse'},
+     {src:'assets/img/galeria/sel-71.webp', alt:'Tapete Cleankap Harley-Davidson'}
     ]},
     {nome:'Waterkap', destaque:'12 cores', texto:'Cor lisa, não aplica logo.', capa:'assets/img/galeria/tratada-F022.webp', pos:'50% 60%', fotos:[
      {src:'assets/img/galeria/tratada-F022.webp', alt:'Passadeira Waterkap azul no corredor de vidro'},
@@ -3068,23 +3080,26 @@ var COMPARA = [
    ]},
   {id:'vinil', nome:'Vinil', frase:'Retém a sujeira sólida. Com a sua logo e 12 meses de garantia.',
    modelos:[
-    {nome:'Vinil Gold', destaque:'Médio tráfego', texto:'Para acessos de circulação moderada.', capa:'assets/img/galeria/tratada-T01.webp', fotos:[
+    {nome:'Tapetes Vinil Gold', linha:'Vinil Gold', destaque:'Médio tráfego', texto:'Para acessos de circulação moderada.', capa:'assets/img/galeria/tratada-T01.webp', fotos:[
      {src:'assets/img/galeria/tratada-T01.webp', alt:'Capacho de vinil vermelho Condomínio Rio Tejo no piso do elevador'},
      {src:'assets/img/galeria/portfolio-153.webp', alt:'Capacho de vinil azul Del Paine no hall da escada'},
      {src:'assets/img/galeria/cli-boomway.webp', alt:'Capachos de vinil BoomWay Fast Market na entrada do mercado'},
      {src:'assets/img/galeria/tratada-T03.webp', alt:'Capacho de vinil Grupo Rodoxisto na entrada envidraçada'},
-     {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'}
-    ]},
-    {nome:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/tratada-F010.webp', pos:'50% 70%', fotos:[
-     {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
-     {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'}
-    ]},
-    {nome:'Tapetes de Vinil', destaque:'Com a sua logo', texto:'Veja exemplos em vinil.', capa:'assets/img/galeria/tratada-F103.webp', fotos:[
+     {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'},
      {src:'assets/img/galeria/tratada-F103.webp', alt:'Capacho de vinil Liderança Bar e Restaurante'},
+     {src:'assets/img/galeria/sel-136.webp', alt:'Tapete Vinil Gold Nosso Espaço'},
+     {src:'assets/img/galeria/tratada-F059.webp', alt:'Tapete de vinil Stemac na porta de vidro'},
      {src:'assets/img/galeria/sel-31.webp', alt:'Capacho de vinil Ferramentas São Romão'},
      {src:'assets/img/galeria/sel-35.webp', alt:'Capacho de vinil Callai Hotel'},
      {src:'assets/img/galeria/sel-140.webp', alt:'Canto de capacho de vinil verde com borda rebaixada'},
      {src:'assets/img/galeria/sel-185.webp', alt:'Capacho de vinil preto com borda rebaixada'}
+    ]},
+    {nome:'Tapetes Vinil A/T', linha:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/tratada-F010.webp', pos:'50% 70%', fotos:[
+     {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
+     {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'},
+     {src:'assets/img/galeria/cli-dalpet.webp', alt:'Passadeira de vinil DalPet'},
+     {src:'assets/img/galeria/cli-cabeludo-embalagens.webp', alt:'Passadeira de vinil Cabeludo Embalagens'},
+     {src:'assets/img/galeria/portfolio-170.webp', alt:'Passadeira de vinil Cantinho do Churrasco'}
     ]}
    ]},
   {id:'outros', nome:'Para cada necessidade', frase:'',
@@ -3098,15 +3113,15 @@ var COMPARA = [
     ]},
     {nome:'Tapete Conectado', destaque:'Corporativo', texto:'Para shoppings, centros comerciais e condomínios de alto padrão.', capa:'assets/img/conectado/conectado-mercado-catracas.webp', pos:'50% 80%', fotos:[
      {src:'assets/img/conectado/conectado-mercado-catracas.webp', alt:'Tapete Conectado com moldura de alumínio na entrada do mercado, junto às catracas'},
-     {src:'assets/img/conectado/conectado-detalhe-etiqueta.webp', alt:'Detalhe das faixas e da etiqueta Tapete Conectado Kapazi'},
      {src:'assets/img/conectado/conectado-hall-porcelanato.webp', alt:'Tapete Conectado embutido no porcelanato preto do hall'},
-     {src:'assets/img/conectado/conectado-perfil-aluminio.webp', alt:'Perfis de alumínio e base de borracha do Tapete Conectado'},
      {src:'assets/img/conectado/conectado-mercado-caixa-eletronico.webp', alt:'Tapete Conectado na entrada do mercado, ao lado do caixa eletrônico'},
-     {src:'assets/img/conectado/conectado-enrolado.webp', alt:'Tapete Conectado enrolado, mostrando que é flexível'},
      {src:'assets/img/conectado/conectado-porta-vidro.webp', alt:'Tapete Conectado embutido na entrada com porta de vidro'},
-     {src:'assets/img/conectado/conectado-textura.webp', alt:'Textura das faixas felpudas entre os perfis de alumínio'},
      {src:'assets/img/conectado/conectado-passadeira-condominio.webp', alt:'Passadeira Tapete Conectado longa na entrada de condomínio'},
-     {src:'assets/img/conectado/conectado-passadeira-emporio.webp', alt:'Passadeira Tapete Conectado na entrada do empório'}
+     {src:'assets/img/conectado/conectado-passadeira-emporio.webp', alt:'Passadeira Tapete Conectado na entrada do empório'},
+     {src:'assets/img/conectado/conectado-detalhe-etiqueta.webp', alt:'Detalhe das faixas e da etiqueta Tapete Conectado Kapazi'},
+     {src:'assets/img/conectado/conectado-perfil-aluminio.webp', alt:'Perfis de alumínio e base de borracha do Tapete Conectado'},
+     {src:'assets/img/conectado/conectado-textura.webp', alt:'Textura das faixas felpudas entre os perfis de alumínio'},
+     {src:'assets/img/conectado/conectado-enrolado.webp', alt:'Tapete Conectado enrolado, mostrando que é flexível'}
     ]},
     {nome:'Tapete Antifadiga', destaque:'Ergonômico', texto:'Conforto para quem trabalha em pé.', capa:'assets/img/antifadiga/antifadiga-fabrica.webp', pos:'35% 100%', fotos:[
      {src:'assets/img/antifadiga/antifadiga-fabrica.webp', alt:'Tapete Antifadiga Kapazi preto com faixas amarelas na frente da máquina injetora, com operador em pé'},
@@ -3120,26 +3135,9 @@ var COMPARA = [
    ]},
   {id:'pers', nome:'Tapetes personalizados', frase:'',
    modelos:[
-    {nome:'Tapete personalizado', destaque:'Com a sua marca', texto:'Clique na foto para ampliar e ver todos.', capa:'assets/img/galeria/cli-dalpet.webp', fotos:[
-     {src:'assets/img/galeria/cli-dalpet.webp', alt:'Passadeira DalPet'},
-     {src:'assets/img/galeria/sel-58.webp', alt:'Tapete Toyota na área infantil da concessionária'},
+    {nome:'Tapete personalizado', destaque:'Com a sua marca', texto:'Clique na foto para ampliar.', capa:'assets/img/galeria/sel-63.webp', fotos:[
      {src:'assets/img/galeria/sel-63.webp', alt:'Tapete redondo com pata no pet shop'},
-     {src:'assets/img/galeria/sel-66.webp', alt:'Amarelinha com jogo da velha'},
-     {src:'assets/img/galeria/sel-68.webp', alt:'Amarelinha Domingo’s'},
-     {src:'assets/img/galeria/sel-70.webp', alt:'Tapete Ducati Corse'},
-     {src:'assets/img/galeria/sel-71.webp', alt:'Tapete Harley-Davidson'},
-     {src:'assets/img/galeria/tratada-F059.webp', alt:'Tapete Stemac na porta de vidro'},
-     {src:'assets/img/galeria/cli-cabeludo-embalagens.webp', alt:'Passadeira Cabeludo Embalagens'},
-     {src:'assets/img/galeria/cli-casa-prata.webp', alt:'Tapete Casa Prata na porta de vidro'},
-     {src:'assets/img/galeria/tratada-T13.webp', alt:'Tapete Vasto Restaurante na porta giratória'},
-     {src:'assets/img/galeria/portfolio-170.webp', alt:'Passadeira Cantinho do Churrasco'},
-     {src:'assets/img/galeria/cli-otica-aura.webp', alt:'Tapete Ótica Aura'},
-     {src:'assets/img/galeria/sel-134.webp', alt:'Tapete sob medida Lagune Barra Hotel'},
-     {src:'assets/img/galeria/sel-135.webp', alt:'Tapete O Boticário'},
-     {src:'assets/img/galeria/sel-136.webp', alt:'Tapete Nosso Espaço'},
-     {src:'assets/img/galeria/sel-137.webp', alt:'Tapete Flamboyant no elevador'},
-     {src:'assets/img/galeria/sel-138.webp', alt:'Tapete Casa Raruz no elevador'},
-     {src:'assets/img/galeria/sel-141.webp', alt:'Tapete Residencial La Défense'}
+     {src:'assets/img/galeria/sel-58.webp', alt:'Tapete Toyota na área infantil da concessionária'}
     ]}
    ]}
 ];
@@ -3182,9 +3180,9 @@ function passaFoto(v, d){
 modelos.innerHTML = COMPARA.map(function(X, g){
   return '<div class="md-g md-' + X.id + '"><h3>' + esc(X.nome) + '</h3>' + (X.frase ? '<p>' + esc(X.frase) + '</p>' : '') + '<div class="md-l">' + X.modelos.map(function(M, k){
     var n = M.fotos.length;
-    return '<article class="md-c"><div class="md-v"><button type="button" class="md-f" data-g="' + g + '" data-k="' + k + '" data-i="' + Math.max(0, M.fotos.findIndex(function(F){ return F.src === M.capa; })) + '" aria-label="Ampliar fotos: ' + esc(M.nome) + '"' + (M.pos ? ' style="--pos:' + M.pos + '"' : '') + '><img src="' + esc(M.capa) + '" alt="" loading="lazy"><span>' + LUPA + (n > 1 ? 'Clique para ampliar e ver as ' + n + ' fotos' : 'Clique para ampliar') + '</span></button>' +
+    return '<article class="md-c"><div class="md-v"><button type="button" class="md-f" data-g="' + g + '" data-k="' + k + '" data-i="' + Math.max(0, M.fotos.findIndex(function(F){ return F.src === M.capa; })) + '" aria-label="Ampliar fotos: ' + esc(M.nome) + '"' + (M.pos ? ' style="--pos:' + M.pos + '"' : '') + '><img src="' + esc(M.capa) + '" alt="" loading="lazy"><span>' + LUPA + '</span></button>' +
       (n > 1 ? '<button type="button" class="md-s ant" data-passo="-1" aria-label="Foto anterior: ' + esc(M.nome) + '">' + SETA('M15 18l-6-6 6-6') + '</button><button type="button" class="md-s prox" data-passo="1" aria-label="Próxima foto: ' + esc(M.nome) + '">' + SETA('M9 6l6 6-6 6') + '</button>' : '') + '</div>' +
-      '<div class="md-t"><h4>' + esc(M.nome) + '</h4><strong>' + esc(M.destaque) + '</strong><p>' + esc(M.texto) + '</p><a href="#orcamento" class="b-lar" data-linha="' + esc(M.nome) + '">Quero este</a></div></article>';
+      '<div class="md-t"><h4>' + esc(M.nome) + '</h4><strong>' + esc(M.destaque) + '</strong><p>' + esc(M.texto) + '</p><a href="#orcamento" class="b-lar" data-linha="' + esc(M.linha || M.nome) + '">Quero este</a></div></article>';
   }).join('') + '</div>' + (X.id === 'vinil' ? NOTA_VINIL : '') + '</div>';
 }).join('');
 /* no celular, o dedo também passa a foto */
