@@ -285,3 +285,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 
 - 24/12, 23h30 (publicado com ok do cliente, 23h24) — `/grama-sintetica/`: seção `#grama-no-rolo` entre o topo e os preços, com o vídeo do anúncio "Grama no rolo" (4x5, 35 s). Começa mudo quando aparece na tela e tem o botão "Ligar o som". O botão do WhatsApp usa a mensagem pronta do anúncio. O vídeo mostra os preços: se a tabela mudar, trocar os dois juntos. O vídeo de qualidade subiu para logo depois dos ambientes.
 - 24/12, 22h45 (publicado com ok do cliente, 22h41) — `/piizu/`: Promoção de Verão com cartaz (sol girando, toldo vermelho e preto trocando sozinhos); nova dobra `#tapete-liso` logo abaixo (vídeo mudo com botão de som, 23 cores, 13 dimensões, WhatsApp com mensagem própria); logos dos clientes desceram para depois do Tapete liso. Os preços do liso aparecem no HTML e no vídeo: trocar os dois juntos.
+
+- 24/12, 23h50 (publicado com ok do cliente, 23h36) — `/grama-sintetica/`: no vídeo da promoção, a cena "Terraço" virou "Área de lazer". O arquivo mudou de nome (`grama-area-de-lazer`) para o navegador não tocar o antigo guardado; a cada troca de vídeo, usar um nome novo.
