@@ -294,6 +294,6 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: vídeo final da promoção (`grama-promocao-v7`, 39 s), com capa nova. No celular fica a capa com o play grande "Dê o play." e o vídeo só começa no toque, com som; no computador começa sozinho e mudo, com "Ligar o som" em destaque. Textos: "Eficiência no sistema de drenagem" e "proporcionando eficiência na drenagem".
 
 ## 25/12/2026: carrossel do topo com todas as fotos (prévia, aguarda ok do cliente)
-- O carrossel da primeira dobra usa todas as fotos da lista `COMPARA`, na ordem de `TOPO`, com os modelos misturados. Foto que sai de `COMPARA` sai também do topo; foto nova fora de `TOPO` vai para o fim. `SEM_MODELO` guarda as que só aparecem no topo (Toyota e pet shop).
+- O carrossel da primeira dobra usa todas as fotos da lista `COMPARA`, na ordem de `TOPO`, com os modelos misturados. Foto que sai de `COMPARA` sai também do topo; foto nova fora de `TOPO` vai para o fim. Toyota entrou em Tapetes Vinil Gold (a legenda diz só "vinil") e pet shop em Cleankap.
 - Só baixa a foto da vez e as vizinhas. Sem contador. Foto que não é 4:5 aparece inteira, sobre ela mesma desfocada; imagem de anúncio leva a etiqueta "Imagem ilustrativa".
 - Saíram a dobra "Tapetes personalizados" e a galeria escondida (`galTr`), que só servia de lista.

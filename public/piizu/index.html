@@ -2995,6 +2995,7 @@ var COMPARA = [
      {src:'assets/img/galeria/sel-66.webp', alt:'Amarelinha com jogo da velha em Cleankap'},
      {src:'assets/img/galeria/sel-68.webp', alt:'Passadeira Cleankap com amarelinha Domingo’s'},
      {src:'assets/img/galeria/sel-70.webp', alt:'Tapete Cleankap Ducati Corse'},
+     {src:'assets/img/galeria/sel-63.webp', alt:'Tapete Cleankap redondo com pata no pet shop'},
      {src:'assets/img/galeria/sel-71.webp', alt:'Tapete Cleankap Harley-Davidson'}
     ]},
     {nome:'Waterkap', destaque:'12 cores', texto:'Cor lisa, não aplica logo.', capa:'assets/img/galeria/tratada-F022.webp', pos:'50% 60%', fotos:[
@@ -3044,6 +3045,7 @@ var COMPARA = [
      {src:'assets/img/galeria/tratada-F103.webp', alt:'Capacho de vinil Liderança Bar e Restaurante'},
      {src:'assets/img/galeria/sel-136.webp', alt:'Tapete Vinil Gold Nosso Espaço'},
      {src:'assets/img/galeria/tratada-F059.webp', alt:'Tapete de vinil Stemac na porta de vidro'},
+     {src:'assets/img/galeria/sel-58.webp', alt:'Tapete de vinil Toyota na área infantil da concessionária'},
      {src:'assets/img/galeria/sel-31.webp', alt:'Capacho de vinil Ferramentas São Romão'},
      {src:'assets/img/galeria/sel-35.webp', alt:'Capacho de vinil Callai Hotel'},
      {src:'assets/img/galeria/sel-140.webp', alt:'Canto de capacho de vinil verde com borda rebaixada'},
@@ -3092,12 +3094,8 @@ var COMPARA = [
 /* =========================================================
    TOPO — ordem do carrossel da primeira dobra, com os modelos misturados.
    As fotos vêm da lista COMPARA: a que sair de lá sai daqui também, e a que
-   entrar lá sem estar nesta ordem vai para o fim. SEM_MODELO só aparece aqui.
+   entrar lá sem estar nesta ordem vai para o fim.
    ========================================================= */
-var SEM_MODELO = [
-  {src:'assets/img/galeria/sel-63.webp', alt:'Tapete redondo com pata no pet shop'},
-  {src:'assets/img/galeria/sel-58.webp', alt:'Tapete Toyota na área infantil da concessionária'}
-];
 var TOPO = [
   'galeria/cli-dentaluni', 'galeria/tratada-T01', 'galeria/cli-t-car-imports', 'conectado/conectado-mercado-catracas', 'galeria/loja-bhs-passarela',
   'galeria/tratada-F103', 'galeria/tratada-F022', 'galeria/cli-condominio-royal', 'galeria/fibra-coco-mg-brasil', 'galeria/tratada-T13',
@@ -3105,7 +3103,7 @@ var TOPO = [
   'galeria/cli-dalpet', 'galeria/sel-141', 'galeria/elite-marrom-entrada', 'galeria/portfolio-162', 'galeria/sel-58',
   'galeria/tratada-F100', 'galeria/cli-cabeludo-embalagens', 'galeria/sel-73', 'galeria/sel-135', 'galeria/tratada-T03',
   'conectado/conectado-mercado-caixa-eletronico', 'galeria/cli-otica-aura', 'galeria/sel-183', 'galeria/sel-46', 'galeria/tratada-F111',
-  'galeria/tratada-F030', 'galeria/sel-63', 'galeria/tratada-F059', 'conectado/conectado-passadeira-condominio', 'galeria/cli-conquista-supermercados',
+  'galeria/tratada-F030', 'galeria/tratada-F059', 'galeria/sel-63', 'conectado/conectado-passadeira-condominio', 'galeria/cli-conquista-supermercados',
   'galeria/duo-entrada-predio', 'galeria/sel-179', 'galeria/sel-136', 'galeria/sel-28', 'galeria/sel-1',
   'galeria/cli-casa-prata', 'galeria/cli-boomway', 'antifadiga/antifadiga-fabrica', 'galeria/sel-68', 'galeria/portfolio-170',
   'galeria/waterkap-passadeira-grafite', 'galeria/sel-137', 'galeria/sel-31', 'galeria/sel-151', 'galeria/sel-66',
@@ -3122,7 +3120,7 @@ var TOPO = [
 /* lista pronta para o carrossel do topo (script no fim da página) */
 window.piizuTopo = (function(){
   function lugar(f){ var i = TOPO.indexOf(f.src.replace('assets/img/', '').replace('.webp', '')); return i < 0 ? TOPO.length : i; }
-  var todas = SEM_MODELO.slice();
+  var todas = [];
   COMPARA.forEach(function(X){ X.modelos.forEach(function(M){ todas = todas.concat(M.fotos); }); });
   return todas.sort(function(a, b){ return lugar(a) - lugar(b); }).map(function(f){ return {s:f.src, a:f.alt}; });
 })();
