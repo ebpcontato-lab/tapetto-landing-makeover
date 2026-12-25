@@ -757,6 +757,8 @@ main.hero h1,.qd-leg,.lk h2{text-wrap:balance}
 .lk-u img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
 .lk-u h3{font-size:1.35rem;line-height:1.25;margin:12px 0 4px}
 .lk-u p{font-weight:400;color:var(--tx);line-height:1.5}
+.lk-f{margin-top:30px}
+.lk-f img{aspect-ratio:1}
 /* preços, sobre grafite */
 #precos{background:var(--graf);color:#fff}
 #precos h2 em{color:#F0B48A}
@@ -793,6 +795,10 @@ main.hero h1,.qd-leg,.lk h2{text-wrap:balance}
   .lk-p a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:12px 16px;text-align:left}
   .lk-p b{font-size:1.65rem;grid-row:span 2}
   .lk-p i{font-size:.92rem}
+  .lk-f{gap:18px}
+  .lk-f li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:2px 16px;align-content:center}
+  .lk-f img{grid-row:span 2}
+  .lk-f h3{margin:0;align-self:end}
   .lk-num{grid-template-columns:1fr 1fr}
   .lk-pt{grid-template-columns:minmax(0,1fr)}
 }
@@ -950,13 +956,13 @@ function piizuLead(extra){
       </div>
       <div>
         <h2 class="fr">Um elevador de serviço <em>com cara de social</em></h2>
-        <p class="lk-l">Trocar uma única chapa de aço inox pode custar muito mais caro que uma capa Liftkap.</p>
+        <p class="lk-l">Moradores, visitantes e clientes são recebidos com mais conforto. E trocar uma única chapa de aço inox pode custar muito mais caro que uma capa Liftkap.</p>
         <ul class="lk-v">
           <li>Resistente a furos e rasgos causados por objetos pontiagudos e cortantes</li>
           <li>Não propaga chamas</li>
-          <li>Bloqueia maus cheiros e mofo</li>
+          <li>Bloqueia maus cheiros e mofo: ambiente agradável para moradores, visitantes e clientes</li>
           <li>Cor grafite, que camufla sujeiras leves e médias</li>
-          <li>Fixação por ímã no aço inox, sem ficar solta</li>
+          <li>Presa por pitons e ímãs, sem ficar solta</li>
           <li>Lavável e de fácil secagem</li>
         </ul>
       </div>
@@ -964,7 +970,7 @@ function piizuLead(extra){
     <ul class="lk-u">
       <li><img src="img/mudanca.webp" alt="Tampo de madeira encostando na capa Liftkap durante uma mudança" width="960" height="1200" loading="lazy"><h3 class="fr">Mudança</h3><p>Móvel, quina e carrinho encostam na capa, não no inox.</p></li>
       <li><img src="img/obra.webp" alt="Carrinho de entulho no elevador protegido pela capa Liftkap" width="960" height="1200" loading="lazy"><h3 class="fr">Obra e reforma</h3><p>Entulho, ferramenta e material sobem e descem com a cabine protegida.</p></li>
-      <li><img src="img/cabine-aviso.webp" alt="Elevador com as paredes cobertas pela capa Liftkap grafite" width="960" height="1200" loading="lazy"><h3 class="fr">Dia a dia</h3><p>Condomínios, prédios comerciais, shoppings e hotéis: boa apresentação o ano todo.</p></li>
+      <li><img src="img/cabine-aviso.webp" alt="Elevador com as paredes cobertas pela capa Liftkap grafite" width="960" height="1200" loading="lazy"><h3 class="fr">Dia a dia</h3><p>Condomínios residenciais e comerciais, shoppings, hotéis, hospitais e prédios que compartilham elevadores.</p></li>
     </ul>
     <p class="lk-il">Mudança e obra: imagens ilustrativas.</p>
   </div>
@@ -1001,6 +1007,18 @@ function piizuLead(extra){
     </ul>
     <p class="lk-l" style="margin-bottom:0">Vida útil longa, podendo passar de 10 anos mesmo em uso contínuo, mantendo sempre uma excelente apresentação.</p>
     <p class="gr-frase fr">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais.</p>
+  </div>
+</section>
+
+<!-- ===== FIXAÇÃO ===== -->
+<section id="fixacao" class="lk" aria-label="Como a capa fica presa">
+  <div class="wrap">
+    <h2 class="fr">Firme na parede, <em>sem ficar solta</em></h2>
+    <ul class="lk-u lk-f">
+      <li><img src="img/pitons.webp" alt="Pitons de metal para prender a capa de elevador Liftkap" width="800" height="800" loading="lazy"><h3 class="fr">Pitons</h3><p>Ficam presos na parede do elevador.</p></li>
+      <li><img src="img/ilhos-no-piton.webp" alt="Ilhoses da capa Liftkap encaixados nos pitons, no alto da parede do elevador" width="720" height="720" loading="lazy"><h3 class="fr">Ilhoses</h3><p>Os ilhoses da capa se encaixam nos pitons.</p></li>
+      <li><img src="img/capa-na-parede.webp" alt="Capa Liftkap rente à parede do elevador, em volta da botoeira" width="800" height="800" loading="lazy"><h3 class="fr">Ímãs</h3><p>Espalhados pela capa, ajudam a mantê-la colada nas placas de inox.</p></li>
+    </ul>
   </div>
 </section>
 
@@ -1049,7 +1067,7 @@ function piizuLead(extra){
     <li><div><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520" loading="lazy"></div><span>Produção sustentável Kapazi</span></li>
     <li><div><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648" loading="lazy"></div><span>Consulte nosso CNPJ diretamente com a Kapazi</span></li>
   </ul>
-  <figure class="fab"><img src="/piizu/assets/img/fabrica-kapazi.webp" alt="Vista aérea da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Indústria Kapazi, há mais de 48 anos produzindo soluções para pisos.</figcaption></figure>
+  <figure class="fab"><img src="/piizu/assets/img/fabrica-kapazi.webp" alt="Vista aérea da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Indústria Kapazi, há mais de 48 anos produzindo soluções para pisos. A maior fábrica de tapetes personalizados da América Latina.</figcaption></figure>
   <p class="wrap cli-av gr-av"><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações da pii-zü no Google</a></p>
 </section>
 
@@ -1071,7 +1089,7 @@ function piizuLead(extra){
         </details>
         <details class="oi">
           <summary><h5><i>03</i><span>Como a capa fica presa?</span></h5></summary>
-          <p>A fixação é por ímã no aço inox, sem ficar solta. Se a cabine tiver outro acabamento ou espelho, mande uma foto: um dos nossos consultores técnicos confirma a fixação indicada.</p>
+          <p>Os <b>pitons</b> ficam presos na parede do elevador, e os ilhoses da capa se encaixam neles. Os <b>ímãs</b> espalhados pela capa ajudam a mantê-la colada nas placas de inox. Se a sua cabine não for de inox, mande uma foto: um dos nossos consultores técnicos orienta.</p>
         </details>
         <details class="oi">
           <summary><h5><i>04</i><span>Ela aguenta móvel e entulho?</span></h5></summary>
@@ -1082,23 +1100,27 @@ function piizuLead(extra){
           <p>A ficha técnica da Kapazi informa que o material <b>não propaga chama</b>.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>06</i><span>Como lavar?</span></h5></summary>
-          <p>À mão ou com lavadora de alta pressão, sempre com sabão neutro. Não use escova nem alvejante, não passe a ferro e não deixe secar ao sol.</p>
+          <summary><h5><i>06</i><span>Como limpar e lavar?</span></h5></summary>
+          <p>No dia a dia, aspirador uma vez por semana, com a capa no lugar. Para lavar, à mão ou com lavadora de alta pressão, sempre com sabão neutro. Ela seca fácil. Não use escova nem alvejante, não passe a ferro e não deixe no sol nem em altas temperaturas.</p>
         </details>
         <details class="oi">
           <summary><h5><i>07</i><span>Dá para tirar e guardar?</span></h5></summary>
-          <p>Dá. Ela pesa 0,8 kg por m² e é fácil de armazenar.</p>
+          <p>Dá. É só soltar os ilhoses dos pitons. Ela pesa 0,8 kg por m² e é fácil de armazenar.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>08</i><span>Tem outras cores?</span></h5></summary>
+          <summary><h5><i>08</i><span>E se o elevador tiver espelho?</span></h5></summary>
+          <p>A capa cobre a parede do espelho também. Informe onde ele fica: as fotos desta página mostram capas com a marcação <b>Cuidado espelho</b> e a capacidade do elevador.</p>
+        </details>
+        <details class="oi">
+          <summary><h5><i>09</i><span>Tem outras cores?</span></h5></summary>
           <p>A nova Liftkap é grafite, cor que camufla sujeiras leves e médias.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>09</i><span>Qual é a garantia?</span></h5></summary>
+          <summary><h5><i>10</i><span>Qual é a garantia?</span></h5></summary>
           <p>São <b>12 meses</b> contra defeitos de fabricação.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>10</i><span>Qual é o prazo e como é o pagamento?</span></h5></summary>
+          <summary><h5><i>11</i><span>Qual é o prazo e como é o pagamento?</span></h5></summary>
           <p>Produção e entrega em aproximadamente 10 dias úteis após a aprovação do orçamento e o pagamento do sinal de 50%. O restante pode ser pago a partir de 3x sem juros no cartão, parcela mínima de R$ 100.</p>
         </details>
       </div>
@@ -1195,6 +1217,7 @@ function piizuLead(extra){
           <li><a href="/piizu/">Tapetes e Capachos personalizados</a></li>
           <li><a href="/grama-sintetica/">Grama sintética</a></li>
           <li><a href="/playkap/">Piso modular Playkap</a></li>
+          <li><a href="/capa-de-elevador/">Capa de elevador</a></li>
         </ul>
       </div>
     </div>
