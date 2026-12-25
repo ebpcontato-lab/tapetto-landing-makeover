@@ -1750,6 +1750,13 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 .md-t p{font-size:1.05rem;line-height:1.42;color:#463b32;font-weight:400;margin:4px 0 14px}
 .md-t .b-lar{margin-top:auto;font-size:1rem;padding:12px 20px}
 .md-g .vin-nota{margin-top:18px}
+.vin-p{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.vin-p figure{margin:0;background:#fff;border:1px solid var(--lin);border-radius:12px;overflow:hidden;color:var(--tinta)}
+.vin-p img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.vin-p figcaption{padding:12px 18px 14px;font-size:1.05rem;line-height:1.42;font-weight:400}
+.vin-p b{display:block;font-weight:700;color:var(--lar2)}
+.vin-p small{display:block;font-size:.85rem;color:var(--tx);margin-top:4px}
+@media(max-width:640px){.vin-p{grid-template-columns:1fr;gap:12px}}
 .vin-nota summary{cursor:pointer;font-weight:600;font-size:1.05rem;color:#8A2A10}
 .vin-nota p{margin-top:8px;font-size:1.02rem;line-height:1.5}
 @media(min-width:861px){
@@ -3071,16 +3078,18 @@ var COMPARA = [
      {src:'assets/img/galeria/sel-58.webp', alt:'Tapete de vinil Toyota na área infantil da concessionária'},
      {src:'assets/img/galeria/sel-31.webp', alt:'Capacho de vinil Ferramentas São Romão'},
      {src:'assets/img/galeria/sel-35.webp', alt:'Capacho de vinil Callai Hotel'},
+     {src:'assets/img/galeria/vinil-entrada-predio-borda.webp', alt:'Tapete de vinil grafite com borda na entrada do prédio. Imagem ilustrativa'},
      {src:'assets/img/galeria/sel-140.webp', alt:'Canto de capacho de vinil verde com borda rebaixada'},
      {src:'assets/img/galeria/sel-213.webp', alt:'Tapete de vinil Construtora JL sem borda, de perto'},
      {src:'assets/img/galeria/sel-214.webp', alt:'Tapete de vinil Mercearia Recanto Verde sem borda, de perto'}
     ]},
-    {nome:'Tapetes Vinil A/T', linha:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/tratada-F010.webp', pos:'50% 70%', fotos:[
-     {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
+    {nome:'Tapetes Vinil A/T', linha:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/vinil-supermercado-antes-depois.webp', pos:'50% 50%', fotos:[
+     {src:'assets/img/galeria/vinil-supermercado-antes-depois.webp', alt:'Antes e depois: corredor do supermercado com passadeira de vinil verde. Imagem ilustrativa'},
      {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'},
      {src:'assets/img/galeria/cli-dalpet.webp', alt:'Passadeira de vinil DalPet'},
      {src:'assets/img/galeria/cli-cabeludo-embalagens.webp', alt:'Passadeira de vinil Cabeludo Embalagens'},
-     {src:'assets/img/galeria/portfolio-170.webp', alt:'Passadeira de vinil Cantinho do Churrasco'}
+     {src:'assets/img/galeria/portfolio-170.webp', alt:'Passadeira de vinil Cantinho do Churrasco'},
+     {src:'assets/img/galeria/vinil-rolo-vermelho.webp', alt:'Rolo de Vinil A/T vermelho, de perto. Imagem ilustrativa'}
     ]}
    ]},
   {id:'outros', nome:'Para cada necessidade', frase:'',
@@ -3119,7 +3128,7 @@ var COMPARA = [
    ========================================================= */
 var TOPO = [
   'galeria/cli-dentaluni', 'galeria/tratada-T01', 'galeria/cli-t-car-imports', 'conectado/conectado-mercado-catracas', 'galeria/loja-bhs-passarela',
-  'galeria/tratada-F103', 'galeria/tratada-F022', 'galeria/cli-condominio-royal', 'galeria/tratada-T13', 'galeria/tratada-F010',
+  'galeria/tratada-F103', 'galeria/tratada-F022', 'galeria/cli-condominio-royal', 'galeria/tratada-T13', 'galeria/vinil-supermercado-antes-depois',
   'galeria/sel-134', 'galeria/portfolio-153', 'galeria/sel-76', 'galeria/duo-elevador', 'galeria/tratada-T04',
   'galeria/cli-dalpet', 'galeria/sel-141', 'galeria/elite-marrom-entrada', 'galeria/portfolio-162', 'galeria/sel-58',
   'galeria/tratada-F100', 'galeria/cli-cabeludo-embalagens', 'galeria/sel-73', 'galeria/sel-135', 'galeria/sel-188',
@@ -3131,11 +3140,11 @@ var TOPO = [
   'galeria/sel-66', 'galeria/tratada-F128', 'galeria/sel-35', 'galeria/sel-193', 'conectado/conectado-hall-porcelanato',
   'galeria/sel-70', 'galeria/fibra-coco-mg-brasil-recorte', 'galeria/sel-146', 'galeria/sel-138', 'galeria/sel-184',
   'galeria/sel-71', 'galeria/sel-186', 'galeria/duo-entrada-loja', 'conectado/conectado-passadeira-emporio', 'galeria/cli-rosan',
-  'galeria/elite-grafite-auditorio', 'galeria/sel-51', 'galeria/sel-145', 'conectado/conectado-porta-vidro', 'galeria/sel-72',
+  'galeria/elite-grafite-auditorio', 'galeria/sel-51', 'galeria/sel-145', 'conectado/conectado-porta-vidro', 'galeria/sel-72', 'galeria/vinil-entrada-predio-borda',
   'galeria/sel-139', 'galeria/sel-204', 'galeria/sel-147', 'galeria/sel-47', 'antifadiga/antifadiga-industria',
   'galeria/sel-9', 'galeria/sel-143', 'galeria/sel-189', 'antifadiga/antifadiga-mecanica', 'antifadiga/antifadiga-recepcao',
   'galeria/sel-14', 'galeria/sel-59', 'galeria/sel-60', 'galeria/sel-11', 'galeria/sel-12',
-  'galeria/sel-54', 'galeria/sel-140', 'galeria/sel-206', 'galeria/sel-213', 'galeria/sel-214',
+  'galeria/sel-54', 'galeria/sel-140', 'galeria/vinil-rolo-vermelho', 'galeria/sel-206', 'galeria/sel-213', 'galeria/sel-214',
   'galeria/sel-148', 'conectado/conectado-detalhe-etiqueta', 'conectado/conectado-perfil-aluminio', 'conectado/conectado-textura', 'conectado/conectado-enrolado',
   'galeria/sel-149', 'galeria/sel-150', 'galeria/waterkap-passadeira-grafite', 'galeria/sel-191', 'galeria/sel-190'
 ];
@@ -3148,6 +3157,11 @@ window.piizuTopo = (function(){
 })();
 /* cartão: foto grande (abre as fotos do modelo), nome, um destaque e uma frase */
 var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos as duas linhas de maior resistência: <b class="nw">Vinil Gold</b>, médio tráfego, e <b class="nw">Vinil A/T</b>, alto tráfego, produzidos com matéria-prima virgem. Alguns fornecedores costumam oferecer a linha Vinil Silver, que só serve para tráfego leve. Custa menos, mas dura bem menos.</p></details>';
+/* vinil de perto: lavagem e espessura (números das fichas técnicas) */
+var VINIL_PERTO = '<div class="vin-p">' + [
+  {src:'assets/img/galeria/vinil-agua-trama-azul.webp', alt:'Água caindo na trama do vinil azul, de perto. Imagem ilustrativa', t:'Fácil de lavar', p:'Sacudir ou aspirar no dia a dia; lavar com água e sabão neutro.'},
+  {src:'assets/img/galeria/vinil-espessura-na-mao.webp', alt:'Espessura da trama e da base do vinil, na mão. Imagem ilustrativa', t:'Espessura', p:'12 mm no Vinil Gold e 14 mm no Vinil A/T.'}
+].map(function(x){ return '<figure><img src="' + x.src + '" alt="' + esc(x.alt) + '" width="960" height="720" loading="lazy"><figcaption><b>' + esc(x.t) + '</b>' + esc(x.p) + '<small>Imagem ilustrativa</small></figcaption></figure>'; }).join('') + '</div>';
 /* anota a escolha na mensagem do formulário, sem apagar o que a pessoa escreveu */
 window.anotaPedido = function(txt){
   var o = document.getElementById('fObs'), v = o.value.trim();
@@ -3188,7 +3202,7 @@ modelos.innerHTML = COMPARA.map(function(X, g){
     return '<article class="md-c"><div class="md-v"><button type="button" class="md-f" data-g="' + g + '" data-k="' + k + '" data-i="' + Math.max(0, M.fotos.findIndex(function(F){ return F.src === M.capa; })) + '" aria-label="Ampliar fotos: ' + esc(M.nome) + '"' + (M.pos ? ' style="--pos:' + M.pos + '"' : '') + '><img src="' + esc(M.capa) + '" alt="" loading="lazy"><span>' + LUPA + '</span></button>' +
       (n > 1 ? '<button type="button" class="md-s ant" data-passo="-1" aria-label="Foto anterior: ' + esc(M.nome) + '">' + SETA('M15 18l-6-6 6-6') + '</button><button type="button" class="md-s prox" data-passo="1" aria-label="Próxima foto: ' + esc(M.nome) + '">' + SETA('M9 6l6 6-6 6') + '</button>' : '') + '</div>' +
       '<div class="md-t"><h4>' + esc(M.nome) + '</h4><strong>' + esc(M.destaque) + '</strong><p>' + esc(M.texto) + '</p><a href="#orcamento" class="b-lar" data-linha="' + esc(M.linha || M.nome) + '">Quero este</a></div></article>';
-  }).join('') + '</div>' + (X.id === 'vinil' ? NOTA_VINIL : '') + '</div>';
+  }).join('') + '</div>' + (X.id === 'vinil' ? VINIL_PERTO + NOTA_VINIL : '') + '</div>';
 }).join('');
 /* no celular, o dedo também passa a foto */
 var toqueX = null, toqueY = 0, arrastou = false;
@@ -3677,6 +3691,6 @@ img.src=fs[0].s;img.alt=fs[0].a;etq();pk()})();
   }).observe(document.body, {subtree:true, childList:true, attributes:true, attributeFilter:['src']});
 })();
 </script>
-<script src="assets/montador.js?v=5" defer></script>
+<script src="assets/montador.js?v=6" defer></script>
 </body>
 </html>

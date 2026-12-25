@@ -5,7 +5,7 @@
   var IMG = 'assets/img/';
   var LINHAS = [
     {id:'vinil-gold', txt:'Tráfego médio. Personalizado com o seu logo.', foto:'galeria/cli-boomway.webp'},
-    {id:'vinil-at', txt:'Alto tráfego, para acessos de grande circulação.', foto:'galeria/tratada-F010.webp'},
+    {id:'vinil-at', txt:'Alto tráfego, para acessos de grande circulação.', foto:'galeria/vinil-supermercado-verde.webp'},
     {id:'cleankap', txt:'Retém sujeira e água. Personalizado com o seu logo.', foto:'galeria/cli-condominio-royal.webp'},
     {id:'waterkap', txt:'Retém sujeira e água. Sem logo.', foto:'galeria/waterkap-passadeira-grafite.webp', semLogo:true},
     {id:'elite', txt:'Retém sujeira e água. O mais robusto da linha Waterkap. Sem logo.', foto:'galeria/elite-marrom-entrada.webp', semLogo:true},
