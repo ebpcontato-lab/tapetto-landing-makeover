@@ -1547,6 +1547,20 @@ p.pv-tr{margin-top:16px}
 main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;margin-top:.12em}
 @media(max-width:860px){main.hero h1 em{font-size:.86em}}
 @media(min-width:861px) and (max-height:800px){main.hero h1{margin:10px 0 10px}main.hero .hero-cta{gap:12px}main.hero .hero-cta .b-lar{padding-left:16px!important;padding-right:16px!important;font-size:.9rem!important}}
+/* 25/12: carrossel do topo maior, sem mexer na letra da coluna da esquerda. A foto cresce no vão e nas margens. */
+@media(min-width:861px){
+  main.hero .hero-g{grid-template-columns:minmax(0,.72fr) minmax(0,1fr)!important;gap:24px!important}
+  main.hero{padding-top:12px!important;padding-bottom:10px!important}
+  main.hero .qd-linha{--fa:max(360px,calc(100vh - 186px));--fl:calc(100cqw - 78px);gap:9px!important}
+  main.hero .qd-box .quadro{width:min(var(--fl),calc(var(--fa) * 1.12))!important;height:min(var(--fa),calc(var(--fl) * 1.25))!important}
+  main.hero .qd-leg{max-width:100%;margin-top:10px;font-size:.98rem!important}
+}
+@media(max-width:860px){
+  main.hero .qd-linha{width:100vw!important;max-width:none!important;margin-left:calc(50% - 50vw)!important}
+  main.hero .qd-box .quadro{border-radius:0;border-left:0;border-right:0}
+  main.hero .qd-peek{display:none}
+  main.hero .qd-linha .seta{display:flex!important;position:absolute!important;top:50%!important;transform:translateY(-50%)!important;width:40px!important;height:40px!important;background:rgba(255,255,255,.88)!important}
+}
 /* 23/12: "Ver medidas e preços" mostra a promoção inteira, com o botão, na mesma tela */
 @media(min-width:861px){
   #promocao{padding-top:20px!important}
