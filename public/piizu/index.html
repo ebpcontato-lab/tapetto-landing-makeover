@@ -1720,9 +1720,14 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 @media(min-width:861px){
   .md-dupla .md-l{grid-template-columns:repeat(4,minmax(0,1fr))}
   .md-outros .md-l{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .md-outros .md-f{aspect-ratio:4/3}
-  .md-vinil .md-l{grid-template-columns:1fr 1fr}
-  .md-vinil .md-f{aspect-ratio:5/4}
+  .md-outros .md-f{aspect-ratio:4/5}
+  .md-vinil .md-l{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .md-vinil .md-f{aspect-ratio:4/5}
+  .md-pers .md-c{flex-direction:row}
+  .md-pers .md-v{flex:0 0 62%}
+  .md-pers .md-f{aspect-ratio:5/4}
+  .md-pers .md-t{justify-content:center;padding:28px 34px}
+  .md-pers .md-t .b-lar{margin-top:18px}
   .md-vinil .md-t{display:grid;grid-template-columns:1fr auto;column-gap:16px;align-items:center;padding:12px 18px 14px}
   .md-vinil .md-t>*{grid-column:1}
   .md-vinil .md-t strong{margin-top:3px}
@@ -1744,7 +1749,7 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .md-c{display:block}
   .md-v{width:100%}
   .md-f{aspect-ratio:1/1}
-  .md-outros .md-f{aspect-ratio:4/3}
+  .md-outros .md-f,.md-pers .md-f{aspect-ratio:4/5}
   .md-t{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center;padding:10px 14px 12px}
   .md-t h4{font-size:1.6rem}
   .md-t strong{margin-top:3px}
@@ -2155,7 +2160,6 @@ function piizuLead(extra){
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-cabeludo-embalagens.webp" alt="Passadeira Cabeludo Embalagens na calçada do comércio" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-condominio-royal.webp" alt="Tapete Condomínio Royal na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-conquista-supermercados.webp" alt="Tapete vermelho Conquista Supermercados na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-148.webp" alt="Tapete rosa Catarinna’s Agro Pet na entrada" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-162.webp" alt="Tapete Fabuloso Burger na entrada da hamburgueria" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-casa-prata.webp" alt="Tapete Casa Prata na porta de vidro" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T04.webp" alt="Passadeira longa com marcas de ferramentas e Leal no corredor da loja" width="864" height="1080" loading="lazy"></div>
@@ -2167,7 +2171,6 @@ function piizuLead(extra){
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-153.webp" alt="Tapete Del Paine junto à escada" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-170.webp" alt="Passadeira Cantinho do Churrasco, Cerveja e Alegria" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-otica-aura.webp" alt="Tapete Ótica Aura na entrada da ótica" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-074.webp" alt="Tapete Padaria e Confeitaria Yassu" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-rosan.webp" alt="Capacho Rosan na entrada da loja" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F111.webp" alt="Passadeira de vinil vermelha no corredor do supermercado" width="864" height="1080" loading="lazy"></div>
         <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T03.webp" alt="Capacho Grupo Rodoxisto na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
@@ -2422,7 +2425,6 @@ function piizuLead(extra){
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-071.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-072.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-073.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
-<div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-074.webp" alt="Tapete Padaria e Confeitaria Yassu" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-075.webp" alt="Tapete roxo Naturale Bem-Vindo na entrada" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-076.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-077.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
@@ -2493,7 +2495,6 @@ function piizuLead(extra){
 <div class="ph gal-it" data-setor="capa-elevador"><img src="assets/img/galeria/portfolio-145.webp" alt="Capa de proteção Liftkap instalada no elevador" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-146.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-147.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
-<div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-148.webp" alt="Tapete rosa Catarinna’s Agro Pet na entrada" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-149.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-150.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-151.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
@@ -3023,26 +3024,46 @@ var COMPARA = [
      {src:'assets/img/galeria/portfolio-162.webp', alt:'Tapete Cleankap Fabuloso Burger na entrada da hamburgueria'},
      {src:'assets/img/galeria/tratada-T04.webp', alt:'Passadeira Cleankap com marcas de ferramentas e Leal no corredor da loja'},
      {src:'assets/img/galeria/tratada-F030.webp', alt:'Tapete Cleankap infantil com criança na lua, em sala de escola'},
-     {src:'assets/img/galeria/cleankap-satelite-flex.webp', alt:'Tapete Cleankap com satélite e borda Flex preta'},
-     {src:'assets/img/galeria/cleankap-rio-da-vida.webp', alt:'Tapete Cleankap Rio da Vida na porta de vidro'},
-     {src:'assets/img/galeria/tratada-F100.webp', alt:'Tapete Cleankap cinza Maple Bear Canadian School'}
+     {src:'assets/img/galeria/tratada-F100.webp', alt:'Tapete Cleankap cinza Maple Bear Canadian School'},
+     {src:'assets/img/galeria/sel-14.webp', alt:'Pátio de escola com tapete de pista e amarelinha'},
+     {src:'assets/img/galeria/sel-28.webp', alt:'Tapete Cris Mazzonetto'},
+     {src:'assets/img/galeria/sel-46.webp', alt:'Tapete Cleankap LA Music Kids recortado no formato do logo'},
+     {src:'assets/img/galeria/sel-179.webp', alt:'Tapete Cleankap RAM no showroom'}
     ]},
-    {nome:'Waterkap', destaque:'12 cores', texto:'Cor lisa, não aplica logo.', capa:'assets/img/galeria/waterkap-grafite-corredor.webp', pos:'50% 60%', fotos:[
-     {src:'assets/img/galeria/waterkap-grafite-corredor.webp', alt:'Tapete Waterkap grafite em quadriculado no corredor de entrada'},
+    {nome:'Waterkap', destaque:'12 cores', texto:'Cor lisa, não aplica logo.', capa:'assets/img/galeria/tratada-F022.webp', pos:'50% 60%', fotos:[
+     {src:'assets/img/galeria/tratada-F022.webp', alt:'Passadeira Waterkap azul no corredor de vidro'},
      {src:'assets/img/galeria/waterkap-passadeira-grafite.webp', alt:'Passadeira Waterkap grafite no corredor de entrada'},
-     {src:'assets/img/galeria/tratada-F022.webp', alt:'Passadeira Waterkap azul no corredor de vidro'}
+     {src:'assets/img/galeria/sel-9.webp', alt:'Passadeira Waterkap grafite no corredor, vista de perto'},
+     {src:'assets/img/galeria/sel-56.webp', alt:'Passadeira Waterkap azul no corredor'},
+     {src:'assets/img/galeria/elite-marrom-entrada.webp', alt:'Tapete marrom com borda Flex na porta do prédio'},
+     {src:'assets/img/galeria/elite-grafite-auditorio.webp', alt:'Tapete grafite na porta do auditório'},
+     {src:'assets/img/galeria/sel-145.webp', alt:'Tapete Waterkap vermelho na porta de vidro'},
+     {src:'assets/img/galeria/sel-146.webp', alt:'Tapete Waterkap azul na porta de vidro'},
+     {src:'assets/img/galeria/sel-147.webp', alt:'Tapete Waterkap preto no hall do prédio'},
+     {src:'assets/img/galeria/sel-148.webp', alt:'Tapete Waterkap azul com a trama ampliada'},
+     {src:'assets/img/galeria/sel-149.webp', alt:'Borda do Tapete Waterkap preto, de perto'},
+     {src:'assets/img/galeria/sel-150.webp', alt:'Borda do Tapete Waterkap azul, de perto'}
     ]},
-    {nome:'Waterkap Elite', destaque:'Premium', texto:'O mais robusto da linha. Preto, grafite e marrom.', capa:'assets/img/galeria/elite-hall-hotel.webp', pos:'50% 78%', fotos:[
-     {src:'assets/img/galeria/elite-hall-hotel.webp', alt:'Tapete Waterkap Elite no hall de entrada'},
-     {src:'assets/img/galeria/elite-marrom-entrada.webp', alt:'Tapete Waterkap Elite marrom com borda Flex na entrada do prédio'},
-     {src:'assets/img/galeria/elite-preto-porta.webp', alt:'Tapete Waterkap Elite preto com borda Flex na porta'},
-     {src:'assets/img/galeria/elite-grafite-auditorio.webp', alt:'Tapete Waterkap Elite grafite na porta do auditório'}
+    {nome:'Waterkap Elite', destaque:'Premium', texto:'O mais robusto da linha. Preto, grafite e marrom.', capa:'assets/img/galeria/sel-143.webp', pos:'50% 70%', fotos:[
+     {src:'assets/img/galeria/sel-143.webp', alt:'Passadeira Waterkap Elite marrom no hall do condomínio (imagem ilustrativa)'},
+     {src:'assets/img/galeria/sel-11.webp', alt:'Mostruário Waterkap Elite com a trama espinha de peixe'},
+     {src:'assets/img/galeria/sel-12.webp', alt:'Trama do Waterkap Elite preto, de perto'},
+     {src:'assets/img/galeria/sel-144.webp', alt:'Passadeira Waterkap Elite marrom na recepção (imagem ilustrativa)'}
     ]},
     {nome:'Tapete Duo', destaque:'Cor única', texto:'Em dia de chuva, absorve até 4 litros por m².', capa:'assets/img/galeria/duo-elevador.webp', fotos:[
      {src:'assets/img/galeria/duo-elevador.webp', alt:'Tapete Duo cobrindo o piso do elevador'},
      {src:'assets/img/galeria/duo-entrada-predio.webp', alt:'Tapete Duo cinza na entrada de vidro de um prédio'},
      {src:'assets/img/galeria/tratada-F128.webp', alt:'Tapetes Duo pretos na entrada envidraçada'},
-     {src:'assets/img/galeria/duo-entrada-loja.webp', alt:'Tapete Duo na porta de uma loja'}
+     {src:'assets/img/galeria/duo-entrada-loja.webp', alt:'Tapete Duo na porta de uma loja'},
+     {src:'assets/img/galeria/sel-1.webp', alt:'Passadeira Duo no corredor de restaurante'},
+     {src:'assets/img/galeria/sel-47.webp', alt:'Passadeira Duo no corredor de restaurante, vista de longe'},
+     {src:'assets/img/galeria/sel-51.webp', alt:'Passadeira Duo ao lado do buffet do restaurante'},
+     {src:'assets/img/galeria/sel-54.webp', alt:'Canto da borda do Tapete Duo com a marca Kapazi'},
+     {src:'assets/img/galeria/sel-72.webp', alt:'Tapete Duo na banca de jornal'},
+     {src:'assets/img/galeria/sel-73.webp', alt:'Tapete Duo no acesso do Rio Business Center, visto de lado'},
+     {src:'assets/img/galeria/sel-74.webp', alt:'Tapete Duo no acesso do Rio Business Center, visto de frente'},
+     {src:'assets/img/galeria/sel-76.webp', alt:'Tapete Duo no piso do elevador escuro'},
+     {src:'assets/img/galeria/sel-151.webp', alt:'Passadeira Duo no restaurante'}
     ]}
    ]},
   {id:'vinil', nome:'Vinil', frase:'Retém a sujeira sólida. Com a sua logo e 12 meses de garantia.',
@@ -3051,22 +3072,29 @@ var COMPARA = [
      {src:'assets/img/galeria/tratada-T01.webp', alt:'Capacho de vinil vermelho Condomínio Rio Tejo no piso do elevador'},
      {src:'assets/img/galeria/portfolio-153.webp', alt:'Capacho de vinil azul Del Paine no hall da escada'},
      {src:'assets/img/galeria/cli-boomway.webp', alt:'Capachos de vinil BoomWay Fast Market na entrada do mercado'},
-     {src:'assets/img/galeria/portfolio-074.webp', alt:'Capacho de vinil Padaria e Confeitaria Yassu'},
      {src:'assets/img/galeria/tratada-T03.webp', alt:'Capacho de vinil Grupo Rodoxisto na entrada envidraçada'},
      {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'}
     ]},
-    {nome:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/vinil-passarela-supermercado.webp', pos:'50% 30%', fotos:[
-     {src:'assets/img/galeria/vinil-passarela-supermercado.webp', alt:'Passarela de vinil vermelho no corredor do supermercado'},
-     {src:'assets/img/galeria/vinil-supermercado-acougue.webp', alt:'Capacho de vinil vermelho diante da vitrine refrigerada do supermercado'},
+    {nome:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/tratada-F010.webp', pos:'50% 70%', fotos:[
      {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
      {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'}
+    ]},
+    {nome:'Tapetes de Vinil', destaque:'Com a sua logo', texto:'Veja exemplos em vinil.', capa:'assets/img/galeria/tratada-F103.webp', fotos:[
+     {src:'assets/img/galeria/tratada-F103.webp', alt:'Capacho de vinil Liderança Bar e Restaurante'},
+     {src:'assets/img/galeria/sel-31.webp', alt:'Capacho de vinil Ferramentas São Romão'},
+     {src:'assets/img/galeria/sel-35.webp', alt:'Capacho de vinil Callai Hotel'},
+     {src:'assets/img/galeria/sel-140.webp', alt:'Canto de capacho de vinil verde com borda rebaixada'},
+     {src:'assets/img/galeria/sel-185.webp', alt:'Capacho de vinil preto com borda rebaixada'}
     ]}
    ]},
   {id:'outros', nome:'Para cada necessidade', frase:'',
    modelos:[
     {nome:'Capacho de Fibra de Coco', destaque:'Fibra natural', texto:'Personalizável com logo ou texto.', capa:'assets/img/galeria/fibra-coco-mg-brasil.webp', pos:'50% 70%', fotos:[
      {src:'assets/img/galeria/fibra-coco-mg-brasil.webp', alt:'Capacho de fibra de coco MG Brasil na escada de entrada'},
-     {src:'assets/img/galeria/fibra-coco-mg-brasil-recorte.webp', alt:'Capacho de fibra de coco MG Brasil com corte diagonal, sob medida, ao lado da escada'}
+     {src:'assets/img/galeria/fibra-coco-mg-brasil-recorte.webp', alt:'Capacho de fibra de coco MG Brasil com corte diagonal, sob medida, ao lado da escada'},
+     {src:'assets/img/galeria/sel-139.webp', alt:'Capacho de fibra de coco MG Brasil na escada'},
+     {src:'assets/img/galeria/sel-183.webp', alt:'Capacho de fibra de coco Fazenda São Vicente'},
+     {src:'assets/img/galeria/sel-184.webp', alt:'Capacho de fibra de coco com a logo Kapazi Cooperkap'}
     ]},
     {nome:'Tapete Conectado', destaque:'Corporativo', texto:'Para shoppings, centros comerciais e condomínios de alto padrão.', capa:'assets/img/conectado/conectado-mercado-catracas.webp', pos:'50% 80%', fotos:[
      {src:'assets/img/conectado/conectado-mercado-catracas.webp', alt:'Tapete Conectado com moldura de alumínio na entrada do mercado, junto às catracas'},
@@ -3082,10 +3110,36 @@ var COMPARA = [
     ]},
     {nome:'Tapete Antifadiga', destaque:'Ergonômico', texto:'Conforto para quem trabalha em pé.', capa:'assets/img/antifadiga/antifadiga-fabrica.webp', pos:'35% 100%', fotos:[
      {src:'assets/img/antifadiga/antifadiga-fabrica.webp', alt:'Tapete Antifadiga Kapazi preto com faixas amarelas na frente da máquina injetora, com operador em pé'},
-     {src:'assets/img/antifadiga/antifadiga-produto.webp', alt:'Tapete Antifadiga Kapazi preto com faixas amarelas, visto de cima'},
      {src:'assets/img/antifadiga/antifadiga-industria.webp', alt:'Tapete Antifadiga em uso na indústria'},
      {src:'assets/img/antifadiga/antifadiga-mecanica.webp', alt:'Tapete Antifadiga em uso na oficina mecânica'},
-     {src:'assets/img/antifadiga/antifadiga-recepcao.webp', alt:'Tapete Antifadiga em uso na recepção'}
+     {src:'assets/img/antifadiga/antifadiga-recepcao.webp', alt:'Tapete Antifadiga em uso na recepção'},
+     {src:'assets/img/galeria/sel-59.webp', alt:'Arte do Tapete Antifadiga'},
+     {src:'assets/img/galeria/sel-60.webp', alt:'Tapete Antifadiga preto com faixas amarelas, inclinado'},
+     {src:'assets/img/galeria/sel-61.webp', alt:'Tapete Antifadiga preto com faixas amarelas, de frente'}
+    ]}
+   ]},
+  {id:'pers', nome:'Tapetes personalizados', frase:'',
+   modelos:[
+    {nome:'Tapete personalizado', destaque:'Com a sua marca', texto:'Clique na foto para ampliar e ver todos.', capa:'assets/img/galeria/cli-dalpet.webp', fotos:[
+     {src:'assets/img/galeria/cli-dalpet.webp', alt:'Passadeira DalPet'},
+     {src:'assets/img/galeria/sel-58.webp', alt:'Tapete Toyota na área infantil da concessionária'},
+     {src:'assets/img/galeria/sel-63.webp', alt:'Tapete redondo com pata no pet shop'},
+     {src:'assets/img/galeria/sel-66.webp', alt:'Amarelinha com jogo da velha'},
+     {src:'assets/img/galeria/sel-68.webp', alt:'Amarelinha Domingo’s'},
+     {src:'assets/img/galeria/sel-70.webp', alt:'Tapete Ducati Corse'},
+     {src:'assets/img/galeria/sel-71.webp', alt:'Tapete Harley-Davidson'},
+     {src:'assets/img/galeria/tratada-F059.webp', alt:'Tapete Stemac na porta de vidro'},
+     {src:'assets/img/galeria/cli-cabeludo-embalagens.webp', alt:'Passadeira Cabeludo Embalagens'},
+     {src:'assets/img/galeria/cli-casa-prata.webp', alt:'Tapete Casa Prata na porta de vidro'},
+     {src:'assets/img/galeria/tratada-T13.webp', alt:'Tapete Vasto Restaurante na porta giratória'},
+     {src:'assets/img/galeria/portfolio-170.webp', alt:'Passadeira Cantinho do Churrasco'},
+     {src:'assets/img/galeria/cli-otica-aura.webp', alt:'Tapete Ótica Aura'},
+     {src:'assets/img/galeria/sel-134.webp', alt:'Tapete sob medida Lagune Barra Hotel'},
+     {src:'assets/img/galeria/sel-135.webp', alt:'Tapete O Boticário'},
+     {src:'assets/img/galeria/sel-136.webp', alt:'Tapete Nosso Espaço'},
+     {src:'assets/img/galeria/sel-137.webp', alt:'Tapete Flamboyant no elevador'},
+     {src:'assets/img/galeria/sel-138.webp', alt:'Tapete Casa Raruz no elevador'},
+     {src:'assets/img/galeria/sel-141.webp', alt:'Tapete Residencial La Défense'}
     ]}
    ]}
 ];
