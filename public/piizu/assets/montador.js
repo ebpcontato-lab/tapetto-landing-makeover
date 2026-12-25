@@ -29,6 +29,8 @@
   var PROMO = {'60x40':89, '80x40':118, '80x60':178, '120x60':267, '140x80':415};
   var LOCAIS = [
     ['Comércio ou empresa','Empresa ou comércio','come'], ['Condomínio','Condomínio','cond'],
+    /* o cadastro só aceita os quatro lugares antigos: o nome certo vai na mensagem e nos detalhes */
+    ['Hospital ou clínica','Empresa ou comércio','come'],
     ['Casa ou apartamento','Minha casa ou apartamento','resi'], ['Escola ou creche','Creche ou escola','esco']
   ];
   var TIPOS = ['image/png','image/jpeg','image/webp','application/pdf'], LIMITE = 5 * 1024 * 1024;
@@ -96,7 +98,7 @@
             (l.foto ? '<img src="' + IMG + l.foto + '" alt="" loading="lazy">' : '<span class="mtd-sf" style="background:' + l.cor + '"></span>') +
             '<b>' + h(c.nome) + '</b><small>' + h(l.txt) + '</small></button>';
         }).join('') +
-        '<button type="button" class="mtd-c txt' + on(S.linha === NAO_SEI) + '" data-linha=""><b>Não sei, quero uma indicação</b><small>A gente indica o ideal para o seu acesso: loja, condomínio, escola, igreja ou escritório.</small></button></div>';
+        '<button type="button" class="mtd-c txt' + on(S.linha === NAO_SEI) + '" data-linha=""><b>Não sei, quero uma indicação</b><small>A gente indica o ideal para o seu acesso: loja, condomínio, hospital, clínica, escola, igreja ou escritório.</small></button></div>';
     },
     cor: function(){
       var c = S.linha === NAO_SEI ? cartela('vinil-gold') : S.linha;
@@ -357,7 +359,7 @@
         return {
           msg: 'Olá! Montei o meu Tapete no site da pii-zü e quero um orçamento.\n\n' + txt(L.concat(D)),
           payload: {name:S.nome.trim(), phone:S.fone.trim(), city:S.bairro.trim(), place:local ? local[1] : 'Empresa ou comércio', timeframe:'Sem data definida',
-            details:('Montado no site.\n' + (local ? '' : 'Local não informado.\n') + txt(L)).slice(0, 2000), solution:local ? local[2] : 'come', material:'per', product:'tapete'}
+            details:('Montado no site.\n' + (local ? 'Para onde é: ' + local[0] + '.\n' : 'Local não informado.\n') + txt(L)).slice(0, 2000), solution:local ? local[2] : 'come', material:'per', product:'tapete'}
         };
       }
     });
