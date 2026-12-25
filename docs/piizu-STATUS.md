@@ -300,3 +300,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 101 fotos escolhidas pelo cliente. Em cada modelo, Tapete inteiro primeiro e fotos de perto por último.
 - Vídeo da Indústria com texto dos dois lados (48 anos), "Como funciona" novo, selos com fita nas pontas e sem fita no centro, faixa "O seu Tapete está gasto..." e igreja nos textos.
 - Montador: aviso "Falta o seu logo!" até a migração `0004` ser aplicada; tirar depois do teste no ar.
+
+- 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: "nacional" passa a valer só para 12, 20 e 30 mm, em dois textos e no vídeo da promoção (`grama-promocao-v8`: cena do futebol e tela final).
