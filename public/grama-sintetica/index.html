@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- PRÉVIA: página escondida do Google. Só tirar esta linha quando o Zeca aprovar a publicação. -->
 <title>Grama sintética Kapazi no Rio de Janeiro | pii-zü Pisos</title>
-<meta name="description" content="Grama sintética Kapazi de 12, 20 e 30 mm para quintal, jardim, entorno de piscina, parquinho e condomínio, e grama profissional de 50 mm para campo e quadra, no Rio de Janeiro. A partir de R$ 42,90 o m² no Pix, no rolo de 50 m². Frete grátis no Rio e Grande Rio a partir do 2º rolo fechado. Oferecemos visita técnica.">
+<meta name="description" content="Grama sintética Kapazi de 12, 20 e 30 mm para quintal, jardim, entorno de piscina, parquinho, condomínio, hospital e clínica, e grama profissional de 50 mm para campo e quadra, no Rio de Janeiro. A partir de R$ 42,90 o m² no Pix, no rolo de 50 m². Frete grátis no Rio e Grande Rio a partir do 2º rolo fechado. Oferecemos visita técnica.">
 <meta property="og:title" content="Grama sintética Kapazi no Rio de Janeiro | pii-zü Pisos">
-<meta property="og:description" content="Grama sintética Kapazi de 12, 20 e 30 mm para quintal, jardim, entorno de piscina, parquinho e condomínio, e grama profissional de 50 mm para campo e quadra, no Rio de Janeiro. A partir de R$ 42,90 o m² no Pix, no rolo de 50 m². Frete grátis no Rio e Grande Rio a partir do 2º rolo fechado. Oferecemos visita técnica.">
+<meta property="og:description" content="Grama sintética Kapazi de 12, 20 e 30 mm para quintal, jardim, entorno de piscina, parquinho, condomínio, hospital e clínica, e grama profissional de 50 mm para campo e quadra, no Rio de Janeiro. A partir de R$ 42,90 o m² no Pix, no rolo de 50 m². Frete grátis no Rio e Grande Rio a partir do 2º rolo fechado. Oferecemos visita técnica.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://piizu.com.br/grama-sintetica/">
 <meta property="og:url" content="https://piizu.com.br/grama-sintetica/">
@@ -1085,7 +1085,7 @@ function piizuLead(extra){
       <li><img src="img/grama-quintal-cerca-branca.webp" alt="Quintal com grama sintética e cerca branca" width="864" height="1080" loading="lazy"><h3 class="fr">Quintal e jardim</h3><p>Verde o ano todo, sem lama e sem depender de jardineiro.</p></li>
       <li><img src="img/grama-piscina-noite.webp" alt="Piscina à noite com grama sintética em volta" width="864" height="1080" loading="lazy"><h3 class="fr">Entorno de piscina</h3><p>A água escoa pela base, sem formar poças nem lama.</p></li>
       <li><img src="img/grama-parquinho-amarelinha.webp" alt="Parquinho de condomínio com grama sintética" width="864" height="1080" loading="lazy"><h3 class="fr">Parquinhos e condomínios</h3><p>A chuva parou, a brincadeira volta.</p></li>
-      <li><img src="img/grama-parede-corredor.webp" alt="Corredor com parede de grama sintética e quadros" width="533" height="666" loading="lazy"><h3 class="fr">Paisagismo e decoração</h3><p>Paredes, varandas e ambientes internos com o verde da grama.</p></li>
+      <li><img src="img/grama-parede-corredor.webp" alt="Corredor com parede de grama sintética e quadros" width="533" height="666" loading="lazy"><h3 class="fr">Paisagismo e decoração</h3><p>Paredes, varandas, jardins e ambientes internos com o verde da grama, em casas, empresas, hospitais e clínicas.</p></li>
     </ul>
     <ul class="gr-van">
       <li>Fibras macias, com textura natural</li>
@@ -1273,6 +1273,7 @@ function piizuLead(extra){
           <select id="fFase">
             <option selected>Minha casa ou apartamento</option>
             <option>Condomínio</option>
+            <option>Hospital ou clínica</option>
             <option>Creche ou escola</option>
             <option>Empresa ou comércio</option>
           </select>
@@ -1563,7 +1564,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     status.textContent = 'Preencha pelo menos um dos campos para enviarmos o seu pedido.';
     return;
   }
-  var LUGAR = {'Condomínio':'cond', 'Creche ou escola':'esco', 'Empresa ou comércio':'come', 'Minha casa ou apartamento':'resi'};
+  var LUGAR = {'Condomínio':'cond', 'Creche ou escola':'esco', 'Empresa ou comércio':'come', 'Hospital ou clínica':'come', 'Minha casa ou apartamento':'resi'};
   var sel = document.getElementById('fEsp'), esp = sel.options[sel.selectedIndex].text;
   var msg =
     (DO_INSTAGRAM ? 'Olá! Vim pelo Instagram da pii-zü. ' : 'Olá! ') + 'Quero um orçamento pelo site da pii-zü.\n\n' +
@@ -1576,7 +1577,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou mandar aqui as fotos do local.';
   /* O cadastro exige uma espessura: quem ainda não sabe entra como 20 mm, e a escolha real vai nos detalhes. */
-  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página da grama. Espessura: ' + esp + '. Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:LUGAR[g('fFase')] || 'come', material:'per', product:sel.value || 'grama-20'};
+  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase') === 'Hospital ou clínica' ? 'Empresa ou comércio' : g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página da grama. Para onde é: ' + g('fFase') + '. Espessura: ' + esp + '. Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:LUGAR[g('fFase')] || 'come', material:'per', product:sel.value || 'grama-20'};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;
