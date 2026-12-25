@@ -308,3 +308,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: cards das espessuras em degraus (classe `pv-deg`; tirar a classe volta ao original), mostruário 12/20/30 mm no fim de "De perto", foto do shopping só em "Todas", selo de 5 anos no topo, com as legendas "Grama 12, 20 e 30 mm" e "Grama 50 mm", ampulheta com cifrão em "seu investimento dura mais" e textos ditados pelo cliente.
 
 - 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: 9 fotos oficiais do site da Kapazi (K7, K8, K10 a K16), com "Foto: Kapazi" na descrição. Antes e depois do jardim numa imagem só no carrossel; antes e depois da quadra e duas da 50 mm na seção de campo e quadra, que agora ampliam ao toque.
+
+- 25/12 (prévia, NÃO publicada, espera o ok do cliente) — `/capa-de-elevador/`: página nova da Liftkap, com o visual do Playkap. Preços pela capacidade aparecem no topo, na tabela e nos dados do produto para o Google (JSON-LD): trocar os três juntos. Mudança, obra e "Com a Liftkap" são imagens da Kapazi (capa cinza) passadas para grafite. A confirmar antes de publicar: preços abertos e fixação por ímã.
