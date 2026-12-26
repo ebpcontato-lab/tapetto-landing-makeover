@@ -25,8 +25,17 @@ describe('Catalog page', () => {
 
   it('identifies the catalog in every WhatsApp message', () => {
     const links = [...html.matchAll(/https:\/\/wa\.me\/[^"]+/g)].map((m) => decodeURIComponent(m[0]));
-    expect(links.length).toBe(2);
+    expect(links.length).toBe(3);
     for (const l of links) expect(l).toContain('Vim pelo Catálogo Linha Home da pii-zü Pisos');
+  });
+
+  it('is open to search, with a text list that opens catalog pages', () => {
+    expect(html).not.toContain('noindex');
+    expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('<loc>https://piizu.com.br/catalogo/</loc>');
+    const pages = [...html.matchAll(/href="#pagina-(\d+)"/g)].map((m) => Number(m[1]));
+    expect(pages.length).toBeGreaterThan(50);
+    for (const n of pages) expect(n).toBeLessThan(100);
+    expect(html).not.toMatch(/silver/i);
   });
 
   it('is linked from the Tapetes page', () => {
