@@ -1724,11 +1724,18 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 #materiais .head p.slog-r{margin:0 auto 10px;max-width:640px;text-wrap:balance}
 #materiais .head p.slog-p{font-family:'Fraunces',Georgia,serif;font-weight:300;font-size:clamp(1.35rem,2.2vw,1.8rem)!important;line-height:1.25;color:var(--tinta)!important;text-align:center;text-wrap:balance;margin:0 auto 26px}
 #materiais .head p.slog-p b{font-weight:500;color:var(--lar)}@media(max-width:700px){#materiais .head p.slog-p b{display:block}}
-.ctl{margin:34px auto 0;padding:28px 22px;max-width:860px;text-align:center;border:1px solid var(--lin2);border-radius:10px}
+.ctl{scroll-margin-top:36px;margin:34px auto 0;padding:26px 24px 24px;text-align:center;border:1px solid var(--lin2);border-radius:10px}
 .ctl h3{font-family:'Fraunces',Georgia,serif;font-weight:300;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.2;color:var(--tinta);margin:0 0 8px}
 .ctl h3 em{color:var(--lar2)}
-.ctl p{font-size:1.05rem;line-height:1.5;color:var(--tx);max-width:560px;margin:0 auto 18px;text-wrap:balance}
-.ctl .b-lin{min-height:48px;padding:12px 22px;font-size:.98rem;text-align:center}
+.ctl p{font-size:1.05rem;line-height:1.5;color:var(--tx);max-width:760px;margin:0 auto 20px;text-wrap:balance}
+.ctl-f{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.ctl-f a{display:block;border-radius:3px;overflow:hidden;box-shadow:0 4px 16px rgba(31,24,19,.18);transition:transform .25s}
+.ctl-f a:hover{transform:translateY(-4px)}
+.ctl-f img{width:100%;height:auto;display:block}
+.ctl-b{display:flex;align-items:center;justify-content:center;margin-top:20px;min-height:84px;padding:14px 20px;border-radius:8px;background:var(--lar);color:#fff;font-weight:700;font-size:clamp(1.55rem,3.6vw,2.7rem);line-height:1.15;letter-spacing:.02em;text-transform:uppercase;transition:background .25s}
+.ctl-b:hover{background:var(--lar2)}
+.ctl a:focus-visible{outline:3px solid var(--lar2);outline-offset:3px}
+@media(max-width:700px){.ctl{padding:22px 14px 16px}.ctl-f{grid-template-columns:repeat(3,1fr);gap:8px}.ctl-b{margin-top:14px;min-height:72px;padding:12px 8px}}
 #materiais .head p.md-aj{font-size:1.1rem!important;line-height:1.45;color:var(--tx);margin:8px 0 0!important;font-weight:400}
 .md-g{margin:0 0 20px;padding:26px 28px 28px;border-radius:16px;background:var(--bg2);border:1px solid var(--lin)}
 .md-g h3{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.1;color:var(--tinta)}
@@ -2152,7 +2159,15 @@ function piizuLead(extra){
     <div class="ctl rv" id="catalogo">
       <h3>Conheça mais dos <em>nossos produtos</em></h3>
       <p>Aqui você também encontra a nossa linha residencial, para a entrada, a cozinha e o banheiro da sua casa. Gostou de algum? Chame a gente no WhatsApp.</p>
-      <a class="b-lin" href="/catalogo/" target="_blank" rel="noopener">Abrir o catálogo Kapazi 2026</a>
+      <div class="ctl-f">
+        <a href="/catalogo/#pagina-1"><img src="assets/img/catalogo/folha-001.webp" alt="Folha do catálogo Kapazi: capa do catálogo" width="440" height="612" loading="lazy"></a>
+        <a href="/catalogo/#pagina-6"><img src="assets/img/catalogo/folha-006.webp" alt="Folha do catálogo Kapazi: Tapetes de entrada" width="440" height="612" loading="lazy"></a>
+        <a href="/catalogo/#pagina-27"><img src="assets/img/catalogo/folha-027.webp" alt="Folha do catálogo Kapazi: Passadeiras para cozinha" width="440" height="612" loading="lazy"></a>
+        <a href="/catalogo/#pagina-55"><img src="assets/img/catalogo/folha-055.webp" alt="Folha do catálogo Kapazi: Tapetes infantis" width="440" height="612" loading="lazy"></a>
+        <a href="/catalogo/#pagina-83"><img src="assets/img/catalogo/folha-083.webp" alt="Folha do catálogo Kapazi: piso vinílico personalizado" width="440" height="612" loading="lazy"></a>
+        <a href="/catalogo/#pagina-88"><img src="assets/img/catalogo/folha-088.webp" alt="Folha do catálogo Kapazi: piso modular Playkap" width="440" height="612" loading="lazy"></a>
+      </div>
+      <a class="ctl-b" href="/catalogo/">Abrir o catálogo</a>
     </div>
 
 

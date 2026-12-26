@@ -38,6 +38,11 @@ describe('Catalog page', () => {
     expect(html).not.toMatch(/silver/i);
   });
 
+  it('always offers a labelled way back to the Tapetes page', () => {
+    expect(html.match(/class="sair" href="\/piizu\/#catalogo"/g)).toHaveLength(2);
+    expect(readFileSync('public/piizu/index.html', 'utf8')).toContain('id="catalogo"');
+  });
+
   it('is linked from the Tapetes page', () => {
     expect(readFileSync('public/piizu/index.html', 'utf8')).toContain('href="/catalogo/"');
   });
