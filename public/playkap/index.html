@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Piso modular Playkap para quadras poliesportivas e playgrounds | pii-zü Pisos</title>
-<meta name="description" content="Piso modular Playkap Kapazi em 17 cores para quadras poliesportivas, playgrounds e áreas kids de condomínios, escolas, hospitais e clínicas no Rio de Janeiro. Placas de fácil encaixe, sem obra. Visita técnica gratuita.">
+<meta name="description" content="Piso modular Playkap Kapazi em 17 cores para quadras poliesportivas, playgrounds e áreas kids de condomínios, escolas, creches e clubes no Rio de Janeiro. Placas de fácil encaixe, sem obra. Visita técnica gratuita.">
 <meta property="og:title" content="Piso modular Playkap para quadras poliesportivas e playgrounds | pii-zü Pisos">
-<meta property="og:description" content="Piso modular Playkap Kapazi em 17 cores para quadras poliesportivas, playgrounds e áreas kids de condomínios, escolas, hospitais e clínicas no Rio de Janeiro. Placas de fácil encaixe, sem obra. Visita técnica gratuita.">
+<meta property="og:description" content="Piso modular Playkap Kapazi em 17 cores para quadras poliesportivas, playgrounds e áreas kids de condomínios, escolas, creches e clubes no Rio de Janeiro. Placas de fácil encaixe, sem obra. Visita técnica gratuita.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://piizu.com.br/playkap/">
 <meta property="og:url" content="https://piizu.com.br/playkap/">
@@ -962,7 +962,7 @@ function piizuLead(extra){
         <button type="button" class="seta esq" aria-label="Foto anterior de áreas kids"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <button type="button" class="seta dir" aria-label="Próxima foto de áreas kids"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
-      </div><h3 class="fr">Áreas kids</h3><p>Brinquedotecas, condomínios, hospitais, clínicas, restaurantes e salões de festa.</p></li>
+      </div><h3 class="fr">Áreas kids</h3><p>Brinquedotecas, condomínios, restaurantes e salões de festa.</p></li>
     </ul>
     <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução...</p>
   </div>
@@ -1152,7 +1152,6 @@ function piizuLead(extra){
           <label for="fFase">Para onde é</label>
           <select id="fFase">
             <option selected>Condomínio</option>
-            <option>Hospital ou clínica</option>
             <option>Creche ou escola</option>
             <option>Empresa ou comércio</option>
             <option>Minha casa ou apartamento</option>
@@ -1579,7 +1578,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'Área: ' + (g('fArea') || 'ainda não medi') + '\n' +
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou mandar aqui as fotos do local.';
-  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase') === 'Hospital ou clínica' ? 'Empresa ou comércio' : g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página do Playkap. Para onde é: ' + g('fFase') + '. ' + espaco + '. ' + (cores ? 'Cores: ' + cores + '. ' : '') + 'Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:'quad', material:'per', product:'piso-quadra'};
+  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página do Playkap. Para onde é: ' + g('fFase') + '. ' + espaco + '. ' + (cores ? 'Cores: ' + cores + '. ' : '') + 'Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:'quad', material:'per', product:'piso-quadra'};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;
