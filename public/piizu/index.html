@@ -1733,6 +1733,8 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 .ctl-f a:hover{transform:translateY(-4px)}
 .ctl-f img{width:100%;height:auto;display:block}
 .ctl-b{display:flex;align-items:center;justify-content:center;margin-top:20px;min-height:84px;padding:14px 20px;border-radius:8px;background:var(--lar);color:#fff;font-weight:700;font-size:clamp(1.55rem,3.6vw,2.7rem);line-height:1.15;letter-spacing:.02em;text-transform:uppercase;transition:background .25s}
+.ctl-b{flex-direction:column;gap:4px;text-align:center;text-wrap:balance}.ctl-b small{font-size:1.1rem;font-weight:500;letter-spacing:.01em;text-transform:none}.ctl-b .nw{white-space:nowrap}
+@media(max-width:380px){.ctl-b{font-size:1.32rem}}
 .ctl-b:hover{background:var(--lar2)}
 .ctl a:focus-visible{outline:3px solid var(--lar2);outline-offset:3px}
 @media(max-width:700px){.ctl{padding:22px 14px 16px}.ctl-f{grid-template-columns:repeat(3,1fr);gap:8px}.ctl-b{margin-top:14px;min-height:72px;padding:12px 8px}}
@@ -2158,7 +2160,7 @@ function piizuLead(extra){
     <!-- Catálogo Kapazi: versão nossa em /catalogo/, secundário ao WhatsApp -->
     <div class="ctl rv" id="catalogo">
       <h3><span class="nw">pii-zü</span> Pisos, <em>cuidando também da sua casa</em></h3>
-      <p>Aqui você também encontra a nossa linha residencial, para a entrada, a cozinha e o banheiro da sua casa. Gostou de algum? Chame a gente no WhatsApp.</p>
+      <p>Aqui você também encontra a nossa linha residencial: da recepção na porta de entrada à Passadeira do corredor, com o mesmo cuidado na cozinha, no banheiro e no quarto.</p>
       <div class="ctl-f">
         <a href="/catalogo/#pagina-1"><img src="assets/img/catalogo/folha-001.webp" alt="Folha do catálogo Kapazi: capa do catálogo" width="440" height="612" loading="lazy"></a>
         <a href="/catalogo/#pagina-6"><img src="assets/img/catalogo/folha-006.webp" alt="Folha do catálogo Kapazi: Tapetes de entrada" width="440" height="612" loading="lazy"></a>
@@ -2167,7 +2169,7 @@ function piizuLead(extra){
         <a href="/catalogo/#pagina-83"><img src="assets/img/catalogo/folha-083.webp" alt="Folha do catálogo Kapazi: piso vinílico personalizado" width="440" height="612" loading="lazy"></a>
         <a href="/catalogo/#pagina-88"><img src="assets/img/catalogo/folha-088.webp" alt="Folha do catálogo Kapazi: piso modular Playkap" width="440" height="612" loading="lazy"></a>
       </div>
-      <a class="ctl-b" href="/catalogo/">Abrir o catálogo</a>
+      <a class="ctl-b" href="/catalogo/"><small>Nosso catálogo</small> <span>Acessar o universo <span class="nw">Kapazi Home</span></span></a>
     </div>
 
 
