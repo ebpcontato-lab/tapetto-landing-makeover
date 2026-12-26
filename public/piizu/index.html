@@ -1738,6 +1738,9 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 .md-f{position:relative;display:block;width:100%;padding:0;border:0;background:#e6ddd1;cursor:zoom-in;overflow:hidden;aspect-ratio:1/1}
 .md-f img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transition:transform .35s}
 .md-f:hover img{transform:scale(1.03)}
+/* foto mais larga que o quadro (inteira:1): aparece sem corte, sobre ela mesma desfocada */
+.md-f.int::before{content:"";position:absolute;inset:-24px;background:var(--fundo) center/cover;filter:blur(16px) brightness(.8)}
+.md-f.int img{position:relative;object-fit:contain}
 .md-f span{position:absolute;right:10px;top:10px;width:46px;height:46px;display:grid;place-items:center;background:rgba(31,24,19,.84);color:#fff;border-radius:50%}
 .md-f span svg{width:26px;height:26px}
 /* a foto passa ali mesmo pelas setinhas; o toque nela abre a tela inteira */
@@ -3074,12 +3077,11 @@ var COMPARA = [
      {src:'assets/img/galeria/tratada-F103.webp', alt:'Capacho de vinil Liderança Bar e Restaurante'},
      {src:'assets/img/galeria/sel-136.webp', alt:'Tapete Vinil Gold Nosso Espaço'},
      {src:'assets/img/galeria/tratada-F059.webp', alt:'Tapete de vinil Stemac na porta de vidro'},
-     {src:'assets/img/galeria/sel-58.webp', alt:'Tapete de vinil Toyota na área infantil da concessionária'},
-     {src:'assets/img/galeria/sel-31.webp', alt:'Capacho de vinil Ferramentas São Romão'},
-     {src:'assets/img/galeria/sel-35.webp', alt:'Capacho de vinil Callai Hotel'},
+     {src:'assets/img/galeria/sel-58.webp', alt:'Tapete de vinil Toyota na área infantil da concessionária', inteira:1},
+     {src:'assets/img/galeria/sel-31.webp', alt:'Capacho de vinil Ferramentas São Romão', inteira:1},
+     {src:'assets/img/galeria/sel-35.webp', alt:'Capacho de vinil Callai Hotel', inteira:1},
      {src:'assets/img/galeria/sel-140.webp', alt:'Canto de capacho de vinil verde com borda rebaixada'},
-     {src:'assets/img/galeria/sel-213.webp', alt:'Tapete de vinil Construtora JL sem borda, de perto'},
-     {src:'assets/img/galeria/sel-214.webp', alt:'Tapete de vinil Mercearia Recanto Verde sem borda, de perto'}
+     {src:'assets/img/galeria/sel-213.webp', alt:'Tapete de vinil Construtora JL sem borda, de perto'}
     ]},
     {nome:'Tapetes Vinil A/T', linha:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/tratada-F010.webp', pos:'50% 70%', fotos:[
      {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
@@ -3141,7 +3143,7 @@ var TOPO = [
   'galeria/sel-139', 'galeria/sel-204', 'galeria/sel-147', 'galeria/sel-47', 'antifadiga/antifadiga-industria',
   'galeria/sel-9', 'galeria/sel-143', 'galeria/sel-189', 'antifadiga/antifadiga-mecanica', 'antifadiga/antifadiga-recepcao',
   'galeria/sel-14', 'galeria/sel-59', 'galeria/sel-60', 'galeria/sel-11', 'galeria/sel-12',
-  'galeria/sel-54', 'galeria/sel-140', 'galeria/sel-206', 'galeria/sel-213', 'galeria/sel-214',
+  'galeria/sel-54', 'galeria/sel-140', 'galeria/sel-206', 'galeria/sel-213',
   'galeria/sel-148', 'conectado/conectado-detalhe-etiqueta', 'conectado/conectado-perfil-aluminio', 'conectado/conectado-textura', 'conectado/conectado-enrolado',
   'galeria/sel-149', 'galeria/sel-150', 'galeria/waterkap-passadeira-grafite', 'galeria/sel-191', 'galeria/sel-190'
 ];
@@ -3185,6 +3187,8 @@ function passaFoto(v, d){
   var i = (+f.getAttribute('data-i') + d + n) % n, F = M.fotos[i];
   f.setAttribute('data-i', i);
   f.style.setProperty('--pos', F.src === M.capa && M.pos ? M.pos : '50% 60%');
+  f.classList.toggle('int', !!F.inteira);
+  f.style.setProperty('--fundo', F.inteira ? 'url(' + F.src + ')' : 'none');
   f.querySelector('img').src = F.src;
   new Image().src = M.fotos[(i + d + n) % n].src;
 }
