@@ -880,9 +880,27 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 @media(min-width:861px){
   .gr-us img{aspect-ratio:auto;height:clamp(360px,calc(100vh - 215px),580px)}
   .gn{grid-template-columns:minmax(0,clamp(340px,calc((100vh - 150px)*.8),430px)) minmax(0,520px)}
-  .esp-f>img:first-child{aspect-ratio:auto;height:clamp(230px,calc(100vh - 460px),430px)}
-  .esp-f>img:not(:first-child){aspect-ratio:16/10}
+  /* selos da abertura na linha da faixa das fotos */
+  .hero-g>div:first-child{align-self:stretch!important;display:flex!important;flex-direction:column}
+  .hero-g>div:first-child>.gr-sl-topo{margin-top:auto;padding-top:10px;margin-bottom:20px}
 }
+@media(min-width:861px) and (max-height:620px){.hero-g>div:first-child>.gr-sl-topo{padding-top:4px;margin-bottom:0}}
+@media(min-width:861px) and (min-height:701px) and (max-height:820px){
+  .hero h1{margin-top:16px}
+  .hero .hero-dif2{margin-top:18px}
+  .hero .hero-cta{margin-top:26px}
+  .hero .hero-prova{margin-top:16px}
+}
+/* campo e quadra: texto em cima, ao lado da primeira foto; todas as fotos grandes e do mesmo tamanho */
+.esp{gap:20px}
+.esp-f{display:contents}
+.esp-f>img:first-child{grid-column:auto;order:1}
+.esp-t{order:2}
+.esp-f figure{order:3}
+.esp-f>img:not(:first-child){order:4}
+.esp-f>img,.esp-f>img:first-child,.esp-f figure img{width:100%;height:auto;aspect-ratio:16/9}
+@media(min-width:861px){.esp-t{order:0;padding-right:28px}.esp-f>img:first-child{height:0;min-height:100%;aspect-ratio:auto}}
+.esp-f figcaption{font-size:1rem;padding:5px 16px;left:12px;top:12px}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -994,7 +1012,7 @@ function piizuLead(extra){
         <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/grama-parquinho-amarelinha.webp"></div>
         <button type="button" class="seta dir" id="qdProx" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
-      <h2 class="fr gal-h2 qd-leg">Quintais, piscinas, áreas kids e playgrounds, paisagismo e decoração <em>com grama Kapazi</em></h2>
+      <h2 class="fr gal-h2 qd-leg">Quintais, piscinas, áreas kids e playgrounds, paisagismo e decoração <em>com gramas Kapazi</em></h2>
     </div>
   </div>
 </main>
