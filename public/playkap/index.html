@@ -822,6 +822,16 @@ main.hero h1{text-wrap:balance}
   .pk-vt{grid-column:2;text-align:left}
 }
 
+/* vídeo do playground, ao lado das fotos */
+.gr-us .us-vi .pk-vt{color:inherit;font-size:1.45rem;line-height:1.18;margin-bottom:12px}
+.us-vi{grid-column:1 / -1}
+@media(min-width:861px){
+  .gr-us.us-3{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 230px!important}
+  .us-3 li>p{text-wrap:balance}
+  .us-vi{grid-column:auto}.us-vi .pk-vt{display:none}
+  .us-vi .us-v{width:100%}
+}
+
 /* ============ dobras: no computador, cada parte cabe inteira em uma tela ============ */
 .us-cor{-webkit-text-stroke:.55px currentColor}
 section#cores{padding-top:0!important}
@@ -831,7 +841,8 @@ section#cores{padding-top:0!important}
 .us-cor .us-le span,.cor-le .us-le span{display:inline-block}
 .cor-le{-webkit-text-stroke:.35px currentColor}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:860px){.gr-us h3.us-cor{font-size:1.45rem}.db+.db{margin-top:28px}}
+@media(max-width:860px){.gr-us h3.us-cor{font-size:1.45rem}}
+@media(max-width:1060px){.db+.db{margin-top:28px}}
 @media(min-width:1061px) and (min-height:540px){
   :root{--dob:calc(100svh - var(--nav-h));--dp:clamp(16px,3.4svh,40px)}
   section#cores,section#usos,section#piso,section#processo,section#autoridade,section#objecoes,section#orcamento{padding:0!important}
@@ -886,6 +897,12 @@ section#cores{padding-top:0!important}
   #usos h2,#processo h2,#objecoes .head h2{font-size:clamp(1.8rem,6svh,2.9rem);margin-top:0}
   .gr-us img{aspect-ratio:auto;height:clamp(300px,calc(var(--dob) - 2*var(--dp) - 148px),640px)}
   .gr-us h3{margin:10px 0 2px}
+  /* fotos e vídeo com a mesma altura */
+  .gr-us.us-3{--uf:clamp(290px,calc(var(--dob) - 2*var(--dp) - 172px),620px);grid-template-columns:minmax(0,1fr) minmax(0,1fr) calc((var(--uf) + 74px) * .5625)!important;align-items:stretch}
+  .us-3 img{height:var(--uf)}
+  .us-vi .us-v{width:100%;height:100%;display:flex;flex-direction:column}
+  .us-v .gn-q{flex:1}
+  .us-v video{position:absolute;inset:0;height:100%;aspect-ratio:auto}
   .gr-us h3.us-cor{font-size:clamp(1.6rem,5svh,2.5rem);line-height:1.15}
   .gr-us li{text-align:center}
   .db .gr-frase,.dj .gr-frase{margin-top:clamp(12px,2.6svh,28px)}
@@ -1109,7 +1126,7 @@ function piizuLead(extra){
 <section id="usos" aria-label="Onde usar">
   <div class="wrap db">
     <h2 class="fr">Onde o Playkap <em>fica bem</em></h2>
-    <ul class="gr-us">
+    <ul class="gr-us us-3">
       <li><div class="us-q" data-fotos="quadras" role="group" aria-roledescription="carrossel" aria-label="Fotos de quadras poliesportivas">
         <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/quadra-azul-laranja.webp" alt="Quadra poliesportiva com piso Playkap azul, faixa laranja e linha amarela" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de quadras poliesportivas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
@@ -1122,6 +1139,9 @@ function piizuLead(extra){
         <button type="button" class="seta dir" aria-label="Próxima foto de playgrounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
       </div><h3 class="fr us-cor">Playgrounds</h3><p>O piso recebe os brinquedos e vira brincadeira também.</p></li>
+      <li class="us-vi"><p class="fr pk-vt">Veja um playground ganhando cor. <em class="nw">Dê o play.</em></p><div class="gn-v pk-v us-v"><div class="gn-q"><video data-base="video/playkap-playground-v1" id="gnV2" muted loop playsinline preload="none" poster="video/playkap-playground-v1-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam no piso antigo de um playground"></video>
+      <button type="button" class="gn-play" aria-label="Assistir ao vídeo do playground com Playkap, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
+      <button type="button" class="gn-b sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div></li>
     </ul>
   </div>
   <div class="wrap db">
@@ -1163,7 +1183,7 @@ function piizuLead(extra){
   <div class="wrap db">
     <div class="pk-vg">
     <h3 class="fr pk-vt">Veja as placas se encaixando em uma quadra poliesportiva. <em class="nw">Dê o play.</em></h3>
-    <div class="gn-v pk-v"><div class="gn-q"><video id="gnV" muted loop playsinline preload="none" poster="video/playkap-quadra-musica-v1-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam em uma quadra poliesportiva antiga"></video>
+    <div class="gn-v pk-v"><div class="gn-q"><video data-base="video/playkap-quadra-musica-v1" id="gnV" muted loop playsinline preload="none" poster="video/playkap-quadra-musica-v1-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam em uma quadra poliesportiva antiga"></video>
       <button type="button" class="gn-play" id="gnP" aria-label="Assistir ao vídeo das placas de Playkap, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
       <button type="button" class="gn-b sem" id="gnS"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
     <ul class="pk-det">
@@ -1889,12 +1909,12 @@ document.addEventListener('click', function(e){
   if(a && a.id !== 'fContinue'){ gtag_report_conversion(); piizuLead(); }
 }, true);
 
-/* ===== Vídeo das placas: no computador começa sozinho e mudo quando aparece na tela =====
+/* ===== Vídeos das placas: no computador começa sozinho e mudo quando aparece na tela =====
    No celular fica a capa com o play grande e só começa no toque. No computador, o play aparece se o navegador segurar o vídeo.
    O play começa do início e com som; depois disso, só continua de onde parou. */
-(function(){
-  var v = document.getElementById('gnV'), bp = document.getElementById('gnP'), bs = document.getElementById('gnS'); if(!v) return;
-  var base = 'video/playkap-quadra-musica-v1', ua = navigator.userAgent, parado = false, ouviu = false;
+[].forEach.call(document.querySelectorAll('.gn-v'), function(cx, i, todos){
+  var v = cx.querySelector('video'), bp = cx.querySelector('.gn-play'), bs = cx.querySelector('.gn-b');
+  var base = v.dataset.base, ua = navigator.userAgent, parado = false, ouviu = false;
   var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
   var cel = /Android|iPhone|iPad|Mobile/.test(ua) || matchMedia('(pointer: coarse)').matches;
   function toca(){
@@ -1919,9 +1939,14 @@ document.addEventListener('click', function(e){
     else { ouviu = true; v.muted = false; }
   });
   v.addEventListener('click', function(){ parado = true; v.pause(); });
-  v.addEventListener('volumechange', barra);
+  /* um som por vez: quando este toca com som, o outro cala (no celular, para) */
+  function sozinho(){
+    if(v.muted || v.paused) return;
+    [].forEach.call(todos, function(o){ var w = o.querySelector('video'); if(w !== v && !w.muted){ if(cel) w.pause(); else w.muted = true; } });
+  }
+  v.addEventListener('volumechange', function(){ sozinho(); barra(); });
   /* o play só some quando o vídeo anda de verdade */
-  v.addEventListener('playing', function(){ bp.hidden = true; barra(); });
+  v.addEventListener('playing', function(){ sozinho(); bp.hidden = true; barra(); });
   v.addEventListener('pause', function(){ bp.hidden = false; barra(); });
   if(cel || matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
   /* no celular toca uma vez e volta para a capa */
@@ -1930,7 +1955,7 @@ document.addEventListener('click', function(e){
     if(!es[es.length-1].isIntersecting){ v.pause(); if(cel) parado = true; } else if(!parado) toca();
   },{threshold:.25}).observe(v);
   barra();
-})();
+});
 </script>
 </body>
 </html>

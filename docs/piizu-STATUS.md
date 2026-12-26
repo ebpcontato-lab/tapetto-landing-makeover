@@ -256,6 +256,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12, 1h (publicado com o ok do cliente): página mais curta (partes curtas juntas numa tela, menos espaço vazio), "Placas modulares de fácil encaixe", "Você envia", "Como funciona:", "Quadras poliesportivas" em duas cores e "Voltar ao topo" com texto.
 - 26/12, 1h30 (pedido do cliente): letras coloridas em "queremos colorir o mundo...", nas chamadas com "colorir" e em "vida, cor e diversão" (classe `.cor-le`); selo de 10 anos em azul-anil só no Playkap (`garantia-10-anos-azul.webp`).
 - 26/12 (liberado pelo cliente): vídeo das placas em quadra poliesportiva ao lado das fotos do encaixe (`video/playkap-quadra-musica-v1`, mp4 e HLS para Safari). Mesmo player da grama: celular só toca no toque, com som; computador começa mudo. Ao trocar o vídeo, usar nome de arquivo novo.
+- 26/12 (liberado pelo cliente): vídeo do playground ao lado das fotos de uso (`video/playkap-playground-v1`), mesmo player. Um som por vez: ligar um cala o outro.
 
 - **24/12/2026 — Logo com textura** (escolha do Zeca em 24/12, 0h17): na página de tapetes a parte cobre do logo tem a trama do vinil tingida no cobre da marca (`piizu-pisos-horizontal-vinil-cobre.webp`); na página da grama, a textura da grama de 50 mm (`piizu-pisos-horizontal-grama.webp`). Topo, orçamento e rodapé. Letras do balão em branco para dar leitura. O vinil laranja fica para outras situações. Ícone da aba e imagem de compartilhamento não mudaram. O logo liso `piizu-pisos-horizontal-cobre.svg` continua no repositório.
 
