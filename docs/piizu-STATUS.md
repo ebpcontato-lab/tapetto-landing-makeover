@@ -345,3 +345,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — `/playkap/`: logo da pii-zü Pisos em rosa (`marca/piizu-pisos-horizontal-vinil-rosa.webp`) no topo, no orçamento e no rodapé. Para voltar ao cobre: `piizu-pisos-horizontal-cobre.svg`.
 
 - 26/12 (publicado a pedido do cliente) — `/playkap/`: no logo rosa, cada letra de "PISOS" ganhou uma cor (`marca/piizu-pisos-horizontal-rosa-colorido.webp`). Versão anterior, com "PISOS" em preto: `marca/piizu-pisos-horizontal-vinil-rosa.webp`.
+
+- 26/12 (publicado a pedido do cliente) — prévia dos links no WhatsApp com o mesmo modelo em todas as páginas: foto do produto em cima e faixa clara embaixo com o logo pii-zü Pisos da página à esquerda e Kapazi Cooperkap RJ à direita, 1200x630, sem preço e sem frete (`compartilhar-logo-1200x630.jpg`). Ao trocar a imagem, usar nome de arquivo novo, porque o WhatsApp guarda a prévia antiga. Começou por `/grama-sintetica/`.
