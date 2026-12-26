@@ -318,4 +318,8 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 
 - 26/12 (publicado com o ok do cliente) — slogan "pii-zü Pisos: aqui cuidamos melhor do seu piso" em `/piizu/`. Regra: sem o "aqui" quando ficar na mesma tela de outra frase com "Aqui na pii-zü Pisos" (caso de `/playkap/`).
 
+- 26/12 (publicado com ok do cliente) — `/grama-sintetica/`: frete novo em toda a página (topo, entrega, dúvidas, descrição do Google): grátis até 15 km a partir de 10 m²; demais bairros do Rio a partir de R$ 3.000; Grande Rio a partir de R$ 5.000. Saiu o "2º rolo fechado".
+
 - 26/12 (publicado com o ok do cliente) — ampulheta com cifrão (`.gr-tempo`) em cima de "seu investimento dura mais" em `/piizu/`, igual a `/grama-sintetica/`. Regra: vale para todas as páginas, atuais e novas, que tiverem esse slogan.
+
+- 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: carrossel abre com a piscina de muro de pedra e o parquinho com amarelinha; "por muito mais anos" no topo; "Solicite conosco o orçamento da grama para o seu projeto, sem compromisso."; 50 mm "vendida somente em rolo fechado"; "Se preferir, também orçamos a instalação."; slogan com "aqui"; fotos de uso em 2 x 2 e textos no padrão do Playkap; link do Playkap no rodapé.
