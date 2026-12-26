@@ -1,0 +1,27 @@
+/* Quadro "Conheça nossos outros produtos", no fim de cada página.
+   Uso na página: <section class="op" id="outros-produtos" data-pagina="grama"></section>
+   Cada página mostra todos os produtos da lista, menos o dela (data-pagina = id).
+   Página nova no ar: acrescentar UMA linha aqui, com duas fotos em img/outros/
+   (nome-768x576.webp para o computador e nome-480x600.webp, em pé, para o celular), e
+   aumentar o ?v= deste arquivo nas páginas. Nunca pôr produto cuja página não está no ar.
+   Fotos vizinhas não podem ter a mesma cor dominante. */
+(function(){
+'use strict';
+var PRODUTOS = [
+  {id:'tapetes', url:'/piizu/',           foto:'tapetes', alt:'Tapete personalizado vinho com o logo da DentalUni na recepção', nome:'Tapetes e Capachos personalizados', texto:'Com a sua marca, para o seu negócio e condomínio.', botao:'Conheça os Tapetes'},
+  {id:'grama',   url:'/grama-sintetica/', foto:'grama',   alt:'Grama sintética em volta da piscina',                            nome:'Grama sintética Kapazi',             texto:'Para quintais, piscinas, áreas kids, campo e quadra.', botao:'Conheça as gramas'},
+  {id:'playkap', url:'/playkap/',         foto:'playkap', alt:'Quadra poliesportiva com piso Playkap amarelo e azul',           nome:'Piso modular Playkap Kapazi',        texto:'Para quadras poliesportivas, playgrounds e áreas kids.', botao:'Conheça o Playkap'}
+];
+var q = document.getElementById('outros-produtos');
+if(!q) return;
+/* quem veio do Instagram continua com a mensagem própria do WhatsApp na página seguinte */
+var insta = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
+q.setAttribute('aria-label', 'Nossos outros produtos');
+q.innerHTML = '<div class="wrap"><h2>Conheça nossos <em>outros produtos</em></h2><div class="op-l">' +
+  PRODUTOS.filter(function(p){ return p.id !== q.getAttribute('data-pagina'); }).map(function(p){
+    var f = '/piizu/assets/img/outros/' + p.foto;
+    return '<a class="op-c" href="' + p.url + (insta ? '?utm_source=instagram' : '') + '">' +
+      '<div class="op-f"><picture><source media="(max-width:700px)" srcset="' + f + '-480x600.webp"><img src="' + f + '-768x576.webp" alt="' + p.alt + '" width="768" height="576" loading="lazy"></picture></div>' +
+      '<div class="op-t"><b>' + p.nome + '</b><span>' + p.texto + '</span><i>' + p.botao + '</i></div></a>';
+  }).join('') + '</div></div>';
+})();
