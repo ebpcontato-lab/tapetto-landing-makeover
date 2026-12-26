@@ -784,8 +784,6 @@ main.hero h1{text-wrap:balance}
 .gr-selos{grid-template-columns:repeat(4,1fr)}
 @media(max-width:860px){
   .pk-m{grid-template-columns:minmax(0,1fr);gap:18px}
-  /* só a seta, para não cobrir os botões de cor */
-  .topo-float{padding:0 10px}.topo-float span{display:none}
   .pk-tabs button{padding:6px 4px;font-size:.92rem}
   /* o desenho fica à vista enquanto a pessoa escolhe a cor */
   .pk-d{position:sticky;top:calc(var(--nav-h) + 6px);z-index:8;background:#fff;padding-bottom:8px}
@@ -801,8 +799,6 @@ section#cores{padding-top:0!important}
 .us-cor span{display:inline-block}
 @media(max-width:860px){.gr-us h3.us-cor{font-size:1.45rem}.db+.db{margin-top:28px}}
 @media(min-width:1061px) and (min-height:540px){
-  /* só a seta, para não cobrir os textos */
-  .topo-float{padding:0 10px;right:32px}.topo-float span{display:none}
   :root{--dob:calc(100svh - var(--nav-h));--dp:clamp(16px,3.4svh,40px)}
   section#cores,section#usos,section#piso,section#processo,section#autoridade,section#objecoes,section#orcamento{padding:0!important}
   #cores{min-height:0}
@@ -913,7 +909,7 @@ section#cores{padding-top:0!important}
 }
 @media(min-width:1061px) and (max-width:1400px) and (min-height:540px){
   .wa-float{right:8px}
-  .topo-float{right:18px}
+  .topo-float{right:8px}
   .qd-box .qd-leg{max-width:88%!important}
 }
 @media(min-width:1400px){.wrap,.nav-in{max-width:min(92vw,1480px)}}
@@ -1412,11 +1408,11 @@ function medeNav(){ document.documentElement.style.setProperty('--nav-h', navEl.
 medeNav();
 window.addEventListener('resize', medeNav);
 window.addEventListener('load', medeNav);
-/* botão "Voltar ao topo" aparece depois das fotos */
+/* botão "Voltar ao topo": aparece depois das cores e some em cima do botão do formulário */
 var topoBtn = document.querySelector('.topo-float');
 function mostraTopo(){
-  var fim = document.getElementById('fotos').getBoundingClientRect().bottom;
-  topoBtn.classList.toggle('mostra', fim < window.innerHeight * 0.4);
+  var fim = document.getElementById('cores').getBoundingClientRect().bottom, b = document.querySelector('#fm .sb').getBoundingClientRect(), h = window.innerHeight;
+  topoBtn.classList.toggle('mostra', fim < h * 0.6 && !(b.bottom > h - 140 && b.top < h - 85));
 }
 topoBtn.addEventListener('click', function(e){
   e.preventDefault();
