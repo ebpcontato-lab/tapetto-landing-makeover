@@ -29,6 +29,8 @@ describe('Elevator cover (Liftkap) page', () => {
   it('only references images that exist', () => {
     const files = new Set([...html.matchAll(/["'](img\/[\w./-]+\.(?:webp|jpg))["']/g)].map((m) => m[1]));
     expect(files.size).toBeGreaterThan(15);
+    expect(html).toContain('href="ficha-para-medir-o-elevador-piizu.pdf"');
+    expect(existsSync('public/capa-de-elevador/ficha-para-medir-o-elevador-piizu.pdf')).toBe(true);
     for (const f of files) expect(existsSync(`public/capa-de-elevador/${f}`), f).toBe(true);
   });
 });
