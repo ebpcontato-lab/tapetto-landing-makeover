@@ -697,7 +697,7 @@ footer .ft .ft-slogans p+p{margin-top:6px}
   .qd-leg{font-size:clamp(.95rem,1.28vw,1.16rem)!important;padding:9px 14px!important;max-width:94%;margin-left:auto!important;margin-right:auto!important}
   .qd-box .quadro{height:min(560px,calc(100vh - 284px))!important}
 }
-@media(max-height:610px){.gr-sl-topo{display:none!important}}
+@media(max-height:570px){.gr-sl-topo{display:none!important}}
 .gr-conf{margin-top:-4px;text-align:center;font-size:1.05rem;font-weight:400;color:var(--tx)}
 .gr-conf b{color:var(--lar2);font-weight:600}
 /* selos: com fita nas pontas (Origem e Licenciado), sem fita no centro */
@@ -865,6 +865,24 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .gr-us{grid-template-columns:1fr 1fr!important;gap:34px 24px!important}
 .gr-us img{aspect-ratio:1/1}
 @media(max-width:600px){.gr-us{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}}
+/* dobras no computador: a primeira cabe inteira (foto, frase, botão e selos) e nenhum assunto fica cortado no meio */
+@media(min-width:861px) and (max-height:820px){
+  main.hero{padding-top:20px!important;padding-bottom:30px!important}
+  .hero-g>div:first-child{padding-top:0!important}
+  .hero h1{font-size:clamp(1.75rem,min(2.75vw,5.4vh),2.6rem);margin-top:10px;text-wrap:balance}
+  .hero .hd-t{font-size:clamp(.95rem,2.35vh,1.08rem);line-height:1.45}
+  .hero .hero-dif2{margin-top:12px}
+  .hero .hero-cta{margin-top:clamp(12px,2.6vh,22px)}
+  .hero .hero-cta .b-lar{padding-top:12px;padding-bottom:12px}
+  .hero .hero-prova{margin-top:10px}
+  .gr-sl-topo{margin-top:clamp(6px,2vh,18px)}
+}
+@media(min-width:861px){
+  .gr-us img{aspect-ratio:auto;height:clamp(360px,calc(100vh - 215px),580px)}
+  .gn{grid-template-columns:minmax(0,clamp(340px,calc((100vh - 150px)*.8),430px)) minmax(0,520px)}
+  .esp-f>img:first-child{aspect-ratio:auto;height:clamp(230px,calc(100vh - 460px),430px)}
+  .esp-f>img:not(:first-child){aspect-ratio:16/10}
+}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -958,7 +976,7 @@ function piizuLead(extra){
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro e Grande Rio</span></span></div>
       <h1 class="fr rise d1">Grama sintética Kapazi: <em>sua grama mais verde que a do vizinho, por muito mais anos.</em></h1>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t">Seu quintal pode ser <b>o parque da família</b>, sem lama e sem depender de jardineiro. <b>Frete grátis</b>: até 15 km, a partir de 10 m²; demais bairros do Rio, a partir de R$&nbsp;3.000; Grande Rio, a partir de R$&nbsp;5.000. Oferecemos visita técnica.</p>
+        <p class="hd-t">Seu quintal pode ser <b>o parque da família</b>, sem lama e sem depender de jardineiro. <b>Frete grátis</b>: até 15 km, a partir de 10&nbsp;m²; demais bairros do Rio, a partir de R$&nbsp;3.000; Grande Rio, a partir de R$&nbsp;5.000. Oferecemos visita técnica.</p>
       </div>
       <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20grama%20sint%C3%A9tica." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#precos" class="hero-lk">Ver espessuras e preços</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
