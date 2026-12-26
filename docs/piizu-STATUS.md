@@ -251,6 +251,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Sem preço. Frete e prazo aparecem como "no orçamento" até o cliente definir.
 - Fotos da pasta PLAYKAP do Drive, sem pessoas nem nome de escola. Selo de 10 anos feito com a mesma fita dos outros.
 - 25/12 (publicado com o ok do cliente): faixa vermelha e faixa das fotos com "piso modular Playkap Kapazi"; sempre "quadra poliesportiva", nunca só "quadra"; os quatro cartões de `#usos` viraram quadros com várias fotos (`FOTOS_USOS`), cada foto baixada só quando a pessoa passa. 55 fotos escolhidas pelo cliente, 16 no topo. O cartão de escolas diz "várias brincadeiras no mesmo piso". As fotos são de obras de distribuidores: não dar a entender que a instalação é nossa.
+- 25/12, 23h50 (publicado com o ok do cliente): segunda revisão dos textos; abertura com playground; faixa com as 17 cores; fotos de `#usos` em 2 x 2; fotos oficiais do site da Kapazi (`placa-*.webp`, `playground-abertura`, `quadra-antes-depois` e outras). Desnível: "aceita pequenas irregularidades", sem medida. "A solução..." e "colorir o mundo..." sempre com reticências, também em /piizu.
 
 - **24/12/2026 — Logo com textura** (escolha do Zeca em 24/12, 0h17): na página de tapetes a parte cobre do logo tem a trama do vinil tingida no cobre da marca (`piizu-pisos-horizontal-vinil-cobre.webp`); na página da grama, a textura da grama de 50 mm (`piizu-pisos-horizontal-grama.webp`). Topo, orçamento e rodapé. Letras do balão em branco para dar leitura. O vinil laranja fica para outras situações. Ícone da aba e imagem de compartilhamento não mudaram. O logo liso `piizu-pisos-horizontal-cobre.svg` continua no repositório.
 
@@ -308,5 +309,19 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: cards das espessuras em degraus (classe `pv-deg`; tirar a classe volta ao original), mostruário 12/20/30 mm no fim de "De perto", foto do shopping só em "Todas", selo de 5 anos no topo, com as legendas "Grama 12, 20 e 30 mm" e "Grama 50 mm", ampulheta com cifrão em "seu investimento dura mais" e textos ditados pelo cliente.
 
 - 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: 9 fotos oficiais do site da Kapazi (K7, K8, K10 a K16), com "Foto: Kapazi" na descrição. Antes e depois do jardim numa imagem só no carrossel; antes e depois da quadra e duas da 50 mm na seção de campo e quadra, que agora ampliam ao toque.
+
+- 25/12 (publicado a pedido do cliente) — hospitais e clínicas entram como público em `/piizu/`, `/grama-sintetica/`, `/playkap/` e `/site/`: topo, usos, dúvidas e descrição do Google. Opção "Hospital ou clínica" em "Para onde é" nos três formulários e no montador; o cadastro (CHECK da coluna `place`) só aceita os quatro lugares antigos, então ela é gravada como "Empresa ou comércio" e o nome certo vai na mensagem do WhatsApp e nos detalhes. Toda página nova deve citar hospitais e clínicas onde lista públicos.
+
+- 25/12 (publicado a pedido do cliente) — termo de quem atende: sempre "um dos nossos consultores técnicos" (nunca "especialistas", "nosso consultor" ou "nossos consultores" sem "técnicos"). Trocado em `/piizu/`, `/grama-sintetica/`, `/condominios/` e `/site/`. O título de `/piizu/` "guiada e orientada por nossos consultores técnicos" ficou como estava.
+
+- 25/12 (publicado a pedido do cliente) — slogan "pii-zü Pisos e Kapazi, a solução..." sempre com reticências, em todas as páginas. Trocado em `/piizu/` (seção do orçamento).
+
+- 26/12 (publicado com o ok do cliente) — slogan "pii-zü Pisos: aqui cuidamos melhor do seu piso" em `/piizu/`. Regra: sem o "aqui" quando ficar na mesma tela de outra frase com "Aqui na pii-zü Pisos" (caso de `/playkap/`).
+
+- 26/12 (publicado com ok do cliente) — `/grama-sintetica/`: frete novo em toda a página (topo, entrega, dúvidas, descrição do Google): grátis até 15 km a partir de 10 m²; demais bairros do Rio a partir de R$ 3.000; Grande Rio a partir de R$ 5.000. Saiu o "2º rolo fechado".
+
+- 26/12 (publicado com o ok do cliente) — ampulheta com cifrão (`.gr-tempo`) em cima de "seu investimento dura mais" em `/piizu/`, igual a `/grama-sintetica/`. Regra: vale para todas as páginas, atuais e novas, que tiverem esse slogan.
+
+- 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: carrossel abre com a piscina de muro de pedra e o parquinho com amarelinha; "por muito mais anos" no topo; "Solicite conosco o orçamento da grama para o seu projeto, sem compromisso."; 50 mm "vendida somente em rolo fechado"; "Se preferir, também orçamos a instalação."; slogan com "aqui"; fotos de uso em 2 x 2 e textos no padrão do Playkap; link do Playkap no rodapé.
 
 - 25/12 (prévia, NÃO publicada, espera o ok do cliente) — `/capa-de-elevador/`: página nova da Liftkap, com o visual do Playkap. Preços pela capacidade aparecem no topo, na tabela e nos dados do produto para o Google (JSON-LD): trocar os três juntos. Mudança, obra e "Com a Liftkap" são imagens da Kapazi (capa cinza) passadas para grafite. Preços abertos confirmados pelo cliente. Fixação, seção `#fixacao`: pitons de ventosa presos na parede (sem furar), ilhoses da capa encaixados neles e ímãs que ajudam a manter a capa colada no inox. Instalação gratuita no Rio e Grande Rio.

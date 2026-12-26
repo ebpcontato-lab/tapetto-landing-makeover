@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Piso modular Playkap para quadra poliesportiva e playground | pii-zü Pisos</title>
-<meta name="description" content="Piso modular Playkap Kapazi em 17 cores para quadras poliesportivas, playgrounds e áreas kids no Rio de Janeiro. Placas de encaixe, sem obra. Visita técnica gratuita.">
-<meta property="og:title" content="Piso modular Playkap para quadra poliesportiva e playground | pii-zü Pisos">
-<meta property="og:description" content="Piso modular Playkap Kapazi em 17 cores para quadras poliesportivas, playgrounds e áreas kids no Rio de Janeiro. Placas de encaixe, sem obra. Visita técnica gratuita.">
+<title>Piso modular Playkap para quadras poliesportivas e playgrounds | pii-zü Pisos</title>
+<meta name="description" content="Piso modular Playkap Kapazi em 17 cores para quadras poliesportivas, playgrounds e áreas kids de condomínios, escolas, creches e clubes no Rio de Janeiro. Placas de fácil encaixe, sem obra. Visita técnica gratuita.">
+<meta property="og:title" content="Piso modular Playkap para quadras poliesportivas e playgrounds | pii-zü Pisos">
+<meta property="og:description" content="Piso modular Playkap Kapazi em 17 cores para quadras poliesportivas, playgrounds e áreas kids de condomínios, escolas, creches e clubes no Rio de Janeiro. Placas de fácil encaixe, sem obra. Visita técnica gratuita.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://piizu.com.br/playkap/">
 <meta property="og:url" content="https://piizu.com.br/playkap/">
@@ -19,7 +19,7 @@
 <link rel="icon" href="/piizu/assets/img/marca/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/piizu/assets/img/marca/apple-touch-icon.png">
 <meta name="theme-color" content="#22262A">
-<link rel="preload" as="image" href="img/quadra-laranja-verde-azul.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/playground-abertura.webp" fetchpriority="high">
 <link href="/piizu/assets/fonts/webfont-7dcbcfff.css" rel="stylesheet">
 <link href="/piizu/assets/fonts/aHR0cHM6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3MyP2ZhbWlseT1GcmF1bmNlczppdGFsLG9wc3osd2dodEAwLDkuLjE0NCwzMDA7MSw5Li4xNDQsMzAwJmZhbWlseT1JbnRlcjp3Z2h0QDMwMDs0MDA7NTAwJmRpc3BsYXk9c3dhcA.css" rel="stylesheet">
 <!-- Mesmo visual da página de tapetes (public/piizu/index.html); no fim, o que é só do Playkap. -->
@@ -719,8 +719,8 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 /* ============ Playkap ============ */
 main.hero h1{text-wrap:balance}
 /* fileira de placas com as cores da cartela */
-.pk-fx{display:flex;height:22px;overflow:hidden}
-.pk-fx i{flex:1 0 22px;box-shadow:inset -1px 0 rgba(0,0,0,.14)}
+.pk-fx{display:flex;height:clamp(76px,8vw,116px);overflow:hidden}
+.pk-fx i{flex:1 1 0;box-shadow:inset -1px 0 rgba(0,0,0,.14)}
 #cores{background:#fff}
 #cores h2{font-size:clamp(2rem,5vw,3.3rem);line-height:1.08;text-align:center}
 .pk-l{max-width:620px;margin:12px auto 28px;text-align:center;color:var(--tx);font-weight:400;font-size:1.05rem;line-height:1.6}
@@ -747,6 +747,12 @@ main.hero h1{text-wrap:balance}
 .pk-b .b-lin{flex:1 1 130px;cursor:pointer;background:#fff}
 .pk-n{margin-top:12px;font-size:.84rem;font-weight:400;line-height:1.5;color:var(--tx)}
 .qd-leg{text-wrap:balance}
+/* fotos maiores: abertura mais larga e usos em 2 x 2 (uma por linha no celular) */
+.qd-tela img{object-position:20% 60%}
+@media(min-width:1000px){.qd-box .quadro{width:calc(100cqw - 112px)!important;height:min(640px,calc(100vh - 215px))!important;aspect-ratio:auto!important}}
+.gr-us{grid-template-columns:1fr 1fr!important;gap:34px 24px!important}
+.gr-us img{aspect-ratio:1/1}
+@media(max-width:600px){.gr-us{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}}
 .us-q{position:relative}
 .us-ab{display:block;width:100%;padding:0;border:0;background:none;border-radius:10px;cursor:zoom-in}
 .us-ab img{display:block}
@@ -763,6 +769,16 @@ main.hero h1{text-wrap:balance}
 .pk-e{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:center;margin-bottom:28px}
 .pk-e img{width:100%;height:auto;border-radius:12px}
 .pk-e p{font-weight:400;color:var(--tx);line-height:1.65}
+.pk-det{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:14px}
+.pk-det img{width:100%;height:auto;border-radius:10px}
+.pk-det p{margin-top:10px;color:var(--tx);font-weight:400;line-height:1.5}
+.pk-det b{color:var(--tinta);font-weight:600}
+@media(max-width:600px){.pk-det{grid-template-columns:minmax(0,1fr)}.pk-det li{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:center}.pk-det p{margin:0}}
+.hero-dif2 .hd-n{margin:6px 0 0;font-size:.82rem;line-height:1.45;font-weight:400;color:var(--tx)}
+.pk-e h2 em{white-space:nowrap}
+.gr-frase{text-wrap:balance}
+.pk-l b{display:block;font-size:1.12rem;margin-top:4px;color:var(--lar);font-weight:600}
+.pk-e .pk-sq{color:var(--tinta);font-weight:500;font-size:1.12rem;line-height:1.5;margin:10px 0}
 .pk-num{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
 .pk-num b{display:block;font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.1;color:var(--lar);white-space:nowrap}
 .pk-num span{font-weight:400;color:var(--tx);line-height:1.4;display:block}
@@ -868,9 +884,10 @@ function piizuLead(extra){
   <div class="wrap hero-g">
     <div>
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro e Grande Rio</span></span></div>
-      <h1 class="fr rise d1">Piso modular Playkap: <em>quadra poliesportiva e playground cheios de cor.</em></h1>
+      <h1 class="fr rise d1">Piso modular Playkap: <em>quadras poliesportivas e playgrounds cheios de vida, cor e diversão.</em></h1>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t">Placas de encaixe para <b>quadras poliesportivas, playgrounds e áreas kids</b>, montadas sobre o piso que você já tem, sem obra. <b>10 anos de garantia</b> e visita técnica gratuita.</p>
+        <p class="hd-t">Placas de fácil encaixe para <b>quadras poliesportivas, playgrounds e áreas kids</b>. Montar é como brincar com blocos de encaixar: <b>sem obra e sem outro investimento no piso que você já tem*</b>. <b>10 anos de garantia</b> e visita técnica gratuita.</p>
+        <p class="hd-n">*Em base firme. O piso aceita pequenas irregularidades; desnível maior é corrigido antes. A instalação é orçada à parte.</p>
       </div>
       <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20Playkap." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#cores" class="hero-lk">Escolher as cores</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
@@ -880,10 +897,10 @@ function piizuLead(extra){
       <div class="qd-linha">
         <button type="button" class="seta esq" id="qdAnt" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <div class="quadro" id="quadro" aria-roledescription="carrossel" aria-label="Fotos de piso Playkap instalado">
-          <div class="qd-tela"><img id="qdImg" src="img/quadra-laranja-verde-azul.webp" alt="Quadra poliesportiva coberta com piso Playkap laranja, verde e azul" width="864" height="1080"></div>
+          <div class="qd-tela"><img id="qdImg" src="img/playground-abertura.webp" alt="Playground com escorregador e piso Playkap verde, vermelho e laranja" width="1200" height="1200"></div>
           <div class="qd-cont" id="qdCont" aria-live="polite">1 / 16</div>
         </div>
-        <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/playground-xadrez.webp"></div>
+        <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/quadra-laranja-verde-azul.webp"></div>
         <button type="button" class="seta dir" id="qdProx" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
       <h2 class="fr gal-h2 qd-leg">Quadras poliesportivas, playgrounds e áreas kids <em>com piso modular Playkap Kapazi</em></h2>
@@ -895,8 +912,8 @@ function piizuLead(extra){
 <div class="pk-fx" id="pkFaixa" aria-hidden="true"></div>
 <section id="cores" aria-label="Escolha as cores do seu piso">
   <div class="wrap">
-    <h2 class="fr">Vamos colorir de novo.</h2>
-    <p class="pk-l">Até a década de 80, as ruas eram cheias de carros amarelos, verdes, azuis e laranjas. Hoje é quase tudo branco, cinza e preto. No seu espaço, a cor volta: são 17 para combinar.</p>
+    <h2 class="fr">Vamos colorir de novo?</h2>
+    <p class="pk-l">Até a década de 80, as ruas eram cheias de carros amarelos, verdes, azuis e laranjas. As casas e as roupas também tinham mais cor, e os tênis coloridos de cano alto conquistavam gerações. O mundo era mais alegre. Hoje é quase tudo branco, cinza e preto. No seu espaço, a cor volta: são 17 para combinar. <b>Vamos colorir de novo?</b></p>
     <div class="pk-m">
       <div class="pk-d">
         <div class="pk-tabs" id="pkTabs" role="group" aria-label="O que você quer colorir"></div>
@@ -941,13 +958,13 @@ function piizuLead(extra){
         <span class="us-n" aria-live="polite"></span>
       </div><h3 class="fr">Escolas e creches</h3><p>Amarelinha, letras, números e pista de corrida: várias brincadeiras no mesmo piso.</p></li>
       <li><div class="us-q" data-fotos="kids" role="group" aria-roledescription="carrossel" aria-label="Fotos de áreas kids">
-        <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/brinquedoteca.webp" alt="Brinquedoteca com piso modular em várias cores" width="864" height="1080" loading="lazy"></button>
+        <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/area-kids-flores.webp" alt="Área kids com letras e flores no piso Playkap azul" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de áreas kids"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <button type="button" class="seta dir" aria-label="Próxima foto de áreas kids"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
       </div><h3 class="fr">Áreas kids</h3><p>Brinquedotecas, condomínios, restaurantes e salões de festa.</p></li>
     </ul>
-    <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução.</p>
+    <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução...</p>
   </div>
 </section>
 
@@ -955,10 +972,11 @@ function piizuLead(extra){
 <section id="piso" aria-label="Como é o piso">
   <div class="wrap">
     <div class="pk-e">
-      <img src="img/placas-maos-pes.webp" alt="Placas de Playkap encaixadas, com desenhos coloridos de mãos e pés" width="864" height="1080" loading="lazy">
+      <img src="img/brinquedoteca.webp" alt="Brinquedoteca com piso modular Playkap em várias cores" width="864" height="1080" loading="lazy">
       <div>
-        <h2 class="fr">Encaixou, <em>está pronto</em></h2>
-        <p>As placas travam umas nas outras e ficam apoiadas sobre o piso que já existe, desde que ele seja firme e nivelado. Não precisa quebrar nada, não tem cheiro de cola e, segundo a Kapazi, o espaço pode ficar pronto em até 48 horas.</p>
+        <h2 class="fr">Encaixou, ficou pronto. <em>Bora colorir?</em></h2>
+        <p class="pk-sq">Sem quebra-quebra, sem carrinho de mão e sem caçamba de obra na frente do seu condomínio, escola ou clube.</p>
+        <p>As placas travam umas nas outras, sem cola, e ficam apoiadas sobre o piso que já existe: concreto, asfalto, lajotas ou piso intertravado. A base precisa ser firme, e pequenas irregularidades são aceitas. Segundo a Kapazi, o espaço pode ficar pronto em até 48 horas. Mudou de endereço? As placas desmontam e vão junto.</p>
         <ul class="pk-num">
           <li><b class="fr">30 x 30</b><span>centímetros cada placa, 11 por m²</span></li>
           <li><b class="fr">17</b><span>cores para combinar</span></li>
@@ -966,11 +984,19 @@ function piizuLead(extra){
         </ul>
       </div>
     </div>
+    <ul class="pk-det">
+      <li><img src="img/placa-encaixe.webp" alt="Duas placas de Playkap cinza sendo encaixadas com as mãos" width="800" height="640" loading="lazy"><p><b>O encaixe das placas,</b> uma na outra, sem cola e sem ferramentas.</p></li>
+      <li><img src="img/placa-trava.webp" alt="Placa de Playkap verde de perto, com as travas de encaixe" width="800" height="640" loading="lazy"><p><b>Fácil manutenção.</b> É só desencaixar a peça, trocar e encaixar de novo.</p></li>
+      <li><img src="img/placa-agua.webp" alt="Água atravessando uma placa vazada de Playkap branca" width="800" height="640" loading="lazy"><p><b>A água passa.</b> A placa vazada não acumula umidade.</p></li>
+    </ul>
     <div class="pv-c">
       <div>
         <h3>O material</h3>
         <ul>
-          <li>Polipropileno 100% virgem</li>
+          <li>Polipropileno 100% virgem, atóxico</li>
+          <li>Sem farpas e sem cantos vivos</li>
+          <li>20 pontos de encaixe por placa, mais 2 travas antifurto</li>
+          <li>Suporta até 10 toneladas por m², segundo a Kapazi</li>
           <li>Superfície antiderrapante e antirreflexo</li>
           <li>Aditivo anti-UV, para áreas externas</li>
           <li>Placas vazadas, que deixam a água passar</li>
@@ -981,14 +1007,14 @@ function piizuLead(extra){
         <h3>Compra e instalação</h3>
         <ul>
           <li>Rampas e cantoneiras para o acabamento das bordas</li>
-          <li>Visita técnica gratuita para medir e orientar</li>
+          <li>Visita técnica gratuita com um dos nossos consultores técnicos</li>
           <li>Instalação é um serviço à parte, orçado conforme o local</li>
           <li>Frete e prazo de entrega informados no orçamento</li>
           <li>No cartão, a partir de 3x sem juros (parcela mínima de R$ 100)</li>
         </ul>
       </div>
     </div>
-    <p class="gr-frase fr">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais.</p>
+    <p class="gr-frase fr">Aqui na <span class="nw">pii-zü</span> Pisos, queremos colorir o mundo...</p>
   </div>
 </section>
 
@@ -997,9 +1023,9 @@ function piizuLead(extra){
   <div class="wrap">
     <h2 class="fr cf-t">Como <em>funciona</em></h2>
     <ol class="cf">
-      <li><span><b>Você manda</b> as fotos do local, a medida aproximada e as cores que imaginou.</span></li>
-      <li><span><b>Nossos consultores</b>, treinados pelos engenheiros da Indústria Kapazi, calculam as placas, ajudam nas cores e enviam o orçamento.</span></li>
-      <li><span><b>Entregamos</b> no seu endereço. Se quiser, orçamos também a instalação.</span></li>
+      <li><span><b>Você manda</b> fotos e vídeos do local, as dimensões aproximadas e as cores que deseja para o seu projeto.</span></li>
+      <li><span><b>Um dos nossos consultores técnicos treinados</b> calcula as placas, ajuda nos desenhos e formatos do seu projeto e, em seguida, envia o orçamento.</span></li>
+      <li><span><b>Entregamos.</b> A Kapazi produz e a <span class="nw">pii-zü</span> Pisos entrega na sua porta. Se preferir, também orçamos a instalação.</span></li>
     </ol>
   </div>
 </section>
@@ -1029,42 +1055,50 @@ function piizuLead(extra){
       <div>
         <details class="oi">
           <summary><h5><i>01</i><span>Preciso quebrar o piso que já existe?</span></h5></summary>
-          <p>Não. O Playkap é montado por cima, desde que a base seja <b>rígida, nivelada e estável</b>. Nossos consultores conferem isso na visita técnica gratuita.</p>
+          <p>Não. O Playkap é montado por cima, desde que a base seja <b>rígida, nivelada e estável</b>. Pequenas irregularidades são aceitas. Um dos nossos consultores técnicos confere isso na visita técnica gratuita.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>02</i><span>Como são feitos a amarelinha, as letras e as linhas da quadra poliesportiva?</span></h5></summary>
+          <summary><h5><i>02</i><span>E se o meu piso tiver desnível?</span></h5></summary>
+          <p>O Playkap aceita pequenas irregularidades. Desnível maior precisa ser corrigido antes, para o encaixe das placas ficar firme. Mande fotos e vídeos do local: um dos nossos consultores técnicos avalia e orienta.</p>
+        </details>
+        <details class="oi">
+          <summary><h5><i>03</i><span>Como são feitos a amarelinha, as letras e as linhas da quadra poliesportiva?</span></h5></summary>
           <p>As placas chegam nas cores escolhidas. Os recortes, os desenhos e as linhas são feitos no local, na instalação.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>03</i><span>A instalação está inclusa?</span></h5></summary>
-          <p>Não. A instalação é um serviço à parte, orçado conforme o local. A visita técnica para medir e orientar é gratuita.</p>
+          <summary><h5><i>04</i><span>A instalação está inclusa?</span></h5></summary>
+          <p>Não. A instalação é um serviço à parte, orçado conforme o local. A visita técnica com um dos nossos consultores técnicos, para medir e orientar, é gratuita.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>04</i><span>É adequado para crianças?</span></h5></summary>
+          <summary><h5><i>05</i><span>É adequado para crianças?</span></h5></summary>
           <p>A superfície é antiderrapante e a estrutura das placas ajuda a absorver o impacto. A Kapazi tem laudos de laboratório de absorção de impacto (ABNT NBR 16071-3) e de atoxicidade (ABNT NBR 16071-2).</p>
         </details>
         <details class="oi">
-          <summary><h5><i>05</i><span>Pode ficar no sol e na chuva?</span></h5></summary>
+          <summary><h5><i>06</i><span>Pode ficar no sol e na chuva?</span></h5></summary>
           <p>Pode. O material tem aditivo anti-UV, que ajuda a conservar a cor, e as placas são vazadas, então a água passa. Para não formar poça, o piso de baixo precisa ter um bom caimento.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>06</i><span>Como é a limpeza?</span></h5></summary>
-          <p>No dia a dia, vassoura e água. A Kapazi recomenda uma limpeza semanal e uma limpeza com máquina a cada 12 meses.</p>
+          <summary><h5><i>07</i><span>Como é a limpeza?</span></h5></summary>
+          <p>No dia a dia, vassoura e água, sem produto abrasivo nem solvente. A Kapazi recomenda uma limpeza semanal e uma limpeza com máquina a cada 12 meses.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>07</i><span>E se uma placa estragar?</span></h5></summary>
+          <summary><h5><i>08</i><span>E se uma placa estragar?</span></h5></summary>
           <p>Troca-se só aquela placa, sem remover o piso todo.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>08</i><span>Quantas placas eu preciso?</span></h5></summary>
+          <summary><h5><i>09</i><span>Posso levar o piso para outro lugar?</span></h5></summary>
+          <p>Pode. As placas desencaixam e podem ser montadas de novo em outro espaço.</p>
+        </details>
+        <details class="oi">
+          <summary><h5><i>10</i><span>Quantas placas eu preciso?</span></h5></summary>
           <p>São 11 placas por m², mais uma sobra para os recortes e as rampas de acabamento nas bordas. Mande a medida e nós calculamos.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>09</i><span>Qual é a garantia?</span></h5></summary>
+          <summary><h5><i>11</i><span>Qual é a garantia?</span></h5></summary>
           <p>As placas têm <b>10 anos</b> de garantia da Kapazi.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>10</i><span>Quais são o preço, o prazo e o pagamento?</span></h5></summary>
+          <summary><h5><i>12</i><span>Quais são o preço, o prazo e o pagamento?</span></h5></summary>
           <p>O valor depende da área, das cores e do acabamento, por isso vai no orçamento, junto com o frete e o prazo de entrega. O pagamento é no Pix ou no cartão, a partir de 3x sem juros (parcela mínima de R$ 100).</p>
         </details>
       </div>
@@ -1079,8 +1113,9 @@ function piizuLead(extra){
       <div class="cta-l">
         <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
         <p class="gr-fixo fr">Seu piso em nossas mãos</p>
-        <h2 class="fr">Peça o orçamento do seu piso <em>sem compromisso</em></h2>
-        <p class="cta-visita">Você também pode agendar uma <b>visita técnica</b> com um dos nossos especialistas, <b>sem custo</b>.</p>
+        <h2 class="fr">Traga o seu projeto para a <span class="nw">pii-zü</span> Pisos <em>e a Kapazi</em></h2>
+        <p class="cta-visita">Peça o orçamento <b>sem compromisso</b>. A Indústria Kapazi tem <b>mais de 48 anos</b> entregando soluções para pisos. A <span class="nw">pii-zü</span> Pisos é distribuidora autorizada e licenciada, Cooperkap RJ.</p>
+        <p class="cta-visita">Você também pode agendar uma <b>visita técnica</b> com um dos nossos consultores técnicos, <b>sem custo</b>.</p>
         <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
       </div>
       <form class="frm" id="fm" novalidate>
@@ -1098,7 +1133,7 @@ function piizuLead(extra){
             <input id="fBairro" type="text" placeholder="Para calcular o frete" maxlength="120">
           </div>
         </div>
-        <div class="row r2 r2-2">
+        <div class="row r2 r2-2 gr-emp">
           <div>
             <label for="fEsp">O que vai ser</label>
             <select id="fEsp">
@@ -1238,10 +1273,11 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(cabeProva);
 
 /* fotos do topo */
 var FOTOS_TOPO = [
+  {s:'img/playground-abertura.webp',a:"Playground com escorregador e piso Playkap verde, vermelho e laranja"},
   {s:'img/quadra-laranja-verde-azul.webp',a:"Quadra poliesportiva coberta com piso Playkap laranja, verde e azul"},
   {s:'img/playground-xadrez.webp',a:"Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde"},
   {s:'img/escola-faixas-xadrez.webp',a:"Pátio de escola com faixas coloridas e xadrez no piso Playkap"},
-  {s:'img/brinquedoteca.webp',a:"Brinquedoteca com piso modular em várias cores"},
+  {s:'img/quadra-azul-verde.webp',a:"Quadra poliesportiva ao ar livre com piso Playkap azul e verde-claro"},
   {s:'img/quadra-azul-laranja.webp',a:"Quadra poliesportiva com piso Playkap azul, faixa laranja e linha amarela"},
   {s:'img/playground-flores.webp',a:"Playground ao ar livre com piso Playkap verde e flores coloridas"},
   {s:'img/patio-alfabeto.webp',a:"Pátio com piso Playkap azul-marinho e alfabeto colorido"},
@@ -1252,8 +1288,7 @@ var FOTOS_TOPO = [
   {s:'img/quadra-laranja-azul-verde-predios.webp',a:"Quadra poliesportiva entre prédios com piso Playkap laranja, azul e verde"},
   {s:'img/playground-celeste.webp',a:"Playground com balanços e escorregador com piso Playkap azul-celeste"},
   {s:'img/patio-alfabeto-amarelinha.webp',a:"Pátio com alfabeto, vogais e amarelinha no piso Playkap"},
-  {s:'img/playground-casinha.webp',a:"Área kids coberta com piso Playkap verde, borda vermelha e números coloridos"},
-  {s:'img/quadra-azul-verde.webp',a:"Quadra poliesportiva ao ar livre com piso Playkap azul e verde-claro"}
+  {s:'img/playground-casinha.webp',a:"Área kids coberta com piso Playkap verde, borda vermelha e números coloridos"}
 ];
 var img = document.getElementById('qdImg'), cont = document.getElementById('qdCont'), peek = document.getElementById('qdPeekImg'), quadro = document.getElementById('quadro'), k = 0;
 function foto(n){ return FOTOS_TOPO[(n + FOTOS_TOPO.length) % FOTOS_TOPO.length]; }
@@ -1286,6 +1321,8 @@ img.addEventListener('click', function(){ window.piizuLb(FOTOS_TOPO.map(function
 var FOTOS_USOS = {
   quadras: [
     {src:'img/quadra-azul-laranja.webp', alt:"Quadra poliesportiva com piso Playkap azul, faixa laranja e linha amarela"},
+    {src:'img/quadra-antes-depois.webp', alt:"Antes e depois: quadra poliesportiva com piso modular Playkap grafite e laranja. Imagem ilustrativa da Kapazi"},
+    {src:'img/quadra-coberta-azul-amarela.webp', alt:"Quadra poliesportiva coberta com piso Playkap azul, amarelo e verde. Imagem ilustrativa da Kapazi"},
     {src:'img/quadra-laranja-verde-azul.webp', alt:"Quadra poliesportiva coberta com piso Playkap laranja, verde e azul"},
     {src:'img/quadra-amarela-azul.webp', alt:"Quadra poliesportiva ao ar livre com piso Playkap amarelo e azul"},
     {src:'img/quadra-laranja-verde-lateral.webp', alt:"Quadra poliesportiva com piso Playkap laranja e verde, vista da lateral"},
@@ -1304,6 +1341,7 @@ var FOTOS_USOS = {
   ],
   playgrounds: [
     {src:'img/playground-xadrez.webp', alt:"Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde"},
+    {src:'img/playground-cinza.webp', alt:"Playground de condomínio com piso Playkap cinza. Imagem ilustrativa da Kapazi"},
     {src:'img/playground-flores.webp', alt:"Playground ao ar livre com piso Playkap verde e flores coloridas"},
     {src:'img/playground-pista-gira-gira.webp', alt:"Playground com pista, amarelinha e gira-gira no piso Playkap"},
     {src:'img/playground-celeste.webp', alt:"Playground com balanços e escorregador com piso Playkap azul-celeste"},
@@ -1326,6 +1364,7 @@ var FOTOS_USOS = {
   escolas: [
     {src:'img/escola-faixas-xadrez.webp', alt:"Pátio de escola com faixas coloridas e xadrez no piso Playkap"},
     {src:'img/patio-alfabeto.webp', alt:"Pátio com piso Playkap azul-marinho e alfabeto colorido"},
+    {src:'img/escola-amarelo-criancas.webp', alt:"Crianças correndo no piso modular Playkap amarelo. Imagem ilustrativa da Kapazi"},
     {src:'img/escola-vogais.webp', alt:"Pátio com vogais coloridas e mini quadra poliesportiva no piso Playkap verde"},
     {src:'img/escola-vista-de-cima.webp', alt:"Pátio de escola visto de cima, com brinquedos e piso Playkap verde"},
     {src:'img/patio-alfabeto-amarelinha.webp', alt:"Pátio com alfabeto, vogais e amarelinha no piso Playkap"},
@@ -1337,9 +1376,8 @@ var FOTOS_USOS = {
     {src:'img/patio-amarelinha-xadrez.webp', alt:"Pátio com amarelinha, pista e xadrez no piso Playkap verde"}
   ],
   kids: [
-    {src:'img/brinquedoteca.webp', alt:"Brinquedoteca com piso modular em várias cores"},
-    {src:'img/playground-casinha.webp', alt:"Área kids coberta com piso Playkap verde, borda vermelha e números coloridos"},
     {src:'img/area-kids-flores.webp', alt:"Área kids com letras e flores no piso Playkap azul"},
+    {src:'img/playground-casinha.webp', alt:"Área kids coberta com piso Playkap verde, borda vermelha e números coloridos"},
     {src:'img/sala-bercario.webp', alt:"Sala infantil com piso Playkap verde e faixas coloridas"},
     {src:'img/area-kids-casinha-numeros.webp', alt:"Área kids com casinha e números coloridos no piso Playkap"},
     {src:'img/area-kids-quadrados-coloridos.webp', alt:"Área de convivência com letras e quadrados no piso Playkap verde"},
@@ -1435,7 +1473,7 @@ function pkAbre(nome){
   pkEl('fEsp').value = nome;
   pkPinta();
 }
-pkEl('pkFaixa').innerHTML = [1,2,3,4].map(function(){ return Object.keys(CORES).map(function(k){ return '<i style="background:' + CORES[k][1] + '"></i>'; }).join(''); }).join('');
+pkEl('pkFaixa').innerHTML = Object.keys(CORES).map(function(k){ return '<i style="background:' + CORES[k][1] + '"></i>'; }).join('');
 pkEl('pkTabs').innerHTML = Object.keys(CENAS).map(function(n){ return '<button type="button">' + n + '</button>'; }).join('');
 pkEl('pkCores').innerHTML = Object.keys(CORES).map(function(k){ return '<button type="button" data-cor="' + k + '"><i style="background:' + CORES[k][1] + '"></i>' + CORES[k][0].replace('-', '-<wbr>') + '</button>'; }).join('');
 pkEl('pkTabs').addEventListener('click', function(e){ var b = e.target.closest('button'); if(b) pkAbre(b.textContent); });
@@ -1541,7 +1579,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'Área: ' + (g('fArea') || 'ainda não medi') + '\n' +
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou mandar aqui as fotos do local.';
-  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página do Playkap. ' + espaco + '. ' + (cores ? 'Cores: ' + cores + '. ' : '') + 'Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:'quad', material:'per', product:'piso-quadra'};
+  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página do Playkap. Para onde é: ' + g('fFase') + '. ' + espaco + '. ' + (cores ? 'Cores: ' + cores + '. ' : '') + 'Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:'quad', material:'per', product:'piso-quadra'};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;
