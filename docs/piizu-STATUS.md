@@ -315,3 +315,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 25/12 (publicado a pedido do cliente) — termo de quem atende: sempre "um dos nossos consultores técnicos" (nunca "especialistas", "nosso consultor" ou "nossos consultores" sem "técnicos"). Trocado em `/piizu/`, `/grama-sintetica/`, `/condominios/` e `/site/`. O título de `/piizu/` "guiada e orientada por nossos consultores técnicos" ficou como estava.
 
 - 25/12 (publicado a pedido do cliente) — slogan "pii-zü Pisos e Kapazi, a solução..." sempre com reticências, em todas as páginas. Trocado em `/piizu/` (seção do orçamento).
+
+- 26/12 (publicado com o ok do cliente) — slogan "pii-zü Pisos: aqui cuidamos melhor do seu piso" em `/piizu/`. Regra: sem o "aqui" quando ficar na mesma tela de outra frase com "Aqui na pii-zü Pisos" (caso de `/playkap/`).
