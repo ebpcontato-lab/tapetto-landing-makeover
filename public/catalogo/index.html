@@ -26,15 +26,15 @@
 body{background:var(--bg);color:var(--tinta);font-family:'Inter',system-ui,sans-serif;line-height:1.5}
 a{color:inherit;text-decoration:none}button,select{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--lar);outline-offset:2px}
-.vw{position:relative;display:grid;grid-template:"mc wa" auto "sair irl" auto "tr tr" minmax(0,1fr) "bar bar" auto / 1fr auto;height:100vh;height:100svh;min-height:480px;background:var(--bg2)}
+.vw{position:relative;display:grid;grid-template:"mc wa" auto "irl sair" auto "tr tr" minmax(0,1fr) "bar bar" auto / 1fr auto;height:100vh;height:100svh;min-height:480px;background:var(--bg2)}
 .top{display:contents}
 .mc{grid-area:mc;display:flex;align-items:center;gap:8px;padding:6px 0 6px 12px}
 .mc img{height:31px;width:auto;display:block}.mc .kz{padding-left:8px;border-left:1px solid var(--lin2)}
 .top .wa{grid-area:wa;align-self:center;margin:6px 12px 6px 8px;padding:0 11px;font-size:.84rem;gap:6px}.top .wa svg{width:18px;height:18px}
 .sair{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 16px;border-radius:6px;background:var(--lar);color:#fff;font-weight:600;font-size:1rem;white-space:nowrap}
 .sair:hover{background:var(--lar2)}
-.top .sair{grid-area:sair;justify-self:start;margin:0 0 6px 12px}
-.irl{grid-area:irl;align-self:center;margin:0 12px 6px 0;padding:10px 0;color:var(--lar2);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.top .sair{grid-area:sair;justify-self:end;margin:8px 12px 6px 8px}
+.irl{grid-area:irl;align-self:center;justify-self:start;margin:8px 0 6px 12px;padding:10px 0;color:var(--lar2);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .lgs{display:flex;align-items:center;justify-content:center;gap:16px;width:100%}.pg .lgs img{background:none;flex:0 1 auto;min-width:0;height:auto;max-height:none;box-shadow:none}.pg .lgs img:first-child{width:min(230px,55%)}.pg .lgs img:last-child{width:min(140px,34%)}
 .wa{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#128C3E;color:#fff;border-radius:6px;font-weight:500;padding:0 18px;min-height:44px;white-space:nowrap}
 .wa svg{width:22px;height:22px;fill:currentColor;flex:none}
@@ -83,9 +83,10 @@ dialog{border:0;padding:0;background:#fff;width:100vw;height:100dvh;max-width:no
 .ck-actions button{min-height:42px;padding:0 18px;border-radius:6px;border:1px solid var(--lin2);background:none}
 .ck-actions .b-lar{background:var(--lar);border-color:var(--lar);color:#fff}
 @media(min-width:1150px){
-.vw{grid-template:"mc sair bar irl wa" auto "tr tr tr tr tr" minmax(0,1fr) / auto auto 1fr auto auto;align-items:center}
+.vw{grid-template:"mc bar irl wa" auto "tr tr tr tr" minmax(0,1fr) / auto 1fr auto auto;align-items:center}
 .mc{padding-left:20px;gap:12px}.mc img{height:40px}.mc .kz{padding-left:12px}
-.top .sair{margin:0 0 0 24px}.irl{margin:0 18px 0 0}
+/* a meio caminho entre o "Pedir orçamento" e o "Próxima" */
+.top .sair{position:absolute;z-index:3;right:20px;top:calc(25% + 26px);transform:translateY(-50%);width:132px;min-height:64px;margin:0;padding:8px 10px;white-space:normal;line-height:1.25}.irl{margin:0 18px 0 0}
 .top .wa{margin:6px 20px 6px 0;padding:0 18px;font-size:1rem}
 .bar{border:0;padding:0 16px;background:none}
 .tr{align-self:stretch;margin:0;padding:0;scroll-padding:0}
@@ -173,8 +174,8 @@ function piizuLead(extra){
 <header class="top">
   <div class="mc"><a href="/piizu/#catalogo" aria-label="Voltar à página de Tapetes da pii-zü Pisos"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-vinil-cobre.webp" alt="pii-zü Pisos" width="321" height="100"></a>
   <img class="kz" src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ" width="400" height="186"></div>
-  <a class="sair" href="/piizu/#catalogo"><span aria-hidden="true">&#10005;</span> Sair do catálogo</a>
   <a class="irl" href="#lista">Lista de produtos</a>
+  <a class="sair" href="/piizu/#catalogo"><span aria-hidden="true">&#10005;</span> Sair do catálogo</a>
   <a class="wa" href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Vim%20pelo%20Cat%C3%A1logo%20Linha%20Home%20da%20pii-z%C3%BC%20Pisos%20e%20tenho%20interesse%20em%20um%20dos%20produtos." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.004 3C9.383 3 4 8.383 4 15.004c0 2.117.555 4.184 1.61 6.004L4 29l8.152-1.57a11.94 11.94 0 0 0 3.852.633h.004C22.625 28.063 28 22.68 28 16.06 28 9.437 22.625 4.055 16.004 4.055zm0 21.938h-.004a9.93 9.93 0 0 1-5.062-1.387l-.363-.215-4.84.93.93-4.715-.235-.383a9.92 9.92 0 0 1-1.523-5.309c0-5.492 4.469-9.96 9.965-9.96 2.66 0 5.16 1.039 7.039 2.921a9.9 9.9 0 0 1 2.918 7.047c-.004 5.492-4.472 9.96-9.965 9.96zm5.465-7.457c-.3-.152-1.77-.875-2.043-.973-.273-.098-.473-.148-.672.153-.199.297-.77.968-.945 1.168-.172.199-.348.222-.648.074-.301-.148-1.266-.465-2.41-1.489-.891-.793-1.492-1.773-1.668-2.074-.172-.297-.02-.457.133-.605.137-.133.301-.348.45-.523.152-.176.199-.301.3-.5.098-.203.05-.375-.023-.524-.078-.148-.672-1.621-.922-2.219-.242-.582-.488-.504-.672-.512l-.57-.011a1.1 1.1 0 0 0-.797.371c-.273.301-1.047 1.024-1.047 2.496s1.074 2.895 1.223 3.094c.148.199 2.113 3.226 5.121 4.523.715.309 1.273.492 1.707.633.719.227 1.371.195 1.887.117.575-.086 1.77-.723 2.02-1.422.246-.699.246-1.297.171-1.422-.07-.125-.269-.199-.57-.348z"/></svg>Pedir orçamento</a>
 </header>
 <main class="tr" id="tr" tabindex="0" aria-label="Catálogo Kapazi 2026, 100 páginas">
