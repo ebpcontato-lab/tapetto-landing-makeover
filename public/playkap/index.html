@@ -841,6 +841,13 @@ section#cores{padding-top:0!important}
 @media(max-width:1060px){main.hero{padding-bottom:32px!important}}
 .us-cor .us-le span,.cor-le .us-le span{display:inline-block}
 .cor-le{-webkit-text-stroke:.35px currentColor}
+/* 26/12: rosa do logo em algumas faixas e destaques; o cobre segue nos botões e na credencial */
+:root{--rosa:#B32A7C;--rosa2:#8F1F62}
+.promo-fx{background:var(--rosa)}.promo-fx:hover{background:var(--rosa2)}
+.fx-rosa{background:var(--rosa);color:#fff;text-align:center;font-style:italic;font-weight:400;font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.2;padding:12px 18px;border-radius:12px;margin:0 0 16px}
+#usos h2 em,#piso h2 em,.pk-num b{color:var(--rosa)}
+.cf li:before{background:var(--rosa)}#pkFim[hidden]{display:none!important}#cores h2{text-wrap:balance}
+.ft-slogans{border-left-color:var(--rosa)}footer .ft .ft-slogans p{color:var(--rosa)}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:860px){.gr-us h3.us-cor{font-size:1.45rem}}
 @media(max-width:1060px){.db+.db{margin-top:28px}}
@@ -901,6 +908,8 @@ section#cores{padding-top:0!important}
   /* fotos e vídeo com a mesma altura */
   .gr-us.us-3{--uf:clamp(290px,calc(var(--dob) - 2*var(--dp) - 172px),620px);grid-template-columns:calc((var(--uf) + 74px) * .5625) minmax(0,1fr) minmax(0,1fr)!important;align-items:stretch}
   .gr-us.us-3:not(.us-pl){--uf:clamp(290px,calc(var(--dob) - 2*var(--dp) - 156px),620px)}
+  .gr-us.us-3:not(.us-pl){--uf:clamp(240px,calc(var(--dob) - 2*var(--dp) - 156px - clamp(48px,8svh,72px)),570px)}
+  .fx-rosa{height:clamp(38px,6svh,56px);margin-bottom:clamp(10px,2svh,16px);padding:0 18px;display:flex;align-items:center;justify-content:center;font-size:clamp(1.35rem,3.8svh,2rem)}
   .us-3 img{height:var(--uf)}
   .us-vi .us-v{width:100%;height:100%;display:flex;flex-direction:column}
   .us-v .gn-q{flex:1}
@@ -1104,8 +1113,8 @@ function piizuLead(extra){
   <div class="pk-fx" id="pkFaixa" aria-hidden="true"></div>
   <div class="wrap">
     <div class="pk-tx">
-    <h2 class="fr">Vamos <span class="cor-le">colorir</span> de novo?</h2>
-    <p class="pk-l">Até a década de 80, as ruas eram cheias de carros amarelos, verdes, azuis e laranjas. As casas e as roupas também tinham mais cor, e os tênis coloridos de cano alto conquistavam gerações. O mundo era mais alegre. Hoje é quase tudo branco, cinza e preto. No seu espaço, a cor volta: são 17 para combinar. <b>Vamos <span class="cor-le">colorir</span> de novo?</b></p>
+    <h2 class="fr"><span id="pkTq">Sua quadra de volta ao jogo.</span><span id="pkTc" hidden>Vamos <span class="cor-le">colorir</span> de novo?</span></h2>
+    <p class="pk-l">Até a década de 80, as ruas eram cheias de carros amarelos, verdes, azuis e laranjas. As casas e as roupas também tinham mais cor, e os tênis coloridos de cano alto conquistavam gerações. O mundo era mais alegre. Hoje é quase tudo branco, cinza e preto. No seu espaço, a cor volta: são 17 para combinar. <b id="pkFim" hidden>Vamos <span class="cor-le">colorir</span> de novo?</b></p>
     </div>
     <div class="pk-m">
       <div class="pk-d">
@@ -1150,6 +1159,7 @@ function piizuLead(extra){
     </ul>
   </div>
   <div class="wrap db">
+    <p class="fr fx-rosa">Vamos colorir de novo?</p>
     <ul class="gr-us us-3">
       <li><div class="us-q" data-fotos="escolas" role="group" aria-roledescription="carrossel" aria-label="Fotos de escolas e creches">
         <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/escola-faixas-xadrez.webp" alt="Pátio de escola com faixas coloridas e xadrez no piso Playkap" width="864" height="1080" loading="lazy"></button>
@@ -1716,6 +1726,8 @@ function pkAbre(nome){
   pkEl('pkPartes').innerHTML = c.partes.map(function(p, i){ return '<button type="button" data-i="' + i + '"><i></i><span><b>' + p + '</b><small></small></span></button>'; }).join('');
   pkEl('pkTabs').querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', b.textContent === nome); });
   pkEl('fEsp').value = nome;
+  /* quadra poliesportiva tem chamada própria; "Vamos colorir de novo?" fica com playground e área kids */
+  var qd = nome === 'Quadra poliesportiva'; pkEl('pkTq').hidden = !qd; pkEl('pkTc').hidden = pkEl('pkFim').hidden = qd;
   pkPinta();
 }
 pkEl('pkFaixa').innerHTML = Object.keys(CORES).map(function(k){ return '<i style="background:' + CORES[k][1] + '"></i>'; }).join('');
