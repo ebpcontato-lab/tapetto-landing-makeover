@@ -360,3 +360,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: instalação da grama de 50 mm explicada na parte de esportes e nas dúvidas (areia e borracha granulada, profissional habilitado; sem dizer se está no preço).
 
 - 26/12 (publicado a pedido do cliente) — `/playkap/`: rosa (`--rosa`) na faixa do topo, em destaques de títulos, números, passos e slogans do rodapé; o cobre segue nos botões e na credencial. "Vamos colorir de novo?" numa faixa rosa junto de Escolas e Casas de festas e, no desenho, com Playground e Área kids; com a quadra poliesportiva a chamada é "Sua quadra de volta ao jogo."
+
+- 26/12 (publicado a pedido do cliente) — `/playkap/`: etiqueta "The Game" junto de "Sua quadra de volta ao jogo."
