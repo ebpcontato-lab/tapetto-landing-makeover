@@ -351,3 +351,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — endereço `piizu.com.br/tapetes/` abre a página de Tapetes. É um encaminhamento temporário (302) para `/piizu/`, em `src/server.ts` (`SHORT_LINKS`), que mantém o que vier depois do "?". O `/piizu/` não mudou: anúncios e Yaya apontam para ele e é o único no Google.
 
 - 26/12 (publicado a pedido do cliente) — título da prévia no WhatsApp (só `og:title`) vira convite em cada página: "Conheça nossa página de gramas sintéticas", "... de Tapetes personalizados", "... do Playkap para quadras e playgrounds". O `<title>`, que o Google usa, não muda. Toda página nova segue o modelo.
+
+- 26/12 (publicado a pedido do cliente) — `/grama-sintetica/`: a de 50 mm deixa de se chamar "grama profissional" (clientes entendiam que as outras eram inferiores) e passa a "grama para esportes"; "profissional" só em "futebol profissional". O formulário manda "50 mm, para esportes, campo ou quadra de futebol".
