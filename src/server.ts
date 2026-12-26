@@ -44,9 +44,23 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+// Friendly addresses for the static landings. 302 (not 301) so browsers do not
+// memorize it, and only one address holds the content for Google.
+const SHORT_LINKS: Record<string, string> = { "/tapetes": "/piizu/" };
+
+function shortLinkRedirect(request: Request): Response | undefined {
+  const url = new URL(request.url);
+  const target = SHORT_LINKS[url.pathname.toLowerCase().replace(/\/+$/, "")];
+  if (!target) return undefined;
+  // Keep the query string: ad and campaign tags (gclid, utm_*) must survive.
+  return new Response(null, { status: 302, headers: { location: target + url.search } });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const shortLink = shortLinkRedirect(request);
+      if (shortLink) return shortLink;
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);
