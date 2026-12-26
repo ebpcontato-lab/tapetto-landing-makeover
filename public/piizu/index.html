@@ -2085,7 +2085,7 @@ function piizuLead(extra){
   <div class="wrap">
     <h2 class="fr cf-t">Como <em>funciona</em></h2>
     <ol class="cf">
-            <li><span><b>Você manda</b> a foto do local, as dimensões e o seu logotipo ou os textos a serem aplicados no seu Tapete.</span></li>
+            <li><span><b>Você envia</b> a foto do local, as dimensões e o seu logotipo ou os textos a serem aplicados no seu Tapete.</span></li>
             <li><span><b>Um dos nossos consultores técnicos</b>, treinado pelos engenheiros da Indústria Kapazi, indica o material, cria o seu layout e envia para a sua aprovação.</span></li>
             <li><span><b>Todo o processo de produção</b> é feito na Indústria Kapazi, com maquinários automatizados de última geração, corte preciso a laser e impressão de alta resolução. Entregamos pronto para uso.</span></li>
           </ol>
@@ -2132,7 +2132,7 @@ function piizuLead(extra){
     <div class="monte rv" id="monte">
       <div>
         <div class="mt-t">Monte o seu próprio pedido</div>
-        <p class="mt-l">Escolha o seu Tapete ou Capacho, a cor, a borda e a medida, anexe o seu logo e mande o pedido pronto pelo WhatsApp.</p>
+        <p class="mt-l">Escolha o seu Tapete ou Capacho, a cor, a borda e a medida, anexe o seu logo e envie o pedido pronto pelo WhatsApp.</p>
       </div>
       <button type="button" data-montar>Começar a montar</button>
     </div>
@@ -2301,7 +2301,7 @@ function piizuLead(extra){
           <label for="fObs">Mensagem <small>(opcional)</small></label>
           <textarea id="fObs" maxlength="2000" placeholder="Ex.: Capacho com o nosso logotipo para o acesso da loja, mais ou menos 1 m de largura"></textarea>
         </div>
-        <div class="anexo"><span class="an-ic" aria-hidden="true">📎</span><p><b>Tem logo ou fotos?</b> Ao enviar, o WhatsApp abre com o seu pedido: mande por lá o <b>logo</b>, a <b>foto da frente da loja</b> ou um <b>modelo de Tapete</b> de que você gostou. A gente sugere o ideal.</p></div>
+        <div class="anexo"><span class="an-ic" aria-hidden="true">📎</span><p><b>Tem logo ou fotos?</b> Ao enviar, o WhatsApp abre com o seu pedido: envie por lá o <b>logo</b>, a <b>foto da frente da loja</b> ou um <b>modelo de Tapete</b> de que você gostou. A gente sugere o ideal.</p></div>
         <div class="sb"><button type="submit" class="b-lar">Pedir orçamento</button></div>
         <p class="lg">Seu pedido fica registrado para atendimento. Não fazemos disparos em massa.</p>
         <p class="lg" id="fStatus" role="status" aria-live="polite"></p>
@@ -3402,7 +3402,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
   status.textContent = ''; status.classList.remove('ok'); continuation.style.display = 'none';
   var envio = await window.piizuEnvia({id: submissionId, prepara: function(){ return {msg: msg, payload: payload}; }});
   status.textContent = envio.salvo
-    ? 'Solicitação entregue. Seja bem-vindo à pii-zü Pisos. Agradecemos pela oportunidade de poder apresentar um orçamento das nossas soluções para pisos. Abrimos o WhatsApp com a sua mensagem pronta: mande por lá o seu logo e as fotos. Se ele não abriu, use o botão abaixo.'
+    ? 'Solicitação entregue. Seja bem-vindo à pii-zü Pisos. Agradecemos pela oportunidade de poder apresentar um orçamento das nossas soluções para pisos. Abrimos o WhatsApp com a sua mensagem pronta: envie por lá o seu logo e as fotos. Se ele não abriu, use o botão abaixo.'
     : 'Seu pedido segue pelo WhatsApp com a mensagem pronta — é só enviar por lá. Se ele não abriu, use o botão abaixo.';
   status.classList.add('ok');
   continuation.href = envio.waUrl;
@@ -3683,6 +3683,6 @@ img.src=fs[0].s;img.alt=fs[0].a;etq();pk()})();
   }).observe(document.body, {subtree:true, childList:true, attributes:true, attributeFilter:['src']});
 })();
 </script>
-<script src="assets/montador.js?v=6" defer></script>
+<script src="assets/montador.js?v=7" defer></script>
 </body>
 </html>
