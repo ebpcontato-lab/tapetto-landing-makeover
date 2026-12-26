@@ -333,3 +333,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — "você envia" / "envie" no lugar de "você manda" / "mande" em `/piizu/` (e montador, `?v=7`), `/condominios/`, `/site/` e `/site/areas-molhadas/`. As mensagens prontas do WhatsApp não mudaram ("Vou mandar aqui o logo...").
 
 - 26/12 (publicado a pedido do cliente) — `/piizu/`: sai a foto da Mercearia Recanto Verde (`sel-214`) da página toda; São Romão, Callai Hotel e Toyota aparecem sem corte no quadro Vinil Gold (`inteira:1` na lista `COMPARA`). Ficam 100 fotos.
+
+- 26/12 (publicado a pedido do cliente) — `/grama-sintetica/`: botões de orçamento, ampulheta e a palavra "grama" dos títulos em verde (classe `botoes-verdes` na tag `<html>`: tirando só ela, os botões voltam ao cobre); "Seu quintal" e "o parque" em destaque na abertura; campo e quadra com texto e antes e depois na mesma tela de notebook.
