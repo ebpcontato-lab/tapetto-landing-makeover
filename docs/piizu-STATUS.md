@@ -343,3 +343,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — `/grama-sintetica/`: botões de orçamento, ampulheta e a palavra "grama" dos títulos em verde (classe `botoes-verdes` na tag `<html>`: tirando só ela, os botões voltam ao cobre); "Seu quintal" e "o parque" em destaque na abertura; campo e quadra com texto e antes e depois na mesma tela de notebook.
 
 - 26/12 (publicado a pedido do cliente) — `/playkap/`: logo da pii-zü Pisos em rosa (`marca/piizu-pisos-horizontal-vinil-rosa.webp`) no topo, no orçamento e no rodapé. Para voltar ao cobre: `piizu-pisos-horizontal-cobre.svg`.
+
+- 26/12 (publicado a pedido do cliente) — `/playkap/`: no logo rosa, cada letra de "PISOS" ganhou uma cor (`marca/piizu-pisos-horizontal-rosa-colorido.webp`). Versão anterior, com "PISOS" em preto: `marca/piizu-pisos-horizontal-vinil-rosa.webp`.
