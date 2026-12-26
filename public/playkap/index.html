@@ -796,7 +796,9 @@ section#cores{padding-top:0!important}
 .pk-fx{margin-bottom:var(--sec-y)}
 .aut-2 .fab{padding:0!important}
 @media(max-width:1060px){main.hero{padding-bottom:32px!important}}
-.us-cor span{display:inline-block}
+.us-cor .us-le span,.cor-le .us-le span{display:inline-block}
+.cor-le{-webkit-text-stroke:.35px currentColor}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:860px){.gr-us h3.us-cor{font-size:1.45rem}.db+.db{margin-top:28px}}
 @media(min-width:1061px) and (min-height:540px){
   :root{--dob:calc(100svh - var(--nav-h));--dp:clamp(16px,3.4svh,40px)}
@@ -1018,14 +1020,14 @@ function piizuLead(extra){
   <div class="wrap hero-g">
     <div>
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro e Grande Rio</span></span></div>
-      <h1 class="fr rise d1">Piso modular Playkap: <em>quadras poliesportivas e playgrounds cheios de vida, cor e diversão.</em></h1>
+      <h1 class="fr rise d1">Piso modular Playkap: <em>quadras poliesportivas e playgrounds cheios de <span style="color:#16713F">vida</span>, <span style="color:#D0202E">cor</span> e <span style="color:#1B57BE">diversão</span>.</em></h1>
       <div class="hero-dif2 rise d1">
         <p class="hd-t">Placas modulares de fácil encaixe para <b>quadras poliesportivas, playgrounds e áreas kids</b>. Montar é como brincar com blocos de encaixar: <b>sem obra e sem outro investimento no piso que você já tem*</b>. <b>10 anos de garantia</b> e visita técnica gratuita.</p>
         <p class="hd-n">*Em base firme. O piso aceita pequenas irregularidades; desnível maior é corrigido antes. A instalação é orçada à parte.</p>
       </div>
       <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20Playkap." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#cores" class="hero-lk">Escolher as cores</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
-      <div class="gr-sl gr-sl-topo"><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648"><img src="img/selos/garantia-10-anos-sem-fita.webp" alt="Selo 10 anos de garantia" width="600" height="520"><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520"><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648"></div>
+      <div class="gr-sl gr-sl-topo"><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648"><img src="img/selos/garantia-10-anos-azul.webp" alt="Selo 10 anos de garantia" width="600" height="520"><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520"><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648"></div>
     </div>
     <div class="qd-box rise d2" id="fotos">
       <div class="qd-linha">
@@ -1047,8 +1049,8 @@ function piizuLead(extra){
   <div class="pk-fx" id="pkFaixa" aria-hidden="true"></div>
   <div class="wrap">
     <div class="pk-tx">
-    <h2 class="fr">Vamos colorir de novo?</h2>
-    <p class="pk-l">Até a década de 80, as ruas eram cheias de carros amarelos, verdes, azuis e laranjas. As casas e as roupas também tinham mais cor, e os tênis coloridos de cano alto conquistavam gerações. O mundo era mais alegre. Hoje é quase tudo branco, cinza e preto. No seu espaço, a cor volta: são 17 para combinar. <b>Vamos colorir de novo?</b></p>
+    <h2 class="fr">Vamos <span class="cor-le">colorir</span> de novo?</h2>
+    <p class="pk-l">Até a década de 80, as ruas eram cheias de carros amarelos, verdes, azuis e laranjas. As casas e as roupas também tinham mais cor, e os tênis coloridos de cano alto conquistavam gerações. O mundo era mais alegre. Hoje é quase tudo branco, cinza e preto. No seu espaço, a cor volta: são 17 para combinar. <b>Vamos <span class="cor-le">colorir</span> de novo?</b></p>
     </div>
     <div class="pk-m">
       <div class="pk-d">
@@ -1114,7 +1116,7 @@ function piizuLead(extra){
     <div class="pk-e">
       <img src="img/brinquedoteca.webp" alt="Brinquedoteca com piso modular Playkap em várias cores" width="864" height="1080" loading="lazy">
       <div>
-        <h2 class="fr">Encaixou, ficou pronto. <em>Bora colorir?</em></h2>
+        <h2 class="fr">Encaixou, ficou pronto. <em>Bora <span class="cor-le">colorir?</span></em></h2>
         <p class="pk-sq">Sem quebra-quebra, sem carrinho de mão e sem caçamba de obra na frente do seu condomínio, escola ou clube.</p>
         <p>As placas travam umas nas outras, sem cola, e ficam apoiadas sobre o piso que já existe: concreto, asfalto, lajotas ou piso intertravado. A base precisa ser firme, e pequenas irregularidades são aceitas. Segundo a Kapazi, o espaço pode ficar pronto em até 48 horas. Mudou de endereço? As placas desmontam e vão junto.</p>
         <ul class="pk-num">
@@ -1158,7 +1160,7 @@ function piizuLead(extra){
         </ul>
       </div>
     </div>
-    <p class="gr-frase fr">Aqui na <span class="nw">pii-zü</span> Pisos, queremos colorir o mundo...</p>
+    <p class="gr-frase fr">Aqui na <span class="nw">pii-zü</span> Pisos, <span class="cor-le">queremos colorir o mundo...</span></p>
   </div>
 </section>
 
@@ -1183,7 +1185,7 @@ function piizuLead(extra){
   <div class="wrap aut-2">
   <ul class="gr-selos">
     <li><div><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648" loading="lazy"></div><span>Piso original da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
-    <li><div><img src="img/selos/garantia-10-anos-sem-fita.webp" alt="Selo 10 anos de garantia" width="600" height="520" loading="lazy"></div><span>Nas placas do piso Playkap</span></li>
+    <li><div><img src="img/selos/garantia-10-anos-azul.webp" alt="Selo 10 anos de garantia" width="600" height="520" loading="lazy"></div><span>Nas placas do piso Playkap</span></li>
     <li><div><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520" loading="lazy"></div><span>Produção sustentável Kapazi</span></li>
     <li><div><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648" loading="lazy"></div><span>Consulte nosso CNPJ diretamente com a Kapazi</span></li>
   </ul>
@@ -1389,14 +1391,14 @@ if(DO_INSTAGRAM){
 }
 
 /* nomes dos ambientes: cada letra de uma cor, em tons que dão leitura no fundo claro */
-document.querySelectorAll('.us-cor').forEach(function(h){
+document.querySelectorAll('.us-cor,.cor-le').forEach(function(h){
   var cores = h.classList.contains('us-serio') ? null : ['#D0202E','#C2570C','#16713F','#1B57BE','#B32A7C','#54277A','#12596B'], i = 0, nome = h.textContent;
   h.innerHTML = '<span class="us-le" aria-hidden="true">' + nome.split(' ').map(function(p, n){
     /* quadra poliesportiva: mais sóbria, só duas cores, uma por palavra */
     if(!cores) return '<span style="color:' + ['#27368F','#B8520B'][n % 2] + '">' + p + '</span>';
     return '<span class="nw">' + p.split('').map(function(l){ return '<span style="color:' + cores[i++ % cores.length] + '">' + l + '</span>'; }).join('') + '</span>';
   }).join(' ') + '</span>';
-  h.setAttribute('aria-label', nome);
+  h.insertAdjacentHTML('beforeend', '<span class="so-leitor">' + nome + '</span>');
 });
 
 (function(){
