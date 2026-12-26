@@ -328,4 +328,6 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 
 - 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: no computador, a primeira dobra cabe inteira (foto, frase, botão e selos) e as fotos de uso, o vídeo e as fotos de campo seguem a altura da tela, para não cortar assunto no meio. Celular e textos sem mudança.
 
+- 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: teste de verde (classe `verde` na tag `<html>`; tirando a classe, volta ao cobre; botões, credencial e ampulheta seguem no cobre); página cerca de 13% mais curta no computador; campo e quadra com texto em cima e fotos grandes; selos da abertura na linha da faixa; "gramas Kapazi" na faixa; "Entregamos em", "Você envia", "o vizinho também aprecia".
+
 - 26/12 (publicado a pedido do cliente) — "você envia" / "envie" no lugar de "você manda" / "mande" em `/piizu/` (e montador, `?v=7`), `/condominios/`, `/site/` e `/site/areas-molhadas/`. As mensagens prontas do WhatsApp não mudaram ("Vou mandar aqui o logo...").

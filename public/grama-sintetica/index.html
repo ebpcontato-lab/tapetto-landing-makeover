@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="verde">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -880,9 +880,57 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 @media(min-width:861px){
   .gr-us img{aspect-ratio:auto;height:clamp(360px,calc(100vh - 215px),580px)}
   .gn{grid-template-columns:minmax(0,clamp(340px,calc((100vh - 150px)*.8),430px)) minmax(0,520px)}
-  .esp-f>img:first-child{aspect-ratio:auto;height:clamp(230px,calc(100vh - 460px),430px)}
-  .esp-f>img:not(:first-child){aspect-ratio:16/10}
+  /* selos da abertura na linha da faixa das fotos */
+  .hero-g>div:first-child{align-self:stretch!important;display:flex!important;flex-direction:column}
+  .hero-g>div:first-child>.gr-sl-topo{margin-top:auto;padding-top:10px;margin-bottom:20px}
 }
+@media(min-width:861px) and (max-height:620px){.hero-g>div:first-child>.gr-sl-topo{padding-top:4px;margin-bottom:0}}
+@media(min-width:861px) and (min-height:701px) and (max-height:820px){
+  .hero h1{margin-top:16px}
+  .hero .hero-dif2{margin-top:18px}
+  .hero .hero-cta{margin-top:26px}
+  .hero .hero-prova{margin-top:16px}
+}
+/* campo e quadra: texto em cima, ao lado da primeira foto; todas as fotos grandes e do mesmo tamanho */
+.esp{gap:20px}
+.esp-f{display:contents}
+.esp-f>img:first-child{grid-column:auto;order:1}
+.esp-t{order:2}
+.esp-f figure{order:3}
+.esp-f>img:not(:first-child){order:4}
+.esp-f>img,.esp-f>img:first-child,.esp-f figure img{width:100%;height:auto;aspect-ratio:16/9}
+@media(min-width:861px){.esp-t{order:0;padding-right:28px}.esp-f>img:first-child{height:0;min-height:100%;aspect-ratio:auto}}
+.esp-f figcaption{font-size:1rem;padding:5px 16px;left:12px;top:12px}
+/* página mais curta: menos vazio entre e dentro das partes */
+:root{--sec-y:clamp(26px,2.5vw,38px)}
+#grama-no-rolo{padding-top:34px!important;padding-bottom:36px!important}
+.gr-frase{margin-top:22px}
+.gr-tempo{margin-top:22px}
+@media(min-width:861px){
+  .pv-l{margin:8px auto 18px}
+  .gr-desc{margin-top:14px;padding:14px 22px}
+  .pv-c{margin-top:14px}
+  .pv-b{margin-top:18px}
+  .pv-deg p{min-height:4.6em}
+  .vk{gap:16px 48px}
+  .vk-3{grid-template-columns:minmax(0,1fr) 240px minmax(0,1fr)}
+  .vk-3 .vk-wa{white-space:nowrap;font-size:.82rem}
+  .gr-us{gap:24px!important}
+  .gr-us img{height:clamp(320px,calc(100vh - 300px),470px)}
+  .obj1{max-width:none}
+  .vk-wa{margin-top:0}
+  .aut .fab{max-width:640px;margin-top:10px}
+  .gr-selos{margin-top:14px;margin-bottom:14px}
+  #objecoes div:has(>.oi){display:grid;grid-template-columns:1fr 1fr;gap:0 36px;align-items:start;max-width:none!important}
+  /* campo e quadra usa a largura da tela: o antes e o depois ficam o maior possível */
+  #esportiva .wrap{max-width:min(1440px,calc(100% - 32px))}
+}
+/* ===== TESTE DE VERDE: para voltar ao cobre, tirar class="verde" da tag <html> ===== */
+html.verde{--lar:#1C6E30;--lar2:#124D20;--madeira:#4E8B57}
+html.verde :is(header,footer,.b-lar,.pill,.aut-conf,.selo-ic,.gr-tempo,.gr-tempo+.gr-frase,.vk-p,.gn-play,.ck-banner,.gr-fixo){--lar:#8A2A10;--lar2:#6F1B00;--madeira:#B0644A}
+.verde .oi h5 i{border-color:rgba(28,110,48,.3);background:rgba(28,110,48,.07)}
+.verde .qd-leg{background:linear-gradient(135deg,#2E8B3D,#12521F);box-shadow:0 8px 22px rgba(18,82,31,.3)}
+.verde :is(#video-espessuras,#processo,#objecoes){background:#E8F0E0!important}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -994,7 +1042,7 @@ function piizuLead(extra){
         <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/grama-parquinho-amarelinha.webp"></div>
         <button type="button" class="seta dir" id="qdProx" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
-      <h2 class="fr gal-h2 qd-leg">Quintais, piscinas, áreas kids e playgrounds, paisagismo e decoração <em>com grama Kapazi</em></h2>
+      <h2 class="fr gal-h2 qd-leg">Quintais, piscinas, áreas kids e playgrounds, paisagismo e decoração <em>com gramas Kapazi</em></h2>
     </div>
   </div>
 </main>
@@ -1068,7 +1116,7 @@ function piizuLead(extra){
       <div>
         <h3>Entrega e instalação</h3>
         <ul>
-          <li>Entrega em aproximadamente 5 dias úteis</li>
+          <li>Entregamos em aproximadamente 5 dias úteis</li>
           <li><b>Frete grátis até 15 km</b> da <span class="nw">pii-zü</span> Pisos (Freguesia, Jacarepaguá), a partir de 10 m²</li>
           <li><b>Demais bairros do Rio:</b> frete grátis em compras a partir de R$&nbsp;3.000</li>
           <li><b>Grande Rio:</b> frete grátis em compras a partir de R$&nbsp;5.000</li>
@@ -1103,7 +1151,7 @@ function piizuLead(extra){
 <section id="usos" aria-label="Onde usar">
   <div class="wrap">
     <h2 class="fr">Ambientes com <em>grama sintética</em></h2>
-    <p class="pv-l">O verde é o ano todo. O vizinho aprecia, e você não tem mais trabalho: sem cortar, sem regar e sem pagar jardineiro.</p>
+    <p class="pv-l">O verde é o ano todo, e o vizinho também aprecia. Você não tem mais trabalho: sem cortar, sem regar e sem pagar jardineiro.</p>
     <ul class="gr-us">
       <li><img src="img/grama-quintal-cerca-branca.webp" alt="Quintal com grama sintética e cerca branca" width="864" height="1080" loading="lazy"><h3 class="fr">Quintal e jardim</h3><p>Verde o ano todo, sem lama e sem depender de jardineiro.</p></li>
       <li><img src="img/grama-piscina-noite.webp" alt="Piscina à noite com grama sintética em volta" width="864" height="1080" loading="lazy"><h3 class="fr">Entorno de piscina</h3><p>A água escoa pela base, sem formar poças nem lama.</p></li>
@@ -1168,7 +1216,7 @@ function piizuLead(extra){
     <h2 class="fr cf-t">É simples <em>solicitar seu orçamento:</em></h2>
     <p class="pv-l">Veja o passo a passo.</p>
     <ol class="cf">
-      <li><span><b>Você manda</b> fotos e vídeos do local, a espessura da grama que quer usar no seu projeto e quantos metros quadrados a área exige para ser coberta.</span></li>
+      <li><span><b>Você envia</b> fotos e vídeos do local, a espessura da grama que quer usar no seu projeto e quantos metros quadrados a área exige para ser coberta.</span></li>
       <li><span><b>Um dos nossos consultores técnicos</b>, treinado pelos engenheiros da Indústria Kapazi, indica a espessura e envia o orçamento.</span></li>
       <li><span><b>Entregamos</b> em aproximadamente 5 dias úteis. Se preferir, também orçamos a instalação.</span></li>
     </ol>
@@ -1306,7 +1354,7 @@ function piizuLead(extra){
           <label for="fObs">Mensagem <small>(opcional)</small></label>
           <textarea id="fObs" maxlength="1800" placeholder="Ex.: quintal com piso de cimento, quero também a instalação"></textarea>
         </div>
-        <div class="anexo"><span class="an-ic" aria-hidden="true">📎</span><p><b>Tem fotos do local?</b> Ao enviar, o WhatsApp abre com o seu pedido: mande as fotos por lá.</p></div>
+        <div class="anexo"><span class="an-ic" aria-hidden="true">📎</span><p><b>Tem fotos do local?</b> Ao enviar, o WhatsApp abre com o seu pedido: envie as fotos por lá.</p></div>
         <div class="sb"><button type="submit" class="b-lar">Pedir orçamento</button></div>
         <p class="lg">Seu pedido fica registrado para atendimento. Não fazemos disparos em massa.</p>
         <p class="lg" id="fStatus" role="status" aria-live="polite"></p>
