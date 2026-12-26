@@ -807,6 +807,57 @@ main.hero h1,.qd-leg,.lk h2{text-wrap:balance}
   .lk-num{grid-template-columns:1fr 1fr}
   .lk-pt{grid-template-columns:minmax(0,1fr)}
 }
+
+/* ===== computador: primeira tela fechada e assuntos inteiros ===== */
+.hero-pr span{flex-basis:100%}
+@media(min-width:861px){
+  main.hero{box-sizing:border-box;display:flex;min-height:min(calc(100svh - var(--topo,108px)),860px)!important;padding:14px 0!important}
+  main.hero .hero-g{width:100%;align-items:center!important}
+  main.hero .hero-g>div:first-child{align-self:center!important;padding-top:0!important}
+  main.hero .hero-pr{margin-top:14px}
+  main.hero .hero-cta{margin-top:16px}
+  main.hero .gr-sl-topo{display:flex!important;margin-top:16px}
+  /* a foto ocupa o que sobra depois das setas e da faixa do slogan */
+  .lk-fotos{--alt:min(calc(100svh - var(--topo,108px) - 142px),588px)}
+  .mc,.lk-fotos .qd-leg{max-width:min(100%,470px,max(calc(var(--alt) * .8),420px))!important}
+  .mc-ab img{height:var(--alt);aspect-ratio:auto}
+  .mc-s{margin-bottom:8px}
+  .mc-s button{height:40px}
+}
+@media(min-width:861px) and (max-height:820px){
+  main.hero .pill{display:none}
+  main.hero h1{font-size:clamp(1.7rem,2.75vw,2.3rem)!important;line-height:1.12!important;margin:0!important}
+  main.hero .hero-dif2{margin-top:10px}
+  main.hero .hero-dif2 .hd-t{font-size:.95rem;line-height:1.42}
+  main.hero .hero-dif2 .hd-t+.hd-t{margin-top:5px!important}
+  main.hero .hero-pr{margin-top:8px;font-size:.95rem}
+  main.hero .hero-pr b{font-size:2rem}
+  main.hero .hero-cta{margin-top:12px}
+  main.hero .hero-cta .b-lar{padding:12px 26px;min-height:44px}
+  main.hero .hero-prova{margin-top:8px}
+  main.hero .gr-sl-topo{margin-top:10px}
+}
+@media(min-width:861px) and (max-height:620px){
+  main.hero h1{font-size:1.75rem!important}
+  main.hero .gr-sl-topo{margin-top:6px}
+  main.hero .gr-sl-topo img{width:66px}
+  main.hero .hero-pr{margin-top:4px}
+  main.hero .hero-cta{margin-top:8px}
+  .mc-s button{height:34px}
+}
+/* cada assunto inteiro na tela, sem forçar altura exata */
+@media(min-width:861px){
+  main.hero .hero-dif2{max-width:none}
+  .lk-fotos .qd-leg{font-size:1.02rem!important;padding:9px 8px!important;white-space:nowrap}
+  .lk-fotos .qd-leg em{display:inline}
+  section.lk{padding:52px 0!important;scroll-margin-top:62px}
+  .ad img{height:clamp(400px,calc(100svh - 190px),590px);aspect-ratio:auto}
+  .ad .ad-d{height:100%}
+  .lk-u img{height:clamp(280px,calc(100svh - 300px),470px);aspect-ratio:auto}
+  .lk-f img{height:clamp(260px,calc(100svh - 330px),376px)}
+  .lk-f li:first-child img{object-position:top}
+  .lk-pt img{height:clamp(260px,calc(100svh - 370px),480px)!important;aspect-ratio:auto}
+}
 </style>
 <!-- Dados do produto para a busca do Google: trocar junto com a tabela de preços. -->
 <script type="application/ld+json">
@@ -935,9 +986,9 @@ function piizuLead(extra){
       <h1 class="fr rise d1">Capa de elevador Liftkap: <em>alto padrão para o elevador de serviço do seu condomínio.</em></h1>
       <div class="hero-dif2 rise d1">
         <p class="hd-t">Protege paredes, espelhos e painéis contra <b>riscos e amassados</b> em mudanças, obras e entregas. A nova Liftkap, agora na cor grafite, é feita sob medida pela <b>“Alfaiataria Kapazi”</b>.</p>
-        <p class="hd-t" style="margin-top:10px">Para condomínios, prédios comerciais, shoppings, hotéis, <b>hospitais e clínicas</b>.</p>
+        <p class="hd-t" style="margin-top:10px">Para condomínios, empresas, shoppings, hotéis, <b>hospitais e clínicas</b>.</p>
       </div>
-      <p class="hero-pr rise d2">a partir de <b class="fr">R$ 2.990</b> elevador de 4 a 8 passageiros<br>Instalação gratuita no Rio e Grande Rio</p>
+      <p class="hero-pr rise d2">a partir de <b class="fr">R$ 2.990</b> elevador de 4 a 8 passageiros <span>Instalação gratuita no Rio e Grande Rio</span></p>
       <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20da%20capa%20de%20elevador%20Liftkap." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#precos" class="hero-lk">Ver todos os preços</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
       <div class="gr-sl gr-sl-topo"><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648"><img src="img/selos/garantia-12-meses-sem-fita.webp" alt="Selo 12 meses de garantia" width="600" height="520"><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520"><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648"></div>
@@ -1058,9 +1109,9 @@ function piizuLead(extra){
   <div class="wrap">
     <h2 class="fr cf-t">Como <em>funciona</em></h2>
     <ol class="cf">
-      <li><span><b>Você informa</b> a capacidade do elevador e manda fotos da cabine.</span></li>
+      <li><span><b>Você manda</b> fotos e vídeos da cabine e informa a capacidade do elevador.</span></li>
       <li><span><b>Um dos nossos consultores técnicos</b>, treinado pelos engenheiros da Indústria Kapazi, envia o orçamento e confere as dimensões.</span></li>
-      <li><span><b>A Kapazi produz</b> a sua capa sob medida, e nós entregamos e instalamos, com instalação gratuita no Rio e Grande Rio.</span></li>
+      <li><span><b>Entregamos e instalamos.</b> A Kapazi produz a sua capa sob medida, e a <span class="nw">pii-zü</span> Pisos entrega. Instalação gratuita no Rio e Grande Rio.</span></li>
     </ol>
   </div>
 </section>
@@ -1076,7 +1127,7 @@ function piizuLead(extra){
     <li><div><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520" loading="lazy"></div><span>Produção sustentável Kapazi</span></li>
     <li><div><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648" loading="lazy"></div><span>Consulte nosso CNPJ diretamente com a Kapazi</span></li>
   </ul>
-  <figure class="fab"><img src="/piizu/assets/img/fabrica-kapazi.webp" alt="Vista aérea da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Indústria Kapazi, há mais de 48 anos produzindo soluções para pisos. A maior fabricante de tapetes personalizados da América Latina.</figcaption></figure>
+  <figure class="fab"><img src="/piizu/assets/img/fabrica-kapazi.webp" alt="Vista aérea da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Indústria Kapazi, a maior fabricante de tapetes personalizados da América Latina.</figcaption></figure>
   <p class="wrap cli-av gr-av"><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações da pii-zü no Google</a></p>
 </section>
 
@@ -1152,7 +1203,8 @@ function piizuLead(extra){
       <div class="cta-l">
         <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
         <p class="gr-fixo fr">A proteção do seu elevador em nossas mãos</p>
-        <h2 class="fr">Peça o orçamento da sua capa <em>sem compromisso</em></h2>
+        <h2 class="fr">Solicite conosco o orçamento da capa do seu elevador, <em>sem compromisso.</em></h2>
+        <p class="cta-visita">A Indústria Kapazi tem <b>mais de 48 anos</b> entregando soluções para pisos. A <span class="nw">pii-zü</span> Pisos é distribuidora autorizada e licenciada, Cooperkap RJ.</p>
         <p class="cta-visita">No Rio e Grande Rio, um dos nossos consultores técnicos faz a <b>visita gratuita</b> para medir o elevador.</p>
         <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
       </div>
@@ -1171,7 +1223,7 @@ function piizuLead(extra){
             <input id="fBairro" type="text" placeholder="Para calcular o frete" maxlength="120">
           </div>
         </div>
-        <div class="row r2 r2-2">
+        <div class="row r2 r2-2 gr-emp">
           <div>
             <label for="fEsp">Capacidade do elevador</label>
             <select id="fEsp">
@@ -1445,7 +1497,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'Quantos elevadores: ' + (g('fArea') || 'não informado') + '\n' +
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou mandar aqui as fotos da cabine.';
-  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página da capa de elevador. Capacidade: ' + capacidade + '. Elevadores: ' + (g('fArea') || 'não informado') + '. ' + g('fObs')).slice(0, 2000), solution:'cond', material:'per', product:'capa-elevador'};
+  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página da capa de elevador. Para onde é: ' + g('fFase') + '. Capacidade: ' + capacidade + '. Elevadores: ' + (g('fArea') || 'não informado') + '. ' + g('fObs')).slice(0, 2000), solution:'cond', material:'per', product:'capa-elevador'};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;
