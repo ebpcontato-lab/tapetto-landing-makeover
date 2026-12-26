@@ -135,7 +135,7 @@
         '<label class="mtd-up">' + (urlLogo ? '<img src="' + urlLogo + '" alt="">' : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5l5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>') +
         '<span>' + (S.logo ? 'Logo escolhido. Toque para trocar.<small>' + h(S.logo.name) + '</small>' : 'Anexar o meu logo<small>Foto ou arquivo: JPG, PNG, WEBP ou PDF, até 5 MB</small>') + '</span><input type="file" accept="' + TIPOS.join(',') + '"></label><p class="mtd-av" role="status"></p>' +
         '<h3>Texto do Tapete</h3><textarea data-c="texto" aria-label="Texto do Tapete" maxlength="300" placeholder="Ex.: Padaria do João, Bem-vindo">' + h(S.texto) + '</textarea>' +
-        '<h3>Ou escolha</h3><div class="mtd-ch"><button type="button" class="' + on(S.logoDepois) + '" data-arte="depois">Mando o logo pelo WhatsApp</button><button type="button" class="' + on(S.liso) + '" data-arte="liso">Quero liso, sem logo</button></div>';
+        '<h3>Ou escolha</h3><div class="mtd-ch"><button type="button" class="' + on(S.logoDepois) + '" data-arte="depois">Envio o logo pelo WhatsApp</button><button type="button" class="' + on(S.liso) + '" data-arte="liso">Quero liso, sem logo</button></div>';
     },
     dados: function(){
       return titulo('Para quem é o orçamento?', 'O bairro ajuda a calcular o frete.') +
@@ -307,7 +307,7 @@
     tiraLogo(); S.liso = false; S.logoDepois = !!ruim;
     if(!ruim){ S.logo = f; if(f.type !== 'application/pdf') urlLogo = URL.createObjectURL(f); }
     desenha();
-    if(ruim) aviso(ruim + ' Sem problema: já marcamos para você mandar pelo WhatsApp.');
+    if(ruim) aviso(ruim + ' Sem problema: já marcamos para você enviar pelo WhatsApp.');
   }
 
   /* ---------- envio ---------- */
