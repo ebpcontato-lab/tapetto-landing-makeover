@@ -1136,7 +1136,7 @@ function piizuLead(extra){
         <span class="us-n" aria-live="polite"></span>
       </div><h3 class="fr us-cor us-serio">Quadras poliesportivas</h3><p>Futsal, basquete, vôlei, handebol e tênis: é só marcar as linhas de cada jogo.</p></li>
       <li><div class="us-q" data-fotos="playgrounds" role="group" aria-roledescription="carrossel" aria-label="Fotos de playgrounds">
-        <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/playground-xadrez.webp" alt="Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde" width="864" height="1080" loading="lazy"></button>
+        <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/playground-celeste.webp" alt="Playground com balanços e escorregador com piso Playkap azul-celeste" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de playgrounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <button type="button" class="seta dir" aria-label="Próxima foto de playgrounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
@@ -1502,7 +1502,7 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(cabeProva);
 var FOTOS_TOPO = [
   {s:'img/playground-abertura.webp',a:"Playground com escorregador e piso Playkap verde, vermelho e laranja"},
   {s:'img/quadra-laranja-verde-azul.webp',a:"Quadra poliesportiva coberta com piso Playkap laranja, verde e azul"},
-  {s:'img/playground-xadrez.webp',a:"Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde"},
+  {s:'img/playground-celeste.webp',a:"Playground com balanços e escorregador com piso Playkap azul-celeste"},
   {s:'img/escola-faixas-xadrez.webp',a:"Pátio de escola com faixas coloridas e xadrez no piso Playkap"},
   {s:'img/quadra-azul-verde.webp',a:"Quadra poliesportiva ao ar livre com piso Playkap azul e verde-claro"},
   {s:'img/quadra-azul-laranja.webp',a:"Quadra poliesportiva com piso Playkap azul, faixa laranja e linha amarela"},
@@ -1513,9 +1513,9 @@ var FOTOS_TOPO = [
   {s:'img/playground-pista-gira-gira.webp',a:"Playground com pista, amarelinha e gira-gira no piso Playkap"},
   {s:'img/escola-vogais.webp',a:"Pátio com vogais coloridas e mini quadra poliesportiva no piso Playkap verde"},
   {s:'img/quadra-laranja-azul-verde-predios.webp',a:"Quadra poliesportiva entre prédios com piso Playkap laranja, azul e verde"},
-  {s:'img/playground-celeste.webp',a:"Playground com balanços e escorregador com piso Playkap azul-celeste"},
   {s:'img/patio-alfabeto-amarelinha.webp',a:"Pátio com alfabeto, vogais e amarelinha no piso Playkap"},
-  {s:'img/playground-casinha.webp',a:"Área kids coberta com piso Playkap verde, borda vermelha e números coloridos"}
+  {s:'img/playground-casinha.webp',a:"Área kids coberta com piso Playkap verde, borda vermelha e números coloridos"},
+  {s:'img/playground-xadrez.webp',a:"Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde"}
 ];
 var img = document.getElementById('qdImg'), cont = document.getElementById('qdCont'), peek = document.getElementById('qdPeekImg'), quadro = document.getElementById('quadro'), k = 0;
 function foto(n){ return FOTOS_TOPO[(n + FOTOS_TOPO.length) % FOTOS_TOPO.length]; }
@@ -1567,11 +1567,11 @@ var FOTOS_USOS = {
     {src:'img/quadra-verde-piso-de-perto.webp', alt:"Placas de Playkap verde de perto, em uma quadra poliesportiva"}
   ],
   playgrounds: [
-    {src:'img/playground-xadrez.webp', alt:"Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde"},
+    {src:'img/playground-celeste.webp', alt:"Playground com balanços e escorregador com piso Playkap azul-celeste"},
     {src:'img/playground-cinza.webp', alt:"Playground de condomínio com piso Playkap cinza. Imagem ilustrativa da Kapazi"},
     {src:'img/playground-flores.webp', alt:"Playground ao ar livre com piso Playkap verde e flores coloridas"},
     {src:'img/playground-pista-gira-gira.webp', alt:"Playground com pista, amarelinha e gira-gira no piso Playkap"},
-    {src:'img/playground-celeste.webp', alt:"Playground com balanços e escorregador com piso Playkap azul-celeste"},
+    {src:'img/playground-xadrez.webp', alt:"Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde"},
     {src:'img/playground-colorido-amarelinha.webp', alt:"Playground com escorregador e amarelinha no piso Playkap verde"},
     {src:'img/playground-amarelinha-maos-pes.webp', alt:"Amarelinha e desenhos de mãos e pés no piso Playkap de um playground"},
     {src:'img/playground-azul-branco.webp', alt:"Playground com piso Playkap branco e borda azul"},
@@ -1604,12 +1604,12 @@ var FOTOS_USOS = {
   ],
   kids: [
     {src:'img/area-kids-flores.webp', alt:"Área kids com letras e flores no piso Playkap azul"},
-    {src:'img/playground-casinha.webp', alt:"Área kids coberta com piso Playkap verde, borda vermelha e números coloridos"},
+    {src:'img/sala-bercario-caminhas.webp', alt:"Sala infantil com caminhas e faixas coloridas no piso Playkap"},
     {src:'img/sala-bercario.webp', alt:"Sala infantil com piso Playkap verde e faixas coloridas"},
     {src:'img/area-kids-casinha-numeros.webp', alt:"Área kids com casinha e números coloridos no piso Playkap"},
     {src:'img/area-kids-quadrados-coloridos.webp', alt:"Área de convivência com letras e quadrados no piso Playkap verde"},
     {src:'img/playground-letras.webp', alt:"Área kids com letras e números no piso Playkap"},
-    {src:'img/sala-bercario-caminhas.webp', alt:"Sala infantil com caminhas e faixas coloridas no piso Playkap"},
+    {src:'img/playground-casinha.webp', alt:"Área kids coberta com piso Playkap verde, borda vermelha e números coloridos"},
     {src:'img/area-kids-casinha-borda-vermelha.webp', alt:"Área kids com casinha no piso Playkap verde e borda vermelha"}
   ]
 };
