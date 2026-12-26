@@ -1135,7 +1135,7 @@ function piizuLead(extra){
         <button type="button" class="seta esq" aria-label="Foto anterior de quadras poliesportivas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <button type="button" class="seta dir" aria-label="Próxima foto de quadras poliesportivas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
-      </div><h3 class="fr us-cor us-serio">Quadras poliesportivas</h3><p>Futsal, basquete, vôlei, handebol e tênis: é só marcar as linhas de cada jogo.</p></li>
+      </div><h3 class="fr us-cor us-cinco">Quadras poliesportivas</h3><p>Futsal, basquete, vôlei, handebol e tênis: é só marcar as linhas de cada jogo.</p></li>
       <li><div class="us-q" data-fotos="playgrounds" role="group" aria-roledescription="carrossel" aria-label="Fotos de playgrounds">
         <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/playground-celeste.webp" alt="Playground com balanços e escorregador com piso Playkap azul-celeste" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de playgrounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
@@ -1457,6 +1457,14 @@ if(DO_INSTAGRAM){
 /* nomes dos ambientes: cada letra de uma cor, em tons que dão leitura no fundo claro */
 document.querySelectorAll('.us-cor,.cor-le').forEach(function(h){
   var cores = h.classList.contains('us-serio') ? null : ['#D0202E','#C2570C','#16713F','#1B57BE','#B32A7C','#54277A','#12596B'], i = 0, nome = h.textContent;
+  /* 26/12: cinco cores em grupos de letras. Para voltar ao azul-marinho e cobre, trocar us-cinco por us-serio no título */
+  if(h.classList.contains('us-cinco')){
+    var c5 = ['#0067B1','#A87200','#1F1B18','#00803A','#D0202E'], k = 0;
+    h.innerHTML = '<span class="us-le" aria-hidden="true">' + [['Qua','dras'],['poli','espor','tivas']].map(function(p){
+      return '<span class="nw">' + p.map(function(g){ return '<span style="color:' + c5[k++] + '">' + g + '</span>'; }).join('') + '</span>';
+    }).join(' ') + '</span><span class="so-leitor">' + nome + '</span>';
+    return;
+  }
   h.innerHTML = '<span class="us-le" aria-hidden="true">' + nome.split(' ').map(function(p, n){
     /* quadra poliesportiva: mais sóbria, só duas cores, uma por palavra */
     if(!cores) return '<span style="color:' + ['#27368F','#B8520B'][n % 2] + '">' + p + '</span>';
