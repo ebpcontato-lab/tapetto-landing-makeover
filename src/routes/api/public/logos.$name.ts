@@ -1,22 +1,23 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { LOGO_BUCKET, logoContentType } from "@/lib/logo-file";
+import { LOGO_BUCKET, logoContentType, logoStorage } from "@/lib/logo-file";
 
 export const Route = createFileRoute("/api/public/logos/$name")({
   server: {
     handlers: {
-      // Opens a logo for whoever has its link. Never indexed, cached or run as a page.
+      // Opens a logo for whoever has its link, up to 90 days (migration 0004).
+      // Never indexed, cached or run as a page.
       GET: async ({ params }) => {
         const headers = {
           "Cache-Control": "private, no-store",
           "X-Robots-Tag": "noindex, nofollow",
         };
         const contentType = logoContentType(params.name);
-        const url = process.env["SUPABASE_URL"] || import.meta.env["VITE_SUPABASE_URL"];
+        const storage = logoStorage();
         const file =
-          contentType && url
-            ? await fetch(`${url}/storage/v1/object/public/${LOGO_BUCKET}/${params.name}`).catch(
-                () => null,
-              )
+          contentType && storage
+            ? await fetch(`${storage.url}/authenticated/${LOGO_BUCKET}/${params.name}`, {
+                headers: storage.headers,
+              }).catch(() => null)
             : null;
         if (!contentType || !file?.ok)
           return new Response("Arquivo não encontrado.", {

@@ -5,8 +5,8 @@
   var IMG = 'assets/img/';
   var LINHAS = [
     {id:'vinil-gold', txt:'Tráfego médio. Personalizado com o seu logo.', foto:'galeria/cli-boomway.webp'},
-    {id:'vinil-at', txt:'Alto tráfego, para acessos de grande circulação.', foto:'galeria/vinil-supermercado-acougue.webp'},
-    {id:'cleankap', txt:'Retém sujeira e água. Personalizado com o seu logo.', foto:'galeria/cleankap-rio-da-vida.webp'},
+    {id:'vinil-at', txt:'Alto tráfego, para acessos de grande circulação.', foto:'galeria/tratada-F010.webp'},
+    {id:'cleankap', txt:'Retém sujeira e água. Personalizado com o seu logo.', foto:'galeria/cli-condominio-royal.webp'},
     {id:'waterkap', txt:'Retém sujeira e água. Sem logo.', foto:'galeria/waterkap-passadeira-grafite.webp', semLogo:true},
     {id:'elite', txt:'Retém sujeira e água. O mais robusto da linha Waterkap. Sem logo.', foto:'galeria/elite-marrom-entrada.webp', semLogo:true},
     {id:'duo', txt:'Retém sujeira e água. Cinza com listras, sem logo.', foto:'galeria/duo-elevador.webp', semLogo:true},
@@ -29,6 +29,8 @@
   var PROMO = {'60x40':89, '80x40':118, '80x60':178, '120x60':267, '140x80':415};
   var LOCAIS = [
     ['Comércio ou empresa','Empresa ou comércio','come'], ['Condomínio','Condomínio','cond'],
+    /* o cadastro só aceita os quatro lugares antigos: o nome certo vai na mensagem e nos detalhes */
+    ['Hospital ou clínica','Empresa ou comércio','come'],
     ['Casa ou apartamento','Minha casa ou apartamento','resi'], ['Escola ou creche','Creche ou escola','esco']
   ];
   var TIPOS = ['image/png','image/jpeg','image/webp','application/pdf'], LIMITE = 5 * 1024 * 1024;
@@ -96,7 +98,7 @@
             (l.foto ? '<img src="' + IMG + l.foto + '" alt="" loading="lazy">' : '<span class="mtd-sf" style="background:' + l.cor + '"></span>') +
             '<b>' + h(c.nome) + '</b><small>' + h(l.txt) + '</small></button>';
         }).join('') +
-        '<button type="button" class="mtd-c txt' + on(S.linha === NAO_SEI) + '" data-linha=""><b>Não sei, quero uma indicação</b><small>A gente indica o ideal para o seu acesso: loja, condomínio, escola ou escritório.</small></button></div>';
+        '<button type="button" class="mtd-c txt' + on(S.linha === NAO_SEI) + '" data-linha=""><b>Não sei, quero uma indicação</b><small>A gente indica o ideal para o seu acesso: loja, condomínio, hospital, clínica, escola, igreja ou escritório.</small></button></div>';
     },
     cor: function(){
       var c = S.linha === NAO_SEI ? cartela('vinil-gold') : S.linha;
@@ -146,14 +148,15 @@
     resumo: function(){
       var L = [['linha','Tapete',S.linha && S.linha.nome],['cor','Cor do fundo',S.cor],['borda','Borda',S.bordas.join(' + ')],['medida','Medida',medida() ? medida() + (S.qtd > 1 ? ' · ' + S.qtd + ' unidades' : '') : ''],['arte','Logo ou texto',arte()],['dados','Seus dados',[S.nome, S.fone, S.bairro].map(function(x){ return x.trim(); }).filter(Boolean).join(' · ')]];
       var ps = passos(), p = preco(chaveMedida());
-      return titulo('Confira o seu Tapete', 'Está tudo certo? É só enviar. Você não paga nada agora.') + '<ul class="mtd-rs">' +
+      return titulo('Confira o seu Tapete', 'Está tudo certo? É só enviar. Você não paga nada agora.') +
+        (mandaLogo() ? '<p class="mtd-lg"><b>Falta o seu logo!</b> O site não envia o arquivo. Depois de enviar o pedido, anexe o logo na conversa do WhatsApp.</p>' : '') + '<ul class="mtd-rs">' +
         L.filter(function(l){ return ps.indexOf(l[0]) !== -1; }).map(function(l){ return '<li><div><span>' + l[1] + '</span><b>' + h(l[2] || 'A combinar') + '</b></div><button type="button" data-troca="' + l[0] + '" aria-label="Trocar: ' + l[1] + '">Trocar</button></li>'; }).join('') + '</ul>' +
         (p ? '<div class="mtd-pr"><b>' + reais(p) + (S.qtd > 1 ? ' cada' : '') + '</b><br>Preço da Promoção de Verão, com o layout grátis. Frete conforme o bairro.</div>' : '<div class="mtd-pr">O valor vem no seu orçamento, pelo WhatsApp.</div>') +
-        '<p class="mtd-nt">Ao enviar, o WhatsApp abre com o seu pedido pronto: é só tocar em enviar por lá. O pedido e o logo ficam guardados para o atendimento.</p><p class="mtd-av" role="status"></p>';
+        '<p class="mtd-nt">Ao enviar, o WhatsApp abre com o seu pedido pronto: é só tocar em enviar por lá.</p><p class="mtd-av" role="status"></p>';
     },
     fim: function(){
       return titulo('Pedido pronto!', 'Abrimos o WhatsApp com o resumo do seu Tapete. Toque em enviar por lá para a gente receber.') +
-        (envio.link || !S.logo ? '' : '<p class="mtd-av">O logo não foi junto. Anexe o arquivo na conversa do WhatsApp.</p>') +
+        (envio.link || !mandaLogo() ? '' : '<p class="mtd-lg"><b>Falta o seu logo!</b> Anexe o arquivo na conversa do WhatsApp.</p>') +
         '<p class="mtd-nt">O WhatsApp não abriu? Use o botão abaixo.</p>';
     }
   };
@@ -321,6 +324,8 @@
     clearTimeout(t);
     return envio.link;
   }
+  /* o cliente tem um logo para mandar, escolhido aqui ou prometido para depois */
+  function mandaLogo(){ return podeLogo() && !S.liso && !!(S.logo || S.logoDepois); }
   function itens(link){
     var p = preco(chaveMedida()), L = [['Tapete', S.linha ? S.linha.nome : 'a combinar'], ['Cor do fundo', S.cor || 'a combinar']];
     L.push(['Borda', S.bordas.join(' + ') || 'a combinar'], ['Medida', medida() || 'a combinar'], ['Quantidade', S.qtd]);
@@ -340,7 +345,7 @@
   async function envia(){
     var chave = JSON.stringify([S, S.logo && [S.logo.name, S.logo.size, S.logo.lastModified]]);
     if(chave !== envio.chave){ envio.chave = chave; envio.id = crypto.randomUUID(); }
-    enviando = true; btOk.disabled = true; btOk.textContent = S.logo ? 'Enviando o logo…' : 'Preparando…';
+    enviando = true; btOk.disabled = true; btOk.textContent = 'Preparando…';
     var local = S.local === null ? null : LOCAIS[S.local];
     var r = await window.piizuEnvia({
       id: envio.id,
@@ -354,7 +359,7 @@
         return {
           msg: 'Olá! Montei o meu Tapete no site da pii-zü e quero um orçamento.\n\n' + txt(L.concat(D)),
           payload: {name:S.nome.trim(), phone:S.fone.trim(), city:S.bairro.trim(), place:local ? local[1] : 'Empresa ou comércio', timeframe:'Sem data definida',
-            details:('Montado no site.\n' + (local ? '' : 'Local não informado.\n') + txt(L)).slice(0, 2000), solution:local ? local[2] : 'come', material:'per', product:'tapete'}
+            details:('Montado no site.\n' + (local ? 'Para onde é: ' + local[0] + '.\n' : 'Local não informado.\n') + txt(L)).slice(0, 2000), solution:local ? local[2] : 'come', material:'per', product:'tapete'}
         };
       }
     });

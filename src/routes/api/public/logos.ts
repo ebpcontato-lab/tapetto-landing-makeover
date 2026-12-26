@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { LOGO_BUCKET, LOGO_MAX_BYTES, detectLogo, readLimited } from "@/lib/logo-file";
+import { LOGO_BUCKET, LOGO_MAX_BYTES, detectLogo, logoStorage, readLimited } from "@/lib/logo-file";
 
 // Best-effort per-instance abuse protection, as in quotes.ts.
 const uploadWindows = new Map<string, { count: number; expires: number }>();
@@ -31,20 +31,13 @@ export const Route = createFileRoute("/api/public/logos")({
         const logo = detectLogo(bytes);
         if (!logo) return fail("Envie o logo em JPG, PNG, WEBP ou PDF.", 415);
 
-        // Same public values and INSERT-only access as quotes.ts; no privileged credentials.
-        const url = process.env["SUPABASE_URL"] || import.meta.env["VITE_SUPABASE_URL"];
-        const key =
-          process.env["SUPABASE_PUBLISHABLE_KEY"] ||
-          import.meta.env["VITE_SUPABASE_PUBLISHABLE_KEY"];
-        if (!url || !key) return fail("Não foi possível guardar o arquivo.", 503);
+        // Same public values as quotes.ts; no privileged credentials.
+        const storage = logoStorage();
+        if (!storage) return fail("Não foi possível guardar o arquivo.", 503);
         const name = `${crypto.randomUUID()}.${logo.extension}`;
-        const stored = await fetch(`${url}/storage/v1/object/${LOGO_BUCKET}/${name}`, {
+        const stored = await fetch(`${storage.url}/${LOGO_BUCKET}/${name}`, {
           method: "POST",
-          headers: {
-            apikey: key,
-            ...(key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` }),
-            "Content-Type": logo.contentType,
-          },
+          headers: { ...storage.headers, "Content-Type": logo.contentType },
           body: bytes as BodyInit,
         }).catch(() => null);
         if (!stored?.ok) {

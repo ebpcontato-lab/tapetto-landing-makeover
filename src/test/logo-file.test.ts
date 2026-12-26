@@ -36,8 +36,8 @@ describe("customer logo files", () => {
     expect(await readLimited(new Response("123456").body, 5)).toBeNull();
   });
 
-  it("keeps the bucket limits equal to the code", () => {
+  it("keeps the bucket private and its limits equal to the code", () => {
     const sql = readFileSync("drizzle/migrations/0004_quote_logos_bucket.sql", "utf8");
-    expect(sql).toContain(`'${LOGO_BUCKET}', '${LOGO_BUCKET}', true, ${LOGO_MAX_BYTES}`);
+    expect(sql).toContain(`'${LOGO_BUCKET}', '${LOGO_BUCKET}', false, ${LOGO_MAX_BYTES}`);
   });
 });

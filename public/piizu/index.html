@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>pii-zü — Tapetes e Capachos personalizados no Rio de Janeiro</title>
-<meta name="description" content="Tapetes e Capachos personalizados com o logotipo da sua empresa, nome, cores ou desenho, produzidos na Kapazi, a maior fábrica de Tapetes personalizados da América Latina. Para empresas, condomínios, escolas e casas no Rio de Janeiro, com entrega em todo o Brasil.">
+<meta name="description" content="Tapetes e Capachos personalizados com o logotipo da sua empresa, nome, cores ou desenho, produzidos na Kapazi, a maior fábrica de Tapetes personalizados da América Latina. Para empresas, condomínios, hospitais, clínicas, escolas e casas no Rio de Janeiro, com entrega em todo o Brasil.">
 <meta property="og:title" content="pii-zü — Tapetes e Capachos personalizados no Rio de Janeiro">
-<meta property="og:description" content="Tapetes e Capachos personalizados com a sua marca, produzidos na Kapazi. Orçamento sem compromisso no Rio de Janeiro e entrega em todo o Brasil.">
+<meta property="og:description" content="Tapetes e Capachos personalizados com a sua marca, para empresas, condomínios, hospitais e clínicas, produzidos na Kapazi. Orçamento sem compromisso no Rio de Janeiro e entrega em todo o Brasil.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://piizu.com.br/piizu/">
 <meta property="og:url" content="https://piizu.com.br/piizu/">
@@ -817,6 +817,8 @@ footer{padding:38px 0 26px}
 .qd-tela,.qd-tela img{position:absolute;inset:0;width:100%;height:100%}
 .qd-tela img{object-fit:cover;transition:opacity .35s}
 .qd-tela img.qd-sai{opacity:0}
+.qd-tela img.qd-int{object-fit:contain}
+.qd-fundo{position:absolute;inset:-24px;background:#1F1813 center/cover;filter:blur(18px) brightness(.75)}
 .qd-cont{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;font-size:.78rem;padding:4px 10px;border-radius:20px;z-index:2;letter-spacing:.03em}
 @media(min-width:861px){.hero-g{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:40px;align-items:start}.qd-box{position:sticky;top:90px}.quadro{aspect-ratio:auto;height:min(600px,calc(100vh - 150px))}}
 @media(max-width:860px){.qd-box{order:8;margin:18px 0 10px}}
@@ -1451,17 +1453,23 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 .selos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;margin-top:22px;margin-bottom:14px}
 .selos li{text-align:center}
 .selos div{position:relative;width:150px;margin:0 auto 10px}
+@media(min-width:701px){.selos div{height:162px;display:flex;align-items:center}}
 .selos img,.selos-topo img{display:block;width:100%;height:auto}
 .selos sup,.selos-topo sup{position:absolute;top:0;right:0;font-size:1.3rem;line-height:1;color:var(--tinta)}
+@media(min-width:701px){.selos sup{top:16px}}
 .selos li>span{display:block;max-width:210px;margin:0 auto;font-weight:400;line-height:1.45;color:var(--tx)}
 .selos-n{text-align:center;font-size:.9rem;font-weight:400;color:var(--tx);margin-bottom:28px}
-.selos-topo{display:flex;gap:18px;margin-top:22px}
-.selos-topo span{position:relative;width:104px}
+.selos-topo{display:flex;gap:14px;align-items:center;margin-top:22px}
+.selos-topo span{position:relative;width:98px}
 .selos-topo-n{font-size:.82rem;color:var(--tx);margin-top:8px}
 /* só entram no topo quando cabem inteiros na primeira tela */
 @media(max-width:1060px),(max-height:859px){.selos-topo,.selos-topo-n{display:none}}
-@media(max-width:700px){.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 12px}.selos li{flex:0 0 calc(50% - 6px)}.selos div{width:128px}}
+@media(max-width:700px){.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 12px}.selos li{flex:0 0 calc(50% - 6px)}.selos li:last-child{order:1}.selos li:nth-child(2),.selos li:nth-child(3){order:2}.selos div{width:128px}}
 p.slog{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.25!important;color:var(--lar2)!important;text-align:center;margin:28px auto 0}
+/* ampulheta com cifrão, sempre acima de "seu investimento dura mais" (igual à página da grama) */
+.gr-tempo{display:flex;justify-content:center;margin-top:34px;color:var(--lar2)}
+.gr-tempo svg{display:block;width:76px;height:76px}
+.gr-tempo+p.slog{margin-top:12px}
 #materiais .head p.slog-r{font-size:1.05rem!important;font-weight:500;line-height:1.4;color:var(--tinta)!important;margin:0 0 14px}
 #materiais .head p.slog-e{text-wrap:balance;font-size:clamp(1.25rem,1.9vw,1.6rem)!important;font-weight:300;text-align:left;margin:0 0 10px}
 .faixa-slog{background:var(--lar2);color:#fff;text-align:center;padding:clamp(36px,5vw,64px) 0}
@@ -1543,6 +1551,20 @@ p.pv-tr{margin-top:16px}
 main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;margin-top:.12em}
 @media(max-width:860px){main.hero h1 em{font-size:.86em}}
 @media(min-width:861px) and (max-height:800px){main.hero h1{margin:10px 0 10px}main.hero .hero-cta{gap:12px}main.hero .hero-cta .b-lar{padding-left:16px!important;padding-right:16px!important;font-size:.9rem!important}}
+/* 25/12: carrossel do topo maior, sem mexer na letra da coluna da esquerda. A foto cresce no vão e nas margens. */
+@media(min-width:861px){
+  main.hero .hero-g{grid-template-columns:minmax(0,.72fr) minmax(0,1fr)!important;gap:24px!important}
+  main.hero{padding-top:12px!important;padding-bottom:10px!important}
+  main.hero .qd-linha{--fa:max(360px,calc(100vh - 186px));--fl:calc(100cqw - 78px);gap:9px!important}
+  main.hero .qd-box .quadro{width:min(var(--fl),calc(var(--fa) * 1.12))!important;height:min(var(--fa),calc(var(--fl) * 1.25))!important}
+  main.hero .qd-leg{max-width:100%;margin-top:10px;font-size:.98rem!important}
+}
+@media(max-width:860px){
+  main.hero .qd-linha{width:100vw!important;max-width:none!important;margin-left:calc(50% - 50vw)!important}
+  main.hero .qd-box .quadro{border-radius:0;border-left:0;border-right:0}
+  main.hero .qd-peek{display:none}
+  main.hero .qd-linha .seta{display:flex!important;position:absolute!important;top:50%!important;transform:translateY(-50%)!important;width:40px!important;height:40px!important;background:rgba(255,255,255,.88)!important}
+}
 /* 23/12: "Ver medidas e preços" mostra a promoção inteira, com o botão, na mesma tela */
 @media(min-width:861px){
   #promocao{padding-top:20px!important}
@@ -1557,7 +1579,7 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 }
 @media(max-width:860px),(max-height:559px){
   #promocao .wrap{display:flex;flex-direction:column}
-  #promocao .pv-b{order:1;margin:16px 0 4px}#promocao p.pv-tr{order:1;margin:10px auto 6px}#promocao .pv-c{order:2}#promocao .wrap>.pv-n{order:3}#promocao .slog:not(.pv-tr){order:4}
+  #promocao .pv-b{order:1;margin:16px 0 4px}#promocao p.pv-tr{order:1;margin:10px auto 6px}#promocao .pv-c{order:2}#promocao .wrap>.pv-n{order:3}#promocao .slog:not(.pv-tr),#promocao .gr-tempo{order:4}
 }
 @media(max-width:860px){
   #promocao{padding-top:16px!important}
@@ -1605,14 +1627,26 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   #promocao .vr-t h2 em{font-size:min(4.3vw,1.5rem)}
   .vr-s{width:min(25vw,136px);height:min(25vw,136px);right:12px;top:12px;margin-top:0}
 }
-/* 24/12: Tapete liso abaixo da Promoção de Verão; o vídeo só baixa quando a dobra aparece na tela */
+/* 24/12: Tapete liso abaixo da Promoção de Verão; o vídeo só baixa quando vai tocar */
 #tapete-liso{padding:36px 0 40px;background:var(--bg2);border-top:1px solid var(--lin);border-bottom:1px solid var(--lin)}
 .tl{display:grid;grid-template-columns:minmax(0,400px) minmax(0,560px);gap:44px;align-items:center;justify-content:center}
 .tl-v{border-radius:14px;overflow:hidden;background:#E7D9C8;box-shadow:0 10px 30px rgba(31,24,19,.18)}
 .tl-v video{display:block;width:100%;height:auto;aspect-ratio:10/13;object-fit:cover;cursor:pointer}
-.tl-v button{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;border:0;background:var(--tinta);color:#fff;font-size:1rem;font-weight:500;cursor:pointer}
-.tl-v button:hover{background:#000}.tl-v button:focus-visible{outline:3px solid var(--lar);outline-offset:-4px}
-.tl-v .on,.tl-v [aria-pressed=true] .off{display:none}.tl-v [aria-pressed=true] .on{display:inline}
+.tl-v #tlS{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;border:0;background:var(--tinta);color:#fff;font-size:1rem;font-weight:500;cursor:pointer}
+.tl-v #tlS:hover{background:#000}.tl-v #tlS:focus-visible{outline:3px solid var(--lar);outline-offset:-4px}
+.tl-v #tlS.sem{background:var(--lar);font-size:1.12rem;font-weight:700}.tl-v #tlS.sem:hover{background:var(--lar2)}.tl-v #tlS.sem:focus-visible{outline-color:#fff}
+.tl-v .off,.tl-v .sem .on{display:none}.tl-v .sem .off{display:inline}
+/* play grande no meio do vídeo: mesmo desenho na página da grama */
+.vp-q{position:relative}
+.vp{position:absolute;inset:0;width:100%;border:0;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(20,14,10,.2);color:#fff;cursor:pointer;padding-top:9%}
+.vp[hidden]{display:none}
+.vp i{position:relative;width:104px;height:104px;border-radius:50%;background:var(--lar);border:4px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.vp i:before{content:"";position:absolute;inset:-4px;border-radius:50%;border:4px solid #fff;animation:vp 1.8s ease-out infinite}
+.vp svg{width:46px;height:46px;margin-left:8px}
+.vp b{background:#fff;color:#1F1813;border-radius:999px;padding:9px 22px;font-size:1.2rem;line-height:1.2;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+.vp:hover i{background:var(--lar2)}.vp:focus-visible{outline:4px solid #fff;outline-offset:-8px}
+@keyframes vp{from{transform:scale(1);opacity:.9}to{transform:scale(1.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){.vp i:before{animation:none;opacity:0}}
 .tl h2{font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.12;text-wrap:balance}.tl h2 em{color:var(--lar);display:block}
 .tl-p{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:10px 0 2px;color:var(--tx);font-weight:500}
 .tl-p b{font-size:2.3rem;line-height:1.1;color:var(--lar);white-space:nowrap}
@@ -1666,13 +1700,30 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .vk{grid-template-columns:min(270px,74vw);gap:16px}
   .vk-t{grid-row:1;width:min(420px,88vw);justify-self:center;text-align:center}.vk-t h2{margin-bottom:8px}
 }
+/* vídeo no meio: texto à esquerda, título à direita */
+.vk-e{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.2;color:var(--tinta);text-wrap:balance}
+.vk-e b{font-weight:inherit;color:var(--lar)}
+.vk-e small{display:block;margin-top:10px;font-family:inherit;font-size:.62em;line-height:1.4;text-wrap:balance}
+.vk-t h2 small{display:block;margin-top:10px;font-family:inherit;font-size:.62em;line-height:1.4;color:var(--tinta);text-wrap:balance}
+.vk-e strong{display:block;margin-top:16px;font-weight:inherit;color:var(--lar)}
+@media(min-width:861px){
+  .vk-3{grid-template-columns:minmax(0,1fr) 270px minmax(0,1fr)}
+  .vk-3 .vk-e{text-align:right}
+}
+@media(max-width:860px){
+  .vk-3 .vk-t{grid-row:auto;order:-2}
+  .vk-3 .vk-e{order:-1;width:min(420px,88vw);justify-self:center;text-align:center}
+  .vk-e small{margin-top:6px}.vk-e strong{margin-top:10px}
+}
 /* 24/12: modelos em cartões grandes, por grupo; Dupla Função em destaque */
 :root{--sec-y:clamp(34px,4vw,52px)}
 #materiais{padding-top:var(--sec-y)!important}
 #materiais .head{text-align:center;margin:0 auto 22px;max-width:860px}
 #materiais .head p.slog-e{text-align:center;margin:0 0 6px}
 #materiais .head h2{font-size:clamp(2rem,4vw,3rem)!important;line-height:1.1}
-#materiais .head p.slog-r{margin:0 0 12px}
+#materiais .head p.slog-r{margin:0 auto 10px;max-width:640px;text-wrap:balance}
+#materiais .head p.slog-p{font-family:'Fraunces',Georgia,serif;font-weight:300;font-size:clamp(1.35rem,2.2vw,1.8rem)!important;line-height:1.25;color:var(--tinta)!important;text-align:center;text-wrap:balance;margin:0 auto 26px}
+#materiais .head p.slog-p b{font-weight:500;color:var(--lar)}@media(max-width:700px){#materiais .head p.slog-p b{display:block}}
 #materiais .head p.md-aj{font-size:1.1rem!important;line-height:1.45;color:var(--tx);margin:8px 0 0!important;font-weight:400}
 .md-g{margin:0 0 20px;padding:26px 28px 28px;border-radius:16px;background:var(--bg2);border:1px solid var(--lin)}
 .md-g h3{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.1;color:var(--tinta)}
@@ -1687,8 +1738,8 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 .md-f{position:relative;display:block;width:100%;padding:0;border:0;background:#e6ddd1;cursor:zoom-in;overflow:hidden;aspect-ratio:1/1}
 .md-f img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transition:transform .35s}
 .md-f:hover img{transform:scale(1.03)}
-.md-f span{position:absolute;left:8px;right:8px;top:8px;width:fit-content;max-width:calc(100% - 16px);margin:0 auto;display:flex;align-items:center;gap:7px;text-align:left;text-wrap:balance;background:rgba(31,24,19,.84);color:#fff;font:600 .9rem/1.2 Inter,system-ui,sans-serif;padding:7px 12px;border-radius:18px}
-.md-f span svg{width:16px;height:16px;flex:none}
+.md-f span{position:absolute;right:10px;top:10px;width:46px;height:46px;display:grid;place-items:center;background:rgba(31,24,19,.84);color:#fff;border-radius:50%}
+.md-f span svg{width:26px;height:26px}
 /* a foto passa ali mesmo pelas setinhas; o toque nela abre a tela inteira */
 .md-v{position:relative;display:flex;touch-action:pan-y}
 .md-s{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.9);color:var(--tinta);display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 5px rgba(0,0,0,.28)}
@@ -1708,9 +1759,9 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 @media(min-width:861px){
   .md-dupla .md-l{grid-template-columns:repeat(4,minmax(0,1fr))}
   .md-outros .md-l{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .md-outros .md-f{aspect-ratio:4/3}
+  .md-outros .md-f{aspect-ratio:4/5}
   .md-vinil .md-l{grid-template-columns:1fr 1fr}
-  .md-vinil .md-f{aspect-ratio:5/4}
+  .md-vinil .md-f{aspect-ratio:1/1}
   .md-vinil .md-t{display:grid;grid-template-columns:1fr auto;column-gap:16px;align-items:center;padding:12px 18px 14px}
   .md-vinil .md-t>*{grid-column:1}
   .md-vinil .md-t strong{margin-top:3px}
@@ -1732,7 +1783,7 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .md-c{display:block}
   .md-v{width:100%}
   .md-f{aspect-ratio:1/1}
-  .md-outros .md-f{aspect-ratio:4/3}
+  .md-outros .md-f{aspect-ratio:4/5}
   .md-t{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center;padding:10px 14px 12px}
   .md-t h4{font-size:1.6rem}
   .md-t strong{margin-top:3px}
@@ -1830,7 +1881,7 @@ function piizuLead(extra){
 }
 </script>
 <!-- End Meta Pixel Code -->
-<link rel="stylesheet" href="assets/montador.css?v=2">
+<link rel="stylesheet" href="assets/montador.css?v=3">
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1688511512871069&ev=PageView&noscript=1"></noscript>
@@ -1861,13 +1912,13 @@ function piizuLead(extra){
   <div class="wrap hero-g">
     <div>
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro</span><svg class="pill-aviao" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><span>para todo o Brasil</span></span></div>
-      <h1 class="fr rise d1">Tapetes e Capachos personalizados <em>com a sua logo, para o acesso à sua loja, condomínio, escola ou escritório.</em></h1>
+      <h1 class="fr rise d1">Tapetes e Capachos personalizados <em>com a sua logo, para o acesso à sua loja, condomínio, hospital, clínica, escola, igreja ou escritório.</em></h1>
       <div class="hero-dif2 rise d1">
         <p class="hd-t">Sob medida, produzidos na <b>Kapazi, a maior fábrica de Tapetes personalizados da América Latina</b>. Layout grátis e visita técnica.</p>
       </div>
       <div class="hero-cta rise d2"><button type="button" class="b-lar" data-montar>Monte o seu próprio pedido</button><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20um%20dos%20produtos%20do%20portf%C3%B3lio%20da%20pii-z%C3%BC%20Solu%C3%A7%C3%B5es%20para%20Pisos." target="_blank" rel="noopener" class="b-lar cta-wa">Pedir orçamento no WhatsApp</a><a href="#promocao" class="hero-lk">Ver medidas e preços da promoção</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
-      <div class="selos-topo"><span><img src="assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem, Indústria Kapazi" width="400" height="432" loading="lazy"></span><span><img src="assets/img/marca/selo-licenciado-cooperkap.webp" alt="Selo Distribuidor licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="400" height="432" loading="lazy"></span><span><img src="assets/img/marca/selo-garantia-12-meses.webp" alt="Selo 12 meses de garantia" width="400" height="432" loading="lazy"><sup>*</sup></span></div>
+      <div class="selos-topo"><span><img src="assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem, Indústria Kapazi" width="400" height="432" loading="lazy"></span><span><img src="assets/img/marca/selo-garantia-12-meses-sem-fita.webp" alt="Selo 12 meses de garantia" width="400" height="348" loading="lazy"><sup>*</sup></span><span><img src="assets/img/marca/selo-producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="400" height="348" loading="lazy"></span><span><img src="assets/img/marca/selo-licenciado-cooperkap.webp" alt="Selo Distribuidor licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="400" height="432" loading="lazy"></span></div>
       <p class="selos-topo-n">*Waterkap Clássico e Tapete Antifadiga: 3 meses.</p>
     </div>
 
@@ -1875,13 +1926,13 @@ function piizuLead(extra){
       <div class="qd-linha">
         <button type="button" class="seta esq" id="qdAnt" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <div class="quadro" id="quadro" aria-roledescription="carrossel" aria-label="Fotos de Tapetes e Capachos instalados">
-          <div class="qd-tela"><img id="qdImg" alt="" width="864" height="1080"></div>
+          <div class="qd-tela"><div class="qd-fundo" id="qdFundo" aria-hidden="true"></div><img id="qdImg" alt="" width="864" height="1080"></div>
           <div class="qd-cont" id="qdCont" aria-live="polite"></div>
         </div>
         <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg"></div>
         <button type="button" class="seta dir" id="qdProx" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
-      <h2 class="fr gal-h2 qd-leg">Nossos Tapetes e Capachos personalizados <em>no Rio de Janeiro e por todo</em> <svg class="gal-aviao" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg> <em>Brasil</em></h2>
+      <h2 class="fr gal-h2 qd-leg">Tapetes e Capachos Kapazi <em>para o seu negócio e condomínio</em></h2>
     </div>
 
   </div>
@@ -1920,7 +1971,7 @@ function piizuLead(extra){
       <div>
         <h3>Condições da promoção</h3>
         <ul>
-          <li>Borda pintada e borda rebaixada (borda protegida), cortesia da casa</li>
+          <li>Borda pintada e borda rebaixada (borda de proteção), cortesia da casa</li>
           <li>12 meses de garantia</li>
           <li>A partir de 3x sem juros no cartão (parcela mínima de R$ 100) ou 7% de desconto no Pix, pagando 100% à vista</li>
           <li>Produção e entrega em aproximadamente 10 dias úteis após a aprovação do layout e o pagamento do sinal</li>
@@ -1937,6 +1988,7 @@ function piizuLead(extra){
       </div>
     </div>
     <p class="pv-n">Preços válidos só para as medidas anunciadas. Outras medidas: peça o orçamento.</p>
+    <div class="gr-tempo"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h46M9 59h46M14 5v5c0 8 12 10 12 16S14 36 14 46v13M50 5v5c0 8-12 10-12 16s12 10 12 20v13"/><path d="M21 13.500h22M25.500 18.500h13M32 24v5" stroke-width="2.400"/><path d="M37 40.500c-1-1.500-2.900-2.300-5-2.300-2.900 0-5 1.300-5 3.500 0 4.800 10.400 2.300 10.400 7 0 2.200-2.300 3.500-5.400 3.500-2.300 0-4.400-.9-5.400-2.600M32 35.500v2.700M32 52.200v2.600" stroke-width="2.600"/></svg></div>
     <p class="slog">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais</p>
   </div>
 </section>
@@ -1944,8 +1996,9 @@ function piizuLead(extra){
 <!-- ===== TAPETE LISO (para encerrar, apagar esta seção; o vídeo mostra os preços: trocar junto com a tabela) ===== -->
 <section id="tapete-liso" aria-label="Tapete liso">
   <div class="wrap tl">
-    <div class="tl-v"><video id="tlV" muted loop playsinline preload="none" poster="assets/video/liso/tapete-liso-capa.webp" width="720" height="936" aria-label="Vídeo: o rolo passa e o Tapete liso muda de cor"></video>
-      <button type="button" id="tlS" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Ligar o som</span></button></div>
+    <div class="tl-v"><div class="vp-q"><video id="tlV" muted loop playsinline preload="none" poster="assets/video/liso/tapete-liso-capa.webp" width="720" height="936" aria-label="Vídeo: o rolo passa e o Tapete liso muda de cor"></video>
+      <button type="button" class="vp" id="tlP" aria-label="Assistir ao vídeo do Tapete liso, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
+      <button type="button" id="tlS" class="sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
     <div class="tl-d">
       <div class="tl-h">
         <h2 class="fr">Tapete liso, Vinil Gold, <em>linha profissional</em></h2>
@@ -2015,14 +2068,14 @@ function piizuLead(extra){
 
 <!-- ===== VÍDEO DA INDÚSTRIA KAPAZI ===== -->
 <section id="video" aria-label="Vídeo da Indústria Kapazi">
-  <div class="wrap vk">
+  <div class="wrap vk vk-3">
+    <p class="vk-e fr">Seu Tapete produzido por quem mais conhece do assunto: <b>Kapazi,</b> <small>a maior fábrica de Tapetes personalizados da América Latina.</small> <strong>Dê o play e confira.</strong></p>
     <div class="vk-q" id="vkQ">
       <img src="assets/video/kapazi/tapete-vinil-capa.webp" alt="Pilha de Tapetes personalizados dentro da Indústria Kapazi" width="480" height="848" loading="lazy">
       <button type="button" class="vk-p" id="vkP" aria-label="Assistir ao vídeo da Indústria Kapazi, 1 minuto, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><span>Assistir ao vídeo (1 min)</span></button>
     </div>
     <div class="vk-t">
-      <h2 class="fr">Não é qualquer fornecedor: <em>a <span class="nw">pii-zü</span> Pisos tem o respaldo da Indústria Kapazi</em></h2>
-      <p>Seu Tapete produzido na Kapazi, a maior fábrica de Tapetes personalizados da América Latina.</p>
+      <h2 class="fr">Não é qualquer fornecedor: <em>a <span class="nw">pii-zü</span> Pisos tem o respaldo da Indústria Kapazi,</em> <small>há mais de 48 anos produzindo soluções para pisos.</small></h2>
     </div>
   </div>
 </section>
@@ -2032,23 +2085,23 @@ function piizuLead(extra){
   <div class="wrap">
     <h2 class="fr cf-t">Como <em>funciona</em></h2>
     <ol class="cf">
-            <li><span><b>Você manda</b> a foto do local, a medida e o seu logotipo.</span></li>
-            <li><span><b>Nossos consultores</b>, treinados pelos engenheiros da Indústria Kapazi, indicam o material e enviam a arte para você aprovar.</span></li>
-            <li><span><b>Todo o processo de produção</b> é feito na Indústria Kapazi, com maquinário automatizado, corte preciso a laser e impressão de última geração. Entregamos pronto para uso.</span></li>
+            <li><span><b>Você manda</b> a foto do local, as dimensões e o seu logotipo ou os textos a serem aplicados no seu Tapete.</span></li>
+            <li><span><b>Um dos nossos consultores técnicos</b>, treinado pelos engenheiros da Indústria Kapazi, indica o material, cria o seu layout e envia para a sua aprovação.</span></li>
+            <li><span><b>Todo o processo de produção</b> é feito na Indústria Kapazi, com maquinários automatizados de última geração, corte preciso a laser e impressão de alta resolução. Entregamos pronto para uso.</span></li>
           </ol>
   </div>
 </section>
 
 <!-- ===== AUTORIDADE ===== -->
 <section id="autoridade" class="aut aut3" aria-label="Por que a pii-zü">
-  <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>cuidamos melhor do seu piso</em></h2>
+  <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>aqui cuidamos melhor do seu piso</em></h2>
   <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pode confiar: somos <b>distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>. Você tem <b>100% de garantia</b> de comprar e receber matéria-prima Kapazi.</span></p>
-  <p class="wrap aut-dif"><b>Nosso diferencial:</b> linhas <b>Alto Padrão e Premium</b>, direto da Indústria Kapazi. Aqui seu Tapete ou Capacho dura muito mais.</p>
+  <p class="wrap aut-dif"><b>Nosso diferencial:</b> linhas <b>Extra Forte, Alto Padrão e Premium</b>, direto da Indústria Kapazi. Seu Tapete ou Capacho dura muito mais.</p>
   <ul class="wrap selos">
     <li><div><img src="assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem, Indústria Kapazi" width="400" height="432" loading="lazy"></div><span>Tapete original da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
+    <li><div><img src="assets/img/marca/selo-garantia-12-meses-sem-fita.webp" alt="Selo 12 meses de garantia" width="400" height="348" loading="lazy"><sup>*</sup></div><span>Contra defeitos de fabricação</span></li>
+    <li><div><img src="assets/img/marca/selo-producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="400" height="348" loading="lazy"></div><span>Produção sustentável Kapazi</span></li>
     <li><div><img src="assets/img/marca/selo-licenciado-cooperkap.webp" alt="Selo Distribuidor licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="400" height="432" loading="lazy"></div><span>Consulte nosso CNPJ diretamente com a Kapazi</span></li>
-    <li><div><img src="assets/img/marca/selo-garantia-12-meses.webp" alt="Selo 12 meses de garantia" width="400" height="432" loading="lazy"><sup>*</sup></div><span>Contra defeitos de fabricação</span></li>
-    <li><div><img src="assets/img/marca/selo-producao-sustentavel.webp" alt="Selo Produção Sustentável Kapazi" width="400" height="432" loading="lazy"></div><span>Produção sustentável Kapazi</span></li>
   </ul>
   <p class="wrap selos-n">*Waterkap Clássico e Tapete Antifadiga: garantia de 3 meses.</p>
   <div class="wrap aut-2">
@@ -2065,8 +2118,9 @@ function piizuLead(extra){
 <section id="materiais">
   <div class="wrap">
     <div class="head rv">
-      <p class="slog slog-e">A entrada é o cartão de visita do seu negócio e condomínio</p>
-      <p class="slog-r">Tapete gasto na entrada? Está na hora de renovar.</p>
+      <p class="slog slog-e">A entrada é o cartão de visita do seu negócio e condomínio.</p>
+      <p class="slog-r">O seu Tapete está gasto, com buracos, e suja mais o sapato do cliente do que limpa? Está na hora de renovar!</p>
+      <p class="slog-p">Pensou em Tapete? <b>Pensou <span class="nw">pii-zü</span> Pisos e Kapazi.</b></p>
       <h2 class="fr">Escolha pelo tipo de <em>acesso</em></h2>
       <p class="md-aj">Na dúvida, a gente indica o ideal no orçamento.</p>
     </div>
@@ -2125,47 +2179,6 @@ function piizuLead(extra){
 
 <!-- ===== MAIS PRODUTOS — gerado pela lista NICHOS do script ===== -->
 
-<!-- ===== GALERIA ===== -->
-<section id="galeria" hidden aria-hidden="true">
-  <div class="wrap">
-    <div class="head rv">
-
-    </div>
-    <div class="gal rv">
-      <button type="button" class="seta esq" id="galPrev" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-      <div class="gal-tr" id="galTr" tabindex="0" aria-label="Galeria de fotos">
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-dentaluni.webp" alt="Tapete DentalUni no escritório" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-t-car-imports.webp" alt="Tapete grande T-Car Imports no salão da loja de carros" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/loja-bhs-passarela.webp" alt="Passadeira vermelha com a marca BHS no corredor da loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F103.webp" alt="Tapete amarelo Liderança Bar e Restaurante" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F059.webp" alt="Tapete Stemac na porta de vidro" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-cabeludo-embalagens.webp" alt="Passadeira Cabeludo Embalagens na calçada do comércio" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-condominio-royal.webp" alt="Tapete Condomínio Royal na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-conquista-supermercados.webp" alt="Tapete vermelho Conquista Supermercados na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-148.webp" alt="Tapete rosa Catarinna’s Agro Pet na entrada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-162.webp" alt="Tapete Fabuloso Burger na entrada da hamburgueria" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-casa-prata.webp" alt="Tapete Casa Prata na porta de vidro" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T04.webp" alt="Passadeira longa com marcas de ferramentas e Leal no corredor da loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F030.webp" alt="Tapete infantil com astronauta na sala da escola" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-dalpet.webp" alt="Tapete DalPet na entrada do escritório" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-boomway.webp" alt="Tapetes BoomWay Fast Market na entrada do mercado" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T13.webp" alt="Tapete Vasto Restaurante na porta giratória" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T01.webp" alt="Tapete vermelho Condomínio Rio Tejo no piso do elevador" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-153.webp" alt="Tapete Del Paine junto à escada" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-170.webp" alt="Passadeira Cantinho do Churrasco, Cerveja e Alegria" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-otica-aura.webp" alt="Tapete Ótica Aura na entrada da ótica" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-074.webp" alt="Tapete Padaria e Confeitaria Yassu" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/cli-rosan.webp" alt="Capacho Rosan na entrada da loja" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-F111.webp" alt="Passadeira de vinil vermelha no corredor do supermercado" width="864" height="1080" loading="lazy"></div>
-        <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/tratada-T03.webp" alt="Capacho Grupo Rodoxisto na entrada envidraçada" width="864" height="1080" loading="lazy"></div>
-      </div>
-      <button type="button" class="seta dir" id="galNext" aria-label="Próximas fotos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-    </div>
-    <div class="pj-ft quero-ft"><a href="#orcamento" class="b-lar">Quero o meu orçamento</a></div>
-  </div>
-</section>
-
-
 <!-- ===== 10 OBJEÇÕES ===== -->
 <section id="objecoes">
   <div class="wrap">
@@ -2184,7 +2197,7 @@ function piizuLead(extra){
           <p>Não. A segurança é prioridade, principalmente em halls de mármore, porcelanato e em dias de chuva: nossos Tapetes e Capachos têm costado (base) antiderrapante, em borracha ou PVC, conforme o modelo. E as bordas Rebaixada e Flex (rampinha) ajudam a evitar tropeços.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>03</i><span>Fazem sob medida? Qual o tamanho ideal para o acesso à minha loja, condomínio, escola ou escritório?</span></h5></summary>
+          <summary><h5><i>03</i><span>Fazem sob medida? Qual o tamanho ideal para o acesso à minha loja, condomínio, hospital, clínica, escola, igreja ou escritório?</span></h5></summary>
           <p>Fazemos. Como vãos de portas comerciais e halls variam muito, oferecemos cortes personalizados, inclusive formatos especiais, e indicamos a metragem certa para reter a sujeira antes que as pessoas pisem no piso interno. Se preferir, fazemos visita técnica para medir.</p>
         </details>
         <details class="oi">
@@ -2216,7 +2229,7 @@ function piizuLead(extra){
   </div>
 </section>
 
-<div class="faixa-slog"><div class="wrap"><p class="fr">Seu piso em nossas mãos</p><span><span class="nw">pii-zü</span> Pisos e Kapazi, a solução</span></div></div>
+<div class="faixa-slog"><div class="wrap"><p class="fr">Seu piso em nossas mãos</p><span><span class="nw">pii-zü</span> Pisos e Kapazi, a solução...</span></div></div>
 
 <!-- ===== 12 CTA ===== -->
 <section id="orcamento">
@@ -2270,6 +2283,7 @@ function piizuLead(extra){
               <option>Minha casa ou apartamento</option>
               <option selected>Empresa ou comércio</option>
               <option>Condomínio</option>
+              <option>Hospital ou clínica</option>
               <option>Creche ou escola</option>
             </select>
           </div>
@@ -2409,7 +2423,6 @@ function piizuLead(extra){
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-071.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-072.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-073.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
-<div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-074.webp" alt="Tapete Padaria e Confeitaria Yassu" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-075.webp" alt="Tapete roxo Naturale Bem-Vindo na entrada" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-076.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-077.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
@@ -2480,7 +2493,6 @@ function piizuLead(extra){
 <div class="ph gal-it" data-setor="capa-elevador"><img src="assets/img/galeria/portfolio-145.webp" alt="Capa de proteção Liftkap instalada no elevador" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-146.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-147.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
-<div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-148.webp" alt="Tapete rosa Catarinna’s Agro Pet na entrada" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-149.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-150.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
 <div class="ph gal-it" data-setor="tapete"><img src="assets/img/galeria/portfolio-151.webp" alt="Tapete personalizado instalado em cliente pii-zü" width="864" height="1080" loading="lazy"></div>
@@ -2697,7 +2709,7 @@ var AMB = [
     {src:'assets/img/galeria/escola-maple-bear-capacho.webp', alt:'Capacho vermelho com o mascote da escola Maple Bear', cap:'Capacho com o mascote da escola'}
    ]},
   {id:'come', nome:'Comércio e varejo', local:'Tapetes/Capachos e Passadeiras de entrada com o seu logotipo, sua marca ou textos (mensagens).',
-   p:'A entrada é a primeira impressão de quem chega. Um Tapete com o seu logotipo recebe e acolhe o cliente, retém a sujeira e líquidos dos sapatos e protege o piso contra escorregões, tudo de uma vez. Funciona em lojas, restaurantes, farmácias e mercados.',
+   p:'A entrada é a primeira impressão de quem chega. Um Tapete com o seu logotipo recebe e acolhe o cliente, retém a sujeira e líquidos dos sapatos e protege o piso contra escorregões, tudo de uma vez. Funciona em lojas, restaurantes, farmácias, mercados, hospitais e clínicas.',
    sp:[['Personalização','Logotipo, marcas e cores'],['Uso indicado','Entradas de lojas e restaurantes'],['Formato','Medidas personalizadas, inclusive passarelas']],
    al:'Atendemos somente com matéria prima Superior (Médio e Alto Tráfego), proporcionando tempo de vida útil muito mais longo para seu Tapete/Capacho.\nTapetes/Capachos produzidos com matéria prima Vinil Silver Leve Tráfego desgastam rápido exigindo novo investimento a curto prazo.',
    fotos:[
@@ -2720,8 +2732,8 @@ var AMB = [
     {src:'assets/img/galeria/loja-supermercado-hortifruti.webp', alt:'Tapete verde diante do balcão de hortifrúti do supermercado', cap:'Tapete no hortifrúti do supermercado'},
     {src:'assets/img/galeria/redondo-mandala.webp', alt:'Tapete em formato de mandala, com recorte especial', cap:'Tapete com recorte em formato de mandala'}
    ]},
-  {id:'sala', nome:'Salas e conjuntos comerciais', local:'Tapetes/Capachos e Passadeiras para escritórios, consultórios e clínicas',
-   p:'Uma sala comercial com o logotipo na porta passa profissionalismo desde o primeiro passo. Ideal para escritórios, consultórios, clínicas e salas em centros empresariais.',
+  {id:'sala', nome:'Salas e conjuntos comerciais', local:'Tapetes/Capachos e Passadeiras para escritórios, consultórios, clínicas e hospitais',
+   p:'Uma sala comercial com o logotipo na porta passa profissionalismo desde o primeiro passo. Ideal para escritórios, consultórios, clínicas, recepções de hospitais e salas em centros empresariais.',
    sp:[['Personalização','Logotipo e cores da marca'],['Uso indicado','Portas de salas e recepções'],['Formato','Medidas personalizadas']],
    al:'Em corredores de prédios comerciais, prefira um Capacho de perfil baixo, que não atrapalhe a abertura da porta.',
    fotos:[
@@ -2912,7 +2924,7 @@ var NICHOS = [
    p:'Gramas sintéticas produzidas pela indústria Kapazi, reconhecidas pela excelente qualidade. São três linhas, cada uma com a altura certa para o uso.',
    itens:[
     {id:'grama-12', tag:'Decorativa', nome:'12 mm', rotulo:'Grama Decorativa 12 mm', p:'Acabamento baixo e uniforme para varandas, sacadas, vitrines e detalhes de decoração.'},
-    {id:'grama-20', tag:'Decorativa', nome:'20 mm', rotulo:'Grama Decorativa 20 mm', p:'Mais volume e aspecto de gramado para jardins e áreas externas de casas e condomínios.'},
+    {id:'grama-20', tag:'Decorativa', nome:'20 mm', rotulo:'Grama Decorativa 20 mm', p:'Mais volume e aspecto de gramado para jardins e áreas externas de casas, condomínios, hospitais e clínicas.'},
     {id:'grama-30', tag:'Recreativa', nome:'30 mm', rotulo:'Grama Recreativa 30 mm', p:'Mais macia ao toque para áreas de lazer, playgrounds e espaços para pets.'},
     {id:'grama-50', tag:'Esportiva', nome:'50 mm', rotulo:'Grama Esportiva 50 mm', p:'Fios altos para campos de futebol society e áreas esportivas.'}
    ]},
@@ -2924,7 +2936,7 @@ var NICHOS = [
   {id:'piso-quadra', nome:'Piso modular Playkap para quadras poliesportivas, playground e áreas kids', titulo:'Piso modular Playkap', sub:'Para quadras poliesportivas, playgrounds e áreas kids',
    p:'Placas modulares que deixam a quadra pronta em poucas horas, sem dor de cabeça. Liberdade para montar o espaço do seu jeito, com as cores e marcações que você precisa.',
    itens:[
-    {id:'piso-quadra', tag:'Modular', nome:'Piso modular Playkap', rotulo:'Piso modular Playkap para quadras poliesportivas, playground e áreas kids', p:'Quadras de futebol, basquete e vôlei, playgrounds e áreas kids de condomínios, escolas e clubes.'}
+    {id:'piso-quadra', tag:'Modular', nome:'Piso modular Playkap', rotulo:'Piso modular Playkap para quadras poliesportivas, playground e áreas kids', p:'Quadras de futebol, basquete e vôlei, playgrounds e áreas kids de condomínios, escolas, clubes, hospitais e clínicas.'}
    ]},
   {id:'piso-rubberkap', nome:'Piso emborrachado Rubberkap', titulo:'Piso emborrachado Rubberkap', sub:'Para quadras poliesportivas, playgrounds e áreas kids',
    p:'Piso de borracha para quadras poliesportivas, playgrounds e áreas kids. Medidas, cores e instalação são definidas com você no orçamento.',
@@ -2972,28 +2984,6 @@ function escolheProduto(id){
 }
 
 /* mais produtos: abas por nicho, fotos no formato da galeria e cartões de modelos */
-/* setas de uma faixa de fotos: passam um cartão; no fim volta ao começo */
-/* faixas de fotos: mostram só fotos inteiras (sem pedaço da próxima); max = limite de fotos lado a lado */
-function faixaEncaixa(tr, max){
-  tr.style.maxWidth = '';
-  var it = tr.querySelector('.gal-it:not([hidden])');
-  if(!it) return;
-  var g = parseFloat(getComputedStyle(tr).columnGap) || 0, W = tr.clientWidth, w = it.getBoundingClientRect().width;
-  if(!w) return;
-  var n = Math.max(1, Math.floor((W + g + 1) / (w + g)));
-  if(max) n = Math.min(n, max);
-  tr.style.maxWidth = Math.floor(n * w + (n - 1) * g) + 'px';
-}
-/* quando todas as fotos já cabem na tela, as setas trocam a ordem das fotos (gira a fila) */
-function faixaCabe(tr){ return tr.scrollWidth <= tr.clientWidth + 4; }
-function faixaQtd(tr){ return tr.querySelectorAll('.gal-it:not([hidden])').length; }
-function faixaGira(tr, d){
-  var its = tr.querySelectorAll('.gal-it:not([hidden])');
-  if(its.length < 2) return;
-  if(d > 0) tr.appendChild(its[0]); else tr.insertBefore(its[its.length - 1], tr.firstChild);
-  if(!RM){ tr.classList.remove('gira'); void tr.offsetWidth; tr.classList.add('gira'); }
-}
-
 /* =========================================================
    COMPARA — dobra 2: tipos de contenção, modelos e fotos.
    Para acrescentar fotos, inclua {src, alt} em fotos.
@@ -3010,72 +3000,158 @@ var COMPARA = [
      {src:'assets/img/galeria/portfolio-162.webp', alt:'Tapete Cleankap Fabuloso Burger na entrada da hamburgueria'},
      {src:'assets/img/galeria/tratada-T04.webp', alt:'Passadeira Cleankap com marcas de ferramentas e Leal no corredor da loja'},
      {src:'assets/img/galeria/tratada-F030.webp', alt:'Tapete Cleankap infantil com criança na lua, em sala de escola'},
-     {src:'assets/img/galeria/cleankap-satelite-flex.webp', alt:'Tapete Cleankap com satélite e borda Flex preta'},
-     {src:'assets/img/galeria/cleankap-rio-da-vida.webp', alt:'Tapete Cleankap Rio da Vida na porta de vidro'},
-     {src:'assets/img/galeria/tratada-F100.webp', alt:'Tapete Cleankap cinza Maple Bear Canadian School'}
+     {src:'assets/img/galeria/tratada-F100.webp', alt:'Tapete Cleankap cinza Maple Bear Canadian School'},
+     {src:'assets/img/galeria/sel-14.webp', alt:'Pátio de escola com tapete de pista e amarelinha'},
+     {src:'assets/img/galeria/sel-28.webp', alt:'Tapete Cris Mazzonetto'},
+     {src:'assets/img/galeria/sel-46.webp', alt:'Tapete Cleankap LA Music Kids recortado no formato do logo'},
+     {src:'assets/img/galeria/sel-179.webp', alt:'Tapete Cleankap RAM no showroom'},
+     {src:'assets/img/galeria/cli-otica-aura.webp', alt:'Tapete Cleankap Ótica Aura'},
+     {src:'assets/img/galeria/sel-134.webp', alt:'Tapete Cleankap sob medida Lagune Barra Hotel'},
+     {src:'assets/img/galeria/sel-135.webp', alt:'Tapete Cleankap O Boticário'},
+     {src:'assets/img/galeria/sel-141.webp', alt:'Tapete Cleankap Residencial La Défense'},
+     {src:'assets/img/galeria/tratada-T13.webp', alt:'Tapete Cleankap Vasto Restaurante na porta giratória'},
+     {src:'assets/img/galeria/cli-casa-prata.webp', alt:'Tapete Cleankap Casa Prata na porta de vidro'},
+     {src:'assets/img/galeria/sel-137.webp', alt:'Tapete Cleankap Flamboyant no elevador'},
+     {src:'assets/img/galeria/sel-138.webp', alt:'Tapete Cleankap Casa Raruz no elevador'},
+     {src:'assets/img/galeria/sel-66.webp', alt:'Amarelinha com jogo da velha em Cleankap'},
+     {src:'assets/img/galeria/sel-68.webp', alt:'Passadeira Cleankap com amarelinha Domingo’s'},
+     {src:'assets/img/galeria/sel-70.webp', alt:'Tapete Cleankap Ducati Corse'},
+     {src:'assets/img/galeria/sel-63.webp', alt:'Tapete Cleankap redondo com pata no pet shop'},
+     {src:'assets/img/galeria/sel-71.webp', alt:'Tapete Cleankap Harley-Davidson'},
+     {src:'assets/img/galeria/sel-215.webp', alt:'Tapete Cleankap Automar na recepção'},
+     {src:'assets/img/galeria/sel-207.webp', alt:'Passadeira Cleankap com logo na loja de motos'},
+     {src:'assets/img/galeria/sel-206.webp', alt:'Tapete Cleankap Catedral, de perto'}
     ]},
-    {nome:'Waterkap', destaque:'12 cores', texto:'Cor lisa, não aplica logo.', capa:'assets/img/galeria/waterkap-grafite-corredor.webp', pos:'50% 60%', fotos:[
-     {src:'assets/img/galeria/waterkap-grafite-corredor.webp', alt:'Tapete Waterkap grafite em quadriculado no corredor de entrada'},
+    {nome:'Waterkap', destaque:'12 cores', texto:'Cor lisa, não aplica logo.', capa:'assets/img/galeria/sel-9.webp', pos:'50% 60%', fotos:[
+     {src:'assets/img/galeria/sel-9.webp', alt:'Passadeira Waterkap grafite no corredor'},
+     {src:'assets/img/galeria/tratada-F022.webp', alt:'Passadeira Waterkap azul no corredor de vidro'},
+     {src:'assets/img/galeria/elite-marrom-entrada.webp', alt:'Tapete marrom com borda Flex na porta do prédio'},
+     {src:'assets/img/galeria/elite-grafite-auditorio.webp', alt:'Tapete grafite na porta do auditório'},
+     {src:'assets/img/galeria/sel-145.webp', alt:'Tapete Waterkap vermelho na porta de vidro'},
+     {src:'assets/img/galeria/sel-146.webp', alt:'Tapete Waterkap azul na porta de vidro'},
+     {src:'assets/img/galeria/sel-147.webp', alt:'Tapete Waterkap preto no hall do prédio'},
+     {src:'assets/img/galeria/sel-188.webp', alt:'Tapete Waterkap preto na porta de vidro'},
+     {src:'assets/img/galeria/sel-186.webp', alt:'Tapete Waterkap na recepção envidraçada'},
+     {src:'assets/img/galeria/sel-189.webp', alt:'Tapete Waterkap preto com borda'},
+     {src:'assets/img/galeria/sel-148.webp', alt:'Tapete Waterkap azul com a trama ampliada'},
+     {src:'assets/img/galeria/sel-149.webp', alt:'Borda do Tapete Waterkap preto, de perto'},
+     {src:'assets/img/galeria/sel-150.webp', alt:'Borda do Tapete Waterkap azul, de perto'},
      {src:'assets/img/galeria/waterkap-passadeira-grafite.webp', alt:'Passadeira Waterkap grafite no corredor de entrada'},
-     {src:'assets/img/galeria/tratada-F022.webp', alt:'Passadeira Waterkap azul no corredor de vidro'}
+     {src:'assets/img/galeria/sel-191.webp', alt:'Cores do Tapete Waterkap'},
+     {src:'assets/img/galeria/sel-190.webp', alt:'Trama e borda do Tapete Waterkap grafite, de perto'}
     ]},
-    {nome:'Waterkap Elite', destaque:'Premium', texto:'O mais robusto da linha. Preto, grafite e marrom.', capa:'assets/img/galeria/elite-hall-hotel.webp', pos:'50% 78%', fotos:[
-     {src:'assets/img/galeria/elite-hall-hotel.webp', alt:'Tapete Waterkap Elite no hall de entrada'},
-     {src:'assets/img/galeria/elite-marrom-entrada.webp', alt:'Tapete Waterkap Elite marrom com borda Flex na entrada do prédio'},
-     {src:'assets/img/galeria/elite-preto-porta.webp', alt:'Tapete Waterkap Elite preto com borda Flex na porta'},
-     {src:'assets/img/galeria/elite-grafite-auditorio.webp', alt:'Tapete Waterkap Elite grafite na porta do auditório'}
+    {nome:'Waterkap Elite', destaque:'Premium', texto:'O mais robusto da linha. Preto, grafite e marrom.', capa:'assets/img/galeria/sel-143.webp', pos:'50% 70%', fotos:[
+     {src:'assets/img/galeria/sel-143.webp', alt:'Passadeira Waterkap Elite marrom no hall do condomínio (imagem ilustrativa)'},
+     {src:'assets/img/galeria/sel-11.webp', alt:'Mostruário Waterkap Elite com a trama espinha de peixe'},
+     {src:'assets/img/galeria/sel-12.webp', alt:'Trama do Waterkap Elite preto, de perto'}
     ]},
-    {nome:'Tapete Duo', destaque:'Cor única', texto:'Em dia de chuva, absorve até 4 litros por m².', capa:'assets/img/galeria/duo-elevador.webp', fotos:[
-     {src:'assets/img/galeria/duo-elevador.webp', alt:'Tapete Duo cobrindo o piso do elevador'},
+    {nome:'Tapete Duo', destaque:'Cor única', texto:'Em dia de chuva, absorve até 4 litros por m².', capa:'assets/img/galeria/sel-73.webp', fotos:[
+     {src:'assets/img/galeria/sel-73.webp', alt:'Tapete Duo no acesso do Rio Business Center, visto de lado'},
+     {src:'assets/img/galeria/sel-72.webp', alt:'Tapete Duo na banca de jornal'},
+     {src:'assets/img/galeria/sel-151.webp', alt:'Passadeira Duo no restaurante'},
+     {src:'assets/img/galeria/sel-47.webp', alt:'Passadeira Duo no corredor de restaurante'},
+     {src:'assets/img/galeria/sel-192.webp', alt:'Passadeira Duo no corredor do mercado'},
+     {src:'assets/img/galeria/sel-51.webp', alt:'Passadeira Duo ao lado do buffet do restaurante'},
+     {src:'assets/img/galeria/sel-202.webp', alt:'Passadeira Duo na padaria'},
+     {src:'assets/img/galeria/sel-193.webp', alt:'Tapete Duo na porta do escritório'},
      {src:'assets/img/galeria/duo-entrada-predio.webp', alt:'Tapete Duo cinza na entrada de vidro de um prédio'},
      {src:'assets/img/galeria/tratada-F128.webp', alt:'Tapetes Duo pretos na entrada envidraçada'},
-     {src:'assets/img/galeria/duo-entrada-loja.webp', alt:'Tapete Duo na porta de uma loja'}
+     {src:'assets/img/galeria/duo-entrada-loja.webp', alt:'Tapete Duo na porta de uma loja'},
+     {src:'assets/img/galeria/sel-204.webp', alt:'Tapete Duo com borda, visto de cima'},
+     {src:'assets/img/galeria/sel-76.webp', alt:'Tapete Duo no piso do elevador escuro'},
+     {src:'assets/img/galeria/duo-elevador.webp', alt:'Tapete Duo cobrindo o piso do elevador'},
+     {src:'assets/img/galeria/sel-54.webp', alt:'Canto da borda do Tapete Duo com a marca Kapazi'}
     ]}
    ]},
   {id:'vinil', nome:'Vinil', frase:'Retém a sujeira sólida. Com a sua logo e 12 meses de garantia.',
    modelos:[
-    {nome:'Vinil Gold', destaque:'Médio tráfego', texto:'Para acessos de circulação moderada.', capa:'assets/img/galeria/tratada-T01.webp', fotos:[
+    {nome:'Tapetes Vinil Gold', linha:'Vinil Gold', destaque:'Médio tráfego', texto:'Para acessos de circulação moderada.', capa:'assets/img/galeria/tratada-T01.webp', fotos:[
      {src:'assets/img/galeria/tratada-T01.webp', alt:'Capacho de vinil vermelho Condomínio Rio Tejo no piso do elevador'},
      {src:'assets/img/galeria/portfolio-153.webp', alt:'Capacho de vinil azul Del Paine no hall da escada'},
      {src:'assets/img/galeria/cli-boomway.webp', alt:'Capachos de vinil BoomWay Fast Market na entrada do mercado'},
-     {src:'assets/img/galeria/portfolio-074.webp', alt:'Capacho de vinil Padaria e Confeitaria Yassu'},
      {src:'assets/img/galeria/tratada-T03.webp', alt:'Capacho de vinil Grupo Rodoxisto na entrada envidraçada'},
-     {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'}
+     {src:'assets/img/galeria/cli-rosan.webp', alt:'Capacho de vinil verde Rosan na entrada da loja'},
+     {src:'assets/img/galeria/tratada-F103.webp', alt:'Capacho de vinil Liderança Bar e Restaurante'},
+     {src:'assets/img/galeria/sel-136.webp', alt:'Tapete Vinil Gold Nosso Espaço'},
+     {src:'assets/img/galeria/tratada-F059.webp', alt:'Tapete de vinil Stemac na porta de vidro'},
+     {src:'assets/img/galeria/sel-58.webp', alt:'Tapete de vinil Toyota na área infantil da concessionária'},
+     {src:'assets/img/galeria/sel-31.webp', alt:'Capacho de vinil Ferramentas São Romão'},
+     {src:'assets/img/galeria/sel-35.webp', alt:'Capacho de vinil Callai Hotel'},
+     {src:'assets/img/galeria/sel-140.webp', alt:'Canto de capacho de vinil verde com borda rebaixada'},
+     {src:'assets/img/galeria/sel-213.webp', alt:'Tapete de vinil Construtora JL sem borda, de perto'},
+     {src:'assets/img/galeria/sel-214.webp', alt:'Tapete de vinil Mercearia Recanto Verde sem borda, de perto'}
     ]},
-    {nome:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/vinil-passarela-supermercado.webp', pos:'50% 30%', fotos:[
-     {src:'assets/img/galeria/vinil-passarela-supermercado.webp', alt:'Passarela de vinil vermelho no corredor do supermercado'},
-     {src:'assets/img/galeria/vinil-supermercado-acougue.webp', alt:'Capacho de vinil vermelho diante da vitrine refrigerada do supermercado'},
+    {nome:'Tapetes Vinil A/T', linha:'Vinil A/T', destaque:'Alto tráfego', texto:'Para acessos de grande circulação.', capa:'assets/img/galeria/tratada-F010.webp', pos:'50% 70%', fotos:[
      {src:'assets/img/galeria/tratada-F010.webp', alt:'Passadeira de vinil verde no corredor do hortifrúti do supermercado'},
-     {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'}
+     {src:'assets/img/galeria/tratada-F111.webp', alt:'Passadeira de vinil vermelha no corredor do supermercado'},
+     {src:'assets/img/galeria/cli-dalpet.webp', alt:'Passadeira de vinil DalPet'},
+     {src:'assets/img/galeria/cli-cabeludo-embalagens.webp', alt:'Passadeira de vinil Cabeludo Embalagens'},
+     {src:'assets/img/galeria/portfolio-170.webp', alt:'Passadeira de vinil Cantinho do Churrasco'}
     ]}
    ]},
   {id:'outros', nome:'Para cada necessidade', frase:'',
    modelos:[
-    {nome:'Capacho de Fibra de Coco', destaque:'Fibra natural', texto:'Personalizável com logo ou texto.', capa:'assets/img/galeria/fibra-coco-mg-brasil.webp', pos:'50% 70%', fotos:[
-     {src:'assets/img/galeria/fibra-coco-mg-brasil.webp', alt:'Capacho de fibra de coco MG Brasil na escada de entrada'},
-     {src:'assets/img/galeria/fibra-coco-mg-brasil-recorte.webp', alt:'Capacho de fibra de coco MG Brasil com corte diagonal, sob medida, ao lado da escada'}
+    {nome:'Capacho de Fibra de Coco', destaque:'Fibra natural', texto:'Personalizável com logo ou texto.', capa:'assets/img/galeria/sel-139.webp', pos:'50% 70%', fotos:[
+     {src:'assets/img/galeria/sel-139.webp', alt:'Capacho de fibra de coco MG Brasil na escada'},
+     {src:'assets/img/galeria/fibra-coco-mg-brasil-recorte.webp', alt:'Capacho de fibra de coco MG Brasil com corte diagonal, sob medida, ao lado da escada'},
+     {src:'assets/img/galeria/sel-183.webp', alt:'Capacho de fibra de coco Fazenda São Vicente'},
+     {src:'assets/img/galeria/sel-184.webp', alt:'Capacho de fibra de coco com a logo Kapazi Cooperkap'}
     ]},
     {nome:'Tapete Conectado', destaque:'Corporativo', texto:'Para shoppings, centros comerciais e condomínios de alto padrão.', capa:'assets/img/conectado/conectado-mercado-catracas.webp', pos:'50% 80%', fotos:[
      {src:'assets/img/conectado/conectado-mercado-catracas.webp', alt:'Tapete Conectado com moldura de alumínio na entrada do mercado, junto às catracas'},
-     {src:'assets/img/conectado/conectado-detalhe-etiqueta.webp', alt:'Detalhe das faixas e da etiqueta Tapete Conectado Kapazi'},
      {src:'assets/img/conectado/conectado-hall-porcelanato.webp', alt:'Tapete Conectado embutido no porcelanato preto do hall'},
-     {src:'assets/img/conectado/conectado-perfil-aluminio.webp', alt:'Perfis de alumínio e base de borracha do Tapete Conectado'},
      {src:'assets/img/conectado/conectado-mercado-caixa-eletronico.webp', alt:'Tapete Conectado na entrada do mercado, ao lado do caixa eletrônico'},
-     {src:'assets/img/conectado/conectado-enrolado.webp', alt:'Tapete Conectado enrolado, mostrando que é flexível'},
      {src:'assets/img/conectado/conectado-porta-vidro.webp', alt:'Tapete Conectado embutido na entrada com porta de vidro'},
+     {src:'assets/img/conectado/conectado-passadeira-emporio.webp', alt:'Passadeira Tapete Conectado na entrada do empório'},
+     {src:'assets/img/conectado/conectado-detalhe-etiqueta.webp', alt:'Detalhe das faixas e da etiqueta Tapete Conectado Kapazi'},
+     {src:'assets/img/conectado/conectado-perfil-aluminio.webp', alt:'Perfis de alumínio e base de borracha do Tapete Conectado'},
      {src:'assets/img/conectado/conectado-textura.webp', alt:'Textura das faixas felpudas entre os perfis de alumínio'},
-     {src:'assets/img/conectado/conectado-passadeira-condominio.webp', alt:'Passadeira Tapete Conectado longa na entrada de condomínio'},
-     {src:'assets/img/conectado/conectado-passadeira-emporio.webp', alt:'Passadeira Tapete Conectado na entrada do empório'}
+     {src:'assets/img/conectado/conectado-enrolado.webp', alt:'Tapete Conectado enrolado, mostrando que é flexível'}
     ]},
     {nome:'Tapete Antifadiga', destaque:'Ergonômico', texto:'Conforto para quem trabalha em pé.', capa:'assets/img/antifadiga/antifadiga-fabrica.webp', pos:'35% 100%', fotos:[
      {src:'assets/img/antifadiga/antifadiga-fabrica.webp', alt:'Tapete Antifadiga Kapazi preto com faixas amarelas na frente da máquina injetora, com operador em pé'},
-     {src:'assets/img/antifadiga/antifadiga-produto.webp', alt:'Tapete Antifadiga Kapazi preto com faixas amarelas, visto de cima'},
      {src:'assets/img/antifadiga/antifadiga-industria.webp', alt:'Tapete Antifadiga em uso na indústria'},
      {src:'assets/img/antifadiga/antifadiga-mecanica.webp', alt:'Tapete Antifadiga em uso na oficina mecânica'},
-     {src:'assets/img/antifadiga/antifadiga-recepcao.webp', alt:'Tapete Antifadiga em uso na recepção'}
+     {src:'assets/img/antifadiga/antifadiga-recepcao.webp', alt:'Tapete Antifadiga em uso na recepção'},
+     {src:'assets/img/galeria/sel-59.webp', alt:'Arte do Tapete Antifadiga'},
+     {src:'assets/img/galeria/sel-60.webp', alt:'Tapete Antifadiga preto com faixas amarelas, inclinado'}
     ]}
    ]}
 ];
+/* =========================================================
+   TOPO — ordem do carrossel da primeira dobra, com os modelos misturados.
+   As fotos vêm da lista COMPARA: a que sair de lá sai daqui também, e a que
+   entrar lá sem estar nesta ordem vai para o fim.
+   ========================================================= */
+var TOPO = [
+  'galeria/cli-dentaluni', 'galeria/tratada-T01', 'galeria/cli-t-car-imports', 'conectado/conectado-mercado-catracas', 'galeria/loja-bhs-passarela',
+  'galeria/tratada-F103', 'galeria/tratada-F022', 'galeria/cli-condominio-royal', 'galeria/tratada-T13', 'galeria/tratada-F010',
+  'galeria/sel-134', 'galeria/portfolio-153', 'galeria/sel-76', 'galeria/duo-elevador', 'galeria/tratada-T04',
+  'galeria/cli-dalpet', 'galeria/sel-141', 'galeria/elite-marrom-entrada', 'galeria/portfolio-162', 'galeria/sel-58',
+  'galeria/tratada-F100', 'galeria/cli-cabeludo-embalagens', 'galeria/sel-73', 'galeria/sel-135', 'galeria/sel-188',
+  'galeria/tratada-T03', 'conectado/conectado-mercado-caixa-eletronico', 'galeria/cli-otica-aura', 'galeria/sel-183', 'galeria/sel-46',
+  'galeria/tratada-F111', 'galeria/sel-202', 'galeria/tratada-F030', 'galeria/tratada-F059', 'galeria/sel-63',
+  'galeria/cli-conquista-supermercados', 'galeria/duo-entrada-predio', 'galeria/sel-179', 'galeria/sel-207', 'galeria/sel-136',
+  'galeria/sel-28', 'galeria/sel-215', 'galeria/cli-casa-prata', 'galeria/cli-boomway', 'antifadiga/antifadiga-fabrica', 'galeria/sel-68',
+  'galeria/sel-192', 'galeria/portfolio-170', 'galeria/sel-137', 'galeria/sel-31', 'galeria/sel-151',
+  'galeria/sel-66', 'galeria/tratada-F128', 'galeria/sel-35', 'galeria/sel-193', 'conectado/conectado-hall-porcelanato',
+  'galeria/sel-70', 'galeria/fibra-coco-mg-brasil-recorte', 'galeria/sel-146', 'galeria/sel-138', 'galeria/sel-184',
+  'galeria/sel-71', 'galeria/sel-186', 'galeria/duo-entrada-loja', 'conectado/conectado-passadeira-emporio', 'galeria/cli-rosan',
+  'galeria/elite-grafite-auditorio', 'galeria/sel-51', 'galeria/sel-145', 'conectado/conectado-porta-vidro', 'galeria/sel-72',
+  'galeria/sel-139', 'galeria/sel-204', 'galeria/sel-147', 'galeria/sel-47', 'antifadiga/antifadiga-industria',
+  'galeria/sel-9', 'galeria/sel-143', 'galeria/sel-189', 'antifadiga/antifadiga-mecanica', 'antifadiga/antifadiga-recepcao',
+  'galeria/sel-14', 'galeria/sel-59', 'galeria/sel-60', 'galeria/sel-11', 'galeria/sel-12',
+  'galeria/sel-54', 'galeria/sel-140', 'galeria/sel-206', 'galeria/sel-213', 'galeria/sel-214',
+  'galeria/sel-148', 'conectado/conectado-detalhe-etiqueta', 'conectado/conectado-perfil-aluminio', 'conectado/conectado-textura', 'conectado/conectado-enrolado',
+  'galeria/sel-149', 'galeria/sel-150', 'galeria/waterkap-passadeira-grafite', 'galeria/sel-191', 'galeria/sel-190'
+];
+/* lista pronta para o carrossel do topo (script no fim da página) */
+window.piizuTopo = (function(){
+  function lugar(f){ var i = TOPO.indexOf(f.src.replace('assets/img/', '').replace('.webp', '')); return i < 0 ? TOPO.length : i; }
+  var todas = [];
+  COMPARA.forEach(function(X){ X.modelos.forEach(function(M){ todas = todas.concat(M.fotos); }); });
+  return todas.sort(function(a, b){ return lugar(a) - lugar(b); }).map(function(f){ return {s:f.src, a:f.alt}; });
+})();
 /* cartão: foto grande (abre as fotos do modelo), nome, um destaque e uma frase */
 var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos as duas linhas de maior resistência: <b class="nw">Vinil Gold</b>, médio tráfego, e <b class="nw">Vinil A/T</b>, alto tráfego, produzidos com matéria-prima virgem. Alguns fornecedores costumam oferecer a linha Vinil Silver, que só serve para tráfego leve. Custa menos, mas dura bem menos.</p></details>';
 /* anota a escolha na mensagem do formulário, sem apagar o que a pessoa escreveu */
@@ -3115,9 +3191,9 @@ function passaFoto(v, d){
 modelos.innerHTML = COMPARA.map(function(X, g){
   return '<div class="md-g md-' + X.id + '"><h3>' + esc(X.nome) + '</h3>' + (X.frase ? '<p>' + esc(X.frase) + '</p>' : '') + '<div class="md-l">' + X.modelos.map(function(M, k){
     var n = M.fotos.length;
-    return '<article class="md-c"><div class="md-v"><button type="button" class="md-f" data-g="' + g + '" data-k="' + k + '" data-i="' + Math.max(0, M.fotos.findIndex(function(F){ return F.src === M.capa; })) + '" aria-label="Ampliar fotos: ' + esc(M.nome) + '"' + (M.pos ? ' style="--pos:' + M.pos + '"' : '') + '><img src="' + esc(M.capa) + '" alt="" loading="lazy"><span>' + LUPA + (n > 1 ? 'Clique para ampliar e ver as ' + n + ' fotos' : 'Clique para ampliar') + '</span></button>' +
+    return '<article class="md-c"><div class="md-v"><button type="button" class="md-f" data-g="' + g + '" data-k="' + k + '" data-i="' + Math.max(0, M.fotos.findIndex(function(F){ return F.src === M.capa; })) + '" aria-label="Ampliar fotos: ' + esc(M.nome) + '"' + (M.pos ? ' style="--pos:' + M.pos + '"' : '') + '><img src="' + esc(M.capa) + '" alt="" loading="lazy"><span>' + LUPA + '</span></button>' +
       (n > 1 ? '<button type="button" class="md-s ant" data-passo="-1" aria-label="Foto anterior: ' + esc(M.nome) + '">' + SETA('M15 18l-6-6 6-6') + '</button><button type="button" class="md-s prox" data-passo="1" aria-label="Próxima foto: ' + esc(M.nome) + '">' + SETA('M9 6l6 6-6 6') + '</button>' : '') + '</div>' +
-      '<div class="md-t"><h4>' + esc(M.nome) + '</h4><strong>' + esc(M.destaque) + '</strong><p>' + esc(M.texto) + '</p><a href="#orcamento" class="b-lar" data-linha="' + esc(M.nome) + '">Quero este</a></div></article>';
+      '<div class="md-t"><h4>' + esc(M.nome) + '</h4><strong>' + esc(M.destaque) + '</strong><p>' + esc(M.texto) + '</p><a href="#orcamento" class="b-lar" data-linha="' + esc(M.linha || M.nome) + '">Quero este</a></div></article>';
   }).join('') + '</div>' + (X.id === 'vinil' ? NOTA_VINIL : '') + '</div>';
 }).join('');
 /* no celular, o dedo também passa a foto */
@@ -3153,30 +3229,9 @@ document.addEventListener('click', function(e){
 });
 
 
-/* galeria: setas passam as fotos; no fim volta ao começo *//* galeria: setas passam as fotos; no fim volta ao começo */
-var galTr = document.getElementById('galTr');
-function galPasso(d){
-  if(faixaCabe(galTr)){ faixaGira(galTr, d); return; }
-  var it = galTr.querySelector('.gal-it');
-  var w = it ? it.getBoundingClientRect().width + parseFloat(getComputedStyle(galTr).columnGap || 16) : galTr.clientWidth;
-  var fim = galTr.scrollWidth - galTr.clientWidth - 4;
-  if(d > 0 && galTr.scrollLeft >= fim) galTr.scrollTo({left:0});
-  else if(d < 0 && galTr.scrollLeft <= 4) galTr.scrollTo({left:galTr.scrollWidth});
-  else galTr.scrollBy({left:d * w});
-}
-function galSetas(){ galTr.parentNode.classList.remove('sem-setas'); /* setas sempre visíveis */ faixaEncaixa(galTr); }
-window.addEventListener('resize', galSetas);
-galSetas();
-document.getElementById('galPrev').addEventListener('click', function(){ galPasso(-1); });
-document.getElementById('galNext').addEventListener('click', function(){ galPasso(1); });
-galTr.addEventListener('keydown', function(e){
-  if(e.key === 'ArrowLeft'){ e.preventDefault(); galPasso(-1); }
-  else if(e.key === 'ArrowRight'){ e.preventDefault(); galPasso(1); }
-});
-
 /* visualizador de fotos: zoom + setas */
 var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbSt = document.getElementById('lbSt'), lbCap = document.getElementById('lbCap');
-var FOTOS = [], fi = 0, zoom = 1, px = 0, py = 0, ultimoFoco = null;
+var FOTOS = [], semConta = false, fi = 0, zoom = 1, px = 0, py = 0, ultimoFoco = null;
 function lbTransf(){ lbImg.style.transform = 'translate(' + px + 'px,' + py + 'px) scale(' + zoom + ')'; lb.classList.toggle('zoom', zoom > 1); }
 function lbZoom(z, cx, cy){
   if(z <= 1){ zoom = 1; px = 0; py = 0; lbTransf(); return; }
@@ -3191,11 +3246,11 @@ function lbZoom(z, cx, cy){
 function lbMostra(){
   var f = FOTOS[fi];
   lbImg.src = f.src; lbImg.alt = f.alt;
-  lbCap.textContent = (f.alt ? f.alt + ' · ' : '') + (fi + 1) + ' / ' + FOTOS.length;
+  lbCap.textContent = semConta ? f.alt : (f.alt ? f.alt + ' · ' : '') + (fi + 1) + ' / ' + FOTOS.length;
   lbZoom(1);
 }
 function lbAbre(img){
-  FOTOS = []; var vistos = {};
+  FOTOS = []; semConta = false; var vistos = {};
   document.querySelectorAll('.ph > img').forEach(function(im){
     if(im.style.display === 'none' || im.closest('[hidden]') || vistos[im.currentSrc || im.src]) return;
     vistos[im.currentSrc || im.src] = 1;
@@ -3210,7 +3265,7 @@ function lbAbre(img){
 }
 function lbFecha(){ lb.hidden = true; document.body.style.overflow = ''; if(ultimoFoco) ultimoFoco.focus(); }
 function lbPasso(d){ fi = (fi + d + FOTOS.length) % FOTOS.length; lbMostra(); }
-window.piizuLb = function(lista, i){ FOTOS = lista; fi = i || 0; ultimoFoco = document.activeElement; lb.hidden = false; document.body.style.overflow = 'hidden'; lbMostra(); document.getElementById('lbX').focus(); };
+window.piizuLb = function(lista, i, muitas){ FOTOS = lista; semConta = !!muitas; fi = i || 0; ultimoFoco = document.activeElement; lb.hidden = false; document.body.style.overflow = 'hidden'; lbMostra(); document.getElementById('lbX').focus(); };
 document.addEventListener('click', function(e){
   var ph = e.target.closest && e.target.closest('.ph.zm');
   if(ph && !e.target.closest('.seta')){ var im = ph.querySelector('img'); if(im) lbAbre(im); }
@@ -3339,7 +3394,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'WhatsApp: ' + fone + '\n' +
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou mandar aqui o logo e/ou fotos da entrada.';
-  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:g('fPrazo'), details:('Linha: ' + g('fLinha') + '. ' + g('fObs')).slice(0, 2000), solution:AID, material:MID, product:P.id};
+  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase') === 'Hospital ou clínica' ? 'Empresa ou comércio' : g('fFase'), timeframe:g('fPrazo'), details:('Para onde é: ' + g('fFase') + '. Linha: ' + g('fLinha') + '. ' + g('fObs')).slice(0, 2000), solution:AID, material:MID, product:P.id};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   var submit = e.currentTarget.querySelector('[type="submit"]');
@@ -3424,29 +3479,52 @@ document.getElementById('fm').addEventListener('submit', async function(e){
    O link do WhatsApp usa api.whatsapp.com para não ser trocado pela mensagem do Instagram, acima. */
 (function(){
   var v = document.getElementById('tlV'); if(!v) return;
-  var base = 'assets/video/liso/tapete-liso', ua = navigator.userAgent, parado = false;
+  /* Igual ao vídeo da página da grama. Celular: capa com o play grande, só começa no toque.
+     Computador: começa sozinho e mudo quando aparece na tela; se o navegador segurar, fica o play.
+     O primeiro play começa do início e com som; depois disso, só continua de onde parou. */
+  var base = 'assets/video/liso/tapete-liso', ua = navigator.userAgent, parado = false, ouviu = false;
+  var cel = /Android|iPhone|iPad|Mobile/.test(ua) || matchMedia('(pointer: coarse)').matches;
   var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
+  var bp = document.getElementById('tlP'), bs = document.getElementById('tlS');
   function toca(){
     if(!v.getAttribute('src')) v.src = base + (safari ? '/lista.m3u8' : '.mp4');
-    var p = v.play();
-    /* o celular pode recusar o som quando a dobra volta à tela: segue mudo */
-    if(p && p.catch) p.catch(function(e){ if(!v.muted && e.name === 'NotAllowedError'){ som(false); v.play().catch(function(){}); } });
+    var p = v.play(); if(p && p.catch) p.catch(function(){ if(v.paused){ bp.hidden = false; barra(); } });
   }
-  var bs = document.getElementById('tlS');
-  function som(liga){
-    v.muted = !liga;
-    bs.setAttribute('aria-pressed', liga);
-    bs.querySelector('span').textContent = liga ? 'Desligar o som' : 'Ligar o som';
+  function comSom(){
+    parado = false;
+    if(!ouviu){ ouviu = true; if(v.currentTime) v.currentTime = 0; }
+    v.muted = false; toca();
   }
-  bs.addEventListener('click', function(){ var liga = v.muted; som(liga); if(liga){ parado = false; toca(); } });
-  /* outro vídeo da página começou: o som deste desliga */
-  document.addEventListener('play', function(e){ if(e.target !== v && !v.muted) som(false); }, true);
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
-  v.addEventListener('click', function(){ parado = !v.paused; if(parado) v.pause(); else toca(); });
+  function barra(){
+    bs.className = v.muted ? 'sem' : '';
+    bs.querySelector('span').textContent = !v.muted ? 'Desligar o som' : bp.hidden ? 'Ligar o som' : 'Assistir com som';
+  }
+  bp.addEventListener('click', comSom);
+  bs.addEventListener('click', function(){
+    if(!v.muted) v.muted = true;
+    else if(!bp.hidden) comSom();
+    else { ouviu = true; v.muted = false; }
+  });
+  v.addEventListener('click', function(){ parado = true; v.pause(); });
+  v.addEventListener('volumechange', barra);
+  /* o play só some quando o vídeo anda de verdade */
+  v.addEventListener('playing', function(){ bp.hidden = true; barra(); });
+  v.addEventListener('pause', function(){ bp.hidden = false; barra(); });
+  /* no celular não repete: no fim, volta para a capa */
+  if(cel){
+    v.loop = false;
+    v.addEventListener('ended', function(){ parado = true; ouviu = false; v.removeAttribute('src'); v.load(); v.muted = true; bp.hidden = false; barra(); });
+  }
+  /* um vídeo por vez na página */
+  document.addEventListener('play', function(e){
+    if(e.target !== v){ parado = true; v.pause(); }
+    else document.querySelectorAll('.vk-q video').forEach(function(o){ o.pause(); });
+  }, true);
+  if(cel || matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){
-    if(es[es.length-1].isIntersecting){ if(!parado) toca(); } else v.pause();
+    if(!es[es.length-1].isIntersecting){ v.pause(); if(cel) parado = true; } else if(!parado) toca();
   },{threshold:.25}).observe(v);
-  else v.controls = true, v.src = base + '.mp4';
+  barra();
 
   document.getElementById('tlC').addEventListener('click', function(e){
     var b = e.target.closest('button'); if(!b) return;
@@ -3557,13 +3635,17 @@ var CORES = [
 ];
 document.querySelectorAll('[data-abre]').forEach(function(li){li.style.cursor='pointer';li.addEventListener('click',function(){var d=document.getElementById(li.dataset.abre);if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});}});});
 (function(){var e=document.querySelector('.hero-prova');if(!e)return;function fit(){e.style.fontSize='';if(innerWidth>860)return;var s=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>e.clientWidth+1&&s>9){s-=.25;e.style.setProperty('font-size',s+'px','important');}}fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);})();
-/* quadro de fotos do topo: usa as fotos da galeria */
+/* quadro de fotos do topo: todas as fotos de Tapete da página, na ordem de TOPO; só baixa a da vez e as vizinhas */
 (function(){var q=document.getElementById('quadro');if(!q)return;
-var fs=[].slice.call(document.querySelectorAll('#galTr .gal-it img')).map(function(i){return{s:i.getAttribute('src'),a:i.getAttribute('alt')||''}});
+var fs=window.piizuTopo||[];
 if(!fs.length){q.style.display='none';return}
-var img=document.getElementById('qdImg'),ct=document.getElementById('qdCont'),k=0,cache={};
+var img=document.getElementById('qdImg'),ct=document.getElementById('qdCont'),fundo=document.getElementById('qdFundo'),k=0,cache={};
+img.addEventListener('load',cabe);
 function pre(n){var f=fs[(n+fs.length)%fs.length];if(!cache[f.s]){cache[f.s]=new Image();cache[f.s].src=f.s}}
-function ir(n){k=(n+fs.length)%fs.length;var f=fs[k];img.classList.add('qd-sai');setTimeout(function(){img.src=f.s;img.alt=f.a;img.onload=function(){img.classList.remove('qd-sai')};if(img.complete)img.classList.remove('qd-sai')},150);ct.textContent=(k+1)+' / '+fs.length;pk();pre(k+1);pre(k-1)}
+function ir(n){k=(n+fs.length)%fs.length;var f=fs[k];img.classList.add('qd-sai');setTimeout(function(){img.src=f.s;img.alt=f.a;img.onload=function(){img.classList.remove('qd-sai')};if(img.complete)img.classList.remove('qd-sai')},150);etq();pk();pre(k+1);pre(k-1)}
+/* foto que não é 4:5 aparece inteira, sobre a própria foto desfocada */
+function cabe(){var p=img.naturalWidth/img.naturalHeight,s=p<.74||p>.86;img.classList.toggle('qd-int',s);fundo.style.backgroundImage=s?'url("'+img.getAttribute('src')+'")':''}
+function etq(){ct.textContent=/ilustrativa|^Arte /.test(fs[k].a)?'Imagem ilustrativa':'';ct.hidden=!ct.textContent}
 function pk(){var e=document.getElementById('qdPeekImg');if(e)e.src=fs[(k+1)%fs.length].s}
 var pq=document.getElementById('qdPeek');if(pq)pq.onclick=function(){ir(k+1)};
 document.getElementById('qdAnt').onclick=function(){ir(k-1)};
@@ -3571,8 +3653,8 @@ document.getElementById('qdProx').onclick=function(){ir(k+1)};
 q.tabIndex=0;q.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')ir(k-1);if(e.key==='ArrowRight')ir(k+1)});
 var x0=null;q.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
 q.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)ir(d<0?k+1:k-1);x0=null});
-img.style.cursor='zoom-in';img.addEventListener('click',function(){if(window.piizuLb)window.piizuLb(fs.map(function(f){return{src:f.s,alt:f.a}}),k);});
-img.src=fs[0].s;img.alt=fs[0].a;ct.textContent='1 / '+fs.length;pk();pre(1);pre(-1)})();
+img.style.cursor='zoom-in';img.addEventListener('click',function(){if(window.piizuLb)window.piizuLb(fs.map(function(f){return{src:f.s,alt:f.a}}),k,true);});
+img.src=fs[0].s;img.alt=fs[0].a;etq();pk()})();
 
 /* ===== números nas fotos (06/11/2026) — para escolher quais fotos retirar.
    Para esconder os números, troque FOTO_NUM para false. ===== */
@@ -3601,6 +3683,6 @@ img.src=fs[0].s;img.alt=fs[0].a;ct.textContent='1 / '+fs.length;pk();pre(1);pre(
   }).observe(document.body, {subtree:true, childList:true, attributes:true, attributeFilter:['src']});
 })();
 </script>
-<script src="assets/montador.js?v=4" defer></script>
+<script src="assets/montador.js?v=6" defer></script>
 </body>
 </html>

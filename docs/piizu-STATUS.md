@@ -219,7 +219,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Os blocos "Escolha a cor", "Escolha a borda" e "Sua escolha" viraram um autoatendimento em tela cheia, um passo por tela (pedido do Seu Zecones, como nos totens de fast food): Tapete, cor, borda, medida, logo ou texto, dados e resumo. Sem pagamento. Arquivos: `assets/montador.js` e `assets/montador.css`; as cores continuam na lista `CORES` do `index.html`.
 - Bordas por linha conforme o catálogo; até duas no Vinil e no Cleankap. "Cortesia" só na borda pintada e na rebaixada, só no Vinil Gold. O preço só aparece nas medidas da Promoção de Verão, em Vinil Gold, com logo ou texto e sem outra borda. Um teste confere se os preços são iguais aos da seção `#promocao`.
 - O envio é o mesmo do formulário (`window.piizuEnvia`): registra o pedido, conta a mesma conversão e abre o WhatsApp. A mensagem começa com "Olá! Montei o meu Tapete no site da pii-zü e quero um orçamento."
-- Logo (JPG, PNG, WEBP ou PDF, até 5 MB) vai para `/api/public/logos`, com nome aleatório, sem lista e fora dos buscadores; a mensagem leva o link. **Depende da migração `0004_quote_logos_bucket` no Lovable Cloud.** Até lá, ou se o envio falhar, a mensagem diz "vou anexar aqui na conversa".
+- Logo (JPG, PNG, WEBP ou PDF, até 5 MB) vai para `/api/public/logos`, com nome aleatório, em espaço privado, sem lista e fora dos buscadores; a mensagem leva o link, que abre por 90 dias. **Depende da migração `0004_quote_logos_bucket` no Lovable Cloud.** Até lá, ou se o envio falhar, a mensagem diz "vou anexar aqui na conversa".
 - Aviso por e-mail: falta `LOVABLE_API_KEY` no Cloudflare e um domínio de envio verificado (hoje o código aponta para `notify.tapetto.com`, que não foi verificado).
 - No topo, "Monte o seu próprio pedido" abre o autoatendimento e "Pedir orçamento no WhatsApp" continua logo abaixo, com a mesma mensagem.
 
@@ -250,6 +250,8 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - Dados da ficha técnica: placa 30 x 30 cm, 11 por m², polipropileno 100% virgem, anti-UV, garantia de 10 anos, laudos. A espessura fica fora da página: a ficha diz 13 mm e a tabela, 12 mm.
 - Sem preço. Frete e prazo aparecem como "no orçamento" até o cliente definir.
 - Fotos da pasta PLAYKAP do Drive, sem pessoas nem nome de escola. Selo de 10 anos feito com a mesma fita dos outros.
+- 25/12 (publicado com o ok do cliente): faixa vermelha e faixa das fotos com "piso modular Playkap Kapazi"; sempre "quadra poliesportiva", nunca só "quadra"; os quatro cartões de `#usos` viraram quadros com várias fotos (`FOTOS_USOS`), cada foto baixada só quando a pessoa passa. 55 fotos escolhidas pelo cliente, 16 no topo. O cartão de escolas diz "várias brincadeiras no mesmo piso". As fotos são de obras de distribuidores: não dar a entender que a instalação é nossa.
+- 25/12, 23h50 (publicado com o ok do cliente): segunda revisão dos textos; abertura com playground; faixa com as 17 cores; fotos de `#usos` em 2 x 2; fotos oficiais do site da Kapazi (`placa-*.webp`, `playground-abertura`, `quadra-antes-depois` e outras). Desnível: "aceita pequenas irregularidades", sem medida. "A solução..." e "colorir o mundo..." sempre com reticências, também em /piizu.
 
 - **24/12/2026 — Logo com textura** (escolha do Zeca em 24/12, 0h17): na página de tapetes a parte cobre do logo tem a trama do vinil tingida no cobre da marca (`piizu-pisos-horizontal-vinil-cobre.webp`); na página da grama, a textura da grama de 50 mm (`piizu-pisos-horizontal-grama.webp`). Topo, orçamento e rodapé. Letras do balão em branco para dar leitura. O vinil laranja fica para outras situações. Ícone da aba e imagem de compartilhamento não mudaram. O logo liso `piizu-pisos-horizontal-cobre.svg` continua no repositório.
 
@@ -262,6 +264,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 24/12 (publicado a pedido do cliente) — `/grama-sintetica/`: a 50 mm passa a ser sempre "grama profissional", para atividades esportivas em campo e quadra. Saiu a frase que indicava a 20 e a 30 mm para bater bola. Monofilamento de R$ 90,90 para R$ 89,90. Vídeo das espessuras também com texto dos dois lados. Visita técnica "com um dos nossos consultores técnicos" (frase padrão, não usar "especialistas").
 
 - 24/12 (publicado a pedido do cliente) — `/grama-sintetica/`: carrossel de 52 para 47 fotos. Saíram a parede com quadros, a frente com palmeiras, o balanço colorido, o quarto com quadros e a piscina com cerca branca. `grama-campo-profissional.webp` é a antiga `grama-campo-society.webp` sem a casinha amarela do fundo. Novo texto no vídeo das espessuras.
+- 26/12 (publicado com o ok do cliente): página em dobras no computador, cada parte cabe numa tela (a partir de 1061 px de largura e 540 px de altura; classe `.db` e variável `--dob`); nomes dos ambientes com letras coloridas. Desde 25/12, 23h55, hospitais e clínicas não entram nesta página (são público dos tapetes).
 
 ## 24/12/2026 — modelos em cartões grandes (publicado com ok do Zeca às 3h45)
 
@@ -284,4 +287,43 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 24/12, 19h (publicado a pedido do cliente, 18h56) — `/piizu/`, `/site/` e `/condominios/`: "maior fabricante" → "a maior fábrica de Tapetes personalizados da América Latina" (frase padrão nova, inclusive na descrição do Google).
 
 - **24/12/2026 — PÁGINA DE LINKS DO INSTAGRAM (`public/links/`), EM PRÉVIA:** um link só na bio (`https://piizu.com.br/links/`), com botões para Promoção de Verão, Tapete liso, Grama sintética, Playkap e WhatsApp. Fora do Google (noindex) e do sitemap. Cada botão é um `<li>`: promoção acabou, apagar o `<li>`. Os botões levam `utm_source=instagram`. O Tapete liso abre `/piizu/#tapete-liso`.
+- 24/12, 23h30 (publicado com ok do cliente, 23h24) — `/grama-sintetica/`: seção `#grama-no-rolo` entre o topo e os preços, com o vídeo do anúncio "Grama no rolo" (4x5, 35 s). Começa mudo quando aparece na tela e tem o botão "Ligar o som". O botão do WhatsApp usa a mensagem pronta do anúncio. O vídeo mostra os preços: se a tabela mudar, trocar os dois juntos. O vídeo de qualidade subiu para logo depois dos ambientes.
 - 24/12, 22h45 (publicado com ok do cliente, 22h41) — `/piizu/`: Promoção de Verão com cartaz (sol girando, toldo vermelho e preto trocando sozinhos); nova dobra `#tapete-liso` logo abaixo (vídeo mudo com botão de som, 23 cores, 13 dimensões, WhatsApp com mensagem própria); logos dos clientes desceram para depois do Tapete liso. Os preços do liso aparecem no HTML e no vídeo: trocar os dois juntos.
+
+- 24/12, 23h50 (publicado com ok do cliente, 23h36) — `/grama-sintetica/`: no vídeo da promoção, a cena "Terraço" virou "Área de lazer". O arquivo mudou de nome (`grama-area-de-lazer`) para o navegador não tocar o antigo guardado; a cada troca de vídeo, usar um nome novo.
+
+- 25/12 (publicado) — `/grama-sintetica/`: vídeo da promoção sem a casinha amarela na cena Futebol, como o cliente já tinha pedido para a foto do campo (`grama-promocao-v3`).
+
+- 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: vídeo final da promoção (`grama-promocao-v7`, 39 s), com capa nova. No celular fica a capa com o play grande "Dê o play." e o vídeo só começa no toque, com som; no computador começa sozinho e mudo, com "Ligar o som" em destaque. Textos: "Eficiência no sistema de drenagem" e "proporcionando eficiência na drenagem".
+
+## 25/12/2026: carrossel do topo com todas as fotos (publicado com ok do cliente)
+- O carrossel da primeira dobra usa todas as fotos da lista `COMPARA`, na ordem de `TOPO`, com os modelos misturados. Foto que sai de `COMPARA` sai também do topo; foto nova fora de `TOPO` vai para o fim. Toyota entrou em Tapetes Vinil Gold (a legenda diz só "vinil") e pet shop em Cleankap.
+- Só baixa a foto da vez e as vizinhas. Sem contador. Foto que não é 4:5 aparece inteira, sobre ela mesma desfocada; imagem de anúncio leva a etiqueta "Imagem ilustrativa".
+- Saíram a dobra "Tapetes personalizados" e a galeria escondida (`galTr`), que só servia de lista.
+- 101 fotos escolhidas pelo cliente. Em cada modelo, Tapete inteiro primeiro e fotos de perto por último.
+- Vídeo da Indústria com texto dos dois lados (48 anos), "Como funciona" novo, selos com fita nas pontas e sem fita no centro, faixa "O seu Tapete está gasto..." e igreja nos textos.
+- Montador: aviso "Falta o seu logo!" até a migração `0004` ser aplicada; tirar depois do teste no ar.
+
+- 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: "nacional" passa a valer só para 12, 20 e 30 mm, em dois textos e no vídeo da promoção (`grama-promocao-v8`: cena do futebol e tela final).
+- 25/12 (publicado a pedido do cliente): quadro Duo começa pela foto do Rio Business Center e vai dos Tapetes maiores para os menores; fotos de perto no fim. Depois, a pedido dele: banca de jornal em 2º, passadeiras grandes em sequência, pequenas e elevadores no fim.
+- 25/12 (publicado a pedido do cliente): `/grama-sintetica/` e `/playkap/` com o mesmo modelo de selos dos Tapetes, 2 com fita nas pontas (Origem e Licenciado) e os do centro sem fita (`*-sem-fita.webp`). O topo passou de 3 para 4 selos. Na grama, embaixo, continua também o de 5 anos (50 mm).
+
+- 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: cards das espessuras em degraus (classe `pv-deg`; tirar a classe volta ao original), mostruário 12/20/30 mm no fim de "De perto", foto do shopping só em "Todas", selo de 5 anos no topo, com as legendas "Grama 12, 20 e 30 mm" e "Grama 50 mm", ampulheta com cifrão em "seu investimento dura mais" e textos ditados pelo cliente.
+
+- 25/12 (publicado com ok do cliente) — `/grama-sintetica/`: 9 fotos oficiais do site da Kapazi (K7, K8, K10 a K16), com "Foto: Kapazi" na descrição. Antes e depois do jardim numa imagem só no carrossel; antes e depois da quadra e duas da 50 mm na seção de campo e quadra, que agora ampliam ao toque.
+
+- 25/12 (publicado a pedido do cliente) — hospitais e clínicas entram como público em `/piizu/`, `/grama-sintetica/`, `/playkap/` e `/site/`: topo, usos, dúvidas e descrição do Google. Opção "Hospital ou clínica" em "Para onde é" nos três formulários e no montador; o cadastro (CHECK da coluna `place`) só aceita os quatro lugares antigos, então ela é gravada como "Empresa ou comércio" e o nome certo vai na mensagem do WhatsApp e nos detalhes. Toda página nova deve citar hospitais e clínicas onde lista públicos.
+
+- 25/12 (publicado a pedido do cliente) — termo de quem atende: sempre "um dos nossos consultores técnicos" (nunca "especialistas", "nosso consultor" ou "nossos consultores" sem "técnicos"). Trocado em `/piizu/`, `/grama-sintetica/`, `/condominios/` e `/site/`. O título de `/piizu/` "guiada e orientada por nossos consultores técnicos" ficou como estava.
+
+- 25/12 (publicado a pedido do cliente) — slogan "pii-zü Pisos e Kapazi, a solução..." sempre com reticências, em todas as páginas. Trocado em `/piizu/` (seção do orçamento).
+
+- 26/12 (publicado com o ok do cliente) — slogan "pii-zü Pisos: aqui cuidamos melhor do seu piso" em `/piizu/`. Regra: sem o "aqui" quando ficar na mesma tela de outra frase com "Aqui na pii-zü Pisos" (caso de `/playkap/`).
+
+- 26/12 (publicado com ok do cliente) — `/grama-sintetica/`: frete novo em toda a página (topo, entrega, dúvidas, descrição do Google): grátis até 15 km a partir de 10 m²; demais bairros do Rio a partir de R$ 3.000; Grande Rio a partir de R$ 5.000. Saiu o "2º rolo fechado".
+
+- 26/12 (publicado com o ok do cliente) — ampulheta com cifrão (`.gr-tempo`) em cima de "seu investimento dura mais" em `/piizu/`, igual a `/grama-sintetica/`. Regra: vale para todas as páginas, atuais e novas, que tiverem esse slogan.
+
+- 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: carrossel abre com a piscina de muro de pedra e o parquinho com amarelinha; "por muito mais anos" no topo; "Solicite conosco o orçamento da grama para o seu projeto, sem compromisso."; 50 mm "vendida somente em rolo fechado"; "Se preferir, também orçamos a instalação."; slogan com "aqui"; fotos de uso em 2 x 2 e textos no padrão do Playkap; link do Playkap no rodapé.
+
+- 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: no computador, a primeira dobra cabe inteira (foto, frase, botão e selos) e as fotos de uso, o vídeo e as fotos de campo seguem a altura da tela, para não cortar assunto no meio. Celular e textos sem mudança.
