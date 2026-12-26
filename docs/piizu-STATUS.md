@@ -357,3 +357,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — quadro "Conheça nossos outros produtos", com foto e link, no fim de `/grama-sintetica/` e `/playkap/`, depois do orçamento. A lista é uma só, em `public/piizu/assets/outros-produtos.js`: cada página mostra os outros produtos, menos o dela. Página nova no ar: uma linha na lista, duas fotos em `assets/img/outros/` e `?v=` novo nas páginas. Em `/piizu/` está pronto num PR em rascunho, para publicar depois de 30/12 (teste do Google).
 
 - 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: instalação da grama de 50 mm explicada na parte de esportes e nas dúvidas (areia e borracha granulada, profissional habilitado; sem dizer se está no preço).
+
+- 26/12 (publicado a pedido do cliente) — `/playkap/`: rosa (`--rosa`) na faixa do topo, em destaques de títulos, números, passos e slogans do rodapé; o cobre segue nos botões e na credencial. "Vamos colorir de novo?" numa faixa rosa junto de Escolas e Casas de festas e, no desenho, com Playground e Área kids; com a quadra poliesportiva a chamada é "Sua quadra de volta ao jogo."
