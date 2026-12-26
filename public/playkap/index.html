@@ -790,6 +790,38 @@ main.hero h1{text-wrap:balance}
   .pk-e{grid-template-columns:minmax(0,1fr);gap:20px}
   .pk-e img{aspect-ratio:5/4;object-fit:cover}
 }
+/* 26/12: vídeo das placas; só baixa quando aparece na tela */
+.gn-v{border-radius:14px;overflow:hidden;background:#1F1813;box-shadow:0 10px 28px rgba(31,24,19,.28)}
+.gn-q{position:relative}
+.gn-v video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;cursor:pointer}
+.gn-v .gn-b{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;border:0;background:#1F1813;color:#fff;font-size:1rem;font-weight:500;cursor:pointer}
+.gn-v .gn-b:hover{background:#000}.gn-v button:focus-visible{outline:3px solid #F4B81C;outline-offset:-4px}
+.gn-v .gn-b.sem{background:#F4B81C;color:#1F1813;font-size:1.12rem;font-weight:700;min-height:56px}.gn-v .gn-b.sem:hover{background:#fff}.gn-v .gn-b.sem:focus-visible{outline-color:#1F1813}
+.gn-b .off,.gn-b.sem .on{display:none}.gn-b.sem .off{display:inline}
+/* play grande no meio: aparece sempre que o vídeo está parado */
+.gn-play{position:absolute;inset:0;width:100%;padding:0;border:0;background:rgba(31,24,19,.18);color:#fff;cursor:pointer;display:grid;place-content:start center;justify-items:center;gap:14px;padding-top:78%}
+.gn-play[hidden]{display:none}
+.gn-play i{position:relative;width:104px;height:104px;border-radius:50%;background:var(--lar);border:4px solid #fff;display:grid;place-items:center;box-shadow:0 6px 26px rgba(0,0,0,.5);transition:background .2s}
+.gn-play:hover i{background:var(--lar2)}
+.gn-play i svg{width:46px;height:46px;margin-left:8px}
+.gn-play b{background:#fff;color:#1F1813;border-radius:999px;padding:9px 22px;font-size:1.2rem;line-height:1.2;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:no-preference){
+  .gn-play i:before{content:"";position:absolute;inset:-4px;border-radius:50%;border:4px solid #fff;animation:gnp 1.8s ease-out infinite}
+  @keyframes gnp{from{transform:scale(1);opacity:.8}to{transform:scale(1.45);opacity:0}}
+}
+.pk-vg{display:grid;gap:16px}
+.pk-vt{font-size:clamp(1.45rem,2.5vw,2.1rem);line-height:1.18;text-align:center;text-wrap:balance}
+.pk-vt em{color:var(--lar)}
+/* no computador o vídeo começa sozinho: o convite fica só no celular */
+@media(hover:hover) and (pointer:fine){.pk-vt em{display:none}}
+.pk-v{width:min(100%,340px);margin:0 auto}
+.pk-v .gn-b,.pk-v .gn-b.sem{min-height:46px;font-size:1rem}
+@media(min-width:861px){
+  .pk-vg{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr;gap:12px 28px;align-items:start}
+  .pk-v{grid-row:1 / 3;grid-column:1;width:250px;margin:0}
+  .pk-vt{grid-column:2;text-align:left}
+}
+
 /* ============ dobras: no computador, cada parte cabe inteira em uma tela ============ */
 .us-cor{-webkit-text-stroke:.55px currentColor}
 section#cores{padding-top:0!important}
@@ -860,7 +892,8 @@ section#cores{padding-top:0!important}
   /* 5, 6 e 7: encaixe, peças e material */
   .pk-e,.pk-det{margin-bottom:0}
   .pk-e>img{height:clamp(320px,calc(var(--dob) - 2*var(--dp)),680px);object-fit:cover}
-  .pk-det img{height:clamp(260px,calc(var(--dob) - 2*var(--dp) - 74px),500px);object-fit:cover}
+  .pk-v{width:calc(clamp(360px,calc(var(--dob) - 2*var(--dp) - 46px),660px) * .5625)}
+  .pk-det img{height:clamp(220px,calc(var(--dob) - 2*var(--dp) - 152px),548px);object-fit:cover}
   .pk-det p{font-size:1.05rem}
   .pv-c li{font-size:.94rem;line-height:1.36;margin:0;padding-top:clamp(3px,.7svh,7px);padding-bottom:clamp(3px,.7svh,7px)}
   .pv-c h3{font-size:1.1rem;margin-bottom:4px}
@@ -1128,11 +1161,17 @@ function piizuLead(extra){
     </div>
   </div>
   <div class="wrap db">
+    <div class="pk-vg">
+    <h3 class="fr pk-vt">Veja as placas se encaixando em uma quadra poliesportiva. <em class="nw">Dê o play.</em></h3>
+    <div class="gn-v pk-v"><div class="gn-q"><video id="gnV" muted loop playsinline preload="none" poster="video/playkap-quadra-musica-v1-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam em uma quadra poliesportiva antiga"></video>
+      <button type="button" class="gn-play" id="gnP" aria-label="Assistir ao vídeo das placas de Playkap, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
+      <button type="button" class="gn-b sem" id="gnS"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
     <ul class="pk-det">
       <li><img src="img/placa-encaixe.webp" alt="Duas placas de Playkap cinza sendo encaixadas com as mãos" width="800" height="640" loading="lazy"><p><b>O encaixe das placas,</b> uma na outra, sem cola e sem ferramentas.</p></li>
       <li><img src="img/placa-trava.webp" alt="Placa de Playkap verde de perto, com as travas de encaixe" width="800" height="640" loading="lazy"><p><b>Fácil manutenção.</b> É só desencaixar a peça, trocar e encaixar de novo.</p></li>
       <li><img src="img/placa-agua.webp" alt="Água atravessando uma placa vazada de Playkap branca" width="800" height="640" loading="lazy"><p><b>A água passa.</b> A placa vazada não acumula umidade.</p></li>
     </ul>
+    </div>
   </div>
   <div class="wrap dj">
     <div class="pv-c">
@@ -1849,6 +1888,49 @@ document.addEventListener('click', function(e){
      função é chamada sem URL — o event_callback não navega. */
   if(a && a.id !== 'fContinue'){ gtag_report_conversion(); piizuLead(); }
 }, true);
+
+/* ===== Vídeo das placas: no computador começa sozinho e mudo quando aparece na tela =====
+   No celular fica a capa com o play grande e só começa no toque. No computador, o play aparece se o navegador segurar o vídeo.
+   O play começa do início e com som; depois disso, só continua de onde parou. */
+(function(){
+  var v = document.getElementById('gnV'), bp = document.getElementById('gnP'), bs = document.getElementById('gnS'); if(!v) return;
+  var base = 'video/playkap-quadra-musica-v1', ua = navigator.userAgent, parado = false, ouviu = false;
+  var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
+  var cel = /Android|iPhone|iPad|Mobile/.test(ua) || matchMedia('(pointer: coarse)').matches;
+  function toca(){
+    if(!v.firstChild) (safari ? [['/lista.m3u8','application/vnd.apple.mpegurl'],['.mp4','video/mp4']] : [['.mp4','video/mp4']]).forEach(function(f){
+      var o = document.createElement('source'); o.src = base + f[0]; o.type = f[1]; v.appendChild(o);
+    });
+    var p = v.play(); if(p && p.catch) p.catch(function(){ bp.hidden = false; barra(); });
+  }
+  function comSom(){
+    parado = false;
+    if(!ouviu){ ouviu = true; if(v.currentTime) v.currentTime = 0; }
+    v.muted = false; toca();
+  }
+  function barra(){
+    bs.className = 'gn-b' + (v.muted ? ' sem' : '');
+    bs.querySelector('span').textContent = !v.muted ? 'Desligar o som' : bp.hidden ? 'Ligar o som' : 'Assistir com som';
+  }
+  bp.addEventListener('click', comSom);
+  bs.addEventListener('click', function(){
+    if(!v.muted) v.muted = true;
+    else if(!bp.hidden) comSom();
+    else { ouviu = true; v.muted = false; }
+  });
+  v.addEventListener('click', function(){ parado = true; v.pause(); });
+  v.addEventListener('volumechange', barra);
+  /* o play só some quando o vídeo anda de verdade */
+  v.addEventListener('playing', function(){ bp.hidden = true; barra(); });
+  v.addEventListener('pause', function(){ bp.hidden = false; barra(); });
+  if(cel || matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
+  /* no celular toca uma vez e volta para a capa */
+  if(cel){ v.loop = false; v.addEventListener('ended', function(){ v.replaceChildren(); v.load(); ouviu = false; v.muted = true; bp.hidden = false; barra(); }); }
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){
+    if(!es[es.length-1].isIntersecting){ v.pause(); if(cel) parado = true; } else if(!parado) toca();
+  },{threshold:.25}).observe(v);
+  barra();
+})();
 </script>
 </body>
 </html>
