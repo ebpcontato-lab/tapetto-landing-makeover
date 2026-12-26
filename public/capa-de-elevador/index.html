@@ -789,7 +789,6 @@ main.hero h1,.qd-leg,.lk h2{text-wrap:balance}
 .lk-m p+h3{margin-top:22px}
 .gr-selos{grid-template-columns:repeat(4,1fr)}
 @media(max-width:860px){
-  .topo-float{padding:0 10px}.topo-float span{display:none}
   .lk-ad,.lk-m{grid-template-columns:minmax(0,1fr);gap:22px}
   .lk-ad h2,.lk-ad .lk-l{text-align:center;margin-left:auto}
   .hero-pr{justify-content:center;margin-top:10px}
@@ -850,7 +849,7 @@ main.hero h1,.qd-leg,.lk h2{text-wrap:balance}
   main.hero .hero-dif2{max-width:none}
   .lk-fotos .qd-leg{font-size:1.02rem!important;padding:9px 8px!important;white-space:nowrap}
   .lk-fotos .qd-leg em{display:inline}
-  section.lk{padding:52px 0!important;scroll-margin-top:62px}
+  section.lk{padding:38px 0!important;scroll-margin-top:62px}
   .ad img{height:clamp(400px,calc(100svh - 190px),590px);aspect-ratio:auto}
   .ad .ad-d{height:100%}
   .lk-u img{height:clamp(280px,calc(100svh - 300px),470px);aspect-ratio:auto}
@@ -858,6 +857,18 @@ main.hero h1,.qd-leg,.lk h2{text-wrap:balance}
   .lk-f li:first-child img{object-position:top}
   .lk-pt img{height:clamp(260px,calc(100svh - 370px),480px)!important;aspect-ratio:auto}
 }
+/* página curta: menos espaço vazio entre as partes */
+:root{--sec-y:38px!important}
+.lk-u{margin-top:28px}
+.lk-f{margin-top:20px}
+.lk-l{margin:10px auto 20px}
+.gr-tempo{margin-top:18px}
+.gr-tempo svg{width:64px;height:64px}
+.gr-tempo+.gr-frase{margin-top:8px}
+#autoridade .gr-selos{margin-bottom:18px}
+footer{padding:38px 0 26px}
+@media(max-width:860px){:root{--sec-y:28px!important}main.hero{padding-bottom:28px!important}section.lk{padding:28px 0!important}.lk-u{margin-top:22px}}
+@media(min-width:861px){.fab img{max-height:330px;object-fit:cover}}
 </style>
 <!-- Dados do produto para a busca do Google: trocar junto com a tabela de preços. -->
 <script type="application/ld+json">
@@ -1087,7 +1098,7 @@ function piizuLead(extra){
   <div class="wrap">
     <h2 class="fr">Quem mede <em>o elevador?</em></h2>
     <div class="lk-m">
-      <svg viewBox="0 0 360 300" role="img" aria-label="Cabine vista de cima: lateral A à esquerda, fundo B, lateral C à direita e porta embaixo">
+      <svg viewBox="0 36 360 262" role="img" aria-label="Cabine vista de cima: lateral A à esquerda, fundo B, lateral C à direita e porta embaixo">
         <rect x="60" y="50" width="240" height="190" fill="#fff"/>
         <path d="M84 240H60V50H300V240H276" fill="none" stroke="#22262A" stroke-width="14" stroke-linejoin="round"/>
         <path d="M94 240H266" stroke="#A8653A" stroke-width="5" stroke-dasharray="12 8"/>
@@ -1098,7 +1109,7 @@ function piizuLead(extra){
         <h3 class="fr">No Rio e Grande Rio, nós medimos</h3>
         <p>Um dos nossos consultores técnicos faz a visita gratuita para medir o elevador.</p>
         <h3 class="fr">Nas demais cidades, você envia</h3>
-        <p>Mande as dimensões exatas de cada lado (A, B, C e a altura D), a posição da botoeira, do corrimão e do espelho. O cliente fica responsável por elas, e recomendamos um profissional de confiança.</p>
+        <p>Envie as dimensões exatas de cada lado (A, B, C e a altura D), a posição da botoeira, do corrimão e do espelho. O cliente fica responsável por elas, e recomendamos um profissional de confiança.</p>
       </div>
     </div>
   </div>
@@ -1107,9 +1118,9 @@ function piizuLead(extra){
 <!-- ===== COMO FUNCIONA ===== -->
 <section id="processo" aria-label="Como funciona">
   <div class="wrap">
-    <h2 class="fr cf-t">Como <em>funciona</em></h2>
+    <h2 class="fr cf-t">Como <em>funciona:</em></h2>
     <ol class="cf">
-      <li><span><b>Você manda</b> fotos e vídeos da cabine e informa a capacidade do elevador.</span></li>
+      <li><span><b>Você envia</b> fotos e vídeos da cabine e informa a capacidade do elevador.</span></li>
       <li><span><b>Um dos nossos consultores técnicos</b>, treinado pelos engenheiros da Indústria Kapazi, envia o orçamento e confere as dimensões.</span></li>
       <li><span><b>Entregamos e instalamos.</b> A Kapazi produz a sua capa sob medida, e a <span class="nw">pii-zü</span> Pisos entrega. Instalação gratuita no Rio e Grande Rio.</span></li>
     </ol>
@@ -1157,7 +1168,7 @@ function piizuLead(extra){
         </details>
         <details class="oi">
           <summary><h5><i>05</i><span>Como a capa fica presa?</span></h5></summary>
-          <p>Os <b>pitons</b>, de ventosa, ficam presos na parede do elevador, e os ilhoses da capa se encaixam neles. Os <b>ímãs</b> espalhados pela capa ajudam a mantê-la colada nas placas de inox. Se a sua cabine não for de inox, mande uma foto: um dos nossos consultores técnicos orienta.</p>
+          <p>Os <b>pitons</b>, de ventosa, ficam presos na parede do elevador, e os ilhoses da capa se encaixam neles. Os <b>ímãs</b> espalhados pela capa ajudam a mantê-la colada nas placas de inox. Se a sua cabine não for de inox, envie uma foto: um dos nossos consultores técnicos orienta.</p>
         </details>
         <details class="oi">
           <summary><h5><i>06</i><span>Ela aguenta móvel e entulho?</span></h5></summary>
@@ -1253,7 +1264,7 @@ function piizuLead(extra){
           <label for="fObs">Mensagem <small>(opcional)</small></label>
           <textarea id="fObs" maxlength="1800" placeholder="Ex.: cabine de inox com espelho no fundo e corrimão"></textarea>
         </div>
-        <div class="anexo"><span class="an-ic" aria-hidden="true">📎</span><p><b>Tem fotos da cabine?</b> Ao enviar, o WhatsApp abre com o seu pedido: mande as fotos por lá.</p></div>
+        <div class="anexo"><span class="an-ic" aria-hidden="true">📎</span><p><b>Tem fotos da cabine?</b> Ao enviar, o WhatsApp abre com o seu pedido: envie as fotos por lá.</p></div>
         <div class="sb"><button type="submit" class="b-lar">Pedir orçamento</button></div>
         <p class="lg">Seu pedido fica registrado para atendimento. Não fazemos disparos em massa.</p>
         <p class="lg" id="fStatus" role="status" aria-live="polite"></p>
@@ -1538,7 +1549,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
   }catch(_){ salvo = false; }
   try{
     status.textContent = salvo
-      ? 'Solicitação entregue. Seja bem-vindo à pii-zü Pisos. Agradecemos pela oportunidade de poder apresentar um orçamento das nossas soluções para pisos. Abrimos o WhatsApp com a sua mensagem pronta: mande por lá as fotos da cabine. Se ele não abriu, use o botão abaixo.'
+      ? 'Solicitação entregue. Seja bem-vindo à pii-zü Pisos. Agradecemos pela oportunidade de poder apresentar um orçamento das nossas soluções para pisos. Abrimos o WhatsApp com a sua mensagem pronta: envie por lá as fotos da cabine. Se ele não abriu, use o botão abaixo.'
       : 'Seu pedido segue pelo WhatsApp com a mensagem pronta: é só enviar por lá. Se ele não abriu, use o botão abaixo.';
     status.classList.add('ok');
     continuation.href = waUrl;
