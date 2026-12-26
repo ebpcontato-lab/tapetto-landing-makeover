@@ -43,6 +43,7 @@ h1{text-wrap:balance;font-family:'Fraunces',Georgia,serif;font-weight:300;font-s
 .bt>span{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:12px 12px 12px 16px}
 .bt b{font-weight:500;font-size:1.34rem;line-height:1.1;letter-spacing:-.02em}
 .bt small{text-wrap:balance;font-size:.875rem;line-height:1.3;font-weight:400}
+.bt strong{font-weight:500;white-space:nowrap}
 .bt>img{width:100%;height:100%;object-fit:cover}
 .verao{grid-template-columns:minmax(0,1fr);background:#C4090F}
 .verao>span{padding:14px 96px 12px 16px;position:relative}
@@ -51,10 +52,12 @@ h1{text-wrap:balance;font-family:'Fraunces',Georgia,serif;font-weight:300;font-s
 .verao>img{height:auto}
 .liso{background:#B84300}
 .grama{background:#1F6B2C}
+.lift{background:#3A3D42}
 .play{background:#1B4FA8}
 .wa{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:12px;background:#128C3E;color:#fff;font-size:1.15rem;font-weight:500}
 .wa svg{width:28px;height:28px;fill:#fff}
 .sl{font-family:'Fraunces',Georgia,serif;font-weight:300;font-size:1.4rem;text-align:center;margin:22px 0 10px}
+.sl2{text-align:center;font-size:.95rem;color:var(--lar2);margin:-4px 0 12px}
 .pe{text-wrap:balance;text-align:center;font-size:.8rem;line-height:1.7;color:var(--tx)}
 .pe a{text-decoration:underline;display:inline-block;padding:6px 2px}
 .ck-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:200;max-width:640px;margin:0 auto;background:var(--bg2);border:1px solid var(--lin);border-radius:14px;padding:18px 20px;box-shadow:0 12px 40px rgba(31,24,19,.18);font-size:.85rem;color:var(--tinta);line-height:1.55}
@@ -150,29 +153,38 @@ function piizuLead(extra){
   <h1>Escolha o que você procura</h1>
 
   <!-- Um <li> por botão. Promoção acabou: apagar o <li> dela. Produto novo: copiar um <li> e trocar link, foto e textos.
-       utm_source=instagram faz cada página usar a mensagem de WhatsApp de quem veio do Instagram. -->
+       utm_source=instagram faz cada página usar a mensagem de WhatsApp de quem veio do Instagram.
+       Preços: iguais aos das páginas (o teste piizu-links confere). Mudou a tabela, mudar aqui também. -->
   <ul class="bts">
     <li><a class="bt verao" href="/piizu/?utm_source=instagram#promocao">
-      <span><b>Promoção de Verão</b><small>Tapete com a sua marca</small>
+      <span><b>Promoção de Verão</b><small>Tapete com a sua marca<br>a partir de <strong>R$&nbsp;89</strong></small>
         <svg class="sol" viewBox="-50 -50 100 100" aria-hidden="true"><g stroke="#FFD21F" stroke-width="6" stroke-linecap="round"><path d="M0-34V-46M0 34V46M-34 0H-46M34 0H46M24-24 32.5-32.5M-24 24-32.5 32.5M24 24 32.5 32.5M-24-24-32.5-32.5"/></g><circle r="25" fill="#FFD21F"/></svg></span>
       <img src="img/promocao-verao.webp" alt="" width="1080" height="292">
     </a></li>
+    <!-- Acabou a promoção: título "Grama sintética", link /grama-sintetica/?utm_source=instagram e foto img/grama.webp. -->
+    <li><a class="bt grama" href="/grama-sintetica/?utm_source=instagram#grama-no-rolo">
+      <span><b>Promoção Grama no Rolo</b><small>a partir de <strong>R$&nbsp;42,90</strong> o m² no Pix</small></span>
+      <img src="img/grama-no-rolo.webp" alt="" width="560" height="381">
+    </a></li>
     <li><a class="bt liso" href="/piizu/?utm_source=instagram#tapete-liso">
-      <span><b>Tapete liso</b><small>Vinil Gold, linha profissional, 23 cores</small></span>
+      <span><b>Tapete liso</b><small>Vinil Gold, linha profissional<br>a partir de <strong>R$&nbsp;59,90</strong></small></span>
       <img src="img/tapete-liso.webp" alt="" width="540" height="354">
     </a></li>
-    <li><a class="bt grama" href="/grama-sintetica/?utm_source=instagram">
-      <span><b>Grama sintética</b><small>Quintal, jardim, campo e quadra</small></span>
-      <img src="img/grama.webp" alt="" width="560" height="369">
-    </a></li>
     <li><a class="bt play" href="/playkap/?utm_source=instagram">
-      <span><b>Playkap</b><small>Piso modular para quadra e playground</small></span>
+      <span><b>Playkap</b><small>Piso modular para quadras poliesportivas e playgrounds</small></span>
       <img src="img/playkap.webp" alt="" width="560" height="369">
     </a></li>
+    <!-- LIFTKAP, pronta: tirar este comentário só quando /capa-de-elevador/ estiver no ar.
+    <li><a class="bt lift" href="/capa-de-elevador/?utm_source=instagram">
+      <span><b>Liftkap</b><small>Capa de elevador<br>a partir de <strong>R$&nbsp;2.990</strong></small></span>
+      <img src="img/liftkap.webp" alt="" width="560" height="381">
+    </a></li>
+    -->
     <li><a class="wa" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20Instagram%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.004 3C9.383 3 4 8.383 4 15.004c0 2.117.555 4.184 1.61 6.004L4 29l8.152-1.57a11.94 11.94 0 0 0 3.852.633h.004C22.625 28.063 28 22.68 28 16.06 28 9.437 22.625 4.055 16.004 4.055zm0 21.938h-.004a9.93 9.93 0 0 1-5.062-1.387l-.363-.215-4.84.93.93-4.715-.235-.383a9.92 9.92 0 0 1-1.523-5.309c0-5.492 4.469-9.96 9.965-9.96 2.66 0 5.16 1.039 7.039 2.921a9.9 9.9 0 0 1 2.918 7.047c-.004 5.492-4.472 9.96-9.965 9.96zm5.465-7.457c-.3-.152-1.77-.875-2.043-.973-.273-.098-.473-.148-.672.153-.199.297-.77.968-.945 1.168-.172.199-.348.222-.648.074-.301-.148-1.266-.465-2.41-1.489-.891-.793-1.492-1.773-1.668-2.074-.172-.297-.02-.457.133-.605.137-.133.301-.348.45-.523.152-.176.199-.301.3-.5.098-.203.05-.375-.023-.524-.078-.148-.672-1.621-.922-2.219-.242-.582-.488-.504-.672-.512l-.57-.011a1.1 1.1 0 0 0-.797.371c-.273.301-1.047 1.024-1.047 2.496s1.074 2.895 1.223 3.094c.148.199 2.113 3.226 5.121 4.523.715.309 1.273.492 1.707.633.719.227 1.371.195 1.887.117.575-.086 1.77-.723 2.02-1.422.246-.699.246-1.297.171-1.422-.07-.125-.269-.199-.57-.348z"/></svg>Falar no WhatsApp</a></li>
   </ul>
 
   <p class="sl">Seu piso em nossas mãos</p>
+  <p class="sl2"><span class="nw">pii-zü</span> Pisos: aqui cuidamos melhor do seu piso</p>
   <p class="pe">CNPJ 50.639.581/0001-84 · Freguesia, Jacarepaguá · Rio de Janeiro<br>
     <a href="/piizu/privacidade.html">Política de privacidade</a> · <a href="#" id="ckPrefs">Preferências de cookies</a></p>
 </main>

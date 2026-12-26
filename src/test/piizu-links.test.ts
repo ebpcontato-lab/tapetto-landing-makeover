@@ -1,7 +1,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
-const html = readFileSync('public/links/index.html', 'utf8');
+// Commented-out buttons (products whose page is not live yet) do not count.
+const html = readFileSync('public/links/index.html', 'utf8').replace(/<!--[\s\S]*?-->/g, '');
 const buttons = html.match(/<ul class="bts">([\s\S]*?)<\/ul>/)![1];
 const hrefs = [...buttons.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
 
@@ -24,6 +25,17 @@ describe('Instagram links page', () => {
         expect(existsSync(target), target).toBe(true);
         if (url.hash) expect(readFileSync(target, 'utf8')).toContain(`id="${url.hash.slice(1)}"`);
       }
+    }
+  });
+
+  it('shows the same prices as the page each button opens', () => {
+    const cards = [...buttons.matchAll(/href="(\/[^"?]+)[^"#]*#([\w-]+)"[\s\S]*?<\/li>/g)];
+    expect(cards.length).toBeGreaterThan(0);
+    for (const [card, path, id] of cards) {
+      const price = card.match(/R\$&nbsp;[\d.,]+/)![0].replace('&nbsp;', ' ');
+      const section = readFileSync(`public${path}index.html`, 'utf8').split(`id="${id}"`)[1].split('</section>')[0].replaceAll('&nbsp;', ' ');
+      const prices = section.match(/R\$ [\d.,]*\d/g);
+      expect(prices, `${id}: ${price}`).toContain(price);
     }
   });
 
