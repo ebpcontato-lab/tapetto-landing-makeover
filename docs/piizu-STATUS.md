@@ -323,3 +323,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado com o ok do cliente) — ampulheta com cifrão (`.gr-tempo`) em cima de "seu investimento dura mais" em `/piizu/`, igual a `/grama-sintetica/`. Regra: vale para todas as páginas, atuais e novas, que tiverem esse slogan.
 
 - 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: carrossel abre com a piscina de muro de pedra e o parquinho com amarelinha; "por muito mais anos" no topo; "Solicite conosco o orçamento da grama para o seu projeto, sem compromisso."; 50 mm "vendida somente em rolo fechado"; "Se preferir, também orçamos a instalação."; slogan com "aqui"; fotos de uso em 2 x 2 e textos no padrão do Playkap; link do Playkap no rodapé.
+
+- 26/12 (publicado com o ok do cliente) — `/grama-sintetica/`: no computador, a primeira dobra cabe inteira (foto, frase, botão e selos) e as fotos de uso, o vídeo e as fotos de campo seguem a altura da tela, para não cortar assunto no meio. Celular e textos sem mudança.
