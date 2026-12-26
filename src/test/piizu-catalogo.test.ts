@@ -23,6 +23,12 @@ describe('Catalog page', () => {
     expect(html).toContain('https://www.instagram.com/piizu_pisos/');
   });
 
+  it('identifies the catalog in every WhatsApp message', () => {
+    const links = [...html.matchAll(/https:\/\/wa\.me\/[^"]+/g)].map((m) => decodeURIComponent(m[0]));
+    expect(links.length).toBe(2);
+    for (const l of links) expect(l).toContain('Vim pelo Catálogo Linha Home da pii-zü Pisos');
+  });
+
   it('is linked from the Tapetes page', () => {
     expect(readFileSync('public/piizu/index.html', 'utf8')).toContain('href="/catalogo/"');
   });
