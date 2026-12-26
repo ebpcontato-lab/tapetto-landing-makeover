@@ -264,6 +264,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 24/12 (publicado a pedido do cliente) — `/grama-sintetica/`: a 50 mm passa a ser sempre "grama profissional", para atividades esportivas em campo e quadra. Saiu a frase que indicava a 20 e a 30 mm para bater bola. Monofilamento de R$ 90,90 para R$ 89,90. Vídeo das espessuras também com texto dos dois lados. Visita técnica "com um dos nossos consultores técnicos" (frase padrão, não usar "especialistas").
 
 - 24/12 (publicado a pedido do cliente) — `/grama-sintetica/`: carrossel de 52 para 47 fotos. Saíram a parede com quadros, a frente com palmeiras, o balanço colorido, o quarto com quadros e a piscina com cerca branca. `grama-campo-profissional.webp` é a antiga `grama-campo-society.webp` sem a casinha amarela do fundo. Novo texto no vídeo das espessuras.
+- 26/12 (publicado com o ok do cliente): página em dobras no computador, cada parte cabe numa tela (a partir de 1061 px de largura e 540 px de altura; classe `.db` e variável `--dob`); nomes dos ambientes com letras coloridas. Desde 25/12, 23h55, hospitais e clínicas não entram nesta página (são público dos tapetes).
 
 ## 24/12/2026 — modelos em cartões grandes (publicado com ok do Zeca às 3h45)
 

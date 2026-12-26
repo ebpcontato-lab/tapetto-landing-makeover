@@ -484,7 +484,6 @@ footer .ft .ft-slogans p+p{margin-top:6px}
 }
 .nav-in{justify-content:flex-start!important}
 .nav-in .nav-bt{margin-left:auto!important}
-.obj1{grid-template-columns:minmax(0,820px)!important;justify-content:center}
 .frm label small{font-weight:400;opacity:.75}
 .cta-l p.cta-visita{margin:-6px 0 22px;font-size:clamp(.98rem,1.2vw,1.12rem);line-height:1.55;color:var(--tx);max-width:52ch}
 .cta-l p.cta-visita b{color:var(--lar2);font-weight:600}
@@ -793,6 +792,123 @@ main.hero h1{text-wrap:balance}
   .pk-e{grid-template-columns:minmax(0,1fr);gap:20px}
   .pk-e img{aspect-ratio:5/4;object-fit:cover}
 }
+/* ============ dobras: no computador, cada parte cabe inteira em uma tela ============ */
+.us-cor{-webkit-text-stroke:.55px currentColor}
+section#cores{padding-top:0!important}
+.pk-fx{margin-bottom:var(--sec-y)}
+.us-cor span{display:inline-block}
+@media(max-width:860px){.gr-us h3.us-cor{font-size:1.45rem}.db+.db{margin-top:28px}}
+@media(min-width:1061px) and (min-height:540px){
+  /* só a seta, para não cobrir os textos */
+  .topo-float{padding:0 10px;right:32px}.topo-float span{display:none}
+  :root{--dob:calc(100svh - var(--nav-h));--dp:clamp(16px,3.4svh,40px)}
+  section#cores,section#usos,section#piso,section#processo,section#autoridade,section#objecoes,section#orcamento{padding:0!important}
+  .db,#cores{min-height:var(--dob);display:flex;flex-direction:column;justify-content:center;padding-top:var(--dp);padding-bottom:var(--dp)}
+  /* 1: abertura, com os selos na mesma linha da faixa da foto */
+  main.hero{min-height:calc(var(--dob) - 41px)!important;padding:var(--dp) 0!important;display:flex}
+  .hero>.hero-g{flex:1!important;align-items:stretch!important}
+  .hero-g>div:first-child{display:flex!important;flex-direction:column;align-self:stretch!important;padding-top:0!important}
+  .hero-g{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr)!important}
+  .hero-g>div:first-child{max-width:none!important}
+  main.hero h1{font-size:clamp(1.7rem,min(2.9vw,5.4svh),2.9rem)!important;line-height:1.1;margin:clamp(8px,1.8svh,24px) 0 0!important}
+  .hero .hero-dif2{margin-top:clamp(8px,1.8svh,20px)}
+  .hero .hd-t{font-size:clamp(.9rem,min(1.15vw,2.4svh),1.1rem);line-height:1.45}
+  .hero .hd-n{font-size:.78rem;line-height:1.4;margin-top:4px}
+  .hero .hero-cta{margin-top:clamp(8px,2svh,28px)!important}
+  .hero .hero-cta .b-lar{padding:clamp(9px,1.7svh,16px) 28px;min-height:44px}
+  .hero-prova{margin-top:clamp(6px,1.4svh,16px)}
+  .hero .gr-sl-topo{display:flex!important;margin-top:auto;padding-top:8px;align-items:flex-end}
+  .hero .gr-sl-topo img{width:clamp(66px,12.4svh,112px)}
+  .qd-box{align-self:stretch;justify-content:space-between!important}
+  .qd-box .qd-leg{margin-top:10px}
+  .qd-box .quadro{height:clamp(280px,calc(var(--dob) - 41px - 2*var(--dp) - 74px),660px)!important}
+  /* 2: desenho e cartela juntos */
+  #cores{justify-content:flex-start;padding-top:0!important;padding-bottom:0!important}
+  #cores .pk-fx{flex:none;margin-bottom:0;height:clamp(40px,7.6svh,100px)}
+  #cores .wrap{flex:1;padding-top:var(--dp);padding-bottom:var(--dp);display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:clamp(24px,3vw,44px);align-content:center;
+    --sv:min(calc(var(--dob) - clamp(40px,7.6svh,100px) - 2*var(--dp) - 94px),calc(54vw / 1.43),var(--sm,470px))}
+  #cores .pk-m{display:contents}
+  #cores .pk-tx{grid-column:2;grid-row:1}
+  #cores .pk-d{grid-column:1;grid-row:1 / 3;width:calc(var(--sv) * 1.4286)}
+  #cores .pk-e2{grid-column:2;grid-row:2}
+  #cores .pk-n{grid-column:1;grid-row:1 / 3;max-width:calc(var(--sv) * 1.4286);margin-top:calc(var(--sv) + 56px);font-size:.76rem;line-height:1.4}
+  #cores h2{text-align:left;font-size:clamp(1.7rem,5.6svh,3rem)}
+  #cores .pk-l{max-width:none;text-align:left;margin:4px 0 clamp(6px,1.4svh,18px);font-size:clamp(.8rem,2.15svh,1.05rem);line-height:1.4}
+  #cores .pk-l b{display:inline;font-size:inherit;margin:0}
+  #cores .pk-tabs{margin-bottom:8px}
+  #cores .pk-tabs button{min-height:38px}
+  #cores .pk-t{margin-bottom:clamp(3px,.8svh,10px);font-size:.9rem;line-height:1.4}
+  #cores .pk-p{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:clamp(6px,1.4svh,18px)}
+  #cores .pk-p button{min-height:clamp(40px,6.4svh,58px);padding:4px 7px;gap:7px}
+  #cores .pk-p i{width:22px;height:22px}
+  #cores .pk-p b{font-size:.8rem}
+  #cores .pk-p small{display:block;font-size:.72rem}
+  #cores .pk-c{grid-template-columns:repeat(9,minmax(0,1fr));gap:clamp(4px,1svh,12px) 6px}
+  #cores .pk-c button{font-size:.68rem;line-height:1.12}
+  #cores .pk-c i{height:clamp(24px,4.6svh,46px);margin-bottom:3px}
+  #cores .pk-b{margin-top:clamp(8px,1.8svh,22px)}
+  #cores .pk-b a,#cores .pk-b button{padding:10px 16px}
+  /* 3 e 4: onde fica bem */
+  #usos h2{margin-bottom:clamp(10px,2svh,24px)}
+  #usos h2,#processo h2,#objecoes .head h2{font-size:clamp(1.8rem,6svh,2.9rem);margin-top:0}
+  .gr-us img{aspect-ratio:auto;height:clamp(300px,calc(var(--dob) - 2*var(--dp) - 168px),640px)}
+  .gr-us h3{margin:10px 0 2px}
+  .gr-us h3.us-cor{font-size:clamp(1.6rem,5svh,2.5rem);line-height:1.15}
+  .gr-us li{text-align:center}
+  .db .gr-frase{margin-top:clamp(12px,2.6svh,28px)}
+  /* 5, 6 e 7: encaixe, peças e material */
+  .pk-e,.pk-det{margin-bottom:0}
+  .pk-e>img{height:clamp(320px,calc(var(--dob) - 2*var(--dp)),680px);object-fit:cover}
+  .pk-det img{height:clamp(260px,calc(var(--dob) - 2*var(--dp) - 74px),500px);object-fit:cover}
+  .pk-det p{font-size:1.05rem}
+  .pv-c li{font-size:clamp(1.02rem,2.5svh,1.16rem);margin:clamp(6px,1.3svh,12px) 0}
+  .pv-c h3{font-size:1.2rem}
+  .cf{gap:20px}
+  .cf li{flex-direction:column;gap:18px;padding:clamp(20px,4.4svh,38px) 28px;font-size:1.14rem}
+  .cf li:before{width:52px;height:52px;font-size:1.35rem}
+  .cf-t{margin-bottom:clamp(18px,4svh,40px)}
+  .aut.aut3{border-bottom:0}
+  .aut .fab{max-width:none;width:100%;margin-top:0;text-align:center}
+  .aut .fab img{height:clamp(300px,calc(var(--dob) - 2*var(--dp) - 82px),620px);width:auto;max-width:100%;margin:0 auto}
+  #autoridade .gr-selos{margin-bottom:0;width:100%}
+  #objecoes .head{max-width:none;text-align:center;margin-bottom:clamp(10px,2svh,28px)}
+  #objecoes .oi{padding:clamp(9px,2svh,18px) 0}
+  #objecoes .oi h5{line-height:1.4}
+  #orcamento .cta{align-items:center}
+  #orcamento .frm{padding:clamp(16px,3.4svh,32px) 28px}
+  #orcamento .frm .row{margin-bottom:clamp(8px,1.8svh,16px)}
+  #orcamento .frm label{margin-bottom:clamp(3px,.8svh,9px)}
+  #orcamento .frm input,#orcamento .frm select{padding:clamp(7px,1.5svh,12px) 14px}
+  #orcamento .frm textarea{min-height:44px;height:clamp(44px,8svh,76px)}
+  #orcamento .anexo{margin:0 0 clamp(6px,1.4svh,14px);padding:clamp(5px,1.2svh,12px) 14px;font-size:.82rem;line-height:1.4}
+  #orcamento .frm .sb{margin-top:0}
+  #orcamento .frm .sb .b-lar{padding:clamp(9px,1.8svh,14px) 20px}
+  #orcamento .frm label{line-height:1.4}
+  #orcamento .frm .lg{margin-top:clamp(6px,1.4svh,16px);line-height:1.5}
+}
+@media(min-width:1061px) and (max-width:1400px) and (min-height:540px){
+  .wa-float{right:8px}
+  .topo-float{right:18px}
+  .qd-box .qd-leg{max-width:88%!important}
+}
+/* janela baixa: respiro menor para continuar cabendo */
+@media(min-width:1061px) and (min-height:540px) and (max-height:612px){
+  :root{--dp:10px}
+  .hero .hd-n{font-size:.74rem;line-height:1.3}
+  .hero .hero-cta .b-lar{min-height:40px}
+  #orcamento .frm{padding:10px 24px}
+  #orcamento .frm .lg{font-size:.68rem}
+}
+/* tela grande: o conteúdo acompanha a largura */
+@media(min-width:1600px) and (min-height:820px){
+  .wrap,.nav-in{max-width:1480px}
+  #cores .wrap{--sm:560px}
+  .pv-c li{font-size:1.25rem}
+  .cf li{font-size:1.25rem}
+  .gr-selos div{width:190px;height:205px!important}
+  .gr-selos span,.aut-conf,.gr-conf{font-size:1.15rem}
+  #objecoes .oi h5{font-size:1.1rem}
+}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -909,17 +1025,19 @@ function piizuLead(extra){
 </main>
 
 <!-- ===== CORES: a pessoa pinta o piso ===== -->
-<div class="pk-fx" id="pkFaixa" aria-hidden="true"></div>
 <section id="cores" aria-label="Escolha as cores do seu piso">
+  <div class="pk-fx" id="pkFaixa" aria-hidden="true"></div>
   <div class="wrap">
+    <div class="pk-tx">
     <h2 class="fr">Vamos colorir de novo?</h2>
     <p class="pk-l">Até a década de 80, as ruas eram cheias de carros amarelos, verdes, azuis e laranjas. As casas e as roupas também tinham mais cor, e os tênis coloridos de cano alto conquistavam gerações. O mundo era mais alegre. Hoje é quase tudo branco, cinza e preto. No seu espaço, a cor volta: são 17 para combinar. <b>Vamos colorir de novo?</b></p>
+    </div>
     <div class="pk-m">
       <div class="pk-d">
         <div class="pk-tabs" id="pkTabs" role="group" aria-label="O que você quer colorir"></div>
         <svg id="pkSvg" viewBox="0 0 360 252" role="img" aria-label="Desenho do piso com as cores escolhidas"></svg>
       </div>
-      <div>
+      <div class="pk-e2">
         <p class="pk-t">1. Toque na parte que quer mudar</p>
         <div class="pk-p" id="pkPartes" role="group" aria-label="Partes do piso"></div>
         <p class="pk-t">2. Escolha a cor</p>
@@ -928,15 +1046,15 @@ function piizuLead(extra){
           <a class="b-lar" id="pkWa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20Playkap.">Pedir orçamento com estas cores</a>
           <button type="button" class="b-lin" id="pkSorte">Misturar cores</button>
         </div>
-        <p class="pk-n">Desenho ilustrativo. O tom real pode variar em relação à tela, e a disponibilidade de cada cor é confirmada no orçamento.</p>
       </div>
+      <p class="pk-n">Desenho ilustrativo. O tom real pode variar em relação à tela, e a disponibilidade de cada cor é confirmada no orçamento.</p>
     </div>
   </div>
 </section>
 
 <!-- ===== ONDE USAR ===== -->
 <section id="usos" aria-label="Onde usar">
-  <div class="wrap">
+  <div class="wrap db">
     <h2 class="fr">Onde o Playkap <em>fica bem</em></h2>
     <ul class="gr-us">
       <li><div class="us-q" data-fotos="quadras" role="group" aria-roledescription="carrossel" aria-label="Fotos de quadras poliesportivas">
@@ -944,25 +1062,29 @@ function piizuLead(extra){
         <button type="button" class="seta esq" aria-label="Foto anterior de quadras poliesportivas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <button type="button" class="seta dir" aria-label="Próxima foto de quadras poliesportivas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
-      </div><h3 class="fr">Quadras poliesportivas</h3><p>Futsal, basquete, vôlei, handebol e tênis: é só marcar as linhas de cada jogo.</p></li>
+      </div><h3 class="fr us-cor">Quadras poliesportivas</h3><p>Futsal, basquete, vôlei, handebol e tênis: é só marcar as linhas de cada jogo.</p></li>
       <li><div class="us-q" data-fotos="playgrounds" role="group" aria-roledescription="carrossel" aria-label="Fotos de playgrounds">
         <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/playground-xadrez.webp" alt="Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de playgrounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <button type="button" class="seta dir" aria-label="Próxima foto de playgrounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
-      </div><h3 class="fr">Playgrounds</h3><p>O piso recebe os brinquedos e vira brincadeira também.</p></li>
+      </div><h3 class="fr us-cor">Playgrounds</h3><p>O piso recebe os brinquedos e vira brincadeira também.</p></li>
+    </ul>
+  </div>
+  <div class="wrap db">
+    <ul class="gr-us">
       <li><div class="us-q" data-fotos="escolas" role="group" aria-roledescription="carrossel" aria-label="Fotos de escolas e creches">
         <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/escola-faixas-xadrez.webp" alt="Pátio de escola com faixas coloridas e xadrez no piso Playkap" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de escolas e creches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <button type="button" class="seta dir" aria-label="Próxima foto de escolas e creches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
-      </div><h3 class="fr">Escolas e creches</h3><p>Amarelinha, letras, números e pista de corrida: várias brincadeiras no mesmo piso.</p></li>
+      </div><h3 class="fr us-cor">Escolas e creches</h3><p>Amarelinha, letras, números e pista de corrida: várias brincadeiras no mesmo piso.</p></li>
       <li><div class="us-q" data-fotos="kids" role="group" aria-roledescription="carrossel" aria-label="Fotos de áreas kids">
         <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/area-kids-flores.webp" alt="Área kids com letras e flores no piso Playkap azul" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de áreas kids"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <button type="button" class="seta dir" aria-label="Próxima foto de áreas kids"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
-      </div><h3 class="fr">Áreas kids</h3><p>Brinquedotecas, condomínios, restaurantes e salões de festa.</p></li>
+      </div><h3 class="fr us-cor">Áreas kids</h3><p>Brinquedotecas, condomínios, restaurantes e salões de festa.</p></li>
     </ul>
     <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução...</p>
   </div>
@@ -970,7 +1092,7 @@ function piizuLead(extra){
 
 <!-- ===== O PISO ===== -->
 <section id="piso" aria-label="Como é o piso">
-  <div class="wrap">
+  <div class="wrap db">
     <div class="pk-e">
       <img src="img/brinquedoteca.webp" alt="Brinquedoteca com piso modular Playkap em várias cores" width="864" height="1080" loading="lazy">
       <div>
@@ -984,11 +1106,15 @@ function piizuLead(extra){
         </ul>
       </div>
     </div>
+  </div>
+  <div class="wrap db">
     <ul class="pk-det">
       <li><img src="img/placa-encaixe.webp" alt="Duas placas de Playkap cinza sendo encaixadas com as mãos" width="800" height="640" loading="lazy"><p><b>O encaixe das placas,</b> uma na outra, sem cola e sem ferramentas.</p></li>
       <li><img src="img/placa-trava.webp" alt="Placa de Playkap verde de perto, com as travas de encaixe" width="800" height="640" loading="lazy"><p><b>Fácil manutenção.</b> É só desencaixar a peça, trocar e encaixar de novo.</p></li>
       <li><img src="img/placa-agua.webp" alt="Água atravessando uma placa vazada de Playkap branca" width="800" height="640" loading="lazy"><p><b>A água passa.</b> A placa vazada não acumula umidade.</p></li>
     </ul>
+  </div>
+  <div class="wrap db">
     <div class="pv-c">
       <div>
         <h3>O material</h3>
@@ -1020,7 +1146,7 @@ function piizuLead(extra){
 
 <!-- ===== COMO FUNCIONA ===== -->
 <section id="processo" aria-label="Como funciona">
-  <div class="wrap">
+  <div class="wrap db">
     <h2 class="fr cf-t">Como <em>funciona</em></h2>
     <ol class="cf">
       <li><span><b>Você manda</b> fotos e vídeos do local, as dimensões aproximadas e as cores que deseja para o seu projeto.</span></li>
@@ -1032,6 +1158,7 @@ function piizuLead(extra){
 
 <!-- ===== CONFIANÇA ===== -->
 <section id="autoridade" class="aut aut3" aria-label="Por que a pii-zü">
+  <div class="db">
   <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>cuidamos melhor do seu piso</em></h2>
   <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Pode confiar: somos <b>distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>.</span></p>
   <p class="wrap gr-conf">Você tem <b>100% de garantia</b> de comprar e receber matéria-prima Kapazi.</p>
@@ -1041,17 +1168,20 @@ function piizuLead(extra){
     <li><div><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520" loading="lazy"></div><span>Produção sustentável Kapazi</span></li>
     <li><div><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648" loading="lazy"></div><span>Consulte nosso CNPJ diretamente com a Kapazi</span></li>
   </ul>
+  </div>
+  <div class="db">
   <figure class="fab"><img src="/piizu/assets/img/fabrica-kapazi.webp" alt="Vista aérea da Indústria Kapazi" width="990" height="468" loading="lazy"><figcaption>Indústria Kapazi, a marca do seu piso.</figcaption></figure>
   <p class="wrap cli-av gr-av"><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações da pii-zü no Google</a></p>
+  </div>
 </section>
 
 <!-- ===== DÚVIDAS ===== -->
 <section id="objecoes">
-  <div class="wrap">
+  <div class="wrap db">
     <div class="head">
       <h2 class="fr">Dúvidas <em>frequentes</em></h2>
     </div>
-    <div class="obj obj1">
+    <div class="obj">
       <div>
         <details class="oi">
           <summary><h5><i>01</i><span>Preciso quebrar o piso que já existe?</span></h5></summary>
@@ -1077,6 +1207,8 @@ function piizuLead(extra){
           <summary><h5><i>06</i><span>Pode ficar no sol e na chuva?</span></h5></summary>
           <p>Pode. O material tem aditivo anti-UV, que ajuda a conservar a cor, e as placas são vazadas, então a água passa. Para não formar poça, o piso de baixo precisa ter um bom caimento.</p>
         </details>
+      </div>
+      <div>
         <details class="oi">
           <summary><h5><i>07</i><span>Como é a limpeza?</span></h5></summary>
           <p>No dia a dia, vassoura e água, sem produto abrasivo nem solvente. A Kapazi recomenda uma limpeza semanal e uma limpeza com máquina a cada 12 meses.</p>
@@ -1108,7 +1240,7 @@ function piizuLead(extra){
 
 <!-- ===== ORÇAMENTO ===== -->
 <section id="orcamento">
-  <div class="wrap">
+  <div class="wrap db">
     <div class="cta">
       <div class="cta-l">
         <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
@@ -1119,18 +1251,29 @@ function piizuLead(extra){
         <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
       </div>
       <form class="frm" id="fm" novalidate>
-        <div class="row">
-          <label for="fNome">Nome</label>
-          <input id="fNome" type="text" placeholder="Como podemos te chamar" maxlength="100" autocomplete="name">
-        </div>
         <div class="row r2 r2-2 gr-emp">
+          <div>
+            <label for="fNome">Nome</label>
+            <input id="fNome" type="text" placeholder="Como podemos te chamar" maxlength="100" autocomplete="name">
+          </div>
           <div>
             <label for="fFone">WhatsApp</label>
             <input id="fFone" type="tel" placeholder="(21) 90000-0000" maxlength="40" autocomplete="tel">
           </div>
+        </div>
+        <div class="row r2 r2-2 gr-emp">
           <div>
             <label for="fBairro">CEP ou bairro</label>
             <input id="fBairro" type="text" placeholder="Para calcular o frete" maxlength="120">
+          </div>
+          <div>
+            <label for="fFase">Para onde é</label>
+            <select id="fFase">
+              <option selected>Condomínio</option>
+              <option>Creche ou escola</option>
+              <option>Empresa ou comércio</option>
+              <option>Minha casa ou apartamento</option>
+            </select>
           </div>
         </div>
         <div class="row r2 r2-2 gr-emp">
@@ -1147,15 +1290,6 @@ function piizuLead(extra){
             <label for="fArea">Área em m²</label>
             <input id="fArea" type="text" placeholder="Ex.: 10 x 6 m" maxlength="60">
           </div>
-        </div>
-        <div class="row">
-          <label for="fFase">Para onde é</label>
-          <select id="fFase">
-            <option selected>Condomínio</option>
-            <option>Creche ou escola</option>
-            <option>Empresa ou comércio</option>
-            <option>Minha casa ou apartamento</option>
-          </select>
         </div>
         <div class="row">
           <label for="fObs">Mensagem <small>(opcional)</small></label>
@@ -1235,6 +1369,15 @@ var MSG_BASE = 'Olá! Vim pelo ' + (DO_INSTAGRAM ? 'Instagram' : 'site') + ' da 
 if(DO_INSTAGRAM){
   document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = WA_BASE + encodeURIComponent(MSG_BASE); });
 }
+
+/* nomes dos ambientes: cada letra de uma cor, em tons que dão leitura no fundo claro */
+document.querySelectorAll('.us-cor').forEach(function(h){
+  var cores = ['#D0202E','#C2570C','#16713F','#1B57BE','#B32A7C','#54277A','#12596B'], i = 0, nome = h.textContent;
+  h.innerHTML = '<span class="us-le" aria-hidden="true">' + nome.split(' ').map(function(p){
+    return '<span class="nw">' + p.split('').map(function(l){ return '<span style="color:' + cores[i++ % cores.length] + '">' + l + '</span>'; }).join('') + '</span>';
+  }).join(' ') + '</span>';
+  h.setAttribute('aria-label', nome);
+});
 
 (function(){
 'use strict';
