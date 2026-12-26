@@ -312,3 +312,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 25/12 (publicado a pedido do cliente) — hospitais e clínicas entram como público em `/piizu/`, `/grama-sintetica/`, `/playkap/` e `/site/`: topo, usos, dúvidas e descrição do Google. Opção "Hospital ou clínica" em "Para onde é" nos três formulários e no montador; o cadastro (CHECK da coluna `place`) só aceita os quatro lugares antigos, então ela é gravada como "Empresa ou comércio" e o nome certo vai na mensagem do WhatsApp e nos detalhes. Toda página nova deve citar hospitais e clínicas onde lista públicos.
 
 - 25/12 (publicado a pedido do cliente) — termo de quem atende: sempre "um dos nossos consultores técnicos" (nunca "especialistas", "nosso consultor" ou "nossos consultores" sem "técnicos"). Trocado em `/piizu/`, `/grama-sintetica/`, `/condominios/` e `/site/`. O título de `/piizu/` "guiada e orientada por nossos consultores técnicos" ficou como estava.
+
+- 25/12 (publicado a pedido do cliente) — slogan "pii-zü Pisos e Kapazi, a solução..." sempre com reticências, em todas as páginas. Trocado em `/piizu/` (seção do orçamento).
