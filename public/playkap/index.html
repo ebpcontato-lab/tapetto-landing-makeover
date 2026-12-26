@@ -19,7 +19,7 @@
 <link rel="icon" href="/piizu/assets/img/marca/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/piizu/assets/img/marca/apple-touch-icon.png">
 <meta name="theme-color" content="#22262A">
-<link rel="preload" as="image" href="img/playground-ondas.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/playground-abertura.webp" fetchpriority="high">
 <link href="/piizu/assets/fonts/webfont-7dcbcfff.css" rel="stylesheet">
 <link href="/piizu/assets/fonts/aHR0cHM6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3MyP2ZhbWlseT1GcmF1bmNlczppdGFsLG9wc3osd2dodEAwLDkuLjE0NCwzMDA7MSw5Li4xNDQsMzAwJmZhbWlseT1JbnRlcjp3Z2h0QDMwMDs0MDA7NTAwJmRpc3BsYXk9c3dhcA.css" rel="stylesheet">
 <!-- Mesmo visual da página de tapetes (public/piizu/index.html); no fim, o que é só do Playkap. -->
@@ -747,6 +747,12 @@ main.hero h1{text-wrap:balance}
 .pk-b .b-lin{flex:1 1 130px;cursor:pointer;background:#fff}
 .pk-n{margin-top:12px;font-size:.84rem;font-weight:400;line-height:1.5;color:var(--tx)}
 .qd-leg{text-wrap:balance}
+/* fotos maiores: abertura mais larga e usos em 2 x 2 (uma por linha no celular) */
+.qd-tela img{object-position:20% 60%}
+@media(min-width:1000px){.qd-box .quadro{width:calc(100cqw - 112px)!important;height:min(640px,calc(100vh - 215px))!important;aspect-ratio:auto!important}}
+.gr-us{grid-template-columns:1fr 1fr!important;gap:34px 24px!important}
+.gr-us img{aspect-ratio:1/1}
+@media(max-width:600px){.gr-us{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}}
 .us-q{position:relative}
 .us-ab{display:block;width:100%;padding:0;border:0;background:none;border-radius:10px;cursor:zoom-in}
 .us-ab img{display:block}
@@ -891,7 +897,7 @@ function piizuLead(extra){
       <div class="qd-linha">
         <button type="button" class="seta esq" id="qdAnt" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <div class="quadro" id="quadro" aria-roledescription="carrossel" aria-label="Fotos de piso Playkap instalado">
-          <div class="qd-tela"><img id="qdImg" src="img/playground-ondas.webp" alt="Playground com escorregador e piso Playkap verde, vermelho e laranja" width="864" height="1080"></div>
+          <div class="qd-tela"><img id="qdImg" src="img/playground-abertura.webp" alt="Playground com escorregador e piso Playkap verde, vermelho e laranja" width="1200" height="1200"></div>
           <div class="qd-cont" id="qdCont" aria-live="polite">1 / 16</div>
         </div>
         <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/quadra-laranja-verde-azul.webp"></div>
@@ -958,7 +964,7 @@ function piizuLead(extra){
         <span class="us-n" aria-live="polite"></span>
       </div><h3 class="fr">Áreas kids</h3><p>Brinquedotecas, condomínios, hospitais, clínicas, restaurantes e salões de festa.</p></li>
     </ul>
-    <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução.</p>
+    <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução...</p>
   </div>
 </section>
 
@@ -979,8 +985,8 @@ function piizuLead(extra){
       </div>
     </div>
     <ul class="pk-det">
-      <li><img src="img/placa-encaixe.webp" alt="Duas placas de Playkap cinza sendo encaixadas com as mãos" width="800" height="640" loading="lazy"><p><b>Encaixa com as mãos.</b> Uma placa na outra, sem cola.</p></li>
-      <li><img src="img/placa-trava.webp" alt="Placa de Playkap verde de perto, com as travas de encaixe" width="800" height="640" loading="lazy"><p><b>Fica bem travada.</b> São 20 pontos de encaixe por placa, mais 2 travas antifurto.</p></li>
+      <li><img src="img/placa-encaixe.webp" alt="Duas placas de Playkap cinza sendo encaixadas com as mãos" width="800" height="640" loading="lazy"><p><b>O encaixe das placas,</b> uma na outra, sem cola e sem ferramentas.</p></li>
+      <li><img src="img/placa-trava.webp" alt="Placa de Playkap verde de perto, com as travas de encaixe" width="800" height="640" loading="lazy"><p><b>Fácil manutenção.</b> É só desencaixar a peça, trocar e encaixar de novo.</p></li>
       <li><img src="img/placa-agua.webp" alt="Água atravessando uma placa vazada de Playkap branca" width="800" height="640" loading="lazy"><p><b>A água passa.</b> A placa vazada não acumula umidade.</p></li>
     </ul>
     <div class="pv-c">
@@ -989,6 +995,7 @@ function piizuLead(extra){
         <ul>
           <li>Polipropileno 100% virgem, atóxico</li>
           <li>Sem farpas e sem cantos vivos</li>
+          <li>20 pontos de encaixe por placa, mais 2 travas antifurto</li>
           <li>Suporta até 10 toneladas por m², segundo a Kapazi</li>
           <li>Superfície antiderrapante e antirreflexo</li>
           <li>Aditivo anti-UV, para áreas externas</li>
@@ -1017,7 +1024,7 @@ function piizuLead(extra){
     <h2 class="fr cf-t">Como <em>funciona</em></h2>
     <ol class="cf">
       <li><span><b>Você manda</b> fotos e vídeos do local, as dimensões aproximadas e as cores que deseja para o seu projeto.</span></li>
-      <li><span><b>Um dos nossos consultores técnicos treinados</b> calcula as placas, ajuda na sugestão de cores e, em seguida, envia o orçamento.</span></li>
+      <li><span><b>Um dos nossos consultores técnicos treinados</b> calcula as placas, ajuda nos desenhos e formatos do seu projeto e, em seguida, envia o orçamento.</span></li>
       <li><span><b>Entregamos.</b> A Kapazi produz e a <span class="nw">pii-zü</span> Pisos entrega na sua porta. Se preferir, também orçamos a instalação.</span></li>
     </ol>
   </div>
@@ -1266,7 +1273,7 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(cabeProva);
 
 /* fotos do topo */
 var FOTOS_TOPO = [
-  {s:'img/playground-ondas.webp',a:"Playground com escorregador e piso Playkap verde, vermelho e laranja"},
+  {s:'img/playground-abertura.webp',a:"Playground com escorregador e piso Playkap verde, vermelho e laranja"},
   {s:'img/quadra-laranja-verde-azul.webp',a:"Quadra poliesportiva coberta com piso Playkap laranja, verde e azul"},
   {s:'img/playground-xadrez.webp',a:"Playground com escorregadores e tabuleiro de xadrez no piso Playkap verde"},
   {s:'img/escola-faixas-xadrez.webp',a:"Pátio de escola com faixas coloridas e xadrez no piso Playkap"},
