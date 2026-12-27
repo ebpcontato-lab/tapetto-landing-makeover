@@ -386,3 +386,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: a página e a ficha não sugerem mais quem mede o elevador; quem faz o contato decide.
 
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: vídeo da Liftkap (`video/liftkap-v10`) logo abaixo do topo, vídeo à esquerda e texto à direita; mostra o preço de até 8 passageiros, trocar junto com a tabela. Dúvidas: "pontiagudos e cortantes".
+
+- 27/12 (publicado a pedido do cliente) — slogan "Aqui seu Tapete ou Capacho dura muito mais." em `/piizu/` (faltava o "Aqui"); `/site/` já estava assim.
