@@ -859,7 +859,7 @@ main.hero h1,.qd-leg,.lk h2{text-wrap:balance}
   main.hero .hero-dif2{max-width:none}
   .lk-fotos .qd-leg{font-size:1.02rem!important;padding:9px 8px!important;white-space:nowrap}
   .lk-fotos .qd-leg em{display:inline}
-  section.lk{padding:38px 0!important;scroll-margin-top:62px}
+  section.lk{padding:38px 0!important;scroll-margin-top:0}
   .ad img{height:clamp(400px,calc(100svh - 190px),590px);aspect-ratio:auto}
   .ad .ad-d{height:100%}
   .lk-u img{height:clamp(280px,calc(100svh - 300px),470px);aspect-ratio:auto}
@@ -878,6 +878,38 @@ main.hero h1,.qd-leg,.lk h2{text-wrap:balance}
 footer{padding:38px 0 26px}
 @media(max-width:860px){:root{--sec-y:28px!important}main.hero{padding-bottom:28px!important}section.lk{padding:28px 0!important}.lk-u{margin-top:22px}}
 @media(min-width:861px){.fab img{max-height:330px;object-fit:cover}}
+/* vídeo da Liftkap, logo abaixo do topo; só baixa quando aparece na tela (igual ao da grama e ao do Playkap) */
+#video{background:var(--graf);color:#fff}
+.gn-v{border-radius:14px;overflow:hidden;background:#1F1813;box-shadow:0 10px 28px rgba(31,24,19,.28)}
+.gn-q{position:relative}
+.gn-v video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;cursor:pointer}
+.gn-v .gn-b{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;border:0;background:#1F1813;color:#fff;font-size:1rem;font-weight:500;cursor:pointer}
+.gn-v .gn-b:hover{background:#000}.gn-v button:focus-visible{outline:3px solid #F4B81C;outline-offset:-4px}
+.gn-v .gn-b.sem{background:#F4B81C;color:#1F1813;font-size:1.12rem;font-weight:700;min-height:56px}.gn-v .gn-b.sem:hover{background:#fff}.gn-v .gn-b.sem:focus-visible{outline-color:#1F1813}
+.gn-b .off,.gn-b.sem .on{display:none}.gn-b.sem .off{display:inline}
+/* play grande no meio: aparece sempre que o vídeo está parado */
+.gn-play{position:absolute;inset:0;width:100%;padding:0;border:0;background:rgba(31,24,19,.18);color:#fff;cursor:pointer;display:grid;place-content:start center;justify-items:center;gap:14px;padding-top:44%}
+.gn-play[hidden]{display:none}
+.gn-play i{position:relative;width:104px;height:104px;border-radius:50%;background:var(--lar);border:4px solid #fff;display:grid;place-items:center;box-shadow:0 6px 26px rgba(0,0,0,.5);transition:background .2s}
+.gn-play:hover i{background:var(--lar2)}
+.gn-play i svg{width:46px;height:46px;margin-left:8px}
+.gn-play b{background:#fff;color:#1F1813;border-radius:999px;padding:9px 22px;font-size:1.2rem;line-height:1.2;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:no-preference){
+  .gn-play i:before{content:"";position:absolute;inset:-4px;border-radius:50%;border:4px solid #fff;animation:gnp 1.8s ease-out infinite}
+  @keyframes gnp{from{transform:scale(1);opacity:.8}to{transform:scale(1.45);opacity:0}}
+}
+.lk-vd{display:grid;grid-template-columns:auto minmax(0,500px);gap:56px;align-items:center;justify-content:center}
+.lk-vd h2{color:#fff;text-align:left}.lk-vd h2 em{color:#F0B48A}.lk-vd h2 .so-cel{display:block}
+.lk-vd ul{list-style:none;display:grid;gap:12px;margin-top:20px}
+.lk-vd li{padding-left:16px;border-left:3px solid #F0B48A;line-height:1.45;font-weight:400}.lk-vd li b{display:block;font-weight:600}
+.lk-vb{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px}
+.lk-vb a:last-child{color:#fff;text-decoration:underline;text-underline-offset:4px}
+@media(hover:hover) and (pointer:fine){.lk-vd h2 .so-cel{display:none}}
+@media(min-width:861px){
+  .lk-vd .gn-v{width:calc(clamp(330px,calc(100svh - 192px),610px) * .8)}
+  .lk-vd .gn-b,.lk-vd .gn-b.sem{min-height:46px;font-size:1rem}
+}
+@media(max-width:860px){.lk-vd{grid-template-columns:minmax(0,1fr);gap:20px}.lk-vd .lk-vx{display:contents}.lk-vd h2{order:-1;text-align:center}.lk-vd ul{margin-top:0}.lk-vb{margin-top:0;justify-content:center}}
 </style>
 <!-- Dados do produto para a busca do Google: trocar junto com a tabela de preços. -->
 <script type="application/ld+json">
@@ -1023,6 +1055,24 @@ function piizuLead(extra){
     </div>
   </div>
 </main>
+
+<!-- ===== VÍDEO (mostra o preço de até 8 passageiros: trocar junto com a tabela; vídeo novo = nome de arquivo novo) ===== -->
+<section id="video" class="lk" aria-label="Vídeo da capa de elevador Liftkap">
+  <div class="wrap lk-vd">
+    <div class="gn-v"><div class="gn-q"><video data-base="video/liftkap-v10" muted loop playsinline preload="none" poster="video/liftkap-v10-capa.webp" width="720" height="900" aria-label="Vídeo: os testes do fogo e da tesoura, a colocação e a capa Liftkap pronta no elevador"></video>
+      <button type="button" class="gn-play" aria-label="Assistir ao vídeo da capa Liftkap, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
+      <button type="button" class="gn-b sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
+    <div class="lk-vx">
+      <h2 class="fr">Veja a Liftkap <em>posta à prova.</em> <span class="so-cel">Dê o play.</span></h2>
+      <ul>
+        <li><b>Teste do fogo e teste da tesoura</b>A capa Kapazi e uma capa concorrente, lado a lado.</li>
+        <li><b>Colocação</b>A manta se desenrola e veste a parede do elevador.</li>
+        <li><b>Mudança ou obra</b>O elevador de serviço protegido, na cor grafite.</li>
+      </ul>
+      <div class="lk-vb"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20da%20capa%20de%20elevador%20Liftkap%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#precos">Ver todos os preços</a></div>
+    </div>
+  </div>
+</section>
 
 <!-- ===== SEM CAPA E COM CAPA ===== -->
 <section id="protege" class="lk" aria-label="O que a capa protege">
@@ -1195,7 +1245,7 @@ function piizuLead(extra){
         </details>
         <details class="oi">
           <summary><h5><i>06</i><span>Ela aguenta móvel e entulho?</span></h5></summary>
-          <p>É de nylon de alta resistência, com 10 mm, e protege as paredes contra riscos e amassados causados por móveis e objetos pontiagudos.</p>
+          <p>É de nylon de alta resistência, com 10 mm, e protege as paredes contra riscos e amassados causados por móveis e por objetos pontiagudos e cortantes.</p>
         </details>
         <details class="oi">
           <summary><h5><i>07</i><span>Pega fogo com facilidade?</span></h5></summary>
@@ -1455,6 +1505,53 @@ var FOTOS_TOPO = [
 var ad = document.querySelector('.ad');
 ad.querySelector('input').addEventListener('input', function(){ ad.style.setProperty('--x', this.value + '%'); });
 
+/* ===== Vídeo da Liftkap: no computador começa sozinho e mudo quando aparece na tela =====
+   No celular fica a capa com o play grande e só começa no toque. No computador, o play aparece se o navegador segurar o vídeo.
+   O play começa do início e com som; depois disso, só continua de onde parou. */
+[].forEach.call(document.querySelectorAll('.gn-v'), function(cx, i, todos){
+  var v = cx.querySelector('video'), bp = cx.querySelector('.gn-play'), bs = cx.querySelector('.gn-b');
+  var base = v.dataset.base, ua = navigator.userAgent, parado = false, ouviu = false;
+  var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
+  var cel = /Android|iPhone|iPad|Mobile/.test(ua) || matchMedia('(pointer: coarse)').matches;
+  function toca(){
+    if(!v.firstChild) (safari ? [['/lista.m3u8','application/vnd.apple.mpegurl'],['.mp4','video/mp4']] : [['.mp4','video/mp4']]).forEach(function(f){
+      var o = document.createElement('source'); o.src = base + f[0]; o.type = f[1]; v.appendChild(o);
+    });
+    var p = v.play(); if(p && p.catch) p.catch(function(){ bp.hidden = false; barra(); });
+  }
+  function comSom(){
+    parado = false;
+    if(!ouviu){ ouviu = true; if(v.currentTime) v.currentTime = 0; }
+    v.muted = false; toca();
+  }
+  function barra(){
+    bs.className = 'gn-b' + (v.muted ? ' sem' : '');
+    bs.querySelector('span').textContent = !v.muted ? 'Desligar o som' : bp.hidden ? 'Ligar o som' : 'Assistir com som';
+  }
+  bp.addEventListener('click', comSom);
+  bs.addEventListener('click', function(){
+    if(!v.muted) v.muted = true;
+    else if(!bp.hidden) comSom();
+    else { ouviu = true; v.muted = false; }
+  });
+  v.addEventListener('click', function(){ parado = true; v.pause(); });
+  /* um som por vez: quando este toca com som, o outro cala (no celular, para) */
+  function sozinho(){
+    if(v.muted || v.paused) return;
+    [].forEach.call(todos, function(o){ var w = o.querySelector('video'); if(w !== v && !w.muted){ if(cel) w.pause(); else w.muted = true; } });
+  }
+  v.addEventListener('volumechange', function(){ sozinho(); barra(); });
+  /* o play só some quando o vídeo anda de verdade */
+  v.addEventListener('playing', function(){ sozinho(); bp.hidden = true; barra(); });
+  v.addEventListener('pause', function(){ bp.hidden = false; barra(); });
+  if(cel || matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
+  /* no celular toca uma vez e volta para a capa */
+  if(cel){ v.loop = false; v.addEventListener('ended', function(){ v.replaceChildren(); v.load(); ouviu = false; v.muted = true; bp.hidden = false; barra(); }); }
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){
+    if(!es[es.length-1].isIntersecting){ v.pause(); if(cel) parado = true; } else if(!parado) toca();
+  },{threshold:.25}).observe(v);
+  barra();
+});
 /* visualizador de fotos: zoom + setas */
 var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbSt = document.getElementById('lbSt'), lbCap = document.getElementById('lbCap');
 var FOTOS = [], fi = 0, zoom = 1, px = 0, py = 0, ultimoFoco = null;
