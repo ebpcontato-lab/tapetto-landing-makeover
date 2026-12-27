@@ -26,9 +26,11 @@
   ];
   var INDICA = 'Quero uma indicação';
   /* mesmas medidas e preços da seção Promoção de Verão */
-  var PROMO = {'60x40':89, '80x40':118, '80x60':178, '120x60':267, '140x80':415};
+  var PROMO = {'60x40':89, '80x40':118, '80x60':178, '100x60':222, '120x60':267, '100x80':296, '140x80':415};
   var LOCAIS = [
     ['Comércio ou empresa','Empresa ou comércio','come'], ['Condomínio','Condomínio','cond'],
+    /* o cadastro só aceita os quatro lugares antigos: o nome certo vai na mensagem e nos detalhes */
+    ['Hospital ou clínica','Empresa ou comércio','come'],
     ['Casa ou apartamento','Minha casa ou apartamento','resi'], ['Escola ou creche','Creche ou escola','esco']
   ];
   var TIPOS = ['image/png','image/jpeg','image/webp','application/pdf'], LIMITE = 5 * 1024 * 1024;
@@ -96,7 +98,7 @@
             (l.foto ? '<img src="' + IMG + l.foto + '" alt="" loading="lazy">' : '<span class="mtd-sf" style="background:' + l.cor + '"></span>') +
             '<b>' + h(c.nome) + '</b><small>' + h(l.txt) + '</small></button>';
         }).join('') +
-        '<button type="button" class="mtd-c txt' + on(S.linha === NAO_SEI) + '" data-linha=""><b>Não sei, quero uma indicação</b><small>A gente indica o ideal para o seu acesso: loja, condomínio, escola, igreja ou escritório.</small></button></div>';
+        '<button type="button" class="mtd-c txt' + on(S.linha === NAO_SEI) + '" data-linha=""><b>Não sei, quero uma indicação</b><small>A gente indica o ideal para o seu acesso: loja, condomínio, hospital, clínica, escola, igreja ou escritório.</small></button></div>';
     },
     cor: function(){
       var c = S.linha === NAO_SEI ? cartela('vinil-gold') : S.linha;
@@ -133,7 +135,7 @@
         '<label class="mtd-up">' + (urlLogo ? '<img src="' + urlLogo + '" alt="">' : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5l5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>') +
         '<span>' + (S.logo ? 'Logo escolhido. Toque para trocar.<small>' + h(S.logo.name) + '</small>' : 'Anexar o meu logo<small>Foto ou arquivo: JPG, PNG, WEBP ou PDF, até 5 MB</small>') + '</span><input type="file" accept="' + TIPOS.join(',') + '"></label><p class="mtd-av" role="status"></p>' +
         '<h3>Texto do Tapete</h3><textarea data-c="texto" aria-label="Texto do Tapete" maxlength="300" placeholder="Ex.: Padaria do João, Bem-vindo">' + h(S.texto) + '</textarea>' +
-        '<h3>Ou escolha</h3><div class="mtd-ch"><button type="button" class="' + on(S.logoDepois) + '" data-arte="depois">Mando o logo pelo WhatsApp</button><button type="button" class="' + on(S.liso) + '" data-arte="liso">Quero liso, sem logo</button></div>';
+        '<h3>Ou escolha</h3><div class="mtd-ch"><button type="button" class="' + on(S.logoDepois) + '" data-arte="depois">Envio o logo pelo WhatsApp</button><button type="button" class="' + on(S.liso) + '" data-arte="liso">Quero liso, sem logo</button></div>';
     },
     dados: function(){
       return titulo('Para quem é o orçamento?', 'O bairro ajuda a calcular o frete.') +
@@ -305,7 +307,7 @@
     tiraLogo(); S.liso = false; S.logoDepois = !!ruim;
     if(!ruim){ S.logo = f; if(f.type !== 'application/pdf') urlLogo = URL.createObjectURL(f); }
     desenha();
-    if(ruim) aviso(ruim + ' Sem problema: já marcamos para você mandar pelo WhatsApp.');
+    if(ruim) aviso(ruim + ' Sem problema: já marcamos para você enviar pelo WhatsApp.');
   }
 
   /* ---------- envio ---------- */
@@ -355,9 +357,9 @@
         if(local) D.push(['Para onde é', local[0]]);
         var txt = function(X){ return X.map(function(x){ return x[0] + ': ' + x[1]; }).join('\n'); };
         return {
-          msg: 'Olá! Montei o meu Tapete no site da pii-zü e quero um orçamento.\n\n' + txt(L.concat(D)),
+          msg: 'Olá! Montei o meu Tapete na página de tapetes da pii-zü Pisos e quero um orçamento.\n\n' + txt(L.concat(D)),
           payload: {name:S.nome.trim(), phone:S.fone.trim(), city:S.bairro.trim(), place:local ? local[1] : 'Empresa ou comércio', timeframe:'Sem data definida',
-            details:('Montado no site.\n' + (local ? '' : 'Local não informado.\n') + txt(L)).slice(0, 2000), solution:local ? local[2] : 'come', material:'per', product:'tapete'}
+            details:('Montado no site.\n' + (local ? 'Para onde é: ' + local[0] + '.\n' : 'Local não informado.\n') + txt(L)).slice(0, 2000), solution:local ? local[2] : 'come', material:'per', product:'tapete'}
         };
       }
     });
