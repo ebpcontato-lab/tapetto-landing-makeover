@@ -380,3 +380,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: saiu em definitivo a foto do canto da cabine; carrossel com 16.
 
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: o cliente informa o número de passageiros e o CEP; fora do Rio e Grande Rio, o solicitante envia as dimensões de cada lado, medidas por um profissional, pelo síndico ou pelo responsável do prédio (página e ficha).
+
+- 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: slogan "A proteção do seu elevador de serviço em nossas mãos".
