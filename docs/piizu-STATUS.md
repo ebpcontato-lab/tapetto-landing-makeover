@@ -374,3 +374,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: a primeira faixa passa a "até 8 passageiros" (nunca "de 4", duplo sentido), também na mensagem do WhatsApp.
 
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: pagamento sem parcela mínima, "Como funciona" só com o número de passageiros, sem "treinado pelos engenheiros", parte da borda com fundo claro e lupas, teto da foto "Dia a dia" mais escuro, textos de piso trocados por elevador. Quadro de outros produtos: cartão do Playkap com playground (`?v=5`).
+
+- 26/12, 21h30 (publicado a pedido do cliente) — `/grama-sintetica/`: título da abertura termina em "por muitos anos" (era "por muito mais anos").
