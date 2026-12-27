@@ -392,3 +392,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 27/12, 11h (publicado a pedido do cliente) — `/grama-sintetica/`: frete grátis e visita técnica saem do texto da abertura e dão lugar a benefícios da grama (verde o ano todo, sem poda, fibras macias, antiderrapante, proteção UV). Seguem iguais em "Entrega e instalação", nas dúvidas e no orçamento.
 
 - 27/12, 11h (publicado com ok do cliente) — `/piizu/`: Promoção de Verão com 100x60 (R$ 222) e 100x80 (R$ 296), na seção e no "Monte o seu Tapete". As duas listas precisam ser iguais (há teste).
+
+- 27/12, 11h30 (publicado com ok do cliente) — `/piizu/#tapete-liso`: entra 100x60 por R$ 149,90; são 14 dimensões. O vídeo segue com as 13 de antes.
