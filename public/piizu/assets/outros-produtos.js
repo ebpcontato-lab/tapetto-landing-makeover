@@ -11,7 +11,7 @@ var PRODUTOS = [
   {id:'tapetes', url:'/piizu/',           foto:'tapetes', alt:'Tapete personalizado vinho com o logo da DentalUni na recepção', nome:'Tapetes e Capachos personalizados', texto:'Com a sua marca, para o seu negócio e condomínio.', botao:'Conheça os Tapetes'},
   {id:'grama',   url:'/grama-sintetica/', foto:'grama',   alt:'Grama sintética em volta da piscina',                            nome:'Grama sintética Kapazi',             texto:'Para quintais, piscinas, áreas kids, campo e quadra.', botao:'Conheça as gramas'},
   {id:'playkap', url:'/playkap/',         foto:'playkap', alt:'Quadra poliesportiva com piso Playkap amarelo e azul',           nome:'Piso modular Playkap Kapazi',        texto:'Para quadras poliesportivas, playgrounds e áreas kids.', botao:'Conheça o Playkap'},
-  {id:'liftkap', url:'/capa-de-elevador/', foto:'liftkap', alt:'Cabine de elevador com a capa Liftkap grafite nas paredes',      nome:'Capa de elevador Liftkap Kapazi',   texto:'Para condomínios, hospitais, clínicas e empresas.', botao:'Conheça a Liftkap'}
+  {id:'liftkap', url:'/capa-de-elevador/', foto:'liftkap-v2', alt:'Cabine de elevador com a capa Liftkap grafite nas paredes',      nome:'Capa de elevador Liftkap Kapazi',   texto:'Para condomínios, hospitais, clínicas e empresas.', botao:'Conheça a Liftkap'}
 ];
 var q = document.getElementById('outros-produtos');
 if(!q) return;
