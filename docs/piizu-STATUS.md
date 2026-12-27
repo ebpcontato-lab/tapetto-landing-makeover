@@ -372,3 +372,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: fala com todo prédio que usa capa, não só condomínio ("elevador de serviço do seu prédio" e uma linha de públicos no topo; opções novas em "Para onde é", gravadas como "Empresa ou comércio" e com o nome certo nos detalhes).
 
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: a primeira faixa passa a "até 8 passageiros" (nunca "de 4", duplo sentido), também na mensagem do WhatsApp.
+
+- 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: pagamento sem parcela mínima, "Como funciona" só com o número de passageiros, sem "treinado pelos engenheiros", parte da borda com fundo claro e lupas, teto da foto "Dia a dia" mais escuro, textos de piso trocados por elevador. Quadro de outros produtos: cartão do Playkap com playground (`?v=5`).
