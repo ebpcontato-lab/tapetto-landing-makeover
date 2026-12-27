@@ -6,6 +6,7 @@ const PAGES: Record<string, string> = {
   'grama-sintetica': 'página de grama sintética',
   playkap: 'página do Playkap',
   'capa-de-elevador': 'página da capa de elevador Liftkap',
+  'pisos-area-molhada': 'página de pisos de área molhada',
   catalogo: 'Catálogo Linha Home',
   site: 'página principal',
   condominios: 'página de condomínios',
