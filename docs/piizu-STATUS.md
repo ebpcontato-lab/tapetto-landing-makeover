@@ -394,3 +394,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 27/12, 11h (publicado com ok do cliente) — `/piizu/`: Promoção de Verão com 100x60 (R$ 222) e 100x80 (R$ 296), na seção e no "Monte o seu Tapete". As duas listas precisam ser iguais (há teste).
 
 - 27/12, 11h30 (publicado com ok do cliente) — `/piizu/#tapete-liso`: entra 100x60 por R$ 149,90; são 14 dimensões. O vídeo segue com as 13 de antes.
+
+- 27/12 (publicado a pedido do cliente) — termo único "a maior fábrica de tapetes personalizados da América Latina" (nunca "maior fabricante"). Trocado na legenda da foto da indústria em `/capa-de-elevador/`; as outras páginas já estavam certas.
