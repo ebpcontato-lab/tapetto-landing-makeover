@@ -388,3 +388,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: vídeo da Liftkap (`video/liftkap-v10`) logo abaixo do topo, vídeo à esquerda e texto à direita; mostra o preço de até 8 passageiros, trocar junto com a tabela. Dúvidas: "pontiagudos e cortantes".
 
 - 27/12 (publicado a pedido do cliente) — slogan "Aqui seu Tapete ou Capacho dura muito mais." em `/piizu/` (faltava o "Aqui"); `/site/` já estava assim.
+
+- 27/12, 11h (publicado a pedido do cliente) — `/grama-sintetica/`: frete grátis e visita técnica saem do texto da abertura e dão lugar a benefícios da grama (verde o ano todo, sem poda, fibras macias, antiderrapante, proteção UV). Seguem iguais em "Entrega e instalação", nas dúvidas e no orçamento.
