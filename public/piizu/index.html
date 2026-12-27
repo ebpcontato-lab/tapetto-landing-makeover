@@ -1653,7 +1653,7 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 .tl-s{color:var(--tx);font-weight:400;line-height:1.45}
 .tl-n{margin:14px 0 8px;font-weight:500;color:var(--tinta);line-height:1.4}.tl-n b{color:var(--lar);font-weight:600}
 .tl-n span{display:block;font-weight:400}
-.tl-t li:last-child{grid-column:1/-1;justify-content:center;gap:0 14px}
+.tl-t li:nth-last-child(-n+2){grid-column:span 2;justify-content:center;gap:0 14px}
 .tl-c{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}
 .tl-c button{aspect-ratio:1;border:1px solid rgba(31,24,19,.22);border-radius:8px;padding:0;cursor:pointer;background:url(assets/img/cores-liso.webp) calc(var(--i)*100%/22) 0/2300% 100% no-repeat}
 .tl-c button[aria-pressed=true]{box-shadow:0 0 0 2px var(--bg2),0 0 0 4px var(--lar)}
@@ -1678,6 +1678,7 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .tl-b{margin-top:0}
   .tl-t ul{grid-template-columns:1fr 1fr;gap:6px}
   .tl-t li{padding:7px 12px}
+  .tl-t li:nth-last-child(-n+2){grid-column:auto;justify-content:space-between;gap:0 8px}
 }
 @media(max-width:360px){#promocao .vr-d .pv-g a{gap:10px;padding:7px 12px}}
 /* sete dimensões: em janela baixa, linhas mais juntas para o botão caber na mesma tela */
@@ -2065,6 +2066,7 @@ function piizuLead(extra){
         <li><span>80x40 cm</span><b>R$&nbsp;79,90</b></li>
         <li><span>80x60 cm</span><b>R$&nbsp;119,90</b></li>
         <li><span>100x40 cm</span><b>R$&nbsp;99,90</b></li>
+        <li><span>100x60 cm</span><b>R$&nbsp;149,90</b></li>
         <li><span>120x60 cm</span><b>R$&nbsp;179,90</b></li>
         <li><span>120x80 cm</span><b>R$&nbsp;239,90</b></li>
         <li><span>140x60 cm</span><b>R$&nbsp;199,90</b></li>
