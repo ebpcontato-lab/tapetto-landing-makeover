@@ -26,6 +26,10 @@ describe('Elevator cover (Liftkap) page', () => {
     expect(Math.max(...prices)).toBe(Number(offers.highPrice));
   });
 
+  it('never says "de 4" (double meaning the client asked to avoid)', () => {
+    expect(html.replace(/%20/g, ' ')).not.toMatch(/\bde 4\b/);
+  });
+
   it('only references images that exist', () => {
     const files = new Set([...html.matchAll(/["'](img\/[\w./-]+\.(?:webp|jpg))["']/g)].map((m) => m[1]));
     expect(files.size).toBeGreaterThan(15);

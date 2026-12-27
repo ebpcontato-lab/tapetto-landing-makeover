@@ -370,3 +370,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: carrossel do topo com 17 fotos, abrindo com a cabine de canto; foto do dia a dia com a luz mais clara; destaque do acabamento em viés; colocação primeiro na parte da fixação; "produzida somente sob medida, mas você pode solicitar seu orçamento informando o número de passageiros" no topo, nos preços e nas dúvidas. Quadro de outros produtos: foto nova da Liftkap (`outros-produtos.js?v=3`).
 
 - 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: fala com todo prédio que usa capa, não só condomínio ("elevador de serviço do seu prédio" e uma linha de públicos no topo; opções novas em "Para onde é", gravadas como "Empresa ou comércio" e com o nome certo nos detalhes).
+
+- 26/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: a primeira faixa passa a "até 8 passageiros" (nunca "de 4", duplo sentido), também na mensagem do WhatsApp.
