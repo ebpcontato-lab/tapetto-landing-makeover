@@ -26,7 +26,7 @@
   ];
   var INDICA = 'Quero uma indicação';
   /* mesmas medidas e preços da seção Promoção de Verão */
-  var PROMO = {'60x40':89, '80x40':118, '80x60':178, '120x60':267, '140x80':415};
+  var PROMO = {'60x40':89, '80x40':118, '80x60':178, '100x60':222, '120x60':267, '100x80':296, '140x80':415};
   var LOCAIS = [
     ['Comércio ou empresa','Empresa ou comércio','come'], ['Condomínio','Condomínio','cond'],
     /* o cadastro só aceita os quatro lugares antigos: o nome certo vai na mensagem e nos detalhes */
