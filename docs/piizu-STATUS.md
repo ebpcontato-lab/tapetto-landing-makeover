@@ -447,3 +447,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: vídeo do Acquakap refeito (`video/acquakap-encaixe-v6`), com a placa mais alta e os pinos à mostra em toda a borda, conforme a foto do kit da Kapazi (10 mm no site da loja).
 
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: os carrosséis ficam só com fotos do piso instalado; recortes, peças e embalagens foram para a seção nova "O produto de perto" (`#de-perto`). Botões de cor embaixo dos vídeos: S-Kap (bege e cinza), W-Kap (cinza) e H-Kap (bege). A primeira foto de cada quadro não repete a cor do vídeo de cima no S-Kap nem no Acquakap.
+
+- 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: Deck Modular passa a mostrar só o modelo atual, com garras em volta (confirmado pela Kapazi, o da placa cinza). Saíram da página as imagens do modelo com argolas (`deck-*-catalogo`, `trama-deck-*-catalogo`); os arquivos continuam na pasta. Foto do jardim no marrom desse modelo (`deck-marrom-jardim-v2`, imagem ilustrativa). H-Kap ganhou o vídeo em cinza.
