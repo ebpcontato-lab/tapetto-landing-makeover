@@ -443,3 +443,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: piscinas variadas. S-Kap (`video/skap-rolo-v2`) e Acquakap (`video/acquakap-encaixe-v4`) em piscinas novas, e as fotos de piscina deixaram de se repetir entre o carrossel do topo e os dos modelos. Regra: cada vídeo ou arte com a sua própria piscina.
 
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: um vídeo por piso. S-Kap (`video/skap-trama-v3`), W-Kap (`video/wkap-trama-v1`, novo) e H-Kap (`video/hkap-trama-v1`, novo) abrem com a trama de perto, na mesma câmera, e depois o rolo no seu ambiente (duas piscinas e um vestiário). Acquakap (`video/acquakap-encaixe-v5`) mostra os pinos entrando nas argolas. Legenda "Simulação" em todos. O Deck Modular espera a Kapazi confirmar o modelo de encaixe.
+
+- 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: vídeo do Acquakap refeito (`video/acquakap-encaixe-v6`), com a placa mais alta e os pinos à mostra em toda a borda, conforme a foto do kit da Kapazi (10 mm no site da loja).
