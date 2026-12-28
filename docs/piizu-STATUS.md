@@ -420,3 +420,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (publicado, pedido do cliente) — `/capa-de-elevador/`: ordem nova das 16 fotos do topo, para as parecidas não ficarem perto uma da outra. Nenhuma saiu.
 
 - 28/12, 1h10 (publicado a pedido do cliente) — quadro "Já conhece as nossas outras linhas de atuação?": o slogan embaixo do título passa a ser "pii-zü Pisos: seu piso em nossas mãos", numa linha só, também no celular. `/piizu/` recebe o mesmo depois de 30/12.
+- 28/12 (publicado, pedido do cliente) — `/capa-de-elevador/`: a cabine com corrimão e a de teto escuro também passam para o grafite real, só na capa.
