@@ -2,7 +2,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { PRODUCTS, SOLUTIONS } from '../lib/quote-schema';
 
-const html = readFileSync('public/pisos-area-molhada/index.html', 'utf8');
+const html = readFileSync('public/pisos-areas-molhadas/index.html', 'utf8');
 
 describe('Wet-area flooring page', () => {
   it('carries the shared Google tag and Meta Pixel', () => {
@@ -33,6 +33,6 @@ describe('Wet-area flooring page', () => {
   it('only references images that exist', () => {
     const files = new Set([...html.matchAll(/["'](img\/[\w./-]+\.(?:webp|jpg))["']/g)].map((m) => m[1]));
     expect(files.size).toBeGreaterThan(30);
-    for (const f of files) expect(existsSync(`public/pisos-area-molhada/${f}`), f).toBe(true);
+    for (const f of files) expect(existsSync(`public/pisos-areas-molhadas/${f}`), f).toBe(true);
   });
 });

@@ -48,8 +48,21 @@ function isH3SwallowedErrorBody(body: string): boolean {
 // memorize it, and only one address holds the content for Google.
 const SHORT_LINKS: Record<string, string> = { "/tapetes": "/piizu/" };
 
+// Pages that changed address for good. The rest of the path is kept, so images
+// asked for by an already open page still load.
+const MOVED_PAGES: Record<string, string> = { "/pisos-area-molhada": "/pisos-areas-molhadas" };
+
+function movedPageRedirect(url: URL): Response | undefined {
+  const [, from, rest] = url.pathname.match(/^(\/[^/]+)(\/.*)?$/) ?? [];
+  const to = from && MOVED_PAGES[from.toLowerCase()];
+  if (!to) return undefined;
+  return new Response(null, { status: 301, headers: { location: to + (rest ?? "/") + url.search } });
+}
+
 function shortLinkRedirect(request: Request): Response | undefined {
   const url = new URL(request.url);
+  const moved = movedPageRedirect(url);
+  if (moved) return moved;
   const target = SHORT_LINKS[url.pathname.toLowerCase().replace(/\/+$/, "")];
   if (!target) return undefined;
   // Keep the query string: ad and campaign tags (gclid, utm_*) must survive.
