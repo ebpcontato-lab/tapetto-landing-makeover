@@ -415,3 +415,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 
 - 28/12 (publicado a pedido do cliente) — quadro "Já conhece as nossas outras linhas de atuação?": o slogan embaixo do título passa a ser "Seu piso em nossas mãos", sozinho na linha. No rodapé de grama, Playkap e áreas molhadas fica só "Soluções para pisos", para não repetir. `/piizu/` recebe o mesmo depois de 30/12.
 - 28/12 (publicado, escolha do cliente) — `/capa-de-elevador/`: logo da pii-zü em laranja com letras grafite no topo, no orçamento, no rodapé, na ficha em PDF e na imagem do link compartilhado. As outras páginas não mudam.
+- 28/12 (publicado, escolha do cliente) — `/capa-de-elevador/`: no carrossel do topo, a cabine inteira de 9 pessoas e o visor do andar entram no lugar da amostra com ilhós e da trama de perto (capa passada para grafite).
