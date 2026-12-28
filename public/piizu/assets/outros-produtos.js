@@ -4,15 +4,18 @@
    Página nova no ar: acrescentar UMA linha aqui, com duas fotos em img/outros/
    (nome-768x576.webp para o computador e nome-480x600.webp, em pé, para o celular), e
    aumentar o ?v= deste arquivo nas páginas. Nunca pôr produto cuja página não está no ar.
-   Fotos vizinhas não podem ter a mesma cor dominante. */
+   Fotos vizinhas não podem ter a mesma cor dominante. A ordem da lista já cuida disso em
+   todas as páginas: grama nunca ao lado de áreas molhadas nem do Playkap (verde), e Liftkap
+   nunca ao lado de áreas molhadas (cinza). Ao mudar a ordem, conferir cada página. */
 (function(){
 'use strict';
 var PRODUTOS = [
   {id:'tapetes', url:'/piizu/',           foto:'tapetes', alt:'Tapete personalizado vinho com o logo da DentalUni na recepção', nome:'Tapetes e Capachos personalizados', texto:'Com a sua marca, para o seu negócio e condomínio.', botao:'Conheça os Tapetes'},
   {id:'grama',   url:'/grama-sintetica/', foto:'grama',   alt:'Grama sintética em volta da piscina',                            nome:'Grama sintética Kapazi',             texto:'Para quintais, piscinas, áreas kids, campo e quadra.', botao:'Conheça as gramas'},
-  {id:'playkap', url:'/playkap/',         foto:'playkap-playground', alt:'Playground colorido com piso Playkap, escorregador e amarelinha', nome:'Piso modular Playkap Kapazi',        texto:'Para playgrounds, áreas kids e pátios de escolas e condomínios.', botao:'Conheça o Playkap'},
-  {id:'liftkap', url:'/capa-de-elevador/', foto:'liftkap-v2', alt:'Cabine de elevador com a capa Liftkap grafite nas paredes',      nome:'Capa de elevador Liftkap Kapazi',   texto:'Para condomínios, hospitais, clínicas e prédios corporativos.', botao:'Conheça a Liftkap'},
-  {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada', alt:'Piso S-Kap azul no entorno de uma piscina', nome:'Pisos para piscina e áreas molhadas Kapazi', texto:'Para entorno de piscina, vestiário, sauna e banheiro.', botao:'Conheça os pisos'}
+  {id:'liftkap', url:'/capa-de-elevador/', foto:'liftkap-v3', alt:'Cabine de elevador com a capa Liftkap grafite nas paredes',      nome:'Capa de elevador Liftkap Kapazi',   texto:'Para condomínios, hospitais, clínicas e prédios corporativos.', botao:'Conheça a Liftkap'},
+  {id:'catalogo', url:'/catalogo/',       foto:'catalogo', alt:'Capacho colorido na porta de uma casa', nome:'Catálogo Kapazi Linha Home', texto:'Para a entrada, a cozinha e o banheiro da sua casa.', botao:'Abra o catálogo'},
+  {id:'playkap', url:'/playkap/',         foto:'playkap-v3', alt:'Amarelinha colorida de mãos e pés no piso Playkap verde', nome:'Piso modular Playkap Kapazi',        texto:'Para playgrounds, áreas kids e pátios de escolas e condomínios.', botao:'Conheça o Playkap'},
+  {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada-v2', alt:'Piso vazado cinza na beira de uma piscina', nome:'Pisos para piscinas, saunas e demais áreas molhadas', texto:'Para entorno de piscina, vestiário, sauna e banheiro.', botao:'Conheça os pisos'}
 ];
 var q = document.getElementById('outros-produtos');
 if(!q) return;
@@ -23,7 +26,7 @@ q.innerHTML = '<div class="wrap"><h2>Conheça nossos <em>outros produtos</em></h
   PRODUTOS.filter(function(p){ return p.id !== q.getAttribute('data-pagina'); }).map(function(p){
     var f = '/piizu/assets/img/outros/' + p.foto;
     return '<a class="op-c" href="' + p.url + (insta ? '?utm_source=instagram' : '') + '">' +
-      '<div class="op-f"><picture><source media="(max-width:700px)" srcset="' + f + '-480x600.webp"><img src="' + f + '-768x576.webp" alt="' + p.alt + '" width="768" height="576" loading="lazy"></picture></div>' +
+      '<div class="op-f"><picture><source media="(max-width:999px)" srcset="' + f + '-480x600.webp"><img src="' + f + '-768x576.webp" alt="' + p.alt + '" width="768" height="576" loading="lazy"></picture></div>' +
       '<div class="op-t"><b>' + p.nome + '</b><span>' + p.texto + '</span><i>' + p.botao + '</i></div></a>';
   }).join('') + '</div></div>';
 })();
