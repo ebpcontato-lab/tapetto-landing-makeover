@@ -13,12 +13,20 @@
 .op-t b{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.3rem;line-height:1.2}
 .op-t span{margin:6px 0 14px;font-size:.95rem;line-height:1.5;color:#6B5F52}
 .op-t i{margin-top:auto;font-style:normal;font-weight:600;font-size:.95rem;color:#8A2A10;border-bottom:2px solid currentColor;padding-bottom:2px}
-/* quatro produtos: todos na mesma linha no computador */
-@media(min-width:1000px){.op-l:has(.op-c:nth-child(4)) .op-c{flex:0 1 calc(25% - 18px)}}
-@media(max-width:700px){
-  .op-l{flex-direction:column;gap:14px}
+/* no computador, todos os produtos na mesma linha */
+@media(min-width:1000px){
+  .op-l{flex-wrap:nowrap;gap:16px}
+  .op-c{flex:1 1 0;max-width:380px}
+  .op-t{padding:16px}
+  .op-t b{font-size:1.15rem}
+  .op-t span{font-size:.9rem}
+}
+/* no celular e no tablet, um embaixo do outro */
+@media(max-width:999px){
+  .op-l{flex-direction:column;gap:14px;max-width:560px;margin:0 auto}
   .op-c{flex:none;flex-direction:row}
-  .op-f{flex:0 0 42%;aspect-ratio:4/5;align-self:center;position:relative}
+  .op-f{flex:0 0 min(42%,200px);aspect-ratio:auto;position:relative}
+  .op-f::before{content:"";display:block;padding-top:125%}
   .op-f img{position:absolute;inset:0}
   .op-t{padding:14px}
   .op-t b{font-size:1.12rem}
