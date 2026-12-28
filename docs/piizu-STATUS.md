@@ -404,3 +404,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 27/12, 23h50 (publicado a pedido do cliente) — `/grama-sintetica/`: desconto progressivo no Pix passa a 3% de 2 a 4 rolos fechados e 5% a partir de 5, em todas as espessuras (saem 8%, 15% e 20%).
 
 - 28/12, 0h (publicado a pedido do cliente) — `/grama-sintetica/`: desconto progressivo no Pix, números finais: 5% com 3 e 4 rolos fechados e 10% a partir de 5, em todas as espessuras. Substitui a linha anterior.
+
+- 28/12, 0h05 (publicado a pedido do cliente) — `/grama-sintetica/`: tabela final do desconto no Pix, por rolo fechado, em todas as espessuras: 3 e 4 rolos, 5%; 5 a 7, 8%; 8 a 10, 12%; 11 ou mais, 15%. Substitui as anteriores.
