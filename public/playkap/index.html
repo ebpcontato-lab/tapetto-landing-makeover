@@ -849,6 +849,27 @@ section#cores{padding-top:0!important}
 .cf li:before{background:var(--rosa)}.the-game{display:inline-block;vertical-align:middle;background:var(--rosa);color:#fff;font:italic 800 .46em/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.5em .8em;border-radius:6px;transform:rotate(-3deg);white-space:nowrap;margin-left:.3em}
 #pkFim[hidden]{display:none!important}#cores h2{text-wrap:balance}
 .ft-slogans{border-left-color:var(--rosa)}footer .ft .ft-slogans p{color:var(--rosa)}
+/* 28/12: botão do WhatsApp da primeira dobra no amarelo do Playkap, com letra escura */
+.hero .hero-cta .b-lar{background:#FFC20E;color:#1F1813;font-weight:700;box-shadow:0 5px 16px rgba(150,100,0,.28)}
+.hero .hero-cta .b-lar:hover{background:#FFD23F}
+.hero .hero-cta .b-lar:focus-visible{outline:3px solid #1F1813;outline-offset:3px}
+@media(max-width:1060px){.pk-vg .pk-vt.cha{margin-bottom:6px}}
+/* 28/12: convite dos vídeos chama de longe: balão rosa apontando para o vídeo (a voz) e a mão acenando (o gesto).
+   A mão acena por uns 4 s cada vez que o convite aparece na tela; parada para quem desliga as animações */
+.pk-vt.cha,.gr-us .us-vi .pk-vt.cha{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;background:var(--rosa);color:#fff;font-family:Inter,system-ui,sans-serif;font-weight:800;font-size:1.32rem;line-height:1.22;letter-spacing:-.01em;text-align:left;text-wrap:balance;border-radius:14px;padding:14px 18px;margin:0 0 20px;box-shadow:0 6px 18px rgba(179,42,124,.32)}
+.pk-vt.cha:after{content:"";position:absolute;left:50%;bottom:-11px;margin-left:-13px;border:13px solid transparent;border-bottom:0;border-top-color:var(--rosa)}
+.pk-vt.cha em{font-style:normal;color:#FFDF5E}
+.cha-m{flex:none;font-size:2.3rem;line-height:1;transform-origin:70% 80%}
+@media(prefers-reduced-motion:no-preference){
+  .cha.on{animation:chaP .5s ease-out}.cha.on .cha-m{animation:chaM 1.05s ease-in-out .3s 4}
+  @keyframes chaP{0%{transform:scale(.94)}60%{transform:scale(1.03)}100%{transform:none}}
+  @keyframes chaM{0%,60%,100%{transform:rotate(0)}10%,30%,50%{transform:rotate(20deg)}20%,40%{transform:rotate(-14deg)}}
+}
+@media(min-width:1061px){
+  .us-vi .pk-vt.cha{display:none!important}
+  .pk-vg .pk-vt.cha{justify-self:start;justify-content:flex-start;font-size:clamp(1.25rem,1.9vw,1.75rem);margin:0}
+  .pk-vg .pk-vt.cha:after{left:-11px;bottom:auto;top:50%;margin:-13px 0 0;border:13px solid transparent;border-left:0;border-right-color:var(--rosa)}
+}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:860px){.gr-us h3.us-cor{font-size:1.45rem}}
 @media(max-width:1060px){.db+.db{margin-top:28px}}
@@ -1154,7 +1175,7 @@ function piizuLead(extra){
         <button type="button" class="seta dir" aria-label="Próxima foto de playgrounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
       </div><h3 class="fr us-cor">Playgrounds</h3><p>O piso recebe os brinquedos e vira brincadeira também.</p></li>
-      <li class="us-vi"><p class="fr pk-vt">Veja um playground ganhando cor. <em class="nw">Dê o play.</em></p><div class="gn-v pk-v us-v"><div class="gn-q"><video data-base="video/playkap-playground-v3" id="gnV2" muted loop playsinline preload="none" poster="video/playkap-playground-v3-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam no piso antigo de um playground"></video>
+      <li class="us-vi"><p class="fr pk-vt cha"><span class="cha-m" aria-hidden="true">👋</span><span>Veja um playground ganhando cor. <em class="nw">Dê o play.</em></span></p><div class="gn-v pk-v us-v"><div class="gn-q"><video data-base="video/playkap-playground-v3" id="gnV2" muted loop playsinline preload="none" poster="video/playkap-playground-v3-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam no piso antigo de um playground"></video>
       <button type="button" class="gn-play" aria-label="Assistir ao vídeo do playground com Playkap, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
       <button type="button" class="gn-b sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div></li>
     </ul>
@@ -1168,7 +1189,7 @@ function piizuLead(extra){
         <button type="button" class="seta dir" aria-label="Próxima foto de escolas e creches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
       </div><h3 class="fr us-cor">Escolas e creches</h3><p>Amarelinha, letras, números e pista de corrida: várias brincadeiras no mesmo piso.</p></li>
-      <li class="us-vi"><p class="fr pk-vt">Veja o pátio da escola ganhando cor. <em class="nw">Dê o play.</em></p><div class="gn-v pk-v us-v"><div class="gn-q"><video data-base="video/playkap-escola-v4" id="gnV3" muted loop playsinline preload="none" poster="video/playkap-escola-v4-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam no piso antigo do pátio de uma escola"></video>
+      <li class="us-vi"><p class="fr pk-vt cha"><span class="cha-m" aria-hidden="true">👋</span><span>Veja o pátio da escola ganhando cor. <em class="nw">Dê o play.</em></span></p><div class="gn-v pk-v us-v"><div class="gn-q"><video data-base="video/playkap-escola-v4" id="gnV3" muted loop playsinline preload="none" poster="video/playkap-escola-v4-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam no piso antigo do pátio de uma escola"></video>
       <button type="button" class="gn-play" aria-label="Assistir ao vídeo da escola com Playkap, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
       <button type="button" class="gn-b sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div></li>
       <li><div class="us-q" data-fotos="kids" role="group" aria-roledescription="carrossel" aria-label="Fotos de áreas kids">
@@ -1201,7 +1222,7 @@ function piizuLead(extra){
   </div>
   <div class="wrap db">
     <div class="pk-vg">
-    <h3 class="fr pk-vt">Veja as placas se encaixando em uma quadra poliesportiva. <em class="nw">Dê o play.</em></h3>
+    <h3 class="fr pk-vt cha"><span class="cha-m" aria-hidden="true">👋</span><span>Veja as placas se encaixando em uma quadra poliesportiva. <em class="nw">Dê o play.</em></span></h3>
     <div class="gn-v pk-v"><div class="gn-q"><video data-base="video/playkap-quadra-v3" id="gnV" muted loop playsinline preload="none" poster="video/playkap-quadra-v3-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam em uma quadra poliesportiva antiga"></video>
       <button type="button" class="gn-play" id="gnP" aria-label="Assistir ao vídeo das placas de Playkap, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
       <button type="button" class="gn-b sem" id="gnS"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
@@ -1474,6 +1495,12 @@ var WA_BASE = 'https://wa.me/5521998146495?text=';
 var MSG_BASE = DO_INSTAGRAM ? 'Olá! Vim pelo Instagram da pii-zü e quero um orçamento de piso Playkap.' : 'Olá! Estou vindo da página do Playkap da pii-zü Pisos e quero um orçamento.';
 if(DO_INSTAGRAM){
   document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = WA_BASE + encodeURIComponent(MSG_BASE); });
+}
+
+/* convite dos vídeos: acena toda vez que entra na tela */
+if('IntersectionObserver' in window){
+  var chaIO = new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.classList.toggle('on', e.isIntersecting); }); }, {threshold:.9});
+  document.querySelectorAll('.cha').forEach(function(e){ chaIO.observe(e); });
 }
 
 /* nomes dos ambientes: cada letra de uma cor, em tons que dão leitura no fundo claro */
