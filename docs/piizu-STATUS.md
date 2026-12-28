@@ -408,3 +408,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12, 0h05 (publicado a pedido do cliente) — `/grama-sintetica/`: tabela final do desconto no Pix, por rolo fechado, em todas as espessuras: 3 e 4 rolos, 5%; 5 a 7, 8%; 8 a 10, 12%; 11 ou mais, 15%. Substitui as anteriores.
 
 - 28/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: texto do viés em cima da imagem da borda; na imagem do tecido, "Repare na lupa: trama transpirável" ("ajuda a", sem prometer eliminar). A imagem da borda é uma capa grande montada da foto do mostruário, sem o ilhós, marcada como ilustrativa.
+- 28/12 (publicado a pedido do cliente) — `/capa-de-elevador/`: mais grafite (faixa do topo, slogan sob as fotos, números, "Como funciona" e selo de 12 meses próprio). Para voltar: tirar a classe `grafitao` da tag html.
