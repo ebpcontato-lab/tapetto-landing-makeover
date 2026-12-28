@@ -452,3 +452,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: vídeo novo do Deck Modular (`video/deck-garras-v3`), com o encaixe atual, de garras em volta: piscina em cinza e varanda em marrom. O anterior, com argolas (`deck-encaixe-v2`), não é mais usado.
 - 28/12 (publicado a pedido do cliente) — `/playkap/`: convites dos vídeos ("Veja...") em balão rosa com letra branca, "Dê o play." amarelo e mão acenando por 4 s quando aparecem (parada com animações desligadas); botão "Pedir orçamento no WhatsApp" da primeira dobra em amarelo #FFC20E com letra escura. Textos, links e medição iguais.
+
+- 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: público de cozinhas de restaurantes, cozinhas industriais e indústrias de alimentos e bebidas. Entrou no título e no texto da primeira dobra, na seção nova `#cozinhas`, nas dúvidas (07) e no formulário. Fonte: páginas do W-Kap, H-Kap, S-Kap e Acquakap em kapazi.com, que citam cozinhas industriais. Fotos da Kapazi, marcadas como ilustrativas.
