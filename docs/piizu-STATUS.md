@@ -402,3 +402,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 27/12 (NO AR) — pisos de áreas molhadas: o endereço oficial passou a ser `/pisos-areas-molhadas/` (pedido do cliente). O antigo `/pisos-area-molhada/` encaminha com 301 em `src/server.ts`. As mensagens do WhatsApp continuam com "pisos de área molhada".
 
 - 27/12, 23h50 (publicado a pedido do cliente) — `/grama-sintetica/`: desconto progressivo no Pix passa a 3% de 2 a 4 rolos fechados e 5% a partir de 5, em todas as espessuras (saem 8%, 15% e 20%).
+
+- 28/12, 0h (publicado a pedido do cliente) — `/grama-sintetica/`: desconto progressivo no Pix, números finais: 5% com 3 e 4 rolos fechados e 10% a partir de 5, em todas as espessuras. Substitui a linha anterior.
