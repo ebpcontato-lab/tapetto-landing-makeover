@@ -776,12 +776,13 @@ main.hero h1,.qd-leg,.lk h2{text-wrap:balance}
 .lk-c{max-width:860px;margin:26px auto 0;text-align:center;font-weight:400;line-height:1.7;color:#EDE6DA}
 .lk-c b{font-weight:600;color:#fff}
 /* de perto e dimensões */
-.lk-vi{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:40px;max-width:1120px;margin:0 auto;align-items:center;margin-bottom:30px}
-.lk-vi>img{width:100%;height:auto;aspect-ratio:1000/1180;object-fit:cover;border-radius:14px}
+.lk-vi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;max-width:1060px;margin:0 auto 30px}
+.lk-vi>div{display:flex;flex-direction:column}
 .lk-vi h3,.lk-h3{font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.2;text-wrap:balance}
+.lk-vi h3{font-size:clamp(1.5rem,2.2vw,1.8rem)}
 .lk-vi h3 em,.lk-h3 em{color:var(--lar)}
 .lk-vi p{margin:10px 0 18px;font-weight:400;color:var(--tx);line-height:1.65}
-.lk-vi div img{width:100%;height:auto;aspect-ratio:1000/700;object-fit:cover;border-radius:12px}
+.lk-vi img{width:100%;height:auto;aspect-ratio:1000/840;object-fit:cover;border-radius:14px;margin-top:auto}
 .lk-vi p.lk-il{margin:8px 0 0}
 .lk-h3{text-align:center;margin:44px auto 0;max-width:820px}
 .lk-h3+.lk-u{margin-top:22px}
@@ -1130,12 +1131,17 @@ function piizuLead(extra){
     <h2 class="fr">“Alfaiataria Kapazi”: <em>corte, costura e tecido</em></h2>
     <p class="lk-l">Um trabalho minucioso, muito bem cortado e muito bem costurado, com o capricho de uma alfaiataria. Corte a laser sob medida para vestir as paredes do seu elevador.</p>
     <div class="lk-vi">
-      <img src="img/vies-lupa.webp" alt="Amostra da capa Liftkap em fundo claro, com uma lupa mostrando o acabamento em viés trançado na quina" width="1000" height="1180" loading="lazy">
       <div>
         <h3 class="fr">Repare na borda: <em>acabamento em viés</em></h3>
         <p>O viés é a fita trançada, costurada em todo o contorno da capa e em volta dos recortes da botoeira e do corrimão. É ele que arremata a borda e deixa as linhas retas.</p>
-        <img src="img/trama-lupa.webp" alt="Tecido de nylon grafite da capa Liftkap, com uma lupa mostrando a trama" width="1000" height="700" loading="lazy">
-        <p class="lk-il">O tecido da Liftkap: a trama do nylon, vista de perto.</p>
+        <img src="img/vies-lupa-2.webp" alt="Capa Liftkap grafite com viés trançado em todo o contorno e uma lupa ampliando a quina" width="1000" height="840" loading="lazy">
+        <p class="lk-il">Imagem ilustrativa.</p>
+      </div>
+      <div>
+        <h3 class="fr">Repare na lupa: <em>trama transpirável</em></h3>
+        <p>A trama do nylon é aberta, e o ar circula por ela. Isso ajuda a não acumular umidade nem cheiro no elevador.</p>
+        <img src="img/trama-lupa-2.webp" alt="Tecido de nylon grafite da capa Liftkap, com uma lupa mostrando a trama aberta" width="1000" height="840" loading="lazy">
+        <p class="lk-il">O tecido da Liftkap, visto de perto.</p>
       </div>
     </div>
     <ul class="lk-num">
