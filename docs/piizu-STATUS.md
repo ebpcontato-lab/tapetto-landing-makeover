@@ -427,3 +427,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: azul de piscina na faixa do topo, no slogan sob a foto, nos números de cada piso, em "Como funciona" e no selo de 12 meses. Para desfazer: tirar a classe `azulada` da tag html (o selo antigo é `garantia-12-meses-sem-fita.webp`). A logo não mudou.
 
 - 28/12 (decisão do cliente, 1h39) — desconto à vista no Pix passa de 7% para 5% em todos os produtos; a grama continua com a tabela por rolo. Trocado em `/condominios/` e `/site/areas-molhadas/` ("À vista no Pix, com 5% de desconto."). Em `/piizu/` (condições da promoção e dúvida "quanto custa") só depois de 30/12.
+
+- 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: entra o quinto piso, o Deck Modular Kapazi (`#deck-modular`), sem preço. Placa de 30 x 30 cm, 20 mm, kit de 11 = 1 m², marrom e cinza, 1 ano. Material pelo catálogo 2026 e pela tabela: polipropileno (o site da Kapazi diz PVC). É importado: não usar selo de Origem nem "produção nacional" para ele.
