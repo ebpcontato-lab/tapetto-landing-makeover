@@ -22,7 +22,7 @@ if(!q) return;
 /* quem veio do Instagram continua com a mensagem própria do WhatsApp na página seguinte */
 var insta = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
 q.setAttribute('aria-label', 'Nossas outras linhas de atuação');
-q.innerHTML = '<div class="wrap"><h2>Já conhece as nossas <em>outras linhas de atuação?</em></h2><p class="op-s">Seu piso em nossas mãos</p><div class="op-l">' +
+q.innerHTML = '<div class="wrap"><h2>Já conhece as nossas <em>outras linhas de atuação?</em></h2><p class="op-s"><span class="op-n">pii-zü Pisos:</span> seu piso em nossas mãos</p><div class="op-l">' +
   PRODUTOS.filter(function(p){ return p.id !== q.getAttribute('data-pagina'); }).map(function(p){
     var f = '/piizu/assets/img/outros/' + p.foto;
     return '<a class="op-c" href="' + p.url + (insta ? '?utm_source=instagram' : '') + '">' +
