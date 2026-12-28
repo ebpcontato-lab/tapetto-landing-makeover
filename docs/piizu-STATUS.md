@@ -439,3 +439,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: dois vídeos novos sem som, no alto de cada bloco: `#s-kap` (`video/skap-rolo-v1`, o rolo azul se abre em volta da piscina) e `#deck-modular` (`video/deck-piscina-varanda-v1`, placas fecham a piscina e depois a varanda). São simulações sobre foto e a legenda diz isso. O mesmo script de vídeo serve aos três (`.vq`).
 
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: os vídeos do Acquakap (`video/acquakap-encaixe-v3`) e do Deck Modular (`video/deck-encaixe-v2`) agora começam com o encaixe de perto, peça na peça, e depois mostram a piscina (e a varanda, no deck). Peças em 3D feitas pelas fotos da Kapazi; legenda "Simulação. Imagens ilustrativas."
+
+- 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: piscinas variadas. S-Kap (`video/skap-rolo-v2`) e Acquakap (`video/acquakap-encaixe-v4`) em piscinas novas, e as fotos de piscina deixaram de se repetir entre o carrossel do topo e os dos modelos. Regra: cada vídeo ou arte com a sua própria piscina.
