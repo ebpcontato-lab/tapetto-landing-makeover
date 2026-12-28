@@ -417,3 +417,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (publicado, escolha do cliente) — `/capa-de-elevador/`: logo da pii-zü em laranja com letras grafite no topo, no orçamento, no rodapé, na ficha em PDF e na imagem do link compartilhado. As outras páginas não mudam.
 - 28/12 (publicado, escolha do cliente) — `/capa-de-elevador/`: no carrossel do topo, a cabine inteira de 9 pessoas e o visor do andar entram no lugar da amostra com ilhós e da trama de perto (capa passada para grafite).
 - 28/12 (publicado, pedido do cliente) — `/capa-de-elevador/`: nas quatro fotos de botoeira e cabine em que a câmera deixou a capa cinza, só a capa passa para o grafite real das outras fotos (arquivos com final `-grafite`).
+- 28/12 (publicado, pedido do cliente) — `/capa-de-elevador/`: ordem nova das 16 fotos do topo, para as parecidas não ficarem perto uma da outra. Nenhuma saiu.
