@@ -1,4 +1,4 @@
-/* Quadro "Já conhece nossos outros produtos?", no fim de cada página.
+/* Quadro "Já conhece as nossas outras linhas de atuação?", no fim de cada página.
    Uso na página: <section class="op" id="outros-produtos" data-pagina="grama"></section>
    Cada página mostra todos os produtos da lista, menos o dela (data-pagina = id).
    Página nova no ar: acrescentar UMA linha aqui, com duas fotos em img/outros/
@@ -15,14 +15,14 @@ var PRODUTOS = [
   {id:'liftkap', url:'/capa-de-elevador/', foto:'liftkap-v3', alt:'Cabine de elevador com a capa Liftkap grafite nas paredes',      nome:'Capa de elevador Liftkap Kapazi',   texto:'Para condomínios, hospitais, clínicas e prédios corporativos.', botao:'Conheça a Liftkap'},
   {id:'catalogo', url:'/catalogo/',       foto:'catalogo', alt:'Capacho colorido na porta de uma casa', nome:'Catálogo Kapazi Linha Home', texto:'Para a entrada, a cozinha e o banheiro da sua casa.', botao:'Abra o catálogo'},
   {id:'playkap', url:'/playkap/',         foto:'playkap-v3', alt:'Amarelinha colorida de mãos e pés no piso Playkap verde', nome:'Piso modular Playkap Kapazi',        texto:'Para playgrounds, áreas kids e pátios de escolas e condomínios.', botao:'Conheça o Playkap'},
-  {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada-v2', alt:'Piso vazado cinza na beira de uma piscina', nome:'Pisos para piscinas, saunas e demais áreas molhadas', texto:'Para entorno de piscina, vestiário, sauna e banheiro.', botao:'Conheça os pisos'}
+  {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada-v2', alt:'Piso vazado cinza no entorno de uma piscina', nome:'Pisos para piscinas, saunas e demais áreas molhadas', texto:'Para entorno de piscina, vestiário, sauna e banheiro.', botao:'Conheça os pisos'}
 ];
 var q = document.getElementById('outros-produtos');
 if(!q) return;
 /* quem veio do Instagram continua com a mensagem própria do WhatsApp na página seguinte */
 var insta = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
-q.setAttribute('aria-label', 'Nossos outros produtos');
-q.innerHTML = '<div class="wrap"><h2>Já conhece nossos <em>outros produtos?</em></h2><div class="op-l">' +
+q.setAttribute('aria-label', 'Nossas outras linhas de atuação');
+q.innerHTML = '<div class="wrap"><h2>Já conhece as nossas <em>outras linhas de atuação?</em></h2><p class="op-s">Soluções para pisos</p><div class="op-l">' +
   PRODUTOS.filter(function(p){ return p.id !== q.getAttribute('data-pagina'); }).map(function(p){
     var f = '/piizu/assets/img/outros/' + p.foto;
     return '<a class="op-c" href="' + p.url + (insta ? '?utm_source=instagram' : '') + '">' +
