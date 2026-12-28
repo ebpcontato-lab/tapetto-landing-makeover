@@ -429,3 +429,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (decisão do cliente, 1h39) — desconto à vista no Pix passa de 7% para 5% em todos os produtos; a grama continua com a tabela por rolo. Trocado em `/condominios/` e `/site/areas-molhadas/` ("À vista no Pix, com 5% de desconto."). Em `/piizu/` (condições da promoção e dúvida "quanto custa") só depois de 30/12.
 
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: entra o quinto piso, o Deck Modular Kapazi (`#deck-modular`), sem preço. Placa de 30 x 30 cm, 20 mm, kit de 11 = 1 m², marrom e cinza, 1 ano. Material pelo catálogo 2026 e pela tabela: polipropileno (o site da Kapazi diz PVC). É importado: não usar selo de Origem nem "produção nacional" para ele.
+
+- 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: vídeo do Acquakap fechando o entorno da piscina, no alto do bloco `#acquakap` (`video/acquakap-v1`, 7 s, sem som; HLS para o Safari e MP4 para os outros). Legenda obrigatória: "Foto real. Plaquinhas em animação." Vídeo novo = nome de arquivo novo.
