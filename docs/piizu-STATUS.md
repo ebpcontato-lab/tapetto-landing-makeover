@@ -421,3 +421,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 
 - 28/12, 1h10 (publicado a pedido do cliente) — quadro "Já conhece as nossas outras linhas de atuação?": o slogan embaixo do título passa a ser "pii-zü Pisos: seu piso em nossas mãos", numa linha só, também no celular. `/piizu/` recebe o mesmo depois de 30/12.
 - 28/12 (publicado, pedido do cliente) — `/capa-de-elevador/`: a cabine com corrimão e a de teto escuro também passam para o grafite real, só na capa.
+
+- 28/12, 1h20 (publicado a pedido do cliente) — `/grama-sintetica/` e `/playkap/`, no orçamento, embaixo do slogan: "Traga você também o seu projeto para a pii-zü Pisos e Kapazi". `/piizu/` (depois de 30/12): a faixa antes do orçamento fica só com "pii-zü Pisos: seu piso em nossas mãos", sem "a solução...".
