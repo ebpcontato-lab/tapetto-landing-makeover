@@ -26,7 +26,9 @@ describe('Wet-area flooring page', () => {
 
   it('sends the audiences the database does not list inside the details', () => {
     expect(html).toContain('<option>Hospital ou clínica</option>');
-    expect(html).toContain("place:(/^(Hospital|Hotel)/.test(g('fFase')) ? 'Empresa ou comércio' : g('fFase'))");
+    expect(html).toContain('<option>Restaurante ou cozinha industrial</option>');
+    expect(html).toContain('<option>Indústria de alimentos ou bebidas</option>');
+    expect(html).toContain("place:(/^(Hospital|Hotel|Restaurante|Indústria)/.test(g('fFase')) ? 'Empresa ou comércio' : g('fFase'))");
     expect(html).toContain("Local: ' + g('fFase')");
   });
 
