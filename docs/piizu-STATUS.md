@@ -423,3 +423,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (publicado, pedido do cliente) — `/capa-de-elevador/`: a cabine com corrimão e a de teto escuro também passam para o grafite real, só na capa.
 
 - 28/12, 1h20 (publicado a pedido do cliente) — `/grama-sintetica/` e `/playkap/`, no orçamento, embaixo do slogan: "Traga você também o seu projeto para a pii-zü Pisos e Kapazi". `/piizu/` (depois de 30/12): a faixa antes do orçamento fica só com "pii-zü Pisos: seu piso em nossas mãos", sem "a solução...".
+
+- 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: azul de piscina na faixa do topo, no slogan sob a foto, nos números de cada piso, em "Como funciona" e no selo de 12 meses. Para desfazer: tirar a classe `azulada` da tag html (o selo antigo é `garantia-12-meses-sem-fita.webp`). A logo não mudou.
