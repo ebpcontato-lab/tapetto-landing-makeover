@@ -425,3 +425,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12, 1h20 (publicado a pedido do cliente) — `/grama-sintetica/` e `/playkap/`, no orçamento, embaixo do slogan: "Traga você também o seu projeto para a pii-zü Pisos e Kapazi". `/piizu/` (depois de 30/12): a faixa antes do orçamento fica só com "pii-zü Pisos: seu piso em nossas mãos", sem "a solução...".
 
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: azul de piscina na faixa do topo, no slogan sob a foto, nos números de cada piso, em "Como funciona" e no selo de 12 meses. Para desfazer: tirar a classe `azulada` da tag html (o selo antigo é `garantia-12-meses-sem-fita.webp`). A logo não mudou.
+
+- 28/12 (decisão do cliente, 1h39) — desconto à vista no Pix passa de 7% para 5% em todos os produtos; a grama continua com a tabela por rolo. Trocado em `/condominios/` e `/site/areas-molhadas/` ("À vista no Pix, com 5% de desconto."). Em `/piizu/` (condições da promoção e dúvida "quanto custa") só depois de 30/12.
