@@ -1,4 +1,4 @@
-/* Quadro "Conheça nossos outros produtos", no fim de cada página.
+/* Quadro "Já conhece nossos outros produtos?", no fim de cada página.
    Uso na página: <section class="op" id="outros-produtos" data-pagina="grama"></section>
    Cada página mostra todos os produtos da lista, menos o dela (data-pagina = id).
    Página nova no ar: acrescentar UMA linha aqui, com duas fotos em img/outros/
@@ -22,7 +22,7 @@ if(!q) return;
 /* quem veio do Instagram continua com a mensagem própria do WhatsApp na página seguinte */
 var insta = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
 q.setAttribute('aria-label', 'Nossos outros produtos');
-q.innerHTML = '<div class="wrap"><h2>Conheça nossos <em>outros produtos</em></h2><div class="op-l">' +
+q.innerHTML = '<div class="wrap"><h2>Já conhece nossos <em>outros produtos?</em></h2><div class="op-l">' +
   PRODUTOS.filter(function(p){ return p.id !== q.getAttribute('data-pagina'); }).map(function(p){
     var f = '/piizu/assets/img/outros/' + p.foto;
     return '<a class="op-c" href="' + p.url + (insta ? '?utm_source=instagram' : '') + '">' +
