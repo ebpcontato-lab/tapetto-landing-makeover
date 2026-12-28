@@ -13,6 +13,8 @@
 .op-t b{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.3rem;line-height:1.2}
 .op-t span{margin:6px 0 14px;font-size:.95rem;line-height:1.5;color:#6B5F52}
 .op-t i{margin-top:auto;font-style:normal;font-weight:600;font-size:.95rem;color:#8A2A10;border-bottom:2px solid currentColor;padding-bottom:2px}
+/* quatro produtos: todos na mesma linha no computador */
+@media(min-width:1000px){.op-l:has(.op-c:nth-child(4)) .op-c{flex:0 1 calc(25% - 18px)}}
 @media(max-width:700px){
   .op-l{flex-direction:column;gap:14px}
   .op-c{flex:none;flex-direction:row}

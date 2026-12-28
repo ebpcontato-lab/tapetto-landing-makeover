@@ -26,7 +26,7 @@
   ];
   var INDICA = 'Quero uma indicação';
   /* mesmas medidas e preços da seção Promoção de Verão */
-  var PROMO = {'60x40':89, '80x40':118, '80x60':178, '120x60':267, '140x80':415};
+  var PROMO = {'60x40':89, '80x40':118, '80x60':178, '100x60':222, '120x60':267, '100x80':296, '140x80':415};
   var LOCAIS = [
     ['Comércio ou empresa','Empresa ou comércio','come'], ['Condomínio','Condomínio','cond'],
     /* o cadastro só aceita os quatro lugares antigos: o nome certo vai na mensagem e nos detalhes */
@@ -357,7 +357,7 @@
         if(local) D.push(['Para onde é', local[0]]);
         var txt = function(X){ return X.map(function(x){ return x[0] + ': ' + x[1]; }).join('\n'); };
         return {
-          msg: 'Olá! Montei o meu Tapete no site da pii-zü e quero um orçamento.\n\n' + txt(L.concat(D)),
+          msg: 'Olá! Montei o meu Tapete na página de tapetes da pii-zü Pisos e quero um orçamento.\n\n' + txt(L.concat(D)),
           payload: {name:S.nome.trim(), phone:S.fone.trim(), city:S.bairro.trim(), place:local ? local[1] : 'Empresa ou comércio', timeframe:'Sem data definida',
             details:('Montado no site.\n' + (local ? 'Para onde é: ' + local[0] + '.\n' : 'Local não informado.\n') + txt(L)).slice(0, 2000), solution:local ? local[2] : 'come', material:'per', product:'tapete'}
         };
