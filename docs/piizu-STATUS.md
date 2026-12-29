@@ -476,4 +476,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 29/12 (publicado, pedido do cliente) — `/capa-de-elevador/`: final da página em grafite, a cor da capa: dúvidas e orçamento lado a lado no computador, e rodapé escuro (#22262A) com a logo laranja e letras claras, no modelo de `/pisos-areas-molhadas/`.
 - 29/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: dúvidas e orçamento no azul intenso #0A57C8; rodapé escuro #22262A, igual em todas as páginas (o azul no rodapé, PR 186, foi desfeito).
 - 29/12 0h40 (publicado a pedido do cliente) — `/playkap/`: dúvidas e orçamento no roxo do THE GAME (#54277A, `.duo-f`) e rodapé escuro (#22262A); substitui o rodapé roxo.
-- 29/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: título do deck "O visual da madeira e do cimento, agora com a segurança que o seu espaço molhado ou úmido deve ter".
+- 29/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: título do deck "Não basta ser bonito: segurança em primeiro lugar", com "O visual da madeira e do cimento, com a segurança que o seu espaço molhado ou úmido deve ter." embaixo.
