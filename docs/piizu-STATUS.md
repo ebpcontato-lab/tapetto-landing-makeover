@@ -8,7 +8,7 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 4. Fotos: a conversa **Fotos** trata e organiza; a conversa **Landing page** decide onde cada foto entra. Nenhuma das duas troca foto do site sem registrar aqui.
 5. Pacote estático (ZIP): sempre gerado a partir do `main` atualizado, com o próximo número (c6, c7…).
 
-- **29/12 (0h16), RASCUNHO, publicar só em 31/12 de manhã:** fecho de `/piizu/` no modelo de `/pisos-areas-molhadas/`: dúvidas e orçamento lado a lado em faixa laranja (`#CC4E00`), outras linhas e rodapé escuro (`#22262A`) logo abaixo. Logo clara do rodapé: `piizu-pisos-horizontal-vinil-cobre-claro.webp`.
+- **29/12 (0h16), RASCUNHO, publicar em 29/12 às 9h, depois dos números de Meta e Google:** fecho de `/piizu/` no modelo de `/pisos-areas-molhadas/`: dúvidas e orçamento lado a lado em faixa laranja (`#CC4E00`), outras linhas e rodapé escuro (`#22262A`) logo abaixo. Logo clara do rodapé: `piizu-pisos-horizontal-vinil-cobre-claro.webp`.
 
 ## Situação em 10/11/2026
 
