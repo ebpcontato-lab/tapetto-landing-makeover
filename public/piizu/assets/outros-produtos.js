@@ -15,7 +15,8 @@ var PRODUTOS = [
   {id:'liftkap', url:'/capa-de-elevador/', foto:'liftkap-v3', alt:'Cabine de elevador com a capa Liftkap grafite nas paredes',      nome:'Capa de elevador Liftkap Kapazi',   texto:'Para condomínios, hospitais, clínicas e prédios corporativos.', botao:'Conheça a Liftkap'},
   {id:'catalogo', url:'/catalogo/',       foto:'catalogo', alt:'Capacho colorido na porta de uma casa', nome:'Catálogo Kapazi Linha Home', texto:'Para a entrada, a cozinha e o banheiro da sua casa.', botao:'Abra o catálogo'},
   {id:'playkap', url:'/playkap/',         foto:'playkap-v3', alt:'Amarelinha colorida de mãos e pés no piso Playkap verde', nome:'Piso modular Playkap Kapazi',        texto:'Para playgrounds, áreas kids e pátios de escolas e condomínios.', botao:'Conheça o Playkap'},
-  {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada-v2', alt:'Piso vazado cinza no entorno de uma piscina', nome:'Pisos para piscinas, saunas e demais áreas molhadas', texto:'Para entorno de piscina, vestiário, sauna e banheiro.', botao:'Conheça os pisos'}
+  {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada-v2', alt:'Piso vazado cinza no entorno de uma piscina', nome:'Pisos para piscinas, saunas e demais áreas molhadas', texto:'Para entorno de piscina, vestiário, sauna e banheiro.', botao:'Conheça os pisos'},
+  {id:'estrados-lixeiras', url:'/estrados-pallets-lixeiras/', foto:'estrados-lixeiras', alt:'Lixeiras com pedal em amarelo, azul, vermelho e verde', nome:'Estrados, pallets e lixeiras', texto:'Para condomínios, comércios, cozinhas e depósitos.', botao:'Conheça a linha'}
 ];
 var q = document.getElementById('outros-produtos');
 if(!q) return;
