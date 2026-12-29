@@ -34,6 +34,13 @@ describe('Linha Home page', () => {
     }
   });
 
+  it('asks ready size or cut from the roll, and does not promise single pieces', () => {
+    expect(html).toContain('id="fMed"');
+    expect(html).toContain('id="fCor"');
+    expect(html.match(/'Medida: ' \+|\. Medida: ' \+/g)).toHaveLength(2);
+    expect(html).not.toMatch(/avuls|a partir de 1 peça/i);
+  });
+
   it('leads to the full catalog, and the catalog leads back', () => {
     expect(html).toContain('href="/catalogo/">Ver catálogo completo');
     expect(readFileSync('public/catalogo/index.html', 'utf8')).toContain("'/linha-home/#mais'");
