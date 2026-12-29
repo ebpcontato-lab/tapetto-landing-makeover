@@ -19,6 +19,8 @@ PAGINAS = {
               'Fotos de capas de elevador Kapazi.', 'Capa de elevador Liftkap'),
     'pisos-areas-molhadas': ('piizu-pisos-horizontal-azul-skap-claro.svg', '#3F86F0', 'Aqui cuidamos melhor do seu piso',
               'Imagens ilustrativas.', 'Pisos para áreas molhadas'),
+    'piso-vinilico': ('piizu-pisos-horizontal-claro.svg', '#C58F3F', 'Aqui cuidamos melhor do seu piso',
+              'Imagens ilustrativas dos pisos Kapazi, exceto as marcadas como fotos reais.', 'Piso vinílico'),
     'estrados-pallets-lixeiras': ('piizu-pisos-horizontal-claro.svg', '#A8653A', 'Aqui cuidamos melhor do seu piso',
               'Imagens ilustrativas.', 'Estrados, pallets e lixeiras'),
 }
