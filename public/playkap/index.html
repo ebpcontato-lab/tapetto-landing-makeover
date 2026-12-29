@@ -1114,8 +1114,22 @@ section#cores{padding-top:0!important}
   #usos h2{font-size:clamp(1.6rem,5svh,2.6rem);margin-bottom:clamp(8px,1.8svh,20px)}
   .gr-us.us-3,.gr-us.us-3:not(.us-pl){--uf:clamp(200px,calc(var(--dob) - 2*var(--dp) - var(--fxh) - clamp(50px,8.4svh,76px) - 112px),600px);grid-template-columns:calc((var(--uf) + var(--fxh) + 76px) * .5625) minmax(0,1fr) minmax(0,1fr)!important;grid-template-rows:auto 1fr;row-gap:12px!important}
 }
-/* 29/12: final da página no roxo do THE GAME (escolha do cliente); para voltar, apagar este bloco e o "-claro" do logo do rodapé */
-footer{background:#54277A;border-top:0;color:#fff}
+/* 29/12: final da página no modelo das outras linhas (escolha do cliente): dúvidas e orçamento no roxo do THE GAME, rodapé escuro.
+   Para voltar, apagar este bloco e os dois "-claro" dos logos */
+.duo-f{position:relative;z-index:5;background:#54277A;color:#fff}
+.duo-f>.duo>section{background:none!important;border:0!important}
+.duo-f h2,.duo-f .oi h5,.duo-f .oi p,.duo-f .oi p *,.duo-f .cta-l p.cta-visita,.duo-f .cta-l p.cta-visita b,.duo-f .cta-l .lgpd{color:#fff!important}
+.duo-f h2 .cor-le,.duo-f h2 .cor-le *,.duo-f .cta-l .gr-fixo{color:#FFDF5E!important}
+.duo-f .oi{border-color:rgba(255,255,255,.32)}
+.duo-f .oi h5 i{color:#fff;background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.45)}
+.duo-f .oi h5:after{color:#FFDF5E}
+.duo-f .oi p a{text-decoration:underline}
+.duo-f .oi summary:focus-visible{outline:3px solid #FFDF5E;outline-offset:3px}
+.duo-f .orc-logos .ft-parc{border-color:rgba(255,255,255,.4)!important}
+.duo-f .orc-logos .ft-garantia,.duo-f .orc-logos .ft-garantia *{color:#fff!important}
+.duo-f .orc-logos .selo-ic{filter:brightness(1.5)}
+.duo-f .orc-logos .ft-parc img{filter:brightness(0) invert(1)}
+footer{background:#22262A;border-top:0;color:#fff}
 footer .ft,footer .ft-logos .ft-parc,footer .ft-logos .ft-garantia{border-color:rgba(255,255,255,.28)!important}
 footer .ft p,footer .ft a,footer .ft li,footer .ft-b,footer .ft-b a,footer .ft h6,footer .ft-garantia,footer .ft-garantia *{color:#fff!important;font-weight:400}
 footer .ft h6{font-weight:600}
@@ -1417,7 +1431,7 @@ function piizuLead(extra){
 </section>
 
 <!-- ===== DÚVIDAS E ORÇAMENTO: no computador, lado a lado ===== -->
-<div class="duo">
+<div class="duo-f"><div class="duo">
 <section id="objecoes">
   <div class="wrap">
     <div class="head">
@@ -1485,7 +1499,7 @@ function piizuLead(extra){
   <div class="wrap db">
     <div class="cta">
       <div class="cta-l">
-        <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-rosa-colorido.webp" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
+        <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-rosa-colorido-claro.webp" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
         <p class="gr-fixo fr">Seu piso em nossas mãos</p>
         <h2 class="fr">Traga você também o seu projeto para a <span class="cor-le">pii-zü Pisos e Kapazi</span></h2>
         <p class="cta-visita">Você é empreendedor de escola, creche ou casa de festas? É síndico ou administrador de condomínio? Sabemos o quanto investir mexe no bolso. <b>Invista com quem pode garantir o seu produto.</b></p>
@@ -1549,7 +1563,7 @@ function piizuLead(extra){
   </div>
 </section>
 
-</div>
+</div></div>
 
 <!-- ===== OUTROS PRODUTOS: a lista fica em /piizu/assets/outros-produtos.js ===== -->
 <section class="op" id="outros-produtos" data-pagina="playkap"></section>
