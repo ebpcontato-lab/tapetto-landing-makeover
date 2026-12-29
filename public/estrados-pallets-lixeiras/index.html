@@ -184,6 +184,7 @@ function piizuLead(extra){
 </script>
 <!-- End Meta Pixel Code -->
 <link rel="stylesheet" href="/piizu/assets/rodape.css?v=1">
+<link rel="stylesheet" href="/piizu/assets/setas.css?v=1">
 </head><body>
 <header><div class="w"><a href="#topo" aria-label="pii-zü Pisos, início"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></a><a class="bt" href="#orcamento">Orçamento</a></div></header>
 <main>
@@ -396,10 +397,10 @@ document.querySelectorAll('.sg').forEach(function(q){
     b.forEach(function(x, i){ x.setAttribute('aria-pressed', i === sel); });
     z.textContent = 'Pedir orçamento: ' + b[sel].dataset.p;
     z.href = WA_BASE + encodeURIComponent(ORIGEM + ' de ' + b[sel].dataset.p + '.');
-    e.disabled = f === 0; d.disabled = f === n - 1; ct.textContent = (f + 1) + ' de ' + n;
+    ct.textContent = (f + 1) + ' de ' + n;
   }
   function vai(i, seco){
-    f = Math.max(0, Math.min(n - 1, i));
+    f = (i + n) % n;
     t.scrollTo({left: f * t.clientWidth, behavior: seco || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth'});
   }
   function foto(){ if(+b[sel].dataset.foto !== f) sel = b.findIndex(function(x){ return +x.dataset.foto === f; }); pinta(); }
