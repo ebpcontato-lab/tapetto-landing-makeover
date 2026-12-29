@@ -486,3 +486,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 29/12 12h30 (publicado a pedido do cliente) — botão "Voltar ao topo" igual nas sete páginas, sempre com as palavras, também no celular (`public/piizu/assets/topo.css`); os estrados ganharam o botão.
 
 - 29/12 12h20 (publicado a pedido do cliente) — `/piso-vinilico/`: chamada do alto "Piso vinílico com a assinatura Kapazi." no lugar de "Piso vinílico Kapazi, Kapazi assina embaixo."; "Até 10 anos de garantia" segue igual.
+- 29/12 16h (publicado a pedido do cliente) — `/piso-vinilico/`: vídeo novo do New Click (`video/newclick-encaixe-v1`): encaixe de perto, sala fechando e poucos móveis entrando. Simulação em 3D, cor Freijó.
