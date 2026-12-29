@@ -827,7 +827,7 @@ main.hero h1{text-wrap:balance}
 .us-vi{grid-column:1 / -1}
 @media(min-width:861px){
   .gr-us.us-3{grid-template-columns:230px minmax(0,1fr) minmax(0,1fr)!important}
-  .us-3 .us-vi{order:-2}.us-pl li:nth-child(2){order:-1}
+  .us-3 .us-vi{order:-2}.us-pl li:nth-child(3){order:-1}
   .us-3 li>p{text-wrap:balance}
   .us-vi{grid-column:auto}.us-vi .pk-vt{display:none}
   .us-vi .us-v{width:100%}
@@ -1092,17 +1092,40 @@ section#cores{padding-top:0!important}
   #outros-produtos .op-t i{margin-top:auto}
   #outros-produtos .op-t b{margin-bottom:6px}
 }
-/* 28/12, 22h50: faixa com o dedo também na dobra das escolas, com o "Vamos colorir de novo?" ao lado */
+/* 29/12: as três dobras de vídeo no mesmo formato: vídeo à esquerda, faixa do dedo cobrindo a largura das fotos */
+.us-fx,.fx-s{display:none}
 .fx-2 .cor-le{-webkit-text-stroke:0}
-@media(max-width:1060px){.fx-2 .cha-c{display:none}.fx-2 .fx-rosa .cor-le span{color:#fff!important}}
+@media(max-width:1060px){.fx-2 .fx-rosa .cor-le span{color:#fff!important}}
 @media(min-width:1061px){
-  .fx-2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,2vw,36px);align-items:center;margin-bottom:clamp(16px,2.6svh,24px)}
-  .fx-2 .pk-vt.cha{grid-column:1;grid-row:1;margin:0;min-height:clamp(42px,6.6svh,60px);padding:4px 20px 4px 22px;font-size:clamp(.98rem,1.36vw,1.45rem)}
-  .fx-2 .pk-vt.cha:after{left:clamp(80px,8vw,130px)}
-  .fx-2 .cha-m{font-size:clamp(1.7rem,4.4svh,2.3rem)}
-  .fx-t h2{grid-column:2;grid-row:1;margin:0!important;white-space:nowrap;text-align:center;font-size:clamp(1.4rem,2.35vw,2.5rem)!important}
-  .fx-2 .fx-rosa{grid-column:2;grid-row:1;display:block;text-align:center;background:none;color:var(--tinta);height:auto;margin:0;padding:0;white-space:nowrap;font-size:clamp(1.4rem,2.35vw,2.5rem)}
+  .fx-cel{display:none}
+  .us-3 .us-fx{display:block;order:-2;grid-column:2 / -1;grid-row:1}
+  .us-3 .us-vi{grid-column:1;grid-row:1 / 3;order:-3}
+  .us-fx .pk-vt.cha,.pk-vg .pk-vt.cha{width:100%;justify-self:stretch;justify-content:center;margin:0!important;min-height:var(--fxh);padding:4px 18px;font-size:clamp(1.05rem,1.36vw,1.45rem)!important;color:#fff!important;--dx:-10px;--dy:0px}
+  .us-fx .cha.on,.pk-vg .cha.on{animation:none}
+  .us-fx .cha-m,.pk-vg .cha-m{--dx:-10px;--dy:0px;font-size:clamp(1.8rem,4.6svh,2.3rem)}
+  .us-fx .cha-m:before{content:"👈"}
+  .us-fx .pk-vt.cha:after{left:-11px;bottom:auto;top:50%;margin:-13px 0 0;border:13px solid transparent;border-left:0;border-right-color:var(--rosa)}
+  .fx-2{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:clamp(8px,1.8svh,20px)}
+  .fx-2 .fx-s{display:block;margin:0!important;font-size:clamp(1.3rem,2vw,2rem)}
+  .fx-2 .fx-rosa{display:block;background:none;color:var(--tinta);height:auto;margin:0;padding:0;font-size:clamp(1.5rem,2.5vw,2.5rem)}
 }
+@media(min-width:1061px) and (min-height:540px){
+  :root{--fxh:clamp(42px,7.4svh,62px)}
+  #usos h2{font-size:clamp(1.6rem,5svh,2.6rem);margin-bottom:clamp(8px,1.8svh,20px)}
+  .gr-us.us-3,.gr-us.us-3:not(.us-pl){--uf:clamp(200px,calc(var(--dob) - 2*var(--dp) - var(--fxh) - clamp(50px,8.4svh,76px) - 112px),600px);grid-template-columns:calc((var(--uf) + var(--fxh) + 76px) * .5625) minmax(0,1fr) minmax(0,1fr)!important;grid-template-rows:auto 1fr;row-gap:12px!important}
+}
+/* 29/12: final da página em preto, igual aos estrados; para voltar, apagar este bloco e o "-claro" do logo do rodapé */
+footer{background:#22262A;border-top:0;color:#fff}
+footer .ft,footer .ft-logos .ft-parc,footer .ft-logos .ft-garantia{border-color:rgba(255,255,255,.28)!important}
+footer .ft p,footer .ft a,footer .ft li,footer .ft-b,footer .ft-b a,footer .ft h6,footer .ft-garantia,footer .ft-garantia *{color:#fff!important;font-weight:400}
+footer .ft h6{font-weight:600}
+footer .ft a:hover,footer .ft-b a:hover{color:#FFDF5E!important}
+footer a:focus-visible{outline:3px solid #FFDF5E;outline-offset:3px}
+footer .ft-garantia .selo-ic{filter:brightness(1.5)}
+footer .ft-parc img{filter:brightness(0) invert(1)}
+footer .ft-slogans{border-left-color:#FFC20E}
+footer .ft .ft-slogans p{color:#FFDF5E!important}
+footer .ft a.ft-social svg{color:#fff}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -1250,11 +1273,9 @@ function piizuLead(extra){
 <!-- ===== ONDE USAR ===== -->
 <section id="usos" aria-label="Onde usar">
   <div class="wrap db">
-    <div class="fx-2 fx-t">
-      <h2 class="fr">Onde o Playkap <em>fica bem</em></h2>
-      <p class="fr pk-vt cha cha-c"><span class="cha-m" aria-hidden="true"></span><span>Veja no vídeo as placas se encaixando e alguns resultados em playgrounds.</span></p>
-    </div>
+    <h2 class="fr">Onde o Playkap <em>fica bem</em></h2>
     <ul class="gr-us us-3 us-pl">
+      <li class="us-fx"><p class="fr pk-vt cha"><span class="cha-m" aria-hidden="true"></span><span>Veja no vídeo as placas se encaixando e alguns resultados em playgrounds.</span></p></li>
       <li><div class="us-q" data-fotos="quadras" role="group" aria-roledescription="carrossel" aria-label="Fotos de quadras poliesportivas">
         <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/quadra-amarela-azul.webp" alt="Quadra poliesportiva ao ar livre com piso Playkap amarelo e azul" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de quadras poliesportivas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
@@ -1274,10 +1295,11 @@ function piizuLead(extra){
   </div>
   <div class="wrap db">
     <div class="fx-2">
-      <p class="fr pk-vt cha cha-c"><span class="cha-m" aria-hidden="true"></span><span>Veja no vídeo as placas se encaixando e alguns resultados em escolas e áreas kids.</span></p>
       <p class="fr fx-rosa">Vamos <span class="cor-le">colorir</span> de novo?</p>
+      <p class="gr-frase fr fx-s"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução...</p>
     </div>
     <ul class="gr-us us-3">
+      <li class="us-fx"><p class="fr pk-vt cha"><span class="cha-m" aria-hidden="true"></span><span>Veja no vídeo as placas se encaixando e alguns resultados em escolas e áreas kids.</span></p></li>
       <li><div class="us-q" data-fotos="escolas" role="group" aria-roledescription="carrossel" aria-label="Fotos de escolas e creches">
         <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/escola-faixas-xadrez.webp" alt="Pátio de escola com faixas coloridas e xadrez no piso Playkap" width="864" height="1080" loading="lazy"></button>
         <button type="button" class="seta esq" aria-label="Foto anterior de escolas e creches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
@@ -1294,7 +1316,7 @@ function piizuLead(extra){
         <span class="us-n" aria-live="polite"></span>
       </div><h3 class="fr us-cor">Casas de festas e áreas kids</h3><p>Casas recreativas, brinquedotecas, condomínios e restaurantes.</p></li>
     </ul>
-    <p class="gr-frase fr"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução...</p>
+    <p class="gr-frase fr fx-cel"><span class="nw">pii-zü</span> Pisos e Kapazi, a solução...</p>
   </div>
 </section>
 
@@ -1538,7 +1560,7 @@ function piizuLead(extra){
   <div class="wrap">
     <div class="ft">
       <div>
-        <div class="ft-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-rosa-colorido.webp" alt="pii-zü Pisos" width="321" height="100" loading="lazy"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186" loading="lazy"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
+        <div class="ft-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-rosa-colorido-claro.webp" alt="pii-zü Pisos" width="321" height="100" loading="lazy"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186" loading="lazy"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
         <div class="ft-slogans">
           <p>Soluções para pisos</p>
         </div>
