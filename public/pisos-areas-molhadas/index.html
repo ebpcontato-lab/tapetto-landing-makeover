@@ -1035,8 +1035,6 @@ footer.esc .ft-b{border-top:1px solid #55595e!important;padding-top:16px;margin:
 /* 28/12, terceira rodada */
 .cp-n{background:#2F5FB0!important;color:#fff!important}.cp-n b{color:#fff!important}
 .hd-t .hd-f{display:block;font-size:1.22em;line-height:1.35;margin-bottom:8px}
-.pp-rl{margin:22px 0 28px}
-@media(min-width:861px){.pp-rl img{height:clamp(150px,25svh,250px);aspect-ratio:auto}}
 /* 28/12, quarta rodada */
 #modelos .cp-l{max-width:none}.cp-l>span{display:block}
 .cp-n p{color:#fff;line-height:1.5}.cp-n ul{margin:6px 0 0;padding:0 0 0 20px;color:#fff;line-height:1.55}
@@ -1046,6 +1044,8 @@ footer.esc .ft-b{border-top:1px solid #55595e!important;padding-top:16px;margin:
 .md-cor .md-p img{aspect-ratio:1.72}.md-cor .md-pl img{aspect-ratio:1.2}.md-cor .md-p2 img{aspect-ratio:2.6}
 @media(max-width:860px){#modelos .cp-dk .cp-i img{height:auto;aspect-ratio:4/5}.md-cor .md-p img{aspect-ratio:1.15}.md-cor .md-pl img{aspect-ratio:1}.md-cor .md-p2 img{aspect-ratio:2.2}}
 .md-sl{background:#FFDF5E!important;border-left:6px solid var(--azul,#0A57C8)!important;color:#10233F!important}.md-sl b{color:#10233F!important;font-weight:600}
+.pp-ro{background:#fff}
+@media(min-width:861px){.pp-r8 img{height:clamp(170px,29svh,300px);aspect-ratio:auto}.pp-r8{gap:16px 18px}}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -1459,16 +1459,28 @@ function piizuLead(extra){
   </div>
 </section>
 
-<!-- ===== USO E COMPRA ===== -->
+<!-- ===== EM ROLO ===== -->
+<section class="pp pp-ro" id="em-rolo" aria-label="Mantas em rolo">
+  <div class="wrap">
+    <h2 class="fr">Mantas em rolo: <em>é só desenrolar</em></h2>
+    <ul class="pp-l pp-r8">
+      <li><img src="img/skap-azul-rolo.webp" alt="Rolo de S-Kap azul" width="1000" height="750" loading="lazy"><span>S-Kap azul</span></li>
+      <li><img src="img/skap-bege-rolo.webp" alt="S-Kap bege sendo desenrolado" width="1000" height="750" loading="lazy"><span>S-Kap bege</span></li>
+      <li><img src="img/skap-cinza-rolo-perto.webp" alt="Rolo de S-Kap cinza de perto" width="1000" height="750" loading="lazy"><span>S-Kap cinza</span></li>
+      <li><img src="img/skap-preto-curva-v2.webp" alt="S-Kap preto dobrado, mostrando que é flexível" width="1000" height="750" loading="lazy"><span>S-Kap preto, flexível</span></li>
+      <li><img src="img/skap-cinza-rolo.webp" alt="S-Kap cinza sendo desenrolado sobre um deck de madeira, ao lado da piscina" width="1080" height="810" loading="lazy"><span>S-Kap cinza, ao lado da piscina</span></li>
+      <li><img src="img/hkap-rolos.webp" alt="Dois rolos de H-Kap preto" width="590" height="442" loading="lazy"><span>H-Kap preto</span></li>
+      <li><img src="img/wkap-cinza-rolo.webp" alt="Rolo de W-Kap cinza, com uma lupa mostrando a trama" width="1000" height="750" loading="lazy"><span>W-Kap cinza</span></li>
+      <li><img src="img/wkap-rolos.webp" alt="W-Kap cinza e azul enrolados" width="1000" height="750" loading="lazy"><span>W-Kap cinza e azul</span></li>
+    </ul>
+    <p class="pp-n">Algumas imagens são ilustrativas.</p>
+  </div>
+</section>
+
+<!-- ===== USO E ENTREGA ===== -->
 <section id="piso" aria-label="Uso, investimento e entrega">
   <div class="wrap">
     <h2 class="fr">Fácil de aplicar e instalar, <em>fácil de retirar para higienização</em></h2>
-    <ul class="pp-l pp-rl">
-      <li><img src="img/skap-azul-rolo.webp" alt="Rolo de S-Kap azul" width="1000" height="750" loading="lazy"><span>S-Kap azul em rolo</span></li>
-      <li><img src="img/skap-cinza-rolo.webp" alt="S-Kap cinza sendo desenrolado sobre um deck de madeira" width="1200" height="900" loading="lazy"><span>S-Kap cinza: é só desenrolar</span></li>
-      <li><img src="img/hkap-rolos.webp" alt="Dois rolos de H-Kap preto" width="1200" height="900" loading="lazy"><span>H-Kap preto em rolo</span></li>
-      <li><img src="img/wkap-rolos.webp" alt="W-Kap cinza e azul enrolados" width="1000" height="750" loading="lazy"><span>W-Kap cinza e azul em rolo</span></li>
-    </ul>
     <div class="pv-c">
       <div>
         <h3>No dia a dia</h3>
@@ -1797,6 +1809,7 @@ var FOTOS_MODELOS = {
   "w-kap": [
     {src:"img/wkap-preto-piscina.webp", m:"W-Kap", alt:"Pessoas descalças sobre o W-Kap no entorno de uma piscina", ilustra:true},
     {src:"img/wkap-azul-piscina.webp", m:"W-Kap", alt:"W-Kap azul no entorno de uma piscina"},
+    {src:"img/wkap-azul-banheira.webp", m:"W-Kap", alt:"W-Kap azul em um deck de madeira, ao lado de uma banheira de hidromassagem, à noite", ilustra:true},
     {src:"img/wkap-bege-banheiro.webp", m:"W-Kap", alt:"W-Kap bege no box de um banheiro", ilustra:true},
     {src:"img/wkap-cinza-cozinha.webp", m:"W-Kap", alt:"W-Kap cinza em uma cozinha industrial", ilustra:true},
     {src:"img/wkap-azul-banheiro.webp", m:"W-Kap", alt:"Pé descalço sobre o W-Kap azul em um banheiro", ilustra:true},
