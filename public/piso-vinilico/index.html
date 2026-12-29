@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="ipe">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -782,7 +782,7 @@ main.hero h1,.qd-leg{text-wrap:balance}
 .vt li{padding:11px 0;border-top:1px solid var(--lin);font-weight:400;line-height:1.5;color:var(--tx)}
 .vt li:first-child{border-top:0;padding-top:0}
 .vt b{display:block;font-weight:600;font-size:1.08rem;color:var(--tinta)}
-/* uso, compra e rodapé */
+/* uso, investimento e rodapé */
 #piso h2{margin-bottom:22px}
 .rd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:center;margin-top:34px}
 .rd img{width:100%;height:auto;aspect-ratio:6/5;object-fit:cover;border-radius:10px}
@@ -820,7 +820,172 @@ main.hero h1,.qd-leg{text-wrap:balance}
   .rd{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
   .rd>div{grid-column:1/-1}
 }
+.vq{position:relative;border-radius:12px;overflow:hidden;background:#1F1813;box-shadow:0 18px 40px -22px rgba(31,24,19,.5);margin-bottom:18px}
+.vq video{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;cursor:pointer}
+.vq-c{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.62);color:#fff;font-size:.82rem;line-height:1.4;padding:3px 10px;border-radius:20px;pointer-events:none}
+.vq-p{position:absolute;inset:0;width:100%;padding:0;border:0;background:rgba(31,24,19,.18);color:#fff;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:10px}
+.vq-p[hidden]{display:none}
+.vq-p i{width:76px;height:76px;border-radius:50%;background:var(--lar);border:4px solid #fff;display:grid;place-items:center;box-shadow:0 6px 26px rgba(0,0,0,.5)}
+.vq-p i svg{width:34px;height:34px;margin-left:6px}
+.vq-p b{background:#fff;color:#1F1813;border-radius:999px;padding:6px 16px;font-size:1rem;line-height:1.2;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+.vq-p:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+:root{--dp:clamp(16px,3.4svh,40px)}
+@media(min-width:1061px) and (min-height:540px){
+  /* dúvidas à esquerda, formulário à direita, uma tela só */
+  .duo{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,2.8vw,54px);width:100%;max-width:min(92vw,max(1192px,72vw));margin:0 auto;padding:var(--dp) 0;align-items:start}
+  .duo>section{background:none;border:0;min-width:0;scroll-margin-top:var(--dp)}
+  .duo .wrap{max-width:none;width:auto;padding:0!important;margin:0}
+  .duo .obj{grid-template-columns:1fr}
+  #objecoes .head{text-align:left;margin-bottom:clamp(6px,1.4svh,18px)}
+  #objecoes .oi{padding:clamp(5px,1.12svh,15px) 0}
+  #objecoes .oi h5{font-size:.9rem;line-height:1.35}
+  #objecoes .oi p{line-height:1.55;margin-top:6px}
+  .duo .cta{display:flex;flex-direction:column;gap:0}
+  .duo .cta-l{display:contents}
+  .duo .orc-logos,.duo .gr-fixo{display:none!important}
+  .duo .cta .cta-l h2{order:0;text-wrap:balance;width:100%;font-size:clamp(1.3rem,3.5svh,2rem)!important;line-height:1.16;margin:0 0 clamp(5px,1.1svh,14px)!important}
+  .duo .cta-l p.cta-visita{order:1;width:100%;max-width:none;font-size:clamp(.82rem,2.05svh,1.02rem);line-height:1.38;margin:0 0 clamp(4px,.9svh,10px)}
+  .duo .frm{order:2;width:100%}
+  .duo .cta-l .lgpd{order:3;margin:6px 0 0;width:100%;text-align:center;font-size:.72rem;line-height:1.35}
+  #orcamento .frm{padding:clamp(10px,2.2svh,28px) 24px!important}
+  .duo #orcamento .frm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.3svh,16px) 12px}
+  .duo #orcamento .frm .gr-emp{display:contents}
+  .duo #orcamento .frm>:not(.gr-emp):not(.u1){grid-column:1 / -1}
+  .duo #orcamento .frm .row,.duo #orcamento .anexo,.duo #orcamento .frm .lg{margin:0}
+  .duo #orcamento .frm label{letter-spacing:.1em;white-space:nowrap}
+  .duo #orcamento .frm input,.duo #orcamento .frm select{padding-left:10px;padding-right:8px;font-size:.84rem}
+  .duo #orcamento .frm textarea{height:clamp(40px,9svh,120px);min-height:40px}
+  .duo #orcamento .frm #fStatus:empty{display:none}
+  /* fecho: outras linhas de atuação e rodapé na mesma tela */
+  #outros-produtos{padding:clamp(10px,2.2svh,34px) 0!important}
+  #outros-produtos h2{font-size:clamp(1.35rem,4svh,2.4rem);margin-bottom:2px}
+  #outros-produtos .op-s{font-size:clamp(.95rem,2.4svh,1.4rem);margin-bottom:clamp(8px,1.6svh,24px)}
+  #outros-produtos .op-l{gap:12px}
+  #outros-produtos .op-f{aspect-ratio:auto;height:clamp(70px,14.5svh,190px)}
+  #outros-produtos .op-t{padding:clamp(7px,1.3svh,16px) 12px clamp(8px,1.4svh,16px)}
+  #outros-produtos .op-t b{font-size:clamp(.88rem,2.3svh,1.2rem);line-height:1.18}
+  #outros-produtos .op-t span{font-size:clamp(.8rem,1.7svh,.95rem);line-height:1.35;margin:4px 0 8px}
+  #outros-produtos .op-t i{font-size:clamp(.8rem,1.9svh,.95rem);padding-bottom:1px}
+  footer{padding:clamp(10px,2svh,28px) 0 clamp(8px,1.4svh,18px)!important}
+  footer .ft{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)!important;gap:28px!important;padding-bottom:clamp(6px,1.4svh,18px)!important}
+  footer .ft-logos{--ft-h:clamp(34px,6.4svh,54px)}
+  footer .ft-slogans{margin:clamp(6px,1.3svh,14px) 0 clamp(3px,.8svh,10px)}
+  footer .ft .ft-slogans p{font-size:clamp(1rem,2.6svh,1.4rem)}
+  footer .ft p{max-width:none;font-size:.78rem;line-height:1.45;margin-top:6px}
+  footer .ft h6{margin-bottom:6px}
+  footer .ft ul{gap:clamp(3px,.75svh,9px) 20px}
+  footer .ft a,footer .ft li{font-size:.78rem;line-height:1.35}
+  footer .ft-b{padding-top:clamp(5px,1.1svh,14px);line-height:1.4}
+  footer .ft ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:1061px) and (min-height:540px) and (max-height:820px){
+  .duo .cta .cta-l h2{font-size:clamp(1.2rem,1.9vw,1.8rem)!important}
+  .duo #orcamento .anexo{padding:4px 12px;align-items:center}.duo #orcamento .anexo p{font-size:.78rem}
+  .duo #orcamento .frm textarea{height:clamp(40px,8svh,80px)}
+  #objecoes .oi{padding:clamp(3px,.82svh,8px) 0}
+}
+#orcamento .frm button[type=submit]{border:0}@media(min-width:1061px){.duo-f .frm input,.duo-f .frm select{height:46px!important}}
+/* fecho em faixas de cor cheia, no modelo da página dos estrados */
+.duo-f,.duo-f #objecoes,.duo-f #orcamento{background:var(--ipe)!important;border:0!important;color:#fff}
+.duo-f h2,.duo-f h2 em,.duo-f .cta-l h2,.duo-f .cta-l h2 em{color:#fff!important}
+.duo-f .oi{border-color:rgba(255,255,255,.35)!important}
+.duo-f .oi summary,.duo-f .oi summary *,.duo-f .oi p,.duo-f .oi p *{color:#fff!important}
+.duo-f .oi summary>span:first-child,.duo-f .oi .n{background:rgba(255,255,255,.16)!important;border-color:rgba(255,255,255,.4)!important}
+.duo-f .oi summary:after,.duo-f .oi summary::before,.duo-f .oi summary *:after{color:#fff!important}.duo-f .oi h5:after{color:#fff!important;font-weight:500!important}.duo-f .oi summary h5 i{background:rgba(255,255,255,.18)!important;border-color:rgba(255,255,255,.45)!important;min-width:28px;text-align:center}
+footer.esc .ft-social svg{stroke:#fff!important;color:#fff!important}footer.esc .ft li a,footer.esc .ft li a *{font-size:1rem!important}
+.duo-f .oi a{color:#fff!important;text-decoration:underline}
+.duo-f .cta-l,.duo-f .cta-l p,.duo-f .cta-l p *,.duo-f .cta-l small{color:#fff!important}
+.duo-f .orc-logos,.duo-f .cta-l .slg{display:none!important}
+footer.esc{background:#22262A!important;color:#fff;padding:clamp(28px,5svh,48px) 0 clamp(24px,4svh,40px)!important;border:0!important}
+footer.esc .ft{display:flex!important;flex-wrap:wrap;justify-content:space-between;gap:28px 48px;align-items:flex-start;padding:0 0 22px;margin:0}
+footer.esc .ft>*{flex:0 1 auto;min-width:0}
+footer.esc p,footer.esc li,footer.esc a,footer.esc span{color:#fff!important}
+footer.esc .ft ul{list-style:none;margin:0;padding:0;display:grid!important;grid-template-columns:1fr!important;gap:3px!important}
+footer.esc .ft li{font-size:1rem;line-height:1.45}footer.esc .ft li a{display:inline-flex;align-items:center;gap:8px;padding:3px 0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.45)}
+footer.esc .ft-logos{display:flex;align-items:center;gap:18px;margin:0 0 14px}footer.esc .ft-logos .logo img{height:56px;width:auto}footer.esc .ft-parc img{height:44px;width:auto;filter:brightness(0) invert(1)}
+footer.esc .ft p{margin:0 0 6px;font-size:1rem;line-height:1.5;max-width:none}footer.esc .ft-sl{opacity:.85}
+footer.esc .ft-b{border-top:1px solid #55595e!important;padding-top:16px;margin:0;font-size:.94rem}
+@media(max-width:860px){footer.esc .ft{flex-direction:column}footer.esc{padding-bottom:110px!important}}
+/* ===== cor própria do vinílico: ipê, a madeira escura. Para trocar, mudar só estas três cores ===== */
+.ipe{--ipe:#6B3A1E;--ipe2:#4E2812;--areia:#F6DDBE}
+.ipe .promo-fx,.ipe .b-lar,.ipe .vq-p i{background:var(--ipe);color:#fff}
+.ipe .promo-fx:hover,.ipe .b-lar:hover{background:var(--ipe2)}
+.ipe .promo-fx u,.ipe .qd-leg em{color:var(--areia)!important}
+.ipe .qd-leg{background:linear-gradient(135deg,#8A5230,#4E2812);box-shadow:0 8px 22px rgba(78,40,18,.32)}
+.ipe .md-d{background:var(--ipe);border-radius:14px;padding:16px 20px;gap:14px 26px}
+.ipe .md-d b{color:#fff}.ipe .md-d span{color:#FBEBD8}
+.ipe #processo{background:var(--ipe);color:#fff}.ipe #processo .cf-t em{color:var(--areia)}
+.ipe #processo .cf li{border-color:transparent}.ipe #processo .cf li:before{background:var(--ipe)}
+.ipe .duo-f .b-lar{background:var(--ipe)}
+/* nome do modelo na foto; o aviso de imagem ilustrativa sobe */
+.mc-i{bottom:auto;top:10px}
+.mc-m{position:absolute;left:10px;bottom:10px;background:var(--ipe);color:#fff;font-size:.95rem;font-weight:600;line-height:1.4;padding:4px 14px;border-radius:20px;pointer-events:none}
+/* fotos e vídeos sempre à esquerda */
+.md:nth-of-type(n) .md-f{order:0}
+@media(min-width:861px){.md:nth-of-type(n) .md-g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+/* cores: nome em cima da peça */
+.md-p button{display:flex;flex-direction:column;align-self:end}
+.md-p button span{order:-1;margin-bottom:5px}
+.md-p img{margin-bottom:0}
+/* convite com o dedo */
+.cha2{position:relative;display:flex;align-items:center;width:max-content;max-width:100%;gap:10px;margin:0 0 18px;background:#FFDF5E;font-weight:700;font-size:1.05rem;line-height:1.25;padding:9px 18px 9px 12px;border-radius:14px}
+.md-t p.cha2,.dt p.cha2{color:#3A1D0C;font-weight:700}
+.cha2 em{font-style:normal;color:#7A2E0A}
+.cha2-m{font-style:normal;font-size:1.6rem;line-height:1}
+.cha2:after{content:"";position:absolute;left:22px;bottom:-9px;border:10px solid transparent;border-bottom:0;border-top-color:#FFDF5E}
+@media(min-width:861px){.cha2-l:after{left:-9px;bottom:auto;top:50%;margin-top:-10px;border:10px solid transparent;border-left:0;border-right-color:#FFDF5E}}
+@media(max-width:860px){.cha2-l .cha2-m{transform:rotate(90deg)}.cha2-l:after{bottom:auto;top:-9px;border:10px solid transparent;border-top:0;border-bottom-color:#FFDF5E}}
+@media(prefers-reduced-motion:no-preference){.cha2.on{animation:c2P .5s ease-out}.cha2.on .cha2-m{animation:c2M 1s ease-in-out .3s 5}
+  @keyframes c2P{0%{transform:scale(.9)}60%{transform:scale(1.04)}100%{transform:none}}@keyframes c2M{0%,100%{translate:0}50%{translate:0 7px}}}
+/* vídeos */
+#troca{background:#fff;padding:32px 0 40px!important}
+#modelos{background:var(--bg2)}.md:nth-of-type(n){background:#fff}.md:nth-of-type(even){background:var(--bg2)}
+#troca .dt,.dt-m{margin-top:0}
+.dt-m{margin-top:40px!important}
+.vq{margin:0}.vq video{aspect-ratio:1}
+#troca h2,.dt-m h3{font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.12;margin:0 0 16px;text-wrap:balance}#troca h2 em,.dt-m h3 em,.rl-h em,#ficha h2 em{color:var(--lar)}
+.dt-m p:not(.cha2){font-weight:400;line-height:1.65;color:var(--tx)}
+@media(min-width:861px){.vq video{aspect-ratio:auto;height:clamp(360px,calc(100svh - 170px),600px)}#troca .vt li{padding:9px 0}}
+/* fotos reais */
+.rl-h{font-size:1.6rem;line-height:1.2;margin-bottom:14px}
+.rl{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rl button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.rl img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.rl button:focus-visible{outline:3px solid var(--lar);outline-offset:2px;border-radius:10px}
+/* ficha */
+#ficha{background:#fff;padding:32px 0 40px!important}
+#ficha h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;text-align:center}
+.fi{width:100%;border-collapse:collapse;text-align:left;font-size:1rem;line-height:1.4}
+.fi thead th{background:var(--ipe);color:#fff;font-weight:600;padding:12px 14px}
+.fi thead th:first-child{border-radius:10px 0 0 0}.fi thead th:last-child{border-radius:0 10px 0 0}
+.fi tbody th{font-weight:600;color:var(--tinta);white-space:nowrap}
+.fi tbody th,.fi td{padding:12px 14px;border-bottom:1px solid var(--lin);vertical-align:top}
+.fi td{font-weight:400;color:var(--tx)}
+.fi tbody tr:nth-child(even){background:var(--bg2)}
+@media(max-width:860px){
+  .fi thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .fi,.fi tbody,.fi tr,.fi td,.fi tbody th{display:block}
+  .fi tr{border:1px solid var(--lin);border-radius:12px;overflow:hidden;margin-bottom:12px}
+  .fi tbody th{background:var(--ipe);color:#fff;font-size:1.1rem;padding:9px 14px}
+  .fi td{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:8px 14px}
+  .fi td:before{content:attr(data-t);font-weight:600;color:var(--tinta)}
+  .fi td.vz{display:none}.fi tr td:last-child{border:0}
+}
+/* chamada da garantia no alto */
+.hero h1.h10{max-width:none!important;line-height:1.02!important}
+.h10>span,.h10>em{display:block}
+.h10-p{font-size:.86em;margin-bottom:.1em}
+.h10-n{font-size:clamp(4rem,6.1vw,5.6rem);line-height:.95;color:var(--ipe);font-weight:300;letter-spacing:-.035em;white-space:nowrap;-webkit-text-stroke:.022em currentColor}
+.h10-n small{font-size:.5em;letter-spacing:-.01em}
+.h10-g{font-size:1.12em;color:var(--ipe)}
+.h10>em{font-size:.66em;line-height:1.2;margin-top:.35em}
+.h10-d{margin:12px 0 0;padding-left:12px;border-left:3px solid var(--ipe);font-size:.9rem;line-height:1.45;color:#2b2320}
+.h10-d>span{display:block}
+.hero .h10-d+.hero-dif2{margin-top:12px!important}
+@media(min-width:1000px){.hero h1.h10{margin:0!important}.hero .hero-cta{margin-top:14px}}
+@media(max-width:999px){.h10-n{font-size:clamp(3.6rem,19vw,6rem)}.h10-d{font-size:.95rem}}
 </style>
+<link rel="stylesheet" href="/piizu/assets/outros-produtos.css?v=5">
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -900,37 +1065,58 @@ function piizuLead(extra){
   <div class="nav-in">
     <a href="#topo" class="logo" aria-label="pii-zü, início"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></a>
     <span class="nav-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span>
-    <span class="nav-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span>
+    <span class="nav-garantia" title="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Kapazi, Cooperkap RJ</span></span>
     <a href="#orcamento" class="b-lar sm nav-bt" style="flex:none"><span class="bt-lg">Solicite Aqui Seu Orçamento!</span><span class="bt-sm">Orçamento</span></a>
   </div>
 </header>
-<a class="promo-fx" href="#modelos"><b>Régua, placa, clicado, manta e personalizado.</b> <u>Ache o seu piso</u></a>
+<a class="promo-fx" href="#modelos"><b>Régua, placa, clicado, manta e personalizado, no Rio e Grande Rio.</b> <u>Ache o seu piso</u></a>
 
 <!-- ===== TOPO ===== -->
 <main class="hero" id="topo">
   <div class="wrap hero-g">
     <div>
-      <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro e Grande Rio</span></span></div>
-      <h1 class="fr rise d1">Piso vinílico Kapazi: <em>cara de madeira, sem quebrar o piso antigo.</em></h1>
+      <h1 class="fr rise d1 h10" id="chamada"><span class="h10-n"><small>Até</small> 10 anos</span> <span class="h10-g">de garantia.</span> <em>Piso vinílico Kapazi, sem quebrar o piso antigo.</em></h1>
+      <p class="h10-d rise d1"><span><b>10 anos:</b> Ecokap e Personalizado, em casa.</span> <span><b>5 anos:</b> Strongkap, no comércio, e manta de 1,5 mm, em casa.</span></p>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t">Vai por cima de <b>cerâmica, granito, mármore ou contrapiso</b>, com a base firme, seca e nivelada. Confortável ao caminhar, silencioso e fácil de limpar, para casas, escritórios, hotéis, clínicas, escolas e comércios.</p>
+        <p class="hd-t">Cara de madeira, por cima de <b>cerâmica, granito, mármore ou contrapiso</b>, com a base firme, seca e nivelada. <b>Leve só o piso ou peça também o instalador.</b></p>
       </div>
-      <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20vin%C3%ADlico." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#modelos" class="hero-lk">Ver modelos e cores</a></div>
+      <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20piso%20vin%C3%ADlico%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#modelos" class="hero-lk">Ver modelos e cores</a></div>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
       <div class="gr-sl gr-sl-topo"><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648"><img src="img/selos/garantia-10-anos-sem-fita.webp" alt="Selo 10 anos de garantia" width="600" height="520"><img src="img/selos/producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="600" height="520"><img src="img/selos/licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="600" height="648"></div>
-      <p class="sl-n">Garantia de 10 anos: Ecokap e Personalizado, em uso residencial.</p>
     </div>
     <div class="qd-box rise d2" id="fotos">
       <div class="mc" data-fotos="topo" role="group" aria-roledescription="carrossel" aria-label="Fotos de ambientes com piso vinílico">
         <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/sala-madeira.webp" alt="Sala com piso vinílico cara de madeira" width="1200" height="1000" fetchpriority="high"></button>
         <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
         <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m" hidden></span>
         <span class="mc-n" aria-live="polite"></span>
       </div>
       <h2 class="fr gal-h2 qd-leg">Pisos vinílicos Kapazi <em>para casa e comércio</em></h2>
     </div>
   </div>
 </main>
+
+<!-- ===== VÍDEO: O PISO NOVO COBRE O ANTIGO ===== -->
+<section id="troca" aria-label="O piso novo por cima do antigo">
+  <div class="wrap dt">
+        <div class="vq"><video data-base="video/piso-cobrindo-v1" muted loop playsinline preload="none" poster="video/piso-cobrindo-v1-capa.webp" width="720" height="720" aria-label="as réguas cobrem o piso de cimento e a sala fica pronta"></video>
+          <button type="button" class="vq-p" aria-label="Assistir ao vídeo: as réguas cobrem o piso de cimento e a sala fica pronta"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja a sala mudar</b></button>
+          <span class="vq-c">Vídeo ilustrativo da Kapazi.</span></div>
+      <div>
+        <h2 class="fr">O piso novo entra <em>por cima do antigo</em></h2>
+        <p class="cha2 cha2-l"><i class="cha2-m" aria-hidden="true">👈</i><span>Veja no vídeo <em>a sala mudar de piso</em></span></p>
+        <ul class="vt">
+        <li><b>Sem demolição</b>O piso antigo fica no lugar, se estiver firme, seco e nivelado.</li>
+        <li><b>Agradável para o pé</b>Não tem aquele frio da cerâmica.</li>
+        <li><b>Mais silêncio</b>Ajuda a abafar o barulho dos passos.</li>
+        <li><b>Limpeza simples</b>Vassoura macia e pano levemente úmido. Sem cera e sem lixar.</li>
+        <li><b>Cupim não come</b>É PVC, não é madeira.</li>
+        <li><b>Desenho protegido</b>Nas réguas e placas, a capa de uso é a camada transparente que recebe os passos. Quanto mais grossa, mais movimento o piso aguenta.</li>
+      </ul>
+      </div>
+  </div>
+</section>
 
 <!-- ===== COMPARAR ===== -->
 <section id="modelos" aria-label="Compare os modelos">
@@ -956,6 +1142,7 @@ function piizuLead(extra){
         <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/quarto-claro.webp" alt="Quarto com piso vinílico cara de madeira" width="1200" height="1000" loading="lazy"></button>
         <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
         <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m" hidden></span>
         <span class="mc-n" aria-live="polite"></span>
       </div>
     </div>
@@ -965,35 +1152,36 @@ function piizuLead(extra){
         <p>Tem cara de madeira na régua e de cimento ou pedra na placa. A Kapazi indica para quartos, salas, sala de jantar e hall de entrada. É hipoalergênico, silencioso ao caminhar e convive bem com pets.</p>
         <ul class="md-d">
           <li><b class="fr">2 mm</b><span>de espessura</span></li>
-          <li><b class="fr">10 anos</b><span>de garantia em uso residencial</span></li>
+          <li><b class="fr">10 anos</b><span>de garantia em casa; 5 anos em comércio de pouco movimento</span></li>
           <li><b class="fr">Nacional</b><span>produção Kapazi</span></li>
         </ul>
+        <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Régua, cara de madeira: 121,9 x 18,4 cm</p>
         <div class="md-p" role="group" aria-label="Ecokap: Régua, cara de madeira: 121,9 x 18,4 cm">
-          <button type="button" data-cor="Vernonia" data-forma="em régua" data-img="img/cores/ecokap-vernonia.webp" aria-pressed="false"><img src="img/cores/ecokap-vernonia-p.webp" alt="" width="240" height="240" loading="lazy">Vernonia</button>
-          <button type="button" data-cor="Ilhéus" data-forma="em régua" data-img="img/cores/ecokap-ilheus.webp" aria-pressed="false"><img src="img/cores/ecokap-ilheus-p.webp" alt="" width="240" height="240" loading="lazy">Ilhéus</button>
-          <button type="button" data-cor="Maceió" data-forma="em régua" data-img="img/cores/ecokap-maceio.webp" aria-pressed="false"><img src="img/cores/ecokap-maceio-p.webp" alt="" width="240" height="240" loading="lazy">Maceió</button>
-          <button type="button" data-cor="Canela" data-forma="em régua" data-img="img/cores/ecokap-canela.webp" aria-pressed="false"><img src="img/cores/ecokap-canela-p.webp" alt="" width="240" height="240" loading="lazy">Canela</button>
-          <button type="button" data-cor="Uberlândia" data-forma="em régua" data-img="img/cores/ecokap-uberlandia.webp" aria-pressed="false"><img src="img/cores/ecokap-uberlandia-p.webp" alt="" width="240" height="240" loading="lazy">Uberlândia</button>
-          <button type="button" data-cor="Macapá" data-forma="em régua" data-img="img/cores/ecokap-macapa.webp" aria-pressed="false"><img src="img/cores/ecokap-macapa-p.webp" alt="" width="240" height="240" loading="lazy">Macapá</button>
-          <button type="button" data-cor="Curitiba" data-forma="em régua" data-img="img/cores/ecokap-curitiba.webp" aria-pressed="false"><img src="img/cores/ecokap-curitiba-p.webp" alt="" width="240" height="240" loading="lazy">Curitiba</button>
-          <button type="button" data-cor="Porto Alegre" data-forma="em régua" data-img="img/cores/ecokap-porto-alegre.webp" aria-pressed="false"><img src="img/cores/ecokap-porto-alegre-p.webp" alt="" width="240" height="240" loading="lazy">Porto Alegre</button>
-          <button type="button" data-cor="Petrolina" data-forma="em régua" data-img="img/cores/ecokap-petrolina.webp" aria-pressed="false"><img src="img/cores/ecokap-petrolina-p.webp" alt="" width="240" height="240" loading="lazy">Petrolina</button>
-          <button type="button" data-cor="Teresina" data-forma="em régua" data-img="img/cores/ecokap-teresina.webp" aria-pressed="false"><img src="img/cores/ecokap-teresina-p.webp" alt="" width="240" height="240" loading="lazy">Teresina</button>
-          <button type="button" data-cor="Vitória" data-forma="em régua" data-img="img/cores/ecokap-vitoria.webp" aria-pressed="false"><img src="img/cores/ecokap-vitoria-p.webp" alt="" width="240" height="240" loading="lazy">Vitória</button>
-          <button type="button" data-cor="Maragogi" data-forma="em régua" data-img="img/cores/ecokap-maragogi.webp" aria-pressed="false"><img src="img/cores/ecokap-maragogi-p.webp" alt="" width="240" height="240" loading="lazy">Maragogi</button>
+          <button type="button" data-cor="Vernonia" data-forma="em régua" data-img="img/cores/ecokap-vernonia.webp" aria-pressed="false"><img src="img/cores/ecokap-vernonia-p.webp" alt="" width="240" height="240" loading="lazy"><span>Vernonia</span></button>
+          <button type="button" data-cor="Ilhéus" data-forma="em régua" data-img="img/cores/ecokap-ilheus.webp" aria-pressed="false"><img src="img/cores/ecokap-ilheus-p.webp" alt="" width="240" height="240" loading="lazy"><span>Ilhéus</span></button>
+          <button type="button" data-cor="Maceió" data-forma="em régua" data-img="img/cores/ecokap-maceio.webp" aria-pressed="false"><img src="img/cores/ecokap-maceio-p.webp" alt="" width="240" height="240" loading="lazy"><span>Maceió</span></button>
+          <button type="button" data-cor="Canela" data-forma="em régua" data-img="img/cores/ecokap-canela.webp" aria-pressed="false"><img src="img/cores/ecokap-canela-p.webp" alt="" width="240" height="240" loading="lazy"><span>Canela</span></button>
+          <button type="button" data-cor="Uberlândia" data-forma="em régua" data-img="img/cores/ecokap-uberlandia.webp" aria-pressed="false"><img src="img/cores/ecokap-uberlandia-p.webp" alt="" width="240" height="240" loading="lazy"><span>Uberlândia</span></button>
+          <button type="button" data-cor="Macapá" data-forma="em régua" data-img="img/cores/ecokap-macapa.webp" aria-pressed="false"><img src="img/cores/ecokap-macapa-p.webp" alt="" width="240" height="240" loading="lazy"><span>Macapá</span></button>
+          <button type="button" data-cor="Curitiba" data-forma="em régua" data-img="img/cores/ecokap-curitiba.webp" aria-pressed="false"><img src="img/cores/ecokap-curitiba-p.webp" alt="" width="240" height="240" loading="lazy"><span>Curitiba</span></button>
+          <button type="button" data-cor="Porto Alegre" data-forma="em régua" data-img="img/cores/ecokap-porto-alegre.webp" aria-pressed="false"><img src="img/cores/ecokap-porto-alegre-p.webp" alt="" width="240" height="240" loading="lazy"><span>Porto Alegre</span></button>
+          <button type="button" data-cor="Petrolina" data-forma="em régua" data-img="img/cores/ecokap-petrolina.webp" aria-pressed="false"><img src="img/cores/ecokap-petrolina-p.webp" alt="" width="240" height="240" loading="lazy"><span>Petrolina</span></button>
+          <button type="button" data-cor="Teresina" data-forma="em régua" data-img="img/cores/ecokap-teresina.webp" aria-pressed="false"><img src="img/cores/ecokap-teresina-p.webp" alt="" width="240" height="240" loading="lazy"><span>Teresina</span></button>
+          <button type="button" data-cor="Vitória" data-forma="em régua" data-img="img/cores/ecokap-vitoria.webp" aria-pressed="false"><img src="img/cores/ecokap-vitoria-p.webp" alt="" width="240" height="240" loading="lazy"><span>Vitória</span></button>
+          <button type="button" data-cor="Maragogi" data-forma="em régua" data-img="img/cores/ecokap-maragogi.webp" aria-pressed="false"><img src="img/cores/ecokap-maragogi-p.webp" alt="" width="240" height="240" loading="lazy"><span>Maragogi</span></button>
         </div>
         <p class="md-c">Placa, cara de cimento e pedra: 92 x 92 cm</p>
         <div class="md-p" role="group" aria-label="Ecokap: Placa, cara de cimento e pedra: 92 x 92 cm">
-          <button type="button" data-cor="Brasília" data-forma="em placa" data-img="img/cores/ecokap-brasilia.webp" aria-pressed="false"><img src="img/cores/ecokap-brasilia-p.webp" alt="" width="240" height="240" loading="lazy">Brasília</button>
-          <button type="button" data-cor="Cuiabá" data-forma="em placa" data-img="img/cores/ecokap-cuiaba.webp" aria-pressed="false"><img src="img/cores/ecokap-cuiaba-p.webp" alt="" width="240" height="240" loading="lazy">Cuiabá</button>
-          <button type="button" data-cor="Jundiaí" data-forma="em placa" data-img="img/cores/ecokap-jundiai.webp" aria-pressed="false"><img src="img/cores/ecokap-jundiai-p.webp" alt="" width="240" height="240" loading="lazy">Jundiaí</button>
-          <button type="button" data-cor="Manaus" data-forma="em placa" data-img="img/cores/ecokap-manaus.webp" aria-pressed="false"><img src="img/cores/ecokap-manaus-p.webp" alt="" width="240" height="240" loading="lazy">Manaus</button>
-          <button type="button" data-cor="Petrópolis" data-forma="em placa" data-img="img/cores/ecokap-petropolis.webp" aria-pressed="false"><img src="img/cores/ecokap-petropolis-p.webp" alt="" width="240" height="240" loading="lazy">Petrópolis</button>
-          <button type="button" data-cor="Salvador" data-forma="em placa" data-img="img/cores/ecokap-salvador.webp" aria-pressed="false"><img src="img/cores/ecokap-salvador-p.webp" alt="" width="240" height="240" loading="lazy">Salvador</button>
+          <button type="button" data-cor="Brasília" data-forma="em placa" data-img="img/cores/ecokap-brasilia.webp" aria-pressed="false"><img src="img/cores/ecokap-brasilia-p.webp" alt="" width="240" height="240" loading="lazy"><span>Brasília</span></button>
+          <button type="button" data-cor="Cuiabá" data-forma="em placa" data-img="img/cores/ecokap-cuiaba.webp" aria-pressed="false"><img src="img/cores/ecokap-cuiaba-p.webp" alt="" width="240" height="240" loading="lazy"><span>Cuiabá</span></button>
+          <button type="button" data-cor="Jundiaí" data-forma="em placa" data-img="img/cores/ecokap-jundiai.webp" aria-pressed="false"><img src="img/cores/ecokap-jundiai-p.webp" alt="" width="240" height="240" loading="lazy"><span>Jundiaí</span></button>
+          <button type="button" data-cor="Manaus" data-forma="em placa" data-img="img/cores/ecokap-manaus.webp" aria-pressed="false"><img src="img/cores/ecokap-manaus-p.webp" alt="" width="240" height="240" loading="lazy"><span>Manaus</span></button>
+          <button type="button" data-cor="Petrópolis" data-forma="em placa" data-img="img/cores/ecokap-petropolis.webp" aria-pressed="false"><img src="img/cores/ecokap-petropolis-p.webp" alt="" width="240" height="240" loading="lazy"><span>Petrópolis</span></button>
+          <button type="button" data-cor="Salvador" data-forma="em placa" data-img="img/cores/ecokap-salvador.webp" aria-pressed="false"><img src="img/cores/ecokap-salvador-p.webp" alt="" width="240" height="240" loading="lazy"><span>Salvador</span></button>
         </div>
-        <p class="md-x">A caixa cobre 4,95 m² em régua ou 4,23 m² em placa. Toque na cor para ver o piso e pedir o orçamento.</p>
-        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20vin%C3%ADlico%20Ecokap.">Pedir orçamento: Ecokap</a>
+        <p class="md-x">A caixa cobre 4,95 m² em régua ou 4,23 m² em placa. A cor escolhida já vai escrita no seu pedido.</p>
+        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20piso%20vin%C3%ADlico%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Ecokap.">Pedir orçamento: Ecokap</a>
     </div>
   </div>
 </section>
@@ -1006,40 +1194,42 @@ function piizuLead(extra){
         <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/reuniao.webp" alt="Sala de reunião com piso vinílico cara de madeira" width="1200" height="1000" loading="lazy"></button>
         <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
         <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m" hidden></span>
         <span class="mc-n" aria-live="polite"></span>
       </div>
     </div>
     <div class="md-t">
         <p class="md-n">Piso vinílico Strongkap Kapazi</p>
         <h2 class="fr">Para o comércio: <em>aguenta o movimento</em></h2>
-        <p>A capa de uso, camada transparente que protege o desenho, tem 0,55 mm, mais que o dobro da do Ecokap. A Kapazi indica para escritórios, hotéis, clínicas, escolas, brinquedotecas e salas comerciais. Também serve para casas de muito movimento.</p>
+        <p>A capa de uso, camada transparente que protege o desenho, tem 0,55 mm, mais que o dobro da do Ecokap. A Kapazi indica para escritórios, hotéis, clínicas, escolas, brinquedotecas e salas comerciais. Pela norma ABNT NBR 14917, é Classe 33, comercial pesado. Também serve para casas de muito movimento.</p>
         <ul class="md-d">
           <li><b class="fr">3 mm</b><span>de espessura</span></li>
           <li><b class="fr">5 anos</b><span>de garantia em uso comercial</span></li>
           <li><b class="fr">Nacional</b><span>produção Kapazi</span></li>
         </ul>
+        <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Régua, cara de madeira: 121,9 x 18,4 cm</p>
         <div class="md-p" role="group" aria-label="Strongkap: Régua, cara de madeira: 121,9 x 18,4 cm">
-          <button type="button" data-cor="Vernonia" data-forma="em régua" data-img="img/cores/strongkap-vernonia.webp" aria-pressed="false"><img src="img/cores/strongkap-vernonia-p.webp" alt="" width="240" height="240" loading="lazy">Vernonia</button>
-          <button type="button" data-cor="Dakar" data-forma="em régua" data-img="img/cores/strongkap-dakar.webp" aria-pressed="false"><img src="img/cores/strongkap-dakar-p.webp" alt="" width="240" height="240" loading="lazy">Dakar</button>
-          <button type="button" data-cor="Istambul" data-forma="em régua" data-img="img/cores/strongkap-istambul.webp" aria-pressed="false"><img src="img/cores/strongkap-istambul-p.webp" alt="" width="240" height="240" loading="lazy">Istambul</button>
-          <button type="button" data-cor="Marrakech" data-forma="em régua" data-img="img/cores/strongkap-marrakech.webp" aria-pressed="false"><img src="img/cores/strongkap-marrakech-p.webp" alt="" width="240" height="240" loading="lazy">Marrakech</button>
-          <button type="button" data-cor="Berlin" data-forma="em régua" data-img="img/cores/strongkap-berlin.webp" aria-pressed="false"><img src="img/cores/strongkap-berlin-p.webp" alt="" width="240" height="240" loading="lazy">Berlin</button>
-          <button type="button" data-cor="Nápoles" data-forma="em régua" data-img="img/cores/strongkap-napoles.webp" aria-pressed="false"><img src="img/cores/strongkap-napoles-p.webp" alt="" width="240" height="240" loading="lazy">Nápoles</button>
-          <button type="button" data-cor="Texas" data-forma="em régua" data-img="img/cores/strongkap-texas.webp" aria-pressed="false"><img src="img/cores/strongkap-texas-p.webp" alt="" width="240" height="240" loading="lazy">Texas</button>
-          <button type="button" data-cor="Vancouver" data-forma="em régua" data-img="img/cores/strongkap-vancouver.webp" aria-pressed="false"><img src="img/cores/strongkap-vancouver-p.webp" alt="" width="240" height="240" loading="lazy">Vancouver</button>
-          <button type="button" data-cor="Zurique" data-forma="em régua" data-img="img/cores/strongkap-zurique.webp" aria-pressed="false"><img src="img/cores/strongkap-zurique-p.webp" alt="" width="240" height="240" loading="lazy">Zurique</button>
+          <button type="button" data-cor="Vernonia" data-forma="em régua" data-img="img/cores/strongkap-vernonia.webp" aria-pressed="false"><img src="img/cores/strongkap-vernonia-p.webp" alt="" width="240" height="240" loading="lazy"><span>Vernonia</span></button>
+          <button type="button" data-cor="Dakar" data-forma="em régua" data-img="img/cores/strongkap-dakar.webp" aria-pressed="false"><img src="img/cores/strongkap-dakar-p.webp" alt="" width="240" height="240" loading="lazy"><span>Dakar</span></button>
+          <button type="button" data-cor="Istambul" data-forma="em régua" data-img="img/cores/strongkap-istambul.webp" aria-pressed="false"><img src="img/cores/strongkap-istambul-p.webp" alt="" width="240" height="240" loading="lazy"><span>Istambul</span></button>
+          <button type="button" data-cor="Marrakech" data-forma="em régua" data-img="img/cores/strongkap-marrakech.webp" aria-pressed="false"><img src="img/cores/strongkap-marrakech-p.webp" alt="" width="240" height="240" loading="lazy"><span>Marrakech</span></button>
+          <button type="button" data-cor="Berlin" data-forma="em régua" data-img="img/cores/strongkap-berlin.webp" aria-pressed="false"><img src="img/cores/strongkap-berlin-p.webp" alt="" width="240" height="240" loading="lazy"><span>Berlin</span></button>
+          <button type="button" data-cor="Nápoles" data-forma="em régua" data-img="img/cores/strongkap-napoles.webp" aria-pressed="false"><img src="img/cores/strongkap-napoles-p.webp" alt="" width="240" height="240" loading="lazy"><span>Nápoles</span></button>
+          <button type="button" data-cor="Texas" data-forma="em régua" data-img="img/cores/strongkap-texas.webp" aria-pressed="false"><img src="img/cores/strongkap-texas-p.webp" alt="" width="240" height="240" loading="lazy"><span>Texas</span></button>
+          <button type="button" data-cor="Vancouver" data-forma="em régua" data-img="img/cores/strongkap-vancouver.webp" aria-pressed="false"><img src="img/cores/strongkap-vancouver-p.webp" alt="" width="240" height="240" loading="lazy"><span>Vancouver</span></button>
+          <button type="button" data-cor="Zurique" data-forma="em régua" data-img="img/cores/strongkap-zurique.webp" aria-pressed="false"><img src="img/cores/strongkap-zurique-p.webp" alt="" width="240" height="240" loading="lazy"><span>Zurique</span></button>
         </div>
         <p class="md-c">Placa, cara de cimento e granilite: 92 x 92 cm</p>
         <div class="md-p" role="group" aria-label="Strongkap: Placa, cara de cimento e granilite: 92 x 92 cm">
-          <button type="button" data-cor="Barcelona" data-forma="em placa" data-img="img/cores/strongkap-barcelona.webp" aria-pressed="false"><img src="img/cores/strongkap-barcelona-p.webp" alt="" width="240" height="240" loading="lazy">Barcelona</button>
-          <button type="button" data-cor="Montevidéu" data-forma="em placa" data-img="img/cores/strongkap-montevideu.webp" aria-pressed="false"><img src="img/cores/strongkap-montevideu-p.webp" alt="" width="240" height="240" loading="lazy">Montevidéu</button>
-          <button type="button" data-cor="Moscou" data-forma="em placa" data-img="img/cores/strongkap-moscou.webp" aria-pressed="false"><img src="img/cores/strongkap-moscou-p.webp" alt="" width="240" height="240" loading="lazy">Moscou</button>
-          <button type="button" data-cor="Munique" data-forma="em placa" data-img="img/cores/strongkap-munique.webp" aria-pressed="false"><img src="img/cores/strongkap-munique-p.webp" alt="" width="240" height="240" loading="lazy">Munique</button>
-          <button type="button" data-cor="Santiago" data-forma="em placa" data-img="img/cores/strongkap-santiago.webp" aria-pressed="false"><img src="img/cores/strongkap-santiago-p.webp" alt="" width="240" height="240" loading="lazy">Santiago</button>
+          <button type="button" data-cor="Barcelona" data-forma="em placa" data-img="img/cores/strongkap-barcelona.webp" aria-pressed="false"><img src="img/cores/strongkap-barcelona-p.webp" alt="" width="240" height="240" loading="lazy"><span>Barcelona</span></button>
+          <button type="button" data-cor="Montevidéu" data-forma="em placa" data-img="img/cores/strongkap-montevideu.webp" aria-pressed="false"><img src="img/cores/strongkap-montevideu-p.webp" alt="" width="240" height="240" loading="lazy"><span>Montevidéu</span></button>
+          <button type="button" data-cor="Moscou" data-forma="em placa" data-img="img/cores/strongkap-moscou.webp" aria-pressed="false"><img src="img/cores/strongkap-moscou-p.webp" alt="" width="240" height="240" loading="lazy"><span>Moscou</span></button>
+          <button type="button" data-cor="Munique" data-forma="em placa" data-img="img/cores/strongkap-munique.webp" aria-pressed="false"><img src="img/cores/strongkap-munique-p.webp" alt="" width="240" height="240" loading="lazy"><span>Munique</span></button>
+          <button type="button" data-cor="Santiago" data-forma="em placa" data-img="img/cores/strongkap-santiago.webp" aria-pressed="false"><img src="img/cores/strongkap-santiago-p.webp" alt="" width="240" height="240" loading="lazy"><span>Santiago</span></button>
         </div>
-        <p class="md-x">A caixa cobre 3,59 m² em régua ou 3,38 m² em placa. Toque na cor para ver o piso e pedir o orçamento.</p>
-        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20vin%C3%ADlico%20Strongkap.">Pedir orçamento: Strongkap</a>
+        <p class="md-x">A caixa cobre 3,59 m² em régua ou 3,38 m² em placa. A cor escolhida já vai escrita no seu pedido.</p>
+        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20piso%20vin%C3%ADlico%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Strongkap.">Pedir orçamento: Strongkap</a>
     </div>
   </div>
 </section>
@@ -1052,27 +1242,30 @@ function piizuLead(extra){
         <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/encaixe.webp" alt="Mão encaixando a régua do piso vinílico clicado" width="1200" height="1000" loading="lazy"></button>
         <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
         <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m" hidden></span>
         <span class="mc-n" aria-live="polite"></span>
       </div>
     </div>
     <div class="md-t">
         <p class="md-n">Piso vinílico New Click Kapazi</p>
         <h2 class="fr">Encaixou, clicou: <em>sem cola</em></h2>
-        <p>As réguas se prendem umas nas outras pelo encaixe, sem cola. A manta que vem por baixo já faz parte da peça. Serve para casa e comércio, e as réguas podem ser desmontadas e usadas em outro ambiente.</p>
+        <p>As réguas se prendem umas nas outras pelo encaixe, sem cola. O miolo é rígido, de pó de pedra e resina, e a manta que abafa os passos já vem embaixo da peça. Serve para casa e comércio, e as réguas podem ser desmontadas e usadas em outro ambiente.</p>
         <ul class="md-d">
           <li><b class="fr">5 mm</b><span>de espessura</span></li>
-          <li><b class="fr">0,5 mm</b><span>de capa de uso</span></li>
+          <li><b class="fr">Classe 33</b><span>comercial pesado, na norma ABNT NBR 14917</span></li>
           <li><b class="fr">Sem cola</b><span>réguas de encaixe</span></li>
         </ul>
+        <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Régua, cara de madeira: 123,5 x 17,8 cm</p>
         <div class="md-p" role="group" aria-label="New Click: Régua, cara de madeira: 123,5 x 17,8 cm">
-          <button type="button" data-cor="Cedro" data-forma="em régua" data-img="img/cores/newclick-cedro.webp" aria-pressed="false"><img src="img/cores/newclick-cedro-p.webp" alt="" width="240" height="240" loading="lazy">Cedro</button>
-          <button type="button" data-cor="Ipê" data-forma="em régua" data-img="img/cores/newclick-ipe.webp" aria-pressed="false"><img src="img/cores/newclick-ipe-p.webp" alt="" width="240" height="240" loading="lazy">Ipê</button>
-          <button type="button" data-cor="Carvalho" data-forma="em régua" data-img="img/cores/newclick-carvalho.webp" aria-pressed="false"><img src="img/cores/newclick-carvalho-p.webp" alt="" width="240" height="240" loading="lazy">Carvalho</button>
-          <button type="button" data-cor="Nogueira" data-forma="em régua" data-img="img/cores/newclick-nogueira.webp" aria-pressed="false"><img src="img/cores/newclick-nogueira-p.webp" alt="" width="240" height="240" loading="lazy">Nogueira</button>
+          <button type="button" data-cor="Cedro" data-forma="em régua" data-img="img/cores/newclick-cedro.webp" aria-pressed="false"><img src="img/cores/newclick-cedro-p.webp" alt="" width="240" height="240" loading="lazy"><span>Cedro</span></button>
+          <button type="button" data-cor="Ipê" data-forma="em régua" data-img="img/cores/newclick-ipe.webp" aria-pressed="false"><img src="img/cores/newclick-ipe-p.webp" alt="" width="240" height="240" loading="lazy"><span>Ipê</span></button>
+          <button type="button" data-cor="Carvalho" data-forma="em régua" data-img="img/cores/newclick-carvalho.webp" aria-pressed="false"><img src="img/cores/newclick-carvalho-p.webp" alt="" width="240" height="240" loading="lazy"><span>Carvalho</span></button>
+          <button type="button" data-cor="Nogueira" data-forma="em régua" data-img="img/cores/newclick-nogueira.webp" aria-pressed="false"><img src="img/cores/newclick-nogueira-p.webp" alt="" width="240" height="240" loading="lazy"><span>Nogueira</span></button>
+          <button type="button" data-cor="Freijó" data-forma="em régua" data-img="img/cores/newclick-freijo.webp" aria-pressed="false"><img src="img/cores/newclick-freijo-p.webp" alt="" width="240" height="240" loading="lazy"><span>Freijó</span></button>
         </div>
-        <p class="md-x">A caixa cobre 2,63 m². Lançamento Kapazi. Toque na cor para ver o piso e pedir o orçamento.</p>
-        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20vin%C3%ADlico%20New%20Click.">Pedir orçamento: New Click</a>
+        <p class="md-x">A caixa cobre 2,63 m². Lançamento Kapazi. A cor escolhida já vai escrita no seu pedido.</p>
+        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20piso%20vin%C3%ADlico%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20New%20Click.">Pedir orçamento: New Click</a>
     </div>
   </div>
 </section>
@@ -1085,6 +1278,7 @@ function piizuLead(extra){
         <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/cozinha-toque-natural.webp" alt="Cozinha com piso vinílico Toque Natural" width="1200" height="1000" loading="lazy"></button>
         <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
         <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m" hidden></span>
         <span class="mc-n" aria-live="polite"></span>
       </div>
     </div>
@@ -1097,14 +1291,15 @@ function piizuLead(extra){
           <li><b class="fr">Relevo</b><span>que acompanha os veios</span></li>
           <li><b class="fr">Nacional</b><span>produção Kapazi</span></li>
         </ul>
+        <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Régua, cara de madeira: 121,8 x 18,3 cm</p>
         <div class="md-p" role="group" aria-label="Toque Natural: Régua, cara de madeira: 121,8 x 18,3 cm">
-          <button type="button" data-cor="Costa Rica" data-forma="em régua" data-img="img/cores/toque-costa-rica.webp" aria-pressed="false"><img src="img/cores/toque-costa-rica-p.webp" alt="" width="240" height="240" loading="lazy">Costa Rica</button>
-          <button type="button" data-cor="Bahamas" data-forma="em régua" data-img="img/cores/toque-bahamas.webp" aria-pressed="false"><img src="img/cores/toque-bahamas-p.webp" alt="" width="240" height="240" loading="lazy">Bahamas</button>
-          <button type="button" data-cor="Panamá" data-forma="em régua" data-img="img/cores/toque-panama.webp" aria-pressed="false"><img src="img/cores/toque-panama-p.webp" alt="" width="240" height="240" loading="lazy">Panamá</button>
+          <button type="button" data-cor="Costa Rica" data-forma="em régua" data-img="img/cores/toque-costa-rica.webp" aria-pressed="false"><img src="img/cores/toque-costa-rica-p.webp" alt="" width="240" height="240" loading="lazy"><span>Costa Rica</span></button>
+          <button type="button" data-cor="Bahamas" data-forma="em régua" data-img="img/cores/toque-bahamas.webp" aria-pressed="false"><img src="img/cores/toque-bahamas-p.webp" alt="" width="240" height="240" loading="lazy"><span>Bahamas</span></button>
+          <button type="button" data-cor="Panamá" data-forma="em régua" data-img="img/cores/toque-panama.webp" aria-pressed="false"><img src="img/cores/toque-panama-p.webp" alt="" width="240" height="240" loading="lazy"><span>Panamá</span></button>
         </div>
-        <p class="md-x">A caixa cobre 4,95 m². Uso residencial. Lançamento Kapazi. Toque na cor para ver o piso e pedir o orçamento.</p>
-        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20vin%C3%ADlico%20Toque%20Natural.">Pedir orçamento: Toque Natural</a>
+        <p class="md-x">A caixa cobre 4,95 m². Uso residencial. Lançamento Kapazi. A cor escolhida já vai escrita no seu pedido.</p>
+        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20piso%20vin%C3%ADlico%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Toque%20Natural.">Pedir orçamento: Toque Natural</a>
     </div>
   </div>
 </section>
@@ -1117,6 +1312,7 @@ function piizuLead(extra){
         <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/manta-sala.webp" alt="Rolo de piso vinílico em manta cinza em uma sala" width="1200" height="1000" loading="lazy"></button>
         <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
         <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m" hidden></span>
         <span class="mc-n" aria-live="polite"></span>
       </div>
     </div>
@@ -1128,39 +1324,50 @@ function piizuLead(extra){
           <li><b class="fr">1,5 mm</b><span>2 x 20 m, com 5 anos de garantia em uso residencial</span></li>
           <li><b class="fr">0,5 mm</b><span>manta Slim, 2 x 25 m</span></li>
         </ul>
+        <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Manta de 1,5 mm</p>
         <div class="md-p" role="group" aria-label="Manta: Manta de 1,5 mm">
-          <button type="button" data-cor="Amendola" data-forma="de 1,5 mm" data-img="img/cores/manta-amendola.webp" aria-pressed="false"><img src="img/cores/manta-amendola-p.webp" alt="" width="240" height="240" loading="lazy">Amendola</button>
-          <button type="button" data-cor="Carvalho Antigo" data-forma="de 1,5 mm" data-img="img/cores/manta-carvalho-antigo.webp" aria-pressed="false"><img src="img/cores/manta-carvalho-antigo-p.webp" alt="" width="240" height="240" loading="lazy">Carvalho Antigo</button>
-          <button type="button" data-cor="Cimento Queimado" data-forma="de 1,5 mm" data-img="img/cores/manta-cimento-queimado.webp" aria-pressed="false"><img src="img/cores/manta-cimento-queimado-p.webp" alt="" width="240" height="240" loading="lazy">Cimento Queimado</button>
-          <button type="button" data-cor="Freijó" data-forma="de 1,5 mm" data-img="img/cores/manta-freijo.webp" aria-pressed="false"><img src="img/cores/manta-freijo-p.webp" alt="" width="240" height="240" loading="lazy">Freijó</button>
-          <button type="button" data-cor="Imbuia" data-forma="de 1,5 mm" data-img="img/cores/manta-imbuia.webp" aria-pressed="false"><img src="img/cores/manta-imbuia-p.webp" alt="" width="240" height="240" loading="lazy">Imbuia</button>
-          <button type="button" data-cor="Latte" data-forma="de 1,5 mm" data-img="img/cores/manta-latte.webp" aria-pressed="false"><img src="img/cores/manta-latte-p.webp" alt="" width="240" height="240" loading="lazy">Latte</button>
-          <button type="button" data-cor="Sucupira" data-forma="de 1,5 mm" data-img="img/cores/manta-sucupira.webp" aria-pressed="false"><img src="img/cores/manta-sucupira-p.webp" alt="" width="240" height="240" loading="lazy">Sucupira</button>
-          <button type="button" data-cor="Vanilla" data-forma="de 1,5 mm" data-img="img/cores/manta-vanilla.webp" aria-pressed="false"><img src="img/cores/manta-vanilla-p.webp" alt="" width="240" height="240" loading="lazy">Vanilla</button>
-          <button type="button" data-cor="Carvalho Patina" data-forma="de 1,5 mm" data-img="img/cores/manta-carvalho-patina.webp" aria-pressed="false"><img src="img/cores/manta-carvalho-patina-p.webp" alt="" width="240" height="240" loading="lazy">Carvalho Patina</button>
-          <button type="button" data-cor="Olmo" data-forma="de 1,5 mm" data-img="img/cores/manta-olmo.webp" aria-pressed="false"><img src="img/cores/manta-olmo-p.webp" alt="" width="240" height="240" loading="lazy">Olmo</button>
+          <button type="button" data-cor="Amendola" data-forma="de 1,5 mm" data-img="img/cores/manta-amendola.webp" aria-pressed="false"><img src="img/cores/manta-amendola-p.webp" alt="" width="240" height="240" loading="lazy"><span>Amendola</span></button>
+          <button type="button" data-cor="Carvalho Antigo" data-forma="de 1,5 mm" data-img="img/cores/manta-carvalho-antigo.webp" aria-pressed="false"><img src="img/cores/manta-carvalho-antigo-p.webp" alt="" width="240" height="240" loading="lazy"><span>Carvalho Antigo</span></button>
+          <button type="button" data-cor="Cimento Queimado" data-forma="de 1,5 mm" data-img="img/cores/manta-cimento-queimado.webp" aria-pressed="false"><img src="img/cores/manta-cimento-queimado-p.webp" alt="" width="240" height="240" loading="lazy"><span>Cimento Queimado</span></button>
+          <button type="button" data-cor="Freijó" data-forma="de 1,5 mm" data-img="img/cores/manta-freijo.webp" aria-pressed="false"><img src="img/cores/manta-freijo-p.webp" alt="" width="240" height="240" loading="lazy"><span>Freijó</span></button>
+          <button type="button" data-cor="Imbuia" data-forma="de 1,5 mm" data-img="img/cores/manta-imbuia.webp" aria-pressed="false"><img src="img/cores/manta-imbuia-p.webp" alt="" width="240" height="240" loading="lazy"><span>Imbuia</span></button>
+          <button type="button" data-cor="Latte" data-forma="de 1,5 mm" data-img="img/cores/manta-latte.webp" aria-pressed="false"><img src="img/cores/manta-latte-p.webp" alt="" width="240" height="240" loading="lazy"><span>Latte</span></button>
+          <button type="button" data-cor="Sucupira" data-forma="de 1,5 mm" data-img="img/cores/manta-sucupira.webp" aria-pressed="false"><img src="img/cores/manta-sucupira-p.webp" alt="" width="240" height="240" loading="lazy"><span>Sucupira</span></button>
+          <button type="button" data-cor="Vanilla" data-forma="de 1,5 mm" data-img="img/cores/manta-vanilla.webp" aria-pressed="false"><img src="img/cores/manta-vanilla-p.webp" alt="" width="240" height="240" loading="lazy"><span>Vanilla</span></button>
+          <button type="button" data-cor="Carvalho Patina" data-forma="de 1,5 mm" data-img="img/cores/manta-carvalho-patina.webp" aria-pressed="false"><img src="img/cores/manta-carvalho-patina-p.webp" alt="" width="240" height="240" loading="lazy"><span>Carvalho Patina</span></button>
+          <button type="button" data-cor="Olmo" data-forma="de 1,5 mm" data-img="img/cores/manta-olmo.webp" aria-pressed="false"><img src="img/cores/manta-olmo-p.webp" alt="" width="240" height="240" loading="lazy"><span>Olmo</span></button>
         </div>
         <p class="md-c">Manta Slim de 0,5 mm</p>
         <div class="md-p" role="group" aria-label="Manta: Manta Slim de 0,5 mm">
-          <button type="button" data-cor="Xadrez" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-xadrez.webp" aria-pressed="false"><img src="img/cores/slim-xadrez-p.webp" alt="" width="240" height="240" loading="lazy">Xadrez</button>
-          <button type="button" data-cor="Tóquio" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-toquio.webp" aria-pressed="false"><img src="img/cores/slim-toquio-p.webp" alt="" width="240" height="240" loading="lazy">Tóquio</button>
-          <button type="button" data-cor="Pequim" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-pequim.webp" aria-pressed="false"><img src="img/cores/slim-pequim-p.webp" alt="" width="240" height="240" loading="lazy">Pequim</button>
-          <button type="button" data-cor="Sidney" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-sidney.webp" aria-pressed="false"><img src="img/cores/slim-sidney-p.webp" alt="" width="240" height="240" loading="lazy">Sidney</button>
-          <button type="button" data-cor="Dubai" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-dubai.webp" aria-pressed="false"><img src="img/cores/slim-dubai-p.webp" alt="" width="240" height="240" loading="lazy">Dubai</button>
-          <button type="button" data-cor="Lisboa" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-lisboa.webp" aria-pressed="false"><img src="img/cores/slim-lisboa-p.webp" alt="" width="240" height="240" loading="lazy">Lisboa</button>
-          <button type="button" data-cor="Nairobi" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-nairobi.webp" aria-pressed="false"><img src="img/cores/slim-nairobi-p.webp" alt="" width="240" height="240" loading="lazy">Nairobi</button>
-          <button type="button" data-cor="Bangkok" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-bangkok.webp" aria-pressed="false"><img src="img/cores/slim-bangkok-p.webp" alt="" width="240" height="240" loading="lazy">Bangkok</button>
-          <button type="button" data-cor="Paris" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-paris.webp" aria-pressed="false"><img src="img/cores/slim-paris-p.webp" alt="" width="240" height="240" loading="lazy">Paris</button>
-          <button type="button" data-cor="Nova Iorque" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-nova-iorque.webp" aria-pressed="false"><img src="img/cores/slim-nova-iorque-p.webp" alt="" width="240" height="240" loading="lazy">Nova Iorque</button>
-          <button type="button" data-cor="Branco" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-branco.webp" aria-pressed="false"><img src="img/cores/slim-branco-p.webp" alt="" width="240" height="240" loading="lazy">Branco</button>
-          <button type="button" data-cor="Preto" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-preto.webp" aria-pressed="false"><img src="img/cores/slim-preto-p.webp" alt="" width="240" height="240" loading="lazy">Preto</button>
-          <button type="button" data-cor="Cimento" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-cimento.webp" aria-pressed="false"><img src="img/cores/slim-cimento-p.webp" alt="" width="240" height="240" loading="lazy">Cimento</button>
-          <button type="button" data-cor="Bege" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-bege.webp" aria-pressed="false"><img src="img/cores/slim-bege-p.webp" alt="" width="240" height="240" loading="lazy">Bege</button>
+          <button type="button" data-cor="Xadrez" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-xadrez.webp" aria-pressed="false"><img src="img/cores/slim-xadrez-p.webp" alt="" width="240" height="240" loading="lazy"><span>Xadrez</span></button>
+          <button type="button" data-cor="Tóquio" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-toquio.webp" aria-pressed="false"><img src="img/cores/slim-toquio-p.webp" alt="" width="240" height="240" loading="lazy"><span>Tóquio</span></button>
+          <button type="button" data-cor="Pequim" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-pequim.webp" aria-pressed="false"><img src="img/cores/slim-pequim-p.webp" alt="" width="240" height="240" loading="lazy"><span>Pequim</span></button>
+          <button type="button" data-cor="Sidney" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-sidney.webp" aria-pressed="false"><img src="img/cores/slim-sidney-p.webp" alt="" width="240" height="240" loading="lazy"><span>Sidney</span></button>
+          <button type="button" data-cor="Dubai" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-dubai.webp" aria-pressed="false"><img src="img/cores/slim-dubai-p.webp" alt="" width="240" height="240" loading="lazy"><span>Dubai</span></button>
+          <button type="button" data-cor="Lisboa" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-lisboa.webp" aria-pressed="false"><img src="img/cores/slim-lisboa-p.webp" alt="" width="240" height="240" loading="lazy"><span>Lisboa</span></button>
+          <button type="button" data-cor="Nairobi" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-nairobi.webp" aria-pressed="false"><img src="img/cores/slim-nairobi-p.webp" alt="" width="240" height="240" loading="lazy"><span>Nairobi</span></button>
+          <button type="button" data-cor="Bangkok" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-bangkok.webp" aria-pressed="false"><img src="img/cores/slim-bangkok-p.webp" alt="" width="240" height="240" loading="lazy"><span>Bangkok</span></button>
+          <button type="button" data-cor="Paris" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-paris.webp" aria-pressed="false"><img src="img/cores/slim-paris-p.webp" alt="" width="240" height="240" loading="lazy"><span>Paris</span></button>
+          <button type="button" data-cor="Nova Iorque" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-nova-iorque.webp" aria-pressed="false"><img src="img/cores/slim-nova-iorque-p.webp" alt="" width="240" height="240" loading="lazy"><span>Nova Iorque</span></button>
+          <button type="button" data-cor="Branco" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-branco.webp" aria-pressed="false"><img src="img/cores/slim-branco-p.webp" alt="" width="240" height="240" loading="lazy"><span>Branco</span></button>
+          <button type="button" data-cor="Preto" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-preto.webp" aria-pressed="false"><img src="img/cores/slim-preto-p.webp" alt="" width="240" height="240" loading="lazy"><span>Preto</span></button>
+          <button type="button" data-cor="Cimento" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-cimento.webp" aria-pressed="false"><img src="img/cores/slim-cimento-p.webp" alt="" width="240" height="240" loading="lazy"><span>Cimento</span></button>
+          <button type="button" data-cor="Bege" data-forma="Slim de 0,5 mm" data-img="img/cores/slim-bege.webp" aria-pressed="false"><img src="img/cores/slim-bege-p.webp" alt="" width="240" height="240" loading="lazy"><span>Bege</span></button>
         </div>
-        <p class="md-x">Latte e Sucupira, de 1,5 mm, vêm em rolo de 2 x 25 m. Toque na cor para ver o piso e pedir o orçamento.</p>
-        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20vin%C3%ADlico%20Manta.">Pedir orçamento: Manta</a>
+        <p class="md-x">Latte e Sucupira, de 1,5 mm, vêm em rolo de 2 x 25 m. A cor escolhida já vai escrita no seu pedido.</p>
+        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20piso%20vin%C3%ADlico%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Manta.">Pedir orçamento: Manta</a>
     </div>
+  </div>
+  <div class="wrap dt dt-m">
+        <div class="vq"><video data-base="video/manta-rolo-v1" muted loop playsinline preload="none" poster="video/manta-rolo-v1-capa.webp" width="720" height="720" aria-label="o rolo da manta vinílica se abre e as mãos mostram como ela é maleável"></video>
+          <button type="button" class="vq-p" aria-label="Assistir ao vídeo: o rolo da manta vinílica se abre e as mãos mostram como ela é maleável"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja o rolo abrir</b></button>
+          <span class="vq-c">Vídeo ilustrativo da Kapazi.</span></div>
+      <div>
+        <h3 class="fr">Desenrola, corta com estilete <em>e cola</em></h3>
+        <p class="cha2 cha2-l"><i class="cha2-m" aria-hidden="true">👈</i><span>Veja no vídeo <em>como a manta é maleável</em></span></p>
+        <p>Com 2 metros de largura, a manta cobre o cômodo com poucas emendas. É de PVC, com acabamento fosco, que disfarça as marcas do dia a dia. A limpeza é com pano úmido e sabão neutro.</p>
+      </div>
   </div>
 </section>
 
@@ -1172,6 +1379,7 @@ function piizuLead(extra){
         <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/personalizado.webp" alt="Seis ambientes com estampas de piso vinílico personalizado" width="1200" height="1000" loading="lazy"></button>
         <div class="mc-s" hidden style="display:none"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
         <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m" hidden></span>
         <span class="mc-n" aria-live="polite"></span>
       </div>
     </div>
@@ -1184,17 +1392,18 @@ function piizuLead(extra){
           <li><b class="fr">3 mm</b><span>de espessura</span></li>
           <li><b class="fr">10 anos</b><span>de garantia em uso residencial</span></li>
         </ul>
+        <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na estampa <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Exemplos de estampa</p>
         <div class="md-p" role="group" aria-label="Personalizado: Exemplos de estampa">
-          <button type="button" data-cor="Onça" data-forma="em placa" data-img="img/cores/pers-onca.webp" aria-pressed="false"><img src="img/cores/pers-onca-p.webp" alt="" width="240" height="240" loading="lazy">Onça</button>
-          <button type="button" data-cor="Aquarela" data-forma="em placa" data-img="img/cores/pers-aquarela.webp" aria-pressed="false"><img src="img/cores/pers-aquarela-p.webp" alt="" width="240" height="240" loading="lazy">Aquarela</button>
-          <button type="button" data-cor="Floral" data-forma="em placa" data-img="img/cores/pers-floral.webp" aria-pressed="false"><img src="img/cores/pers-floral-p.webp" alt="" width="240" height="240" loading="lazy">Floral</button>
-          <button type="button" data-cor="Renda" data-forma="em placa" data-img="img/cores/pers-renda.webp" aria-pressed="false"><img src="img/cores/pers-renda-p.webp" alt="" width="240" height="240" loading="lazy">Renda</button>
-          <button type="button" data-cor="Patchwork" data-forma="em placa" data-img="img/cores/pers-patchwork.webp" aria-pressed="false"><img src="img/cores/pers-patchwork-p.webp" alt="" width="240" height="240" loading="lazy">Patchwork</button>
-          <button type="button" data-cor="Geométrico" data-forma="em placa" data-img="img/cores/pers-geometrico.webp" aria-pressed="false"><img src="img/cores/pers-geometrico-p.webp" alt="" width="240" height="240" loading="lazy">Geométrico</button>
+          <button type="button" data-cor="Onça" data-forma="em placa" data-img="img/cores/pers-onca.webp" aria-pressed="false"><img src="img/cores/pers-onca-p.webp" alt="" width="240" height="240" loading="lazy"><span>Onça</span></button>
+          <button type="button" data-cor="Aquarela" data-forma="em placa" data-img="img/cores/pers-aquarela.webp" aria-pressed="false"><img src="img/cores/pers-aquarela-p.webp" alt="" width="240" height="240" loading="lazy"><span>Aquarela</span></button>
+          <button type="button" data-cor="Floral" data-forma="em placa" data-img="img/cores/pers-floral.webp" aria-pressed="false"><img src="img/cores/pers-floral-p.webp" alt="" width="240" height="240" loading="lazy"><span>Floral</span></button>
+          <button type="button" data-cor="Renda" data-forma="em placa" data-img="img/cores/pers-renda.webp" aria-pressed="false"><img src="img/cores/pers-renda-p.webp" alt="" width="240" height="240" loading="lazy"><span>Renda</span></button>
+          <button type="button" data-cor="Patchwork" data-forma="em placa" data-img="img/cores/pers-patchwork.webp" aria-pressed="false"><img src="img/cores/pers-patchwork-p.webp" alt="" width="240" height="240" loading="lazy"><span>Patchwork</span></button>
+          <button type="button" data-cor="Geométrico" data-forma="em placa" data-img="img/cores/pers-geometrico.webp" aria-pressed="false"><img src="img/cores/pers-geometrico-p.webp" alt="" width="240" height="240" loading="lazy"><span>Geométrico</span></button>
         </div>
-        <p class="md-x">A caixa cobre 4,23 m². Produção nacional. Lançamento Kapazi. Toque na estampa para ver de perto.</p>
-        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20vin%C3%ADlico%20Personalizado.">Pedir orçamento: Personalizado</a>
+        <p class="md-x">A caixa cobre 4,23 m². Produção nacional. Lançamento Kapazi.</p>
+        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20piso%20vin%C3%ADlico%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Personalizado.">Pedir orçamento: Personalizado</a>
     </div>
   </div>
 </section>
@@ -1208,20 +1417,43 @@ function piizuLead(extra){
         <div class="ad"><img src="img/antes.webp" alt="Escritório vazio, com o piso de cimento" width="1200" height="1000" loading="lazy"><img class="ad-d" src="img/depois.webp" alt="O mesmo escritório com piso vinílico cara de madeira" width="1200" height="1000" loading="lazy"><i></i><span class="ad-1">Antes</span><span class="ad-2">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar o escritório antes e depois do piso vinílico"></div>
         <p class="sl-n">Arraste para comparar. Imagens ilustrativas.</p>
       </div>
-      <ul class="vt">
-        <li><b>Sem demolição</b>O piso antigo fica no lugar, se estiver firme, seco e nivelado.</li>
-        <li><b>Agradável para o pé</b>Não tem aquele frio da cerâmica.</li>
-        <li><b>Mais silêncio</b>Ajuda a abafar o barulho dos passos.</li>
-        <li><b>Limpeza simples</b>Vassoura macia e pano levemente úmido. Sem cera e sem lixar.</li>
-        <li><b>Cupim não come</b>É PVC, não é madeira.</li>
-        <li><b>Desenho protegido</b>Nas réguas e placas, a capa de uso é a camada transparente que recebe os passos. Quanto mais grossa, mais movimento o piso aguenta.</li>
-      </ul>
+      <div>
+        <h3 class="fr rl-h">Fotos reais: piso vinílico <em>em uma academia</em></h3>
+        <ul class="rl">
+          <li><button type="button" data-n="0" aria-label="Ampliar: Piso vinílico claro em uma academia, com aparelhos dos dois lados"><img src="img/real-academia-corredor.webp" alt="Piso vinílico claro em uma academia, com aparelhos dos dois lados" width="960" height="720" loading="lazy"></button></li>
+          <li><button type="button" data-n="1" aria-label="Ampliar: Bancos e pesos de academia sobre placas de borracha, com o piso vinílico em volta"><img src="img/real-academia-pesos.webp" alt="Bancos e pesos de academia sobre placas de borracha, com o piso vinílico em volta" width="960" height="720" loading="lazy"></button></li>
+          <li><button type="button" data-n="2" aria-label="Ampliar: Banco de exercício sobre o piso vinílico claro"><img src="img/real-academia-banco.webp" alt="Banco de exercício sobre o piso vinílico claro" width="960" height="720" loading="lazy"></button></li>
+          <li><button type="button" data-n="3" aria-label="Ampliar: Régua de encaixe com relevo de madeira, vista de perto"><img src="img/real-encaixe.webp" alt="Régua de encaixe com relevo de madeira, vista de perto" width="960" height="720" loading="lazy"></button></li>
+        </ul>
+        <p class="sl-n">Fotos reais, sem retoque de cor. A última mostra o relevo e o encaixe de uma régua.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ===== USO E COMPRA ===== -->
-<section id="piso" aria-label="Uso e compra">
+<!-- ===== FICHA ===== -->
+<section id="ficha" aria-label="Ficha técnica dos modelos">
+  <div class="wrap">
+    <h2 class="fr">Todos os modelos, <em>lado a lado</em></h2>
+    <p class="cp-l">Para você, seu arquiteto ou seu engenheiro escolherem com os números na mão.</p>
+    <table class="fi">
+      <thead><tr><th scope="col">Modelo</th><th scope="col">Espessura</th><th scope="col">Capa de uso</th><th scope="col">Formato</th><th scope="col">Colocação</th><th scope="col">Uso indicado</th><th scope="col">Garantia Kapazi</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Ecokap</th><td data-t="Espessura">2 mm</td><td data-t="Capa de uso">0,20 mm</td><td data-t="Formato">Régua 121,9 x 18,4 cm ou placa 92 x 92 cm</td><td data-t="Colocação">Com cola</td><td data-t="Uso indicado">Casa e comércio de pouco movimento</td><td data-t="Garantia Kapazi">10 anos em casa, 5 anos em comércio leve</td></tr>
+        <tr><th scope="row">Strongkap</th><td data-t="Espessura">3 mm</td><td data-t="Capa de uso">0,55 mm</td><td data-t="Formato">Régua 121,9 x 18,4 cm ou placa 92 x 92 cm</td><td data-t="Colocação">Com cola</td><td data-t="Uso indicado">Comércio, Classe 33</td><td data-t="Garantia Kapazi">5 anos em uso comercial</td></tr>
+        <tr><th scope="row">New Click</th><td data-t="Espessura">5 mm</td><td data-t="Capa de uso">0,5 mm</td><td data-t="Formato">Régua 123,5 x 17,8 cm</td><td data-t="Colocação">De encaixe, sem cola</td><td data-t="Uso indicado">Casa e comércio, Classes 23 e 33</td><td data-t="Garantia Kapazi">Informada no orçamento</td></tr>
+        <tr><th scope="row">Toque Natural</th><td data-t="Espessura">2 mm</td><td data-t="Capa de uso">0,20 mm</td><td data-t="Formato">Régua 121,8 x 18,3 cm</td><td data-t="Colocação">Informada no orçamento</td><td data-t="Uso indicado">Casa</td><td data-t="Garantia Kapazi">Informada no orçamento</td></tr>
+        <tr><th scope="row">Manta</th><td data-t="Espessura">1,5 mm</td><td class="vz"></td><td data-t="Formato">Rolo 2 x 20 m</td><td data-t="Colocação">Com cola</td><td data-t="Uso indicado">Ambiente interno</td><td data-t="Garantia Kapazi">5 anos em casa</td></tr>
+        <tr><th scope="row">Manta Slim</th><td data-t="Espessura">0,5 mm</td><td class="vz"></td><td data-t="Formato">Rolo 2 x 25 m</td><td data-t="Colocação">Com cola</td><td data-t="Uso indicado">Casa, uso leve</td><td data-t="Garantia Kapazi">Informada no orçamento</td></tr>
+        <tr><th scope="row">Personalizado</th><td data-t="Espessura">3 mm</td><td data-t="Capa de uso">0,20 mm</td><td data-t="Formato">Placa 92 x 92 cm</td><td data-t="Colocação">Com cola</td><td data-t="Uso indicado">Casa e comércio</td><td data-t="Garantia Kapazi">10 anos em casa</td></tr>
+      </tbody>
+    </table>
+    <p class="sl-n">Dados do catálogo Kapazi 2026 e do site oficial da Kapazi. Capa de uso é a camada transparente que recebe os passos.</p>
+  </div>
+</section>
+
+<!-- ===== USO E INVESTIMENTO ===== -->
+<section id="piso" aria-label="Uso e investimento">
   <div class="wrap">
     <h2 class="fr">Antes de escolher, <em>vale saber</em></h2>
     <div class="pv-c">
@@ -1237,8 +1469,9 @@ function piizuLead(extra){
         </ul>
       </div>
       <div>
-        <h3>Compra e entrega</h3>
+        <h3>Investimento e entrega</h3>
         <ul>
+          <li><b>Você escolhe:</b> só o piso ou o piso com instalador</li>
           <li>Envie as dimensões do espaço: nós calculamos as caixas ou os rolos</li>
           <li>Visita técnica gratuita com um dos nossos consultores técnicos</li>
           <li>Frete e prazo de entrega informados no orçamento, pelo seu CEP</li>
@@ -1265,8 +1498,8 @@ function piizuLead(extra){
     <h2 class="fr cf-t">Como <em>funciona:</em></h2>
     <ol class="cf">
       <li><span><b>Você envia</b> as fotos do ambiente, as dimensões aproximadas e a cor que imaginou.</span></li>
-      <li><span><b>Um dos nossos consultores técnicos</b>, treinado pelos engenheiros da Indústria Kapazi, indica o modelo, calcula a quantidade e envia o orçamento.</span></li>
-      <li><span><b>Entregamos</b> no seu endereço, com o frete combinado antes.</span></li>
+      <li><span><b>Um dos nossos consultores técnicos</b> indica o modelo, calcula a quantidade e envia o orçamento.</span></li>
+      <li><span><b>Entregamos</b> no seu endereço, com o frete combinado antes. Se você quiser, com instalador.</span></li>
     </ol>
   </div>
 </section>
@@ -1274,7 +1507,7 @@ function piizuLead(extra){
 <!-- ===== CONFIANÇA ===== -->
 <section id="autoridade" class="aut aut3" aria-label="Por que a pii-zü">
   <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>cuidamos melhor do seu piso</em></h2>
-  <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Pode confiar: somos <b>distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>.</span></p>
+  <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Pode confiar: somos <b>distribuidor autorizado e licenciado Kapazi, Cooperkap RJ</b>.</span></p>
   <p class="wrap gr-conf">Você tem <b>100% de garantia</b> de receber um produto Kapazi.</p>
   <ul class="wrap gr-selos">
     <li><div><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648" loading="lazy"></div><span>Produto original da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
@@ -1287,7 +1520,8 @@ function piizuLead(extra){
   <p class="wrap cli-av gr-av"><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Veja as avaliações da pii-zü no Google</a></p>
 </section>
 
-<!-- ===== DÚVIDAS ===== -->
+<!-- ===== DÚVIDAS E ORÇAMENTO: no computador, lado a lado ===== -->
+<div class="duo-f"><div class="duo">
 <section id="objecoes">
   <div class="wrap">
     <div class="head">
@@ -1295,52 +1529,56 @@ function piizuLead(extra){
     </div>
     <div class="obj obj1">
       <div>
-        <details class="oi">
+        <details class="oi" name="duvidas">
           <summary><h5><i>01</i><span>Dá para colocar por cima do piso que já tenho?</span></h5></summary>
           <p>Dá, por cima de cerâmica, granito, mármore ou contrapiso, sem demolição. O piso antigo precisa estar firme, seco, limpo e nivelado, sem peças soltas ou trincadas. Envie fotos e um dos nossos consultores técnicos avalia.</p>
         </details>
-        <details class="oi">
+        <details class="oi" name="duvidas">
           <summary><h5><i>02</i><span>Qual é a diferença entre Ecokap e Strongkap?</span></h5></summary>
           <p>O <b>Ecokap</b> tem 2 mm e é para casa. O <b>Strongkap</b> tem 3 mm e uma capa de uso mais grossa, para comércio, escritório e lugares de muito movimento.</p>
         </details>
-        <details class="oi">
+        <details class="oi" name="duvidas">
           <summary><h5><i>03</i><span>Qual deles não precisa de cola?</span></h5></summary>
-          <p>O <b>New Click</b>. As réguas se encaixam, e o piso fica apoiado sobre a base.</p>
+          <p>O <b>New Click</b>. As réguas se encaixam, e o piso fica apoiado sobre a base. Se um dia você mudar o ambiente, dá para desmontar e usar as réguas em outro lugar.</p>
         </details>
-        <details class="oi">
-          <summary><h5><i>04</i><span>Serve para hotel, clínica e escola?</span></h5></summary>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>04</i><span>Vocês também instalam?</span></h5></summary>
+          <p>Você escolhe. Se quiser, oferecemos o instalador; se já tem o seu, leva só o piso. Marque a opção no pedido, e a instalação vai informada no orçamento.</p>
+        </details>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>05</i><span>Serve para hotel, clínica e escola?</span></h5></summary>
           <p>Serve. A Kapazi indica o <b>Strongkap</b> para esses lugares. Informe o ambiente e o movimento de pessoas para indicarmos o modelo.</p>
         </details>
-        <details class="oi">
-          <summary><h5><i>05</i><span>Posso colocar na cozinha e no banheiro?</span></h5></summary>
-          <p>Na cozinha interna, sim. No banheiro, a Kapazi indica a <b>manta</b>, fora da área do box. Nenhum piso vinílico deve ficar com água parada. Para box, piscina e vestiário, temos pisos próprios para área molhada: pergunte no WhatsApp.</p>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>06</i><span>Posso colocar na cozinha e no banheiro?</span></h5></summary>
+          <p>Na cozinha interna, sim. No banheiro, a Kapazi indica a <b>manta</b>, fora da área do box. Nenhum piso vinílico deve ficar com água parada. Para box, piscina e vestiário, temos os <a href="/pisos-areas-molhadas/">pisos para áreas molhadas</a>.</p>
         </details>
-        <details class="oi">
-          <summary><h5><i>06</i><span>Pode ir em varanda aberta ou área externa?</span></h5></summary>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>07</i><span>Pode ir em varanda aberta ou área externa?</span></h5></summary>
           <p>Não. Os pisos vinílicos são para ambientes internos, protegidos de sol e chuva.</p>
         </details>
-        <details class="oi">
-          <summary><h5><i>07</i><span>É bom para quem tem criança ou pet?</span></h5></summary>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>08</i><span>É bom para quem tem criança ou pet?</span></h5></summary>
           <p>É. O Ecokap e o Strongkap são hipoalergênicos e indicados pela Kapazi para quem tem pet, e a limpeza é simples.</p>
         </details>
-        <details class="oi">
-          <summary><h5><i>08</i><span>Piso vinílico é a mesma coisa que Tapete de vinil?</span></h5></summary>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>09</i><span>Piso vinílico é a mesma coisa que Tapete de vinil?</span></h5></summary>
           <p>Não. O piso vinílico reveste o ambiente todo, no lugar da cerâmica ou da madeira. O <a href="/piizu/" style="text-decoration:underline">Tapete de vinil</a> fica na entrada e segura a sujeira dos calçados.</p>
         </details>
-        <details class="oi">
-          <summary><h5><i>09</i><span>Como sei quanto eu preciso?</span></h5></summary>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>10</i><span>Como sei quanto eu preciso?</span></h5></summary>
           <p>Envie a largura e o comprimento de cada ambiente, mesmo aproximados. Nós calculamos a quantidade, já com a sobra para os recortes. Você também pode agendar uma <b>visita técnica gratuita</b>.</p>
         </details>
-        <details class="oi">
-          <summary><h5><i>10</i><span>A cor chega igual à da tela?</span></h5></summary>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>11</i><span>A cor chega igual à da tela?</span></h5></summary>
           <p>A cor pode variar um pouco entre a tela e o piso, e de um lote para outro. As imagens são ilustrativas.</p>
         </details>
-        <details class="oi">
-          <summary><h5><i>11</i><span>Qual é a garantia?</span></h5></summary>
-          <p>Da Kapazi: <b>10 anos</b> no Ecokap e no Personalizado, em uso residencial; <b>5 anos</b> no Strongkap, em uso comercial; <b>5 anos</b> na manta de 1,5 mm, em uso residencial. A do New Click, a do Toque Natural e a da manta Slim vão informadas no orçamento.</p>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>12</i><span>Qual é a garantia?</span></h5></summary>
+          <p>Da Kapazi: <b>10 anos</b> no Ecokap e no Personalizado, em uso residencial; <b>5 anos</b> no Strongkap, em uso comercial; <b>5 anos</b> na manta de 1,5 mm, em uso residencial. No comércio de pouco movimento, o Ecokap tem <b>5 anos</b>. A do New Click, a do Toque Natural e a da manta Slim vão informadas no orçamento.</p>
         </details>
-        <details class="oi">
-          <summary><h5><i>12</i><span>Quais são o preço, o prazo e o pagamento?</span></h5></summary>
+        <details class="oi" name="duvidas">
+          <summary><h5><i>13</i><span>Quais são o preço, o prazo e o pagamento?</span></h5></summary>
           <p>O valor depende do modelo e da metragem, por isso vai no orçamento, junto com o frete e o prazo de entrega. No cartão, a partir de 3x sem juros.</p>
         </details>
       </div>
@@ -1353,14 +1591,14 @@ function piizuLead(extra){
   <div class="wrap">
     <div class="cta">
       <div class="cta-l">
-        <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
+        <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Kapazi, Cooperkap RJ</span></span></div>
         <p class="gr-fixo fr">Seu piso em nossas mãos</p>
         <h2 class="fr">Peça o orçamento do seu piso vinílico <em>sem compromisso</em></h2>
         <p class="cta-visita">Você também pode agendar uma <b>visita técnica gratuita</b> com um dos nossos consultores técnicos.</p>
         <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
       </div>
       <form class="frm" id="fm" novalidate>
-        <div class="row">
+        <div class="row u1">
           <label for="fNome">Nome</label>
           <input id="fNome" type="text" placeholder="Como podemos te chamar" maxlength="100" autocomplete="name">
         </div>
@@ -1374,7 +1612,7 @@ function piizuLead(extra){
             <input id="fBairro" type="text" placeholder="Para calcular o frete" maxlength="120">
           </div>
         </div>
-        <div class="row r2 r2-2">
+        <div class="row r2 r2-2 gr-emp">
           <div>
             <label for="fEsp">Modelo</label>
             <select id="fEsp">
@@ -1391,6 +1629,14 @@ function piizuLead(extra){
             <label for="fArea">Dimensões do espaço</label>
             <input id="fArea" type="text" placeholder="Ex.: sala de 5 x 4 m" maxlength="60">
           </div>
+        </div>
+        <div class="row u1">
+          <label for="fInst">Instalação</label>
+          <select id="fInst">
+            <option selected>Ainda não sei</option>
+            <option>Quero com instalador</option>
+            <option>Quero só o piso</option>
+          </select>
         </div>
         <div class="row">
           <label for="fFase">Para onde é</label>
@@ -1417,43 +1663,49 @@ function piizuLead(extra){
     </div>
   </div>
 </section>
+</div></div>
+
+<!-- ===== OUTROS PRODUTOS: a lista fica em /piizu/assets/outros-produtos.js ===== -->
+<section class="op" id="outros-produtos" data-pagina="piso-vinilico"></section>
+<script src="/piizu/assets/outros-produtos.js?v=14" defer></script>
 
 <!-- ===== RODAPÉ ===== -->
-<footer>
+<footer class="esc">
   <div class="wrap">
     <div class="ft">
       <div>
-        <div class="ft-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100" loading="lazy"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186" loading="lazy"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
-        <div class="ft-slogans">
-          <p>Seu piso em nossas mãos</p>
-          <p>Soluções para pisos</p>
-        </div>
-        <p><span class="nw">pii-zü</span> Pisos, distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ. Somos distribuidora: só entregamos, não temos retirada.</p>
+        <div class="ft-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-claro.svg" alt="pii-zü Pisos" width="321" height="100" loading="lazy"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186" loading="lazy"></span></div>
+        <p>Distribuidor autorizado e licenciado <br>Kapazi, Cooperkap RJ</p>
+        <p class="ft-sl">Soluções para pisos</p>
       </div>
-      <div>
-        <h6>Contato</h6>
-        <ul>
-          <li><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20vin%C3%ADlico." target="_blank" rel="noopener">Celular/WhatsApp (21) 99814-6495</a></li>
+      <ul>
+          <li><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20piso%20vin%C3%ADlico%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp (21) 99814-6495</a></li>
           <li><a href="mailto:comercial.piizu@gmail.com">comercial.piizu@gmail.com</a></li>
-          <li>Freguesia, Jacarepaguá · Rio de Janeiro · RJ</li>
-          <li>CNPJ 50.639.581/0001-84</li>
-          <li><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Nosso perfil no Google</a></li>
           <li><a class="ft-social" href="https://www.instagram.com/piizu_pisos/" target="_blank" rel="noopener" aria-label="Instagram da pii-zü (@piizu_pisos)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>Instagram @piizu_pisos</span></a></li>
+          <li><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Nosso perfil no Google</a></li>
+          <li>Freguesia, Jacarepaguá, Rio de Janeiro</li>
+          <li>CNPJ 50.639.581/0001-84</li>
+          <li>Entregamos no seu endereço, não temos retirada.</li>
+      </ul>
+      <ul>
           <li><a href="/piizu/">Tapetes e Capachos personalizados</a></li>
           <li><a href="/grama-sintetica/">Grama sintética</a></li>
           <li><a href="/playkap/">Piso modular Playkap</a></li>
-        </ul>
-      </div>
+          <li><a href="/pisos-areas-molhadas/">Pisos para áreas molhadas</a></li>
+          <li><a href="/capa-de-elevador/">Capa de elevador Liftkap</a></li>
+          <li><a href="/estrados-pallets-lixeiras/">Estrados, pallets e lixeiras</a></li>
+          <li><a href="/catalogo/">Catálogo Kapazi Linha Home</a></li>
+      </ul>
     </div>
     <div class="ft-b">
       <span>© 2026 <span class="nw">pii-zü</span>. Todos os direitos reservados. <a href="/piizu/privacidade.html" style="text-decoration:underline">Política de privacidade</a> · <a href="#" id="ckPrefs" style="text-decoration:underline">Preferências de cookies</a></span>
-      <span>Imagens ilustrativas dos pisos Kapazi.</span>
+      <span>Imagens ilustrativas dos pisos Kapazi, exceto as marcadas como fotos reais.</span>
     </div>
   </div>
 </footer>
 
 <a class="topo-float" href="#topo" aria-label="Voltar para o topo" title="Voltar para o topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg><span>Voltar ao topo</span></a>
-<a class="wa-float wa-pulse" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20pii-z%C3%BC%20e%20quero%20um%20or%C3%A7amento%20de%20piso%20vin%C3%ADlico." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+<a class="wa-float wa-pulse" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20piso%20vin%C3%ADlico%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.004 3C9.383 3 4 8.383 4 15.004c0 2.117.555 4.184 1.61 6.004L4 29l8.152-1.57a11.94 11.94 0 0 0 3.852.633h.004C22.625 28.063 28 22.68 28 16.06 28 9.437 22.625 4.055 16.004 4.055zm0 21.938h-.004a9.93 9.93 0 0 1-5.062-1.387l-.363-.215-4.84.93.93-4.715-.235-.383a9.92 9.92 0 0 1-1.523-5.309c0-5.492 4.469-9.96 9.965-9.96 2.66 0 5.16 1.039 7.039 2.921a9.9 9.9 0 0 1 2.918 7.047c-.004 5.492-4.472 9.96-9.965 9.96zm5.465-7.457c-.3-.152-1.77-.875-2.043-.973-.273-.098-.473-.148-.672.153-.199.297-.77.968-.945 1.168-.172.199-.348.222-.648.074-.301-.148-1.266-.465-2.41-1.489-.891-.793-1.492-1.773-1.668-2.074-.172-.297-.02-.457.133-.605.137-.133.301-.348.45-.523.152-.176.199-.301.3-.5.098-.203.05-.375-.023-.524-.078-.148-.672-1.621-.922-2.219-.242-.582-.488-.504-.672-.512l-.57-.011a1.1 1.1 0 0 0-.797.371c-.273.301-1.047 1.024-1.047 2.496s1.074 2.895 1.223 3.094c.148.199 2.113 3.226 5.121 4.523.715.309 1.273.492 1.707.633.719.227 1.371.195 1.887.117.575-.086 1.77-.723 2.02-1.422.246-.699.246-1.297.171-1.422-.07-.125-.269-.199-.57-.348z"/></svg>
 </a>
 
@@ -1479,9 +1731,10 @@ function piizuLead(extra){
 /* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria; os outros, a de sempre. */
 var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
 var WA_BASE = 'https://wa.me/5521998146495?text=';
-var MSG_BASE = 'Olá! Vim pelo ' + (DO_INSTAGRAM ? 'Instagram' : 'site') + ' da pii-zü e quero um orçamento de piso vinílico.';
+var ORIGEM = 'Olá! ' + (DO_INSTAGRAM ? 'Vim pelo Instagram para a ' : 'Estou vindo da ') + 'página de piso vinílico da pii-zü Pisos e quero um orçamento';
+var MSG_BASE = ORIGEM + '.';
 if(DO_INSTAGRAM){
-  document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = a.href.replace('pelo%20site%20da', 'pelo%20Instagram%20da'); });
+  document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', 'Vim%20pelo%20Instagram%20para%20a'); });
 }
 
 (function(){
@@ -1522,67 +1775,67 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(cabeProva);
 var FOTOS_MODELOS = {
   "topo": [
     {src:"img/sala-madeira.webp", alt:"Sala com piso vinílico cara de madeira", ilustra:true},
-    {src:"img/reuniao.webp", alt:"Sala de reunião com piso vinílico cara de madeira", ilustra:true},
-    {src:"img/sala-cimento.webp", alt:"Sala com piso vinílico em placa, cara de cimento", ilustra:true},
-    {src:"img/butique.webp", alt:"Comércio de roupas com piso vinílico cara de madeira", ilustra:true},
-    {src:"img/bar-escuro.webp", alt:"Copa com piso vinílico escuro, cara de madeira", ilustra:true},
-    {src:"img/quarto-claro.webp", alt:"Quarto com piso vinílico cara de madeira", ilustra:true},
-    {src:"img/brinquedoteca.webp", alt:"Brinquedoteca com piso vinílico em placa", ilustra:true},
-    {src:"img/hall.webp", alt:"Hall de entrada com piso vinílico cara de madeira", ilustra:true}
+    {src:"img/reuniao.webp", m:"Strongkap", alt:"Sala de reunião com piso vinílico cara de madeira", ilustra:true},
+    {src:"img/sala-cimento.webp", m:"Ecokap", alt:"Sala com piso vinílico em placa, cara de cimento", ilustra:true},
+    {src:"img/butique.webp", m:"New Click", alt:"Comércio de roupas com piso vinílico cara de madeira", ilustra:true},
+    {src:"img/bar-escuro.webp", m:"Strongkap", alt:"Copa com piso vinílico escuro, cara de madeira", ilustra:true},
+    {src:"img/quarto-claro.webp", m:"Ecokap", alt:"Quarto com piso vinílico cara de madeira", ilustra:true},
+    {src:"img/brinquedoteca.webp", m:"Strongkap", alt:"Brinquedoteca com piso vinílico em placa", ilustra:true},
+    {src:"img/hall.webp", m:"New Click", alt:"Hall de entrada com piso vinílico cara de madeira", ilustra:true}
   ],
   "ecokap": [
-    {src:"img/quarto-claro.webp", alt:"Quarto com piso vinílico cara de madeira", ilustra:true},
-    {src:"img/sala-cimento.webp", alt:"Sala com piso vinílico em placa, cara de cimento", ilustra:true},
-    {src:"img/sala-espinha.webp", alt:"Sala com piso vinílico colocado em espinha de peixe", ilustra:true},
-    {src:"img/pet.webp", alt:"Pata de cachorro sobre piso vinílico cara de madeira", ilustra:true},
-    {src:"img/quarto-pedra.webp", alt:"Quarto com piso vinílico em placa", ilustra:true},
-    {src:"img/quarto-escuro.webp", alt:"Quarto com piso vinílico cinza, cara de madeira", ilustra:true},
-    {src:"img/regua-flexivel.webp", alt:"Régua flexível de piso vinílico sendo colada", ilustra:true}
+    {src:"img/quarto-claro.webp", m:"Ecokap", alt:"Quarto com piso vinílico cara de madeira", ilustra:true},
+    {src:"img/sala-cimento.webp", m:"Ecokap", alt:"Sala com piso vinílico em placa, cara de cimento", ilustra:true},
+    {src:"img/sala-espinha.webp", m:"Ecokap", alt:"Sala com piso vinílico colocado em espinha de peixe", ilustra:true},
+    {src:"img/pet.webp", m:"Ecokap", alt:"Pata de cachorro sobre piso vinílico cara de madeira", ilustra:true},
+    {src:"img/quarto-pedra.webp", m:"Ecokap", alt:"Quarto com piso vinílico em placa", ilustra:true},
+    {src:"img/quarto-escuro.webp", m:"Ecokap", alt:"Quarto com piso vinílico cinza, cara de madeira", ilustra:true},
+    {src:"img/regua-flexivel.webp", m:"Ecokap", alt:"Régua flexível de piso vinílico sendo colada", ilustra:true}
   ],
   "strongkap": [
-    {src:"img/reuniao.webp", alt:"Sala de reunião com piso vinílico cara de madeira", ilustra:true},
-    {src:"img/bar-escuro.webp", alt:"Copa com piso vinílico escuro, cara de madeira", ilustra:true},
-    {src:"img/brinquedoteca.webp", alt:"Brinquedoteca com piso vinílico em placa", ilustra:true},
-    {src:"img/escritorio-aberto.webp", alt:"Escritório com piso vinílico cara de cimento", ilustra:true},
-    {src:"img/colocacao.webp", alt:"Profissional colocando piso vinílico em régua", ilustra:true}
+    {src:"img/reuniao.webp", m:"Strongkap", alt:"Sala de reunião com piso vinílico cara de madeira", ilustra:true},
+    {src:"img/bar-escuro.webp", m:"Strongkap", alt:"Copa com piso vinílico escuro, cara de madeira", ilustra:true},
+    {src:"img/brinquedoteca.webp", m:"Strongkap", alt:"Brinquedoteca com piso vinílico em placa", ilustra:true},
+    {src:"img/escritorio-aberto.webp", m:"Strongkap", alt:"Escritório com piso vinílico cara de cimento", ilustra:true},
+    {src:"img/colocacao.webp", m:"Strongkap", alt:"Profissional colocando piso vinílico em régua", ilustra:true}
   ],
   "new-click": [
-    {src:"img/encaixe.webp", alt:"Mão encaixando a régua do piso vinílico clicado", ilustra:true},
-    {src:"img/butique.webp", alt:"Comércio de roupas com piso vinílico cara de madeira", ilustra:true},
-    {src:"img/hall.webp", alt:"Hall de entrada com piso vinílico cara de madeira", ilustra:true},
-    {src:"img/cadeira.webp", alt:"Piso vinílico claro com cadeira e mesa de apoio", ilustra:true},
-    {src:"img/sala-escura.webp", alt:"Sala com piso vinílico cara de madeira", ilustra:true},
-    {src:"img/reguas-newclick.webp", alt:"Réguas do piso vinílico clicado em cores diferentes", ilustra:true},
-    {src:"img/quarto-newclick.webp", alt:"Quarto com piso vinílico cara de madeira", ilustra:true}
+    {src:"img/encaixe.webp", m:"New Click", alt:"Mão encaixando a régua do piso vinílico clicado", ilustra:true},
+    {src:"img/butique.webp", m:"New Click", alt:"Comércio de roupas com piso vinílico cara de madeira", ilustra:true},
+    {src:"img/hall.webp", m:"New Click", alt:"Hall de entrada com piso vinílico cara de madeira", ilustra:true},
+    {src:"img/cadeira.webp", m:"New Click", alt:"Piso vinílico claro com cadeira e mesa de apoio", ilustra:true},
+    {src:"img/sala-escura.webp", m:"New Click", alt:"Sala com piso vinílico cara de madeira", ilustra:true},
+    {src:"img/reguas-newclick.webp", m:"New Click", alt:"Réguas do piso vinílico clicado em cores diferentes", ilustra:true},
+    {src:"img/quarto-newclick.webp", m:"New Click", alt:"Quarto com piso vinílico cara de madeira", ilustra:true}
   ],
   "toque-natural": [
-    {src:"img/cozinha-toque-natural.webp", alt:"Cozinha com piso vinílico Toque Natural", ilustra:true},
-    {src:"img/relevo.webp", alt:"Relevo do piso vinílico Toque Natural visto de perto", ilustra:true}
+    {src:"img/cozinha-toque-natural.webp", m:"Toque Natural", alt:"Cozinha com piso vinílico Toque Natural", ilustra:true},
+    {src:"img/relevo.webp", m:"Toque Natural", alt:"Relevo do piso vinílico Toque Natural visto de perto", ilustra:true}
   ],
   "manta": [
-    {src:"img/manta-sala.webp", alt:"Rolo de piso vinílico em manta cinza em uma sala", ilustra:true},
-    {src:"img/manta-madeira.webp", alt:"Piso vinílico em manta cara de madeira, dobrado na mão", ilustra:true},
-    {src:"img/manta-rolo-cinza.webp", alt:"Rolo de piso vinílico em manta cinza", ilustra:true},
-    {src:"img/manta-rolo-madeira.webp", alt:"Rolo de piso vinílico em manta cara de madeira", ilustra:true},
-    {src:"img/manta-cinza-perto.webp", alt:"Piso vinílico em manta cinza visto de perto", ilustra:true}
+    {src:"img/manta-sala.webp", m:"Manta", alt:"Rolo de piso vinílico em manta cinza em uma sala", ilustra:true},
+    {src:"img/manta-madeira.webp", m:"Manta", alt:"Piso vinílico em manta cara de madeira, dobrado na mão", ilustra:true},
+    {src:"img/manta-rolo-cinza.webp", m:"Manta", alt:"Rolo de piso vinílico em manta cinza", ilustra:true},
+    {src:"img/manta-rolo-madeira.webp", m:"Manta", alt:"Rolo de piso vinílico em manta cara de madeira", ilustra:true},
+    {src:"img/manta-cinza-perto.webp", m:"Manta", alt:"Piso vinílico em manta cinza visto de perto", ilustra:true}
   ],
   "personalizado": [
-    {src:"img/personalizado.webp", alt:"Seis ambientes com estampas de piso vinílico personalizado", ilustra:true}
+    {src:"img/personalizado.webp", m:"Personalizado", alt:"Seis ambientes com estampas de piso vinílico personalizado", ilustra:true}
   ]
 };
 document.querySelectorAll('.mc').forEach(function(q){
-  var fotos = FOTOS_MODELOS[q.dataset.fotos], im = q.querySelector('img'), n = q.querySelector('.mc-n'), il = q.querySelector('.mc-i'), i = 0, x = null, arrastou = false, naCor = null;
+  var fotos = FOTOS_MODELOS[q.dataset.fotos], im = q.querySelector('img'), n = q.querySelector('.mc-n'), il = q.querySelector('.mc-i'), mm = q.querySelector('.mc-m'), i = 0, x = null, arrastou = false, naCor = null;
   function vai(p){
     i = (p + fotos.length) % fotos.length;
     if(im.getAttribute('src') !== fotos[i].src) im.src = fotos[i].src;
     im.alt = fotos[i].alt;
-    il.hidden = !fotos[i].ilustra;
+    il.hidden = !fotos[i].ilustra; mm.hidden = !fotos[i].m; mm.textContent = fotos[i].m || '';
     n.textContent = (i + 1) + ' / ' + fotos.length; n.hidden = fotos.length < 2; naCor = null;
   }
   function passa(d){ vai(i + d); new Image().src = fotos[(i + d + fotos.length) % fotos.length].src; }
   vai(0);
   /* cor tocada na paleta: aparece na foto grande e também na ampliação */
-  q.mostraCor = function(src, alt){ im.src = src; im.alt = alt; n.hidden = false; n.textContent = alt; naCor = {src:src, alt:alt + ' (imagem ilustrativa)'}; };
+  q.mostraCor = function(src, alt){ im.src = src; im.alt = alt; n.hidden = true; il.hidden = false; mm.hidden = false; mm.textContent = alt; naCor = {src:src, alt:alt + ' (imagem ilustrativa)'}; };
   q.querySelector('.esq').addEventListener('click', function(){ passa(-1); });
   q.querySelector('.dir').addEventListener('click', function(){ passa(1); });
   q.querySelector('.mc-ab').addEventListener('click', function(){ if(arrastou){ arrastou = false; return; } if(naCor){ window.piizuLb([naCor], 0); return; } window.piizuLb(fotos.map(function(f){ return {src:f.src, alt:f.alt + (f.ilustra ? ' (imagem ilustrativa)' : '')}; }), i); });
@@ -1609,7 +1862,7 @@ document.querySelectorAll('.md').forEach(function(s){
       CORES_ESCOLHIDAS[nome] = {cor:cor, forma:forma};
       document.getElementById('fEsp').value = nome;
       wa.textContent = 'Pedir orçamento: ' + nome + ' ' + cor;
-      wa.href = WA_BASE + encodeURIComponent('Olá! Vim pelo ' + (DO_INSTAGRAM ? 'Instagram' : 'site') + ' da pii-zü e quero um orçamento de piso vinílico ' + nome + ' ' + forma + ', ' + tipo + ' ' + cor + '.');
+      wa.href = WA_BASE + encodeURIComponent(ORIGEM + ' do piso ' + nome + ' ' + forma + ', ' + tipo + ' ' + cor + '.');
       quadro.mostraCor(b.dataset.img, nome + ' ' + cor);
       /* no celular a foto fica acima da paleta: se ela já saiu da tela, a cor abre ampliada, sem tirar a pessoa do lugar */
       if(quadro.getBoundingClientRect().bottom < navEl.offsetHeight + 80) window.piizuLb([{src:b.dataset.img, alt:nome + ' ' + cor + ' (imagem ilustrativa)'}], 0);
@@ -1702,7 +1955,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
   }
   var espaco = g('fEsp'), esc = CORES_ESCOLHIDAS[espaco], cores = esc ? esc.cor + ' (' + esc.forma + ')' : '';
   var msg =
-    (DO_INSTAGRAM ? 'Olá! Vim pelo Instagram da pii-zü. ' : 'Olá! ') + 'Quero um orçamento pelo site da pii-zü.\n\n' +
+    ORIGEM + '.\n\n' +
     'Produto: Piso vinílico\n' +
     'Modelo: ' + espaco + '\n' +
     (cores ? 'Cor: ' + cores + '\n' : '') +
@@ -1710,9 +1963,10 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'WhatsApp: ' + fone + '\n' +
     'CEP ou bairro: ' + (bairro || 'não informado') + '\n' +
     'Dimensões: ' + (g('fArea') || 'ainda não medi') + '\n' +
+    'Instalação: ' + g('fInst') + '\n' +
     'Para onde é: ' + g('fFase') + '\n' +
-    'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou mandar aqui as fotos do local.';
-  var payload = {name:nome, phone:fone, city:bairro, place:(/^(Escritório|Hotel|Clínica)/.test(g('fFase')) ? 'Empresa ou comércio' : g('fFase')), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página do piso vinílico. Local: ' + g('fFase') + '. Modelo: ' + espaco + '. ' + (cores ? 'Cor: ' + cores + '. ' : '') + 'Dimensões: ' + (g('fArea') || 'não informadas') + '. ' + g('fObs')).slice(0, 2000), solution:SOLUCAO[g('fFase')] || 'come', material:'per', product:(espaco === 'New Click' ? 'piso-vinilico-clicado' : (espaco === 'Personalizado' || (esc && esc.forma === 'em placa')) ? 'piso-vinilico-placa-colada' : 'piso-vinilico-regua-colada')};
+    'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou enviar aqui as fotos do local.';
+  var payload = {name:nome, phone:fone, city:bairro, place:(/^(Escritório|Hotel|Clínica)/.test(g('fFase')) ? 'Empresa ou comércio' : g('fFase')), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página do piso vinílico. Local: ' + g('fFase') + '. Modelo: ' + espaco + '. ' + (cores ? 'Cor: ' + cores + '. ' : '') + 'Dimensões: ' + (g('fArea') || 'não informadas') + '. Instalação: ' + g('fInst') + '. ' + g('fObs')).slice(0, 2000), solution:SOLUCAO[g('fFase')] || 'come', material:'per', product:(espaco === 'New Click' ? 'piso-vinilico-clicado' : (espaco === 'Personalizado' || (esc && esc.forma === 'em placa')) ? 'piso-vinilico-placa-colada' : 'piso-vinilico-regua-colada')};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;
@@ -1818,6 +2072,44 @@ document.addEventListener('click', function(e){
      função é chamada sem URL — o event_callback não navega. */
   if(a && a.id !== 'fContinue'){ gtag_report_conversion(); piizuLead(); }
 }, true);
+
+/* ===== Vídeos dos pisos: no computador começam sozinhos quando aparecem na tela; no celular, só no toque ===== */
+[].forEach.call(document.querySelectorAll('.vq'), function(cx){
+  var v = cx.querySelector('video'), b = cx.querySelector('.vq-p'), ua = navigator.userAgent;
+  var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
+  var cel = /Android|iPhone|iPad|Mobile/.test(ua) || matchMedia('(pointer: coarse)').matches;
+  var parado = cel || matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function toca(){
+    if(!v.firstChild) (safari ? [['/lista.m3u8','application/vnd.apple.mpegurl'],['.mp4','video/mp4']] : [['.mp4','video/mp4']]).forEach(function(f){
+      var o = document.createElement('source'); o.src = v.dataset.base + f[0]; o.type = f[1]; v.appendChild(o);
+    });
+    var p = v.play(); if(p && p.catch) p.catch(function(){ b.hidden = false; });
+  }
+  b.addEventListener('click', function(){ parado = false; toca(); });
+  var cs = cx.nextElementSibling;
+  if(cs && cs.classList.contains('vq-cs')) cs.addEventListener('click', function(e){
+    var q = e.target.closest('button'); if(!q) return;
+    [].forEach.call(cs.querySelectorAll('button'), function(o){ o.setAttribute('aria-pressed', o === q ? 'true' : 'false'); });
+    if(v.dataset.base !== q.dataset.v){
+      v.pause(); while(v.firstChild) v.removeChild(v.firstChild);
+      v.dataset.base = q.dataset.v; v.poster = q.dataset.v + '-capa.webp'; v.removeAttribute('src'); v.load();
+      v.setAttribute('aria-label', 'Vídeo: o ' + cs.dataset.m + ' ' + q.dataset.c + ' de perto e depois instalado');
+      cx.querySelector('.vq-c').textContent = 'Simulação do piso ' + cs.dataset.m + ' ' + q.dataset.c + '.';
+    }
+    parado = false; toca();
+  });
+  v.addEventListener('click', function(){ parado = true; v.pause(); });
+  v.addEventListener('playing', function(){ b.hidden = true; });
+  v.addEventListener('pause', function(){ b.hidden = false; });
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){
+    if(!es[es.length-1].isIntersecting){ if(!v.paused) v.pause(); } else if(!parado) toca();
+  },{threshold:.35}).observe(cx);
+});
+/* convite: o dedo aponta toda vez que entra na tela */
+if('IntersectionObserver' in window){ var c2IO = new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.classList.toggle('on', e.isIntersecting); }); }, {threshold:.6}); document.querySelectorAll('.cha2').forEach(function(e){ c2IO.observe(e); }); }
+/* fotos reais: ampliam no mesmo visualizador */
+var REAIS = [].map.call(document.querySelectorAll('.rl img'), function(i){ return {src:i.getAttribute('src'), alt:i.alt + ' (foto real)'}; });
+document.querySelectorAll('.rl button').forEach(function(b){ b.addEventListener('click', function(){ window.piizuLb(REAIS, +b.dataset.n); }); });
 </script>
 </body>
 </html>

@@ -33,6 +33,17 @@ describe('Vinyl flooring page', () => {
     for (const f of files) expect(existsSync(`public/piso-vinilico/${f}`), f).toBe(true);
   });
 
+  it('only references videos that exist', () => {
+    const files = new Set([...html.matchAll(/["'](video\/[\w./-]+\.(?:mp4|webp|m3u8))["']/g)].map((m) => m[1]));
+    expect(files.size).toBeGreaterThan(1);
+    for (const f of files) expect(existsSync(`public/piso-vinilico/${f}`), f).toBe(true);
+  });
+
+  it('asks whether the client wants an installer, without calling it free', () => {
+    for (const o of ['Quero com instalador', 'Quero só o piso']) expect(html).toContain(`<option>${o}</option>`);
+    expect(html).not.toMatch(/instala(ção|dor)\s+(gratuit|gr[áa]tis)/i);
+  });
+
   it('keeps nothing from the wet-area page it was built from', () => {
     expect(html).not.toMatch(/S-Kap|W-Kap|H-Kap|Acquakap|pisos-area-molhada/);
   });

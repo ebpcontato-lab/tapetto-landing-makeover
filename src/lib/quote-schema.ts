@@ -10,7 +10,7 @@ export const PRODUCTS = {
   'grama-20': 'Grama Decorativa 20 mm',
   'grama-30': 'Grama Recreativa 30 mm',
   'grama-50': 'Grama Esportiva 50 mm',
-  'piso-piscina': 'Piso W-Kap para piscina, sauna e áreas molhadas ou úmidas',
+  'piso-piscina': 'Piso para piscina, sauna e áreas molhadas ou úmidas',
   'piso-quadra': 'Piso modular Playkap para quadras poliesportivas, playground e áreas kids',
   'piso-rubberkap': 'Piso emborrachado Rubberkap para quadras, playground e áreas kids',
   'piso-laminado': 'Piso laminado emborrachado Kapazi',
@@ -20,6 +20,8 @@ export const PRODUCTS = {
   'fita-antiderrapante': 'Fita antiderrapante',
   'fita-demarcacao': 'Fita de demarcação',
   'capa-elevador': 'Capa de proteção para elevador de serviço',
+  // Only on its own page (public/estrados-pallets-lixeiras), not in the NICHOS list.
+  'estrados-lixeiras': 'Estrados, pallets e lixeiras',
 } as const;
 export type ProductId = keyof typeof PRODUCTS;
 const productIds = Object.keys(PRODUCTS) as [ProductId, ...ProductId[]];
