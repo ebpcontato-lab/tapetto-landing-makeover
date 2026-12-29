@@ -471,3 +471,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 29/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: dobra nova "Mantas em rolo: é só desenrolar" (`#em-rolo`) com 8 fotos de S-Kap, H-Kap e W-Kap, quatro delas do Google Fotos do cliente, e W-Kap azul ao lado da banheira no carrossel do W-Kap.
 - 29/12 0h30 (publicado a pedido do cliente) — `/playkap/`: rodapé no roxo do THE GAME, #54277A, no lugar do preto.
 - 29/12 (publicado, pedido do cliente) — `/capa-de-elevador/`: final da página em grafite, a cor da capa: dúvidas e orçamento lado a lado no computador, e rodapé escuro (#22262A) com a logo laranja e letras claras, no modelo de `/pisos-areas-molhadas/`.
+- 29/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: rodapé no azul intenso #0A57C8 (a cor do final de cada página é a da linha), com o logo em branco.
