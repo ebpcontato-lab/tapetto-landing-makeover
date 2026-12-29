@@ -208,6 +208,7 @@ function piizuLead(extra){
 </script>
 <!-- End Meta Pixel Code -->
 <link rel="stylesheet" href="/piizu/assets/setas.css?v=2" media="(min-width:861px)">
+<link rel="stylesheet" href="/piizu/assets/topo.css?v=1">
 <link rel="stylesheet" href="/piizu/assets/rodape.css?v=1">
 </head><body>
 <header><div class="w"><div class="lg"><a href="#topo" aria-label="pii-zü Pisos, início"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></a><img class="kz" src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"><svg class="sl" viewBox="0 0 24 33" role="img" aria-label="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ"><path d="M6.2 17.5 3.6 31.5l3.5-2.1 2.5 3 2.4-12.8zM17.8 17.5l2.6 14-3.5-2.1-2.5 3L12 19.6z" fill="#7D1D3F"/><circle cx="12" cy="12" r="11.2" fill="#7D1D3F"/><circle cx="12" cy="12" r="7.9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><a class="bt" href="#orcamento">Orçamento</a></div></header>
@@ -363,6 +364,7 @@ function piizuLead(extra){
     </div>
   </div>
 </footer>
+<a class="topo-float" href="#topo" aria-label="Voltar para o topo" title="Voltar para o topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg><span>Voltar ao topo</span></a>
 <a class="wa-float" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20da%20Linha%20Home%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.004 3C9.383 3 4 8.383 4 15.004c0 2.117.555 4.184 1.61 6.004L4 29l8.152-1.57a11.94 11.94 0 0 0 3.852.633h.004C22.625 28.063 28 22.68 28 16.06 28 9.437 22.625 4.055 16.004 4.055zm0 21.938h-.004a9.93 9.93 0 0 1-5.062-1.387l-.363-.215-4.84.93.93-4.715-.235-.383a9.92 9.92 0 0 1-1.523-5.309c0-5.492 4.469-9.96 9.965-9.96 2.66 0 5.16 1.039 7.039 2.921a9.9 9.9 0 0 1 2.918 7.047c-.004 5.492-4.472 9.96-9.965 9.96zm5.465-7.457c-.3-.152-1.77-.875-2.043-.973-.273-.098-.473-.148-.672.153-.199.297-.77.968-.945 1.168-.172.199-.348.222-.648.074-.301-.148-1.266-.465-2.41-1.489-.891-.793-1.492-1.773-1.668-2.074-.172-.297-.02-.457.133-.605.137-.133.301-.348.45-.523.152-.176.199-.301.3-.5.098-.203.05-.375-.023-.524-.078-.148-.672-1.621-.922-2.219-.242-.582-.488-.504-.672-.512l-.57-.011a1.1 1.1 0 0 0-.797.371c-.273.301-1.047 1.024-1.047 2.496s1.074 2.895 1.223 3.094c.148.199 2.113 3.226 5.121 4.523.715.309 1.273.492 1.707.633.719.227 1.371.195 1.887.117.575-.086 1.77-.723 2.02-1.422.246-.699.246-1.297.171-1.422-.07-.125-.269-.199-.57-.348z"/></svg></a>
 <!-- banner de consentimento (Google Ads) -->
 <div id="cookieBanner" class="ck-banner" hidden>
@@ -521,6 +523,14 @@ document.getElementById('fm').addEventListener('submit', async function(e){
       finish(loc === 'XX' || loc === 'T1' || EEA.indexOf(loc) !== -1, loc !== 'XX' && loc !== 'T1');
     })
     .catch(function(){ finish(true, false); });
+})();
+
+/* botão "Voltar ao topo" aparece depois da primeira tela */
+(function(){
+  var b = document.querySelector('.topo-float');
+  var ve = function(){ b.classList.toggle('mostra', window.scrollY > window.innerHeight * 0.6); };
+  b.addEventListener('click', function(e){ e.preventDefault(); window.scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); });
+  window.addEventListener('scroll', ve, {passive: true}); ve();
 })();
 
 /* ============ conversão: clique nos botões que abrem o WhatsApp direto ============ */
