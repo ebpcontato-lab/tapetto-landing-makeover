@@ -34,11 +34,12 @@ describe('Linha Home page', () => {
     }
   });
 
-  it('asks ready size or cut from the roll, and does not promise single pieces', () => {
-    expect(html).toContain('id="fMed"');
-    expect(html).toContain('id="fCor"');
-    expect(html.match(/'Medida: ' \+|\. Medida: ' \+/g)).toHaveLength(2);
-    expect(html).not.toMatch(/avuls|a partir de 1 peça/i);
+  it('never offers Linha Home items cut from the roll, and sends made-to-measure to the vinyl page', () => {
+    const page = html.slice(html.indexOf('<body>'), html.indexOf('<footer'));
+    expect(page).not.toMatch(/cortad|cortamos|avuls/i);
+    expect(page).toContain('href="/piizu/#tapete-liso"');
+    expect(readFileSync('public/piizu/index.html', 'utf8')).toContain('id="tapete-liso"');
+    expect(html.match(/'Procura: ' \+|\. Procura: ' \+/g)).toHaveLength(2);
   });
 
   it('leads to the full catalog, and the catalog leads back', () => {
