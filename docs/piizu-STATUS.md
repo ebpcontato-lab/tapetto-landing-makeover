@@ -8,8 +8,6 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 4. Fotos: a conversa **Fotos** trata e organiza; a conversa **Landing page** decide onde cada foto entra. Nenhuma das duas troca foto do site sem registrar aqui.
 5. Pacote estático (ZIP): sempre gerado a partir do `main` atualizado, com o próximo número (c6, c7…).
 
-- **29/12 (0h16), RASCUNHO, publicar em 29/12 às 9h, depois dos números de Meta e Google:** fecho de `/piizu/` no modelo de `/pisos-areas-molhadas/`: dúvidas e orçamento lado a lado em faixa laranja (`#CC4E00`), outras linhas e rodapé escuro (`#22262A`) logo abaixo. Logo clara do rodapé: `piizu-pisos-horizontal-vinil-cobre-claro.webp`.
-
 ## Situação em 10/11/2026
 
 ### Conversa Fotos
@@ -479,3 +477,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 29/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: dúvidas e orçamento no azul intenso #0A57C8; rodapé escuro #22262A, igual em todas as páginas (o azul no rodapé, PR 186, foi desfeito).
 - 29/12 0h40 (publicado a pedido do cliente) — `/playkap/`: dúvidas e orçamento no roxo do THE GAME (#54277A, `.duo-f`) e rodapé escuro (#22262A); substitui o rodapé roxo.
 - 29/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: título do deck "Não basta ser bonito: segurança em primeiro lugar", com "O visual da madeira e do cimento, com a segurança que o seu espaço molhado ou úmido deve ter." embaixo.
+- 29/12 9h (publicado a pedido do cliente) — `/piizu/`: quadro "Já conhece as nossas outras linhas de atuação?", links das outras páginas no rodapé, 5% no Pix e final em laranja (`#CC4E00`, dúvidas e orçamento lado a lado) com rodapé escuro (`#22262A`), no modelo de `/pisos-areas-molhadas/`. Logo clara do rodapé: `piizu-pisos-horizontal-vinil-cobre-claro.webp`.
