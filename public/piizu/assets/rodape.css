@@ -1,0 +1,33 @@
+/* Rodapé padrão de todas as páginas (Zeca 29/12). O HTML sai de scripts/rodape.py:
+   mudar lá e rodar o script, nunca editar o rodapé de uma página só. */
+footer.rdp{background:#22262A;color:#fff;margin:0;padding:34px 0 24px!important;border:0;font-size:15.2px;font-weight:300;line-height:1.5;text-align:left}
+footer.rdp .rdp-w{width:min(1200px,100% - 48px);margin:0 auto}
+footer.rdp .rdp-c{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:28px clamp(28px,4.4vw,80px);align-items:start;padding:0 0 22px;border-bottom:1px solid rgba(255,255,255,.35)}
+footer.rdp .rdp-l{display:flex;align-items:center;gap:18px;margin:0 0 16px}
+footer.rdp .rdp-l img{display:block;height:46px;width:auto;max-width:none;margin:0}
+footer.rdp .rdp-l img+img{height:44px;padding-left:18px;border-left:1px solid rgba(255,255,255,.4);box-sizing:content-box;filter:brightness(0) invert(1)}
+footer.rdp .rdp-s{display:flex;align-items:center;gap:10px;margin:0 0 14px;color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.06em;line-height:1.45;white-space:nowrap;text-transform:uppercase}
+footer.rdp .rdp-s svg{flex:none;width:24px;height:33px}
+footer.rdp .rdp-f{margin:0;padding:0 0 0 14px;border-left:3px solid var(--rdp);color:#fff;font:italic 400 1.15rem/1.4 Fraunces,Georgia,serif;max-width:none;text-wrap:balance}
+footer.rdp .rdp-f+.rdp-f{padding-top:4px}
+footer.rdp ul{list-style:none;margin:0;padding:0;display:block;columns:auto}
+footer.rdp li{margin:0;padding:3px 0;color:#fff;font-size:15.2px;line-height:1.5;min-height:0}
+footer.rdp a{display:inline;min-height:0;padding:0;font-size:inherit;line-height:inherit;border:0;color:#fff;font-weight:400;text-decoration:underline;text-decoration-color:rgba(255,255,255,.5);text-underline-offset:4px}
+footer.rdp a:hover{text-decoration-color:#fff}
+footer.rdp a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+footer.rdp .rdp-i{display:inline-block;width:16px;height:16px;margin:0 8px 0 0;vertical-align:-2px}
+footer.rdp .rdp-b{display:block;padding:16px 0 0;border:0;margin:0;font-size:13.8px;line-height:1.5;color:#fff}
+footer.rdp .rdp-b span{font-size:inherit}footer.rdp .rdp-b>span{display:block;margin:0}footer.rdp .rdp-b>span+span{margin-top:6px}
+footer.rdp .nw{white-space:nowrap}
+@media(max-width:1060px){footer.rdp .rdp-c{grid-template-columns:1fr 1fr}footer.rdp .rdp-m{grid-column:1/-1}}
+@media(max-width:640px){
+  footer.rdp{padding:32px 0 110px!important}
+  footer.rdp .rdp-w{width:auto;margin:0 24px}
+  footer.rdp .rdp-c{grid-template-columns:minmax(0,1fr);gap:24px}
+  footer.rdp .rdp-l{gap:14px}footer.rdp .rdp-l img{height:40px}footer.rdp .rdp-l img+img{height:38px;padding-left:14px}
+  footer.rdp .rdp-s{font-size:.72rem;letter-spacing:.06em}
+  footer.rdp .rdp-f{font-size:1.08rem}
+  footer.rdp li{padding:5px 0}
+  footer.rdp .rdp-b>span+span{margin-top:10px}
+}
+@media(max-width:350px){footer.rdp .rdp-s{white-space:normal;letter-spacing:.02em}}

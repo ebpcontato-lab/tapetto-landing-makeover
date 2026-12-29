@@ -24,7 +24,7 @@ describe('Plastic decks, pallets and bins page', () => {
   });
 
   it('does not present these products as Kapazi', () => {
-    const page = html.slice(html.indexOf('<body>'), html.indexOf('<footer>'));
+    const page = html.slice(html.indexOf('<body>'), html.indexOf('<footer'));
     expect(page).not.toMatch(/kapazi/i);
   });
 
