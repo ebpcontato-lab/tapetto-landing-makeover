@@ -1,5 +1,6 @@
 /* Setinhas das fotos, iguais em todas as páginas (Zeca 29/12): círculo branco de 44 px,
-   uma de cada lado da foto, no meio da altura, no computador e no celular.
+   uma de cada lado da foto, no meio da altura. SÓ NO COMPUTADOR: o link usa
+   media="(min-width:861px)"; no celular cada página fica como está (pedido do cliente 29/12).
    Mudou aqui, muda em todas. Não estilizar seta dentro da página. */
 html body :not(.sem-setas)>.seta.seta.seta.seta,html body .md-s.md-s.md-s,html body .mc-s.mc-s.mc-s button,html body .cr .st.st.st{
   display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box;
@@ -20,7 +21,6 @@ html body .qd-linha.qd-linha.qd-linha .seta.seta.seta{position:relative!importan
 html body .qd-linha.qd-linha.qd-linha .seta.seta.seta:hover{transform:scale(1.06)!important}
 html body .qd-linha.qd-linha.qd-linha .seta.seta.seta.esq{margin:0 -54px 0 10px!important}
 html body .qd-linha.qd-linha.qd-linha .seta.seta.seta.dir{margin:0 10px 0 -54px!important}
-@media(max-width:860px){html body .qd-linha.qd-linha .qd-peek{display:none!important}html body .qd-linha.qd-linha .quadro.quadro{flex:1 1 100%!important;width:100%!important;max-width:100%!important}}
 
 /* carrossel com a barra .mc-s (Liftkap e áreas molhadas) */
 html body .mc.mc{position:relative}
