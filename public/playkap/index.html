@@ -931,7 +931,7 @@ section#cores{padding-top:0!important}
   /* fotos e vídeo com a mesma altura */
   .gr-us.us-3{--uf:clamp(290px,calc(var(--dob) - 2*var(--dp) - 172px),620px);grid-template-columns:calc((var(--uf) + 74px) * .5625) minmax(0,1fr) minmax(0,1fr)!important;align-items:stretch}
   .gr-us.us-3:not(.us-pl){--uf:clamp(290px,calc(var(--dob) - 2*var(--dp) - 156px),620px)}
-  .gr-us.us-3:not(.us-pl){--uf:clamp(240px,calc(var(--dob) - 2*var(--dp) - 156px - clamp(48px,8svh,72px)),570px)}
+  .gr-us.us-3:not(.us-pl){--uf:clamp(240px,calc(var(--dob) - 2*var(--dp) - 166px - clamp(48px,8svh,72px)),570px)}
   .fx-rosa{height:clamp(38px,6svh,56px);margin-bottom:clamp(10px,2svh,16px);padding:0 18px;display:flex;align-items:center;justify-content:center;font-size:clamp(1.35rem,3.8svh,2rem)}
   .us-3 img{height:var(--uf)}
   .us-vi .us-v{width:100%;height:100%;display:flex;flex-direction:column}
@@ -1016,7 +1016,7 @@ section#cores{padding-top:0!important}
   #objecoes .oi h5{font-size:1.1rem}
 }
 /* ===== 28/12, noite: revisão do Zeca ===== */
-.the-game{background:#12596B}
+.the-game{background:#54277A}
 .estr{width:1.05em;height:1.05em;vertical-align:-.12em;fill:#DE2230}
 .pk-ob{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 0;padding:0}
 .pk-ob button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden}
@@ -1091,6 +1091,16 @@ section#cores{padding-top:0!important}
   .duo .cta-kap,#outros-produtos .op-t span{display:none!important}
   #outros-produtos .op-t i{margin-top:auto}
   #outros-produtos .op-t b{margin-bottom:6px}
+}
+/* 28/12, 22h50: faixa com o dedo também na dobra das escolas, com o "Vamos colorir de novo?" ao lado */
+.fx-2 .cor-le{-webkit-text-stroke:0}
+@media(max-width:1060px){.fx-2 .cha-c{display:none}.fx-2 .fx-rosa .cor-le span{color:#fff!important}}
+@media(min-width:1061px){
+  .fx-2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,2vw,36px);align-items:center;margin-bottom:clamp(16px,2.6svh,24px)}
+  .fx-2 .pk-vt.cha{grid-column:1;grid-row:1;margin:0;min-height:clamp(42px,6.6svh,60px);padding:4px 20px 4px 22px;font-size:clamp(.98rem,1.36vw,1.45rem)}
+  .fx-2 .pk-vt.cha:after{left:clamp(80px,8vw,130px)}
+  .fx-2 .cha-m{font-size:clamp(1.7rem,4.4svh,2.3rem)}
+  .fx-2 .fx-rosa{grid-column:2;grid-row:1;display:block;text-align:center;background:none;color:var(--tinta);height:auto;margin:0;padding:0;white-space:nowrap;font-size:clamp(1.4rem,2.35vw,2.5rem)}
 }
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
@@ -1253,13 +1263,16 @@ function piizuLead(extra){
         <button type="button" class="seta dir" aria-label="Próxima foto de playgrounds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <span class="us-n" aria-live="polite"></span>
       </div><h3 class="fr us-cor">Playgrounds</h3><p>O piso recebe os brinquedos e vira brincadeira também.</p></li>
-      <li class="us-vi"><p class="fr pk-vt cha"><span class="cha-m" aria-hidden="true"></span><span>Veja um playground ganhando cor. <em class="nw">Dê o play.</em></span></p><div class="gn-v pk-v us-v"><div class="gn-q"><video data-base="video/playkap-playground-v3" id="gnV2" muted loop playsinline preload="none" poster="video/playkap-playground-v3-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam no piso antigo de um playground"></video>
+      <li class="us-vi"><p class="fr pk-vt cha"><span class="cha-m" aria-hidden="true"></span><span>Veja as placas se encaixando e alguns resultados em playgrounds e áreas kids. <em class="nw">Dê o play.</em></span></p><div class="gn-v pk-v us-v"><div class="gn-q"><video data-base="video/playkap-playground-v3" id="gnV2" muted loop playsinline preload="none" poster="video/playkap-playground-v3-capa.webp" width="720" height="1280" aria-label="Vídeo: as placas de Playkap se encaixam no piso antigo de um playground"></video>
       <button type="button" class="gn-play" aria-label="Assistir ao vídeo do playground com Playkap, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
       <button type="button" class="gn-b sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div></li>
     </ul>
   </div>
   <div class="wrap db">
-    <p class="fr fx-rosa">Vamos colorir de novo?</p>
+    <div class="fx-2">
+      <p class="fr pk-vt cha cha-c"><span class="cha-m" aria-hidden="true"></span><span>Veja as placas se encaixando e alguns resultados em playgrounds e áreas kids.</span></p>
+      <p class="fr fx-rosa">Vamos <span class="cor-le">colorir</span> de novo?</p>
+    </div>
     <ul class="gr-us us-3">
       <li><div class="us-q" data-fotos="escolas" role="group" aria-roledescription="carrossel" aria-label="Fotos de escolas e creches">
         <button type="button" class="us-ab" aria-label="Ampliar a foto"><img src="img/escola-faixas-xadrez.webp" alt="Pátio de escola com faixas coloridas e xadrez no piso Playkap" width="864" height="1080" loading="lazy"></button>
@@ -1319,7 +1332,7 @@ function piizuLead(extra){
   <div class="wrap dj">
     <div class="pv-c">
       <div>
-        <h3>O material</h3>
+        <h3>A matéria-prima</h3>
         <ul>
           <li>Polipropileno 100% virgem, atóxico</li>
           <li>Sem farpas e sem cantos vivos</li>
@@ -1332,7 +1345,7 @@ function piizuLead(extra){
         </ul>
       </div>
       <div>
-        <h3>Compra e instalação</h3>
+        <h3>Investimento e instalação</h3>
         <ul>
           <li>Rampas e cantoneiras para o acabamento das bordas</li>
           <li>Visita técnica gratuita com um dos nossos consultores técnicos</li>
@@ -1363,7 +1376,7 @@ function piizuLead(extra){
   <div class="db">
   <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>cuidamos melhor do seu piso</em></h2>
   <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Pode confiar: somos <b>distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>.</span></p>
-  <p class="wrap gr-conf">Você tem <b>100% de garantia</b> de comprar e receber matéria-prima Kapazi.</p>
+  <p class="wrap gr-conf">Você tem <b>100% de garantia</b> de investir e receber matéria-prima Kapazi.</p>
   <div class="wrap aut-2">
   <ul class="gr-selos">
     <li><div><img src="img/selos/origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648" loading="lazy"></div><span>Piso original da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
@@ -1408,7 +1421,7 @@ function piizuLead(extra){
         </details>
         <details class="oi" name="duvidas">
           <summary><h5><i>06</i><span>Pode ficar no sol e na chuva?</span></h5></summary>
-          <p>Pode. O material tem aditivo anti-UV, que ajuda a conservar a cor, e as placas são vazadas, então a água passa. Para não formar poça, o piso de baixo precisa ter um bom caimento.</p>
+          <p>Pode. A matéria-prima tem aditivo anti-UV, que ajuda a conservar a cor, e as placas são vazadas, então a água passa. Para não formar poça, o piso de baixo precisa ter um bom caimento.</p>
         </details>
       </div>
       <div>
