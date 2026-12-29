@@ -926,6 +926,87 @@ footer{padding:38px 0 26px}
 .grafitao #processo{background:var(--graf);color:#fff}
 .grafitao #processo .cf-t em{color:var(--clar)}
 .grafitao #processo .cf li{border-color:transparent}
+
+/* ===== final da página: dúvidas e orçamento lado a lado, modelo de /pisos-areas-molhadas/ ===== */
+:root{--fim:#404347;--dp:clamp(16px,3.4svh,40px)}
+@media(min-width:1061px) and (min-height:540px){
+  /* dúvidas à esquerda, formulário à direita, uma tela só */
+  .duo{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,2.8vw,54px);width:100%;max-width:min(92vw,max(1192px,72vw));margin:0 auto;padding:var(--dp) 0;align-items:start}
+  .duo>section{background:none;border:0;min-width:0;scroll-margin-top:var(--dp)}
+  .duo .wrap{max-width:none;width:auto;padding:0!important;margin:0}
+  .duo .obj{grid-template-columns:1fr}
+  #objecoes .head{text-align:left;margin-bottom:clamp(6px,1.4svh,18px)}
+  #objecoes .oi{padding:clamp(5px,1.12svh,15px) 0}
+  #objecoes .oi h5{font-size:.9rem;line-height:1.35}
+  #objecoes .oi p{line-height:1.55;margin-top:6px}
+  .duo .cta{display:flex;flex-direction:column;gap:0}
+  .duo .cta-l{display:contents}
+  .duo .orc-logos,.duo .gr-fixo{display:none!important}
+  .duo .cta .cta-l h2{order:0;text-wrap:balance;width:100%;font-size:clamp(1.3rem,3.5svh,2rem)!important;line-height:1.16;margin:0 0 clamp(5px,1.1svh,14px)!important}
+  .duo .cta-l p.cta-visita{order:1;width:100%;max-width:none;font-size:clamp(.82rem,2.05svh,1.02rem);line-height:1.38;margin:0 0 clamp(4px,.9svh,10px)}
+  .duo .frm{order:2;width:100%}
+  .duo .cta-l .lgpd{order:3;margin:6px 0 0;width:100%;text-align:center;font-size:.72rem;line-height:1.35}
+  #orcamento .frm{padding:clamp(10px,2.2svh,28px) 24px!important}
+  .duo #orcamento .frm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.3svh,16px) 12px}
+  .duo #orcamento .frm .gr-emp{display:contents}
+  .duo #orcamento .frm>:not(.gr-emp):not(.u1){grid-column:1 / -1}
+  .duo #orcamento .frm .row,.duo #orcamento .anexo,.duo #orcamento .frm .lg{margin:0}
+  .duo #orcamento .frm label{letter-spacing:.1em;white-space:nowrap}
+  .duo #orcamento .frm input,.duo #orcamento .frm select{padding-left:10px;padding-right:8px;font-size:.84rem}
+  .duo #orcamento .frm textarea{height:clamp(40px,9svh,120px);min-height:40px}
+  .duo #orcamento .frm #fStatus:empty{display:none}
+  /* fecho: outras linhas de atuação e rodapé na mesma tela */
+  #outros-produtos{padding:clamp(10px,2.2svh,34px) 0!important}
+  #outros-produtos h2{font-size:clamp(1.35rem,4svh,2.4rem);margin-bottom:2px}
+  #outros-produtos .op-s{font-size:clamp(.95rem,2.4svh,1.4rem);margin-bottom:clamp(8px,1.6svh,24px)}
+  #outros-produtos .op-l{gap:12px}
+  #outros-produtos .op-f{aspect-ratio:auto;height:clamp(70px,14.5svh,190px)}
+  #outros-produtos .op-t{padding:clamp(7px,1.3svh,16px) 12px clamp(8px,1.4svh,16px)}
+  #outros-produtos .op-t b{font-size:clamp(.88rem,2.3svh,1.2rem);line-height:1.18}
+  #outros-produtos .op-t span{font-size:clamp(.8rem,1.7svh,.95rem);line-height:1.35;margin:4px 0 8px}
+  #outros-produtos .op-t i{font-size:clamp(.8rem,1.9svh,.95rem);padding-bottom:1px}
+  footer{padding:clamp(10px,2svh,28px) 0 clamp(8px,1.4svh,18px)!important}
+  footer .ft{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)!important;gap:28px!important;padding-bottom:clamp(6px,1.4svh,18px)!important}
+  footer .ft-logos{--ft-h:clamp(34px,6.4svh,54px)}
+  footer .ft-slogans{margin:clamp(6px,1.3svh,14px) 0 clamp(3px,.8svh,10px)}
+  footer .ft .ft-slogans p{font-size:clamp(1rem,2.6svh,1.4rem)}
+  footer .ft p{max-width:none;font-size:.78rem;line-height:1.45;margin-top:6px}
+  footer .ft h6{margin-bottom:6px}
+  footer .ft ul{gap:clamp(3px,.75svh,9px) 20px}
+  footer .ft a,footer .ft li{font-size:.78rem;line-height:1.35}
+  footer .ft-b{padding-top:clamp(5px,1.1svh,14px);line-height:1.4}
+  footer .ft ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:1061px) and (min-height:540px) and (max-height:820px){
+  .duo .cta .cta-l h2{font-size:clamp(1.2rem,1.9vw,1.8rem)!important}
+  .duo #orcamento .anexo{padding:4px 12px;align-items:center}.duo #orcamento .anexo p{font-size:.78rem}
+  .duo #orcamento .frm textarea{height:clamp(40px,8svh,80px)}
+  #objecoes .oi{padding:clamp(3px,.82svh,8px) 0}
+}
+#orcamento .frm button[type=submit]{border:0}@media(min-width:1061px){.duo-f .frm input,.duo-f .frm select{height:46px!important}}
+/* final em grafite, a cor da capa (o tom fica em --fim), com o rodapé escuro embaixo */
+.duo-f,.duo-f #objecoes,.duo-f #orcamento{background:var(--fim)!important;border:0!important;color:#fff}
+.duo-f h2,.duo-f h2 em,.duo-f .cta-l h2,.duo-f .cta-l h2 em{color:#fff!important}
+.duo-f .oi{border-color:rgba(255,255,255,.35)!important}
+.duo-f .oi summary,.duo-f .oi summary *,.duo-f .oi p,.duo-f .oi p *{color:#fff!important}
+.duo-f .oi summary>span:first-child,.duo-f .oi .n{background:rgba(255,255,255,.16)!important;border-color:rgba(255,255,255,.4)!important}
+.duo-f .oi summary:after,.duo-f .oi summary::before,.duo-f .oi summary *:after{color:#fff!important}.duo-f .oi h5:after{color:#fff!important;font-weight:500!important}.duo-f .oi summary h5 i{background:rgba(255,255,255,.18)!important;border-color:rgba(255,255,255,.45)!important;min-width:28px;text-align:center}
+footer.esc .ft-social svg{stroke:#fff!important;color:#fff!important}footer.esc .ft li a,footer.esc .ft li a *{font-size:1rem!important}
+.duo-f .oi a{color:#fff!important;text-decoration:underline}
+.duo-f .cta-l,.duo-f .cta-l p,.duo-f .cta-l p *,.duo-f .cta-l small{color:#fff!important}
+.duo-f .orc-logos,.duo-f .cta-l .slg{display:none!important}
+footer.esc{background:#22262A!important;color:#fff;padding:clamp(28px,5svh,48px) 0 clamp(24px,4svh,40px)!important;border:0!important}
+footer.esc .ft{display:flex!important;flex-wrap:wrap;justify-content:space-between;gap:28px 48px;align-items:flex-start;padding:0 0 22px;margin:0}
+footer.esc .ft>*{flex:0 1 auto;min-width:0}
+footer.esc p,footer.esc li,footer.esc a,footer.esc span{color:#fff!important}
+footer.esc .ft ul{list-style:none;margin:0;padding:0;display:grid!important;grid-template-columns:1fr!important;gap:3px!important}
+footer.esc .ft li{font-size:1rem;line-height:1.45}footer.esc .ft li a{display:inline-flex;align-items:center;gap:8px;padding:3px 0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.45)}
+footer.esc .ft-logos{display:flex;align-items:center;gap:18px;margin:0 0 14px}footer.esc .ft-logos .logo img{height:56px;width:auto}footer.esc .ft-parc img{height:44px;width:auto;filter:brightness(0) invert(1)}
+footer.esc .ft p{margin:0 0 6px;font-size:1rem;line-height:1.5;max-width:none}footer.esc .ft-sl{opacity:.85}
+footer.esc .ft-b{border-top:1px solid #55595e!important;padding-top:16px;margin:0;font-size:.94rem}
+@media(max-width:860px){footer.esc .ft{flex-direction:column}footer.esc{padding-bottom:110px!important}}
+@media(min-width:861px){footer.esc .ft{flex-wrap:nowrap}}
+@media(min-width:1061px) and (min-height:540px) and (max-height:820px){.duo .cta-l h2+p.cta-visita{display:none}}
 </style>
 <!-- Dados do produto para a busca do Google: trocar junto com a tabela de preços. -->
 <script type="application/ld+json">
@@ -1237,6 +1318,7 @@ function piizuLead(extra){
 </section>
 
 <!-- ===== DÚVIDAS ===== -->
+<div class="duo-f"><div class="duo">
 <section id="objecoes">
   <div class="wrap">
     <div class="head">
@@ -1314,7 +1396,7 @@ function piizuLead(extra){
         <p class="lgpd">Seus dados são usados só para esse contato, conforme a LGPD.</p>
       </div>
       <form class="frm" id="fm" novalidate>
-        <div class="row">
+        <div class="row u1">
           <label for="fNome">Nome</label>
           <input id="fNome" type="text" placeholder="Como podemos te chamar" maxlength="100" autocomplete="name">
         </div>
@@ -1346,7 +1428,7 @@ function piizuLead(extra){
             <input id="fArea" type="text" placeholder="Ex.: 1" inputmode="numeric" maxlength="60">
           </div>
         </div>
-        <div class="row">
+        <div class="row u1">
           <label for="fFase">Para onde é</label>
           <select id="fFase">
             <option selected>Condomínio</option>
@@ -1372,40 +1454,39 @@ function piizuLead(extra){
     </div>
   </div>
 </section>
+</div></div>
 
 <!-- ===== RODAPÉ ===== -->
 <!-- ===== OUTROS PRODUTOS: a lista fica em /piizu/assets/outros-produtos.js ===== -->
 <section class="op" id="outros-produtos" data-pagina="liftkap"></section>
 <script src="/piizu/assets/outros-produtos.js?v=14" defer></script>
 
-<footer>
+<footer class="esc">
   <div class="wrap">
     <div class="ft">
       <div>
-        <div class="ft-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-laranja-grafite.svg" alt="pii-zü Pisos" width="321" height="100" loading="lazy"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186" loading="lazy"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Indústria Kapazi · Cooperkap RJ</span></span></div>
-        <div class="ft-slogans">
-          <p>A proteção do seu elevador de serviço em nossas mãos</p>
-          <p>Soluções para pisos</p>
-        </div>
-        <p><span class="nw">pii-zü</span> Pisos, distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ. Somos distribuidora: entregamos no seu endereço, não temos retirada.</p>
+        <div class="ft-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-laranja-claro.svg" alt="pii-zü Pisos" width="321" height="100" loading="lazy"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186" loading="lazy"></span></div>
+        <p>Distribuidor autorizado e licenciado <br>Kapazi, Cooperkap RJ</p>
+        <p>A proteção do seu elevador <br>de serviço em nossas mãos</p>
+        <p class="ft-sl">Soluções para pisos</p>
       </div>
-      <div>
-        <h6>Contato</h6>
-        <ul>
-          <li><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20da%20capa%20de%20elevador%20Liftkap%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Celular/WhatsApp (21) 99814-6495</a></li>
+      <ul>
+          <li><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20da%20capa%20de%20elevador%20Liftkap%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp (21) 99814-6495</a></li>
           <li><a href="mailto:comercial.piizu@gmail.com">comercial.piizu@gmail.com</a></li>
-          <li>Freguesia, Jacarepaguá · Rio de Janeiro · RJ</li>
-          <li>CNPJ 50.639.581/0001-84</li>
-          <li><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Nosso perfil no Google</a></li>
           <li><a class="ft-social" href="https://www.instagram.com/piizu_pisos/" target="_blank" rel="noopener" aria-label="Instagram da pii-zü (@piizu_pisos)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>Instagram @piizu_pisos</span></a></li>
+          <li><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Nosso perfil no Google</a></li>
+          <li>Freguesia, Jacarepaguá, Rio de Janeiro</li>
+          <li>CNPJ 50.639.581/0001-84</li>
+          <li>Entregamos no seu endereço, não temos retirada.</li>
+      </ul>
+      <ul>
           <li><a href="/piizu/">Tapetes e Capachos personalizados</a></li>
           <li><a href="/grama-sintetica/">Grama sintética</a></li>
           <li><a href="/playkap/">Piso modular Playkap</a></li>
-          <li><a href="/pisos-areas-molhadas/">Pisos para piscinas, saunas e demais áreas molhadas</a></li>
+          <li><a href="/pisos-areas-molhadas/">Pisos para piscinas, saunas <br>e demais áreas molhadas</a></li>
           <li><a href="/estrados-pallets-lixeiras/">Estrados, pallets e lixeiras</a></li>
           <li><a href="/catalogo/">Catálogo Kapazi Linha Home</a></li>
-        </ul>
-      </div>
+      </ul>
     </div>
     <div class="ft-b">
       <span>© 2026 <span class="nw">pii-zü</span>. Todos os direitos reservados. <a href="/piizu/privacidade.html" style="text-decoration:underline">Política de privacidade</a> · <a href="#" id="ckPrefs" style="text-decoration:underline">Preferências de cookies</a></span>
