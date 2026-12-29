@@ -47,6 +47,7 @@ def rodape(pasta, whats):
         <div class="rdp-l">{marca}</div>{selo}
         <p class="rdp-f">{nw(frase)}</p>
         <p class="rdp-f">Soluções para pisos</p>
+        <p class="rdp-r">{nw('pii-zü Pisos')}: referência em entregas, bom atendimento, pontualidade e produtos com matéria-prima de excelência{' Kapazi' if kapazi else ''}.</p>
       </div>
         <ul>
           <li><a href="{whats}" target="_blank" rel="noopener">WhatsApp (21) 99814-6495</a></li>
