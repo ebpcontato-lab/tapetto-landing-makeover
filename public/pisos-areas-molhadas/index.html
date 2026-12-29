@@ -859,6 +859,52 @@ footer{padding:38px 0 26px}
 .azulada #processo .cf-t em{color:var(--agua)}
 .azulada #processo .cf li{border-color:transparent}
 .azulada #processo .cf li:before{background:var(--azul)}
+
+/* ===== revisão de 29/12: nome do modelo na foto, uma dobra para o vídeo e outra para fotos e cores ===== */
+.mc-i{bottom:auto;top:10px}
+.mc-m{position:absolute;left:10px;bottom:10px;background:var(--azul,#0A57C8);color:#fff;font-size:.95rem;font-weight:600;line-height:1.4;padding:4px 14px;border-radius:20px;pointer-events:none}
+.cz h2,.pp h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15}.cz h2 em,.pp h2 em{color:var(--lar)}
+.cz-i{position:relative}.cz-f .cz-i .mc-m{display:block;margin:0;background:#111;color:#fff}
+.azulada .cz .b-pre{background:#111;color:#fff}.azulada .cz .b-pre:hover{background:#333}
+#modelos .cp{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+#modelos .cp img{aspect-ratio:1}
+#modelos .cp-dk{margin-top:26px}
+.cp-t{grid-column:span 2;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;background:var(--azul,#0A57C8);color:#fff;border-radius:14px;padding:30px 34px}
+.cp-t p{line-height:1.6;font-size:1.06rem;color:#fff}
+.cp .cp-t .fr{font-size:2.1rem;line-height:1.15}.cp .cp-t .fr b{display:block;font-size:inherit;color:#fff;font-weight:700}
+.azulada .cp .cp-t a.b-lar{display:inline-flex;height:auto;background:#fff;color:var(--azul2);font-size:1rem;font-weight:600}
+.md .md-g{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"v h" "v b";grid-template-rows:auto 1fr;gap:0 40px;align-items:start}
+.md-g .md-f{grid-area:v}.md-g .md-h{grid-area:h}.md-g .md-b{grid-area:b}
+.md .vq{margin-bottom:0}.md .vq-cs{margin:14px 0 0}
+@media(min-width:861px){.md-b .md-d{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:14px}.md-b .md-d b{font-size:1.6rem}}
+.md-b>p+p{margin-top:10px}.md-b .md-d{margin:18px 0 0}
+.md-g2{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:40px;margin-top:38px;align-items:stretch}
+.md-g2 .mc{height:100%;min-height:0}.md-g2 .mc-ab,.md-g2 .mc-ab img{height:100%}.md-g2 .mc-ab img{aspect-ratio:auto}
+.md-cor{display:flex;flex-direction:column}
+.md-cor .md-c{font-weight:600;font-size:1.1rem;color:var(--tinta);margin-bottom:12px;line-height:1.4}
+.md-cor .md-p{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.md-p button{position:relative;display:block}
+.md-cor .md-p img{aspect-ratio:3/2;margin:0;border-radius:10px;display:block}
+.md-p button span{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.94);color:#1F1813;font-weight:600;border-radius:999px;padding:3px 13px;font-size:.95rem}
+.md-p button[aria-pressed=true] span{background:var(--azul,#0A57C8);color:#fff}
+.md-cor .md-p2{grid-template-columns:minmax(0,1fr)}.md-cor .md-p2 img{aspect-ratio:2.35}
+.md-cor .md-wa{margin-top:18px;width:100%;font-size:1.02rem}
+.vq2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:20px}
+.vq-t{margin-top:12px;line-height:1.55;color:var(--tx)}.vq-t b{color:var(--tinta);font-weight:600}
+.md-l{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;margin-top:22px}
+.md-l p{line-height:1.65;color:var(--tx)}.md-l .md-d{margin:0}
+@media(max-width:860px){
+  #modelos .cp{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}
+  #modelos .cp-dk{margin-top:20px}
+  #modelos .cp-dk b.fr{font-size:1.2rem}
+  .cp-t{padding:24px 22px}.cp .cp-t .fr{font-size:1.75rem}.cp .cp-t .fr b{font-size:inherit!important}.cp .cp-t .b-lar{width:100%}
+  .md .md-g{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "v" "b";grid-template-rows:none;gap:14px}
+  .md-g2{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:24px}
+  .vq-cs span{flex-basis:100%}
+  .md-g2 .mc-ab img{height:auto;aspect-ratio:1}
+  .md-cor .md-p{gap:10px}.md-cor .md-p img{aspect-ratio:1.15}
+  .vq2,.md-l{grid-template-columns:minmax(0,1fr);gap:22px}
+}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -964,6 +1010,7 @@ function piizuLead(extra){
         <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/skap-azul-piscina.webp" alt="S-Kap azul no entorno de uma piscina" width="800" height="600" fetchpriority="high"></button>
         <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
         <span class="mc-i" hidden>Imagem ilustrativa</span>
+        <span class="mc-m">S-Kap</span>
         <span class="mc-n" aria-live="polite"></span>
       </div>
       <h2 class="fr gal-h2 qd-leg">Pisos antiderrapantes Kapazi <em>para piscina, sauna, cozinha e áreas molhadas</em></h2>
@@ -975,13 +1022,17 @@ function piizuLead(extra){
 <section id="modelos" aria-label="Compare os modelos">
   <div class="wrap">
     <h2 class="fr">Qual é o piso <em>para o seu espaço?</em></h2>
-    <p class="cp-l">Todos são Kapazi, antiderrapantes e feitos para áreas molhadas. O que muda é a trama e o melhor lugar para usar.</p>
+    <p class="cp-l">Todos são Kapazi, antiderrapantes e feitos para áreas molhadas. O que muda é a trama e o melhor lugar para usar. Toque na foto para conhecer cada um.</p>
     <ul class="cp">
-      <li><a href="#s-kap"><img src="img/trama-skap-azul.webp" alt="Trama do S-Kap azul" width="360" height="288" loading="lazy"><b class="fr">S-Kap</b><span>Entorno de piscina e sauna</span><small>Trama em ondas</small></a></li>
-      <li><a href="#w-kap"><img src="img/trama-wkap-bege.webp" alt="Trama do W-Kap bege" width="360" height="288" loading="lazy"><b class="fr">W-Kap</b><span>Piscina, sauna, lavanderia e cozinha industrial</span><small>Trama em gotas</small></a></li>
-      <li><a href="#h-kap"><img src="img/trama-hkap-cinza.webp" alt="Trama do H-Kap cinza" width="360" height="288" loading="lazy"><b class="fr">H-Kap</b><span>Vestiário, hospital, academia e indústria</span><small>Trama em colmeia</small></a></li>
-      <li><a href="#acquakap"><img src="img/trama-acquakap-preto.webp" alt="Trama do Acquakap preto" width="360" height="288" loading="lazy"><b class="fr">Acquakap</b><span>Piscina, sauna e banheiro</span><small>Placas flexíveis de encaixe</small></a></li>
-      <li><a href="#deck-modular"><img src="img/trama-deck-marrom.webp" alt="Ripas do Deck Modular marrom" width="360" height="288" loading="lazy"><b class="fr">Deck Modular</b><span>Piscina, sauna, varanda e terraço</span><small>Placas em ripas, com visual de madeira</small></a></li>
+      <li><a href="#s-kap"><img src="img/trama-skap-azul.webp" alt="Trama do S-Kap azul" width="750" height="600" loading="lazy"><b class="fr">S-Kap</b><span>Entorno de piscina e sauna</span><small>Trama em ondas</small></a></li>
+      <li><a href="#w-kap"><img src="img/trama-wkap-bege.webp" alt="Trama do W-Kap bege" width="750" height="600" loading="lazy"><b class="fr">W-Kap</b><span>Piscina, sauna, lavanderia e cozinha industrial</span><small>Trama em gotas</small></a></li>
+      <li><a href="#h-kap"><img src="img/trama-hkap-cinza.webp" alt="Trama do H-Kap cinza" width="750" height="600" loading="lazy"><b class="fr">H-Kap</b><span>Vestiário, hospital, academia e indústria</span><small>Trama em colmeia</small></a></li>
+      <li><a href="#acquakap"><img src="img/trama-acquakap-preto-v2.webp" alt="Trama do Acquakap preto" width="750" height="600" loading="lazy"><b class="fr">Acquakap</b><span>Piscina, sauna e banheiro</span><small>Placas flexíveis de encaixe</small></a></li>
+    </ul>
+    <ul class="cp cp-dk">
+      <li><a href="#deck-modular"><img src="img/deck-marrom-montado.webp" alt="Placas do Deck Modular marrom montadas" width="750" height="600" loading="lazy"><b class="fr">Deck Modular marrom</b><span>Varanda, terraço e jardim</span><small>Placas em ripas, cor de madeira</small></a></li>
+      <li><a href="#deck-modular"><img src="img/deck-cinza-perto.webp" alt="Placas do Deck Modular cinza de perto" width="750" height="600" loading="lazy"><b class="fr">Deck Modular grafite</b><span>Entorno de piscina e sauna</span><small>Placas em ripas, cinza escuro</small></a></li>
+      <li class="cp-t"><p class="fr"><b>O visual da madeira,</b> pronto para a água.</p><p>O Deck Modular chega em placas de 30 x 30 cm que se encaixam sem cola nem parafuso. Cada kit cobre 1&nbsp;m². Você monta na área da piscina, na sauna ou na varanda e, se mudar de endereço, desmonta e leva.</p><a class="b-lar" href="#deck-modular">Conhecer o Deck Modular</a></li>
     </ul>
   </div>
 </section>
@@ -992,191 +1043,240 @@ function piizuLead(extra){
     <h2 class="fr">Na cozinha do restaurante <em>e na indústria também</em></h2>
     <p class="cz-l">Onde o chão molha o dia inteiro, a água desce pela trama vazada e a equipe trabalha em um piso mais firme.</p>
     <ul class="cz-f">
-      <li><img src="img/wkap-cinza-cozinha.webp" alt="W-Kap cinza em uma cozinha industrial" width="1200" height="900" loading="lazy"><b>Restaurantes e cozinhas industriais</b><span>Na frente do fogão, da pia e da bancada.</span></li>
-      <li><img src="img/wkap-cinza-cozinha-molhada.webp" alt="Sapatos de trabalho sobre o W-Kap cinza, com o chão molhado ao lado" width="1200" height="900" loading="lazy"><b>Indústrias de alimentos e de bebidas</b><span>Em áreas de preparo, lavagem e envase.</span></li>
-      <li><img src="img/hkap-cinza-industria.webp" alt="H-Kap cinza no corredor de uma indústria" width="1200" height="900" loading="lazy"><b>Corredores e postos de trabalho</b><span>H-Kap, o mais resistente, para muito mais movimento.</span></li>
+      <li><div class="cz-i"><img src="img/hkap-preto-cozinha.webp" alt="Botas de trabalho sobre o H-Kap preto em uma cozinha industrial" width="1200" height="900" loading="lazy"><span class="mc-m">H-Kap preto</span></div><b>Restaurantes e cozinhas industriais</b><span>Na frente do fogão, da pia e da bancada.</span></li>
+      <li><div class="cz-i"><img src="img/skap-preto-industria.webp" alt="Calçado de trabalho sobre o S-Kap preto, com o chão molhado ao lado" width="1200" height="900" loading="lazy"><span class="mc-m">S-Kap preto</span></div><b>Indústrias de alimentos e de bebidas</b><span>Em áreas de preparo, lavagem e envase.</span></li>
+      <li><div class="cz-i"><img src="img/hkap-preto-industria.webp" alt="H-Kap preto no corredor de uma indústria" width="1200" height="900" loading="lazy"><span class="mc-m">H-Kap preto</span></div><b>Corredores e postos de trabalho</b><span>Para quem passa ou fica em pé o dia todo.</span></li>
     </ul>
-    <p class="cz-m"><b>Modelos indicados:</b> <a href="#w-kap">W-Kap</a>, <a href="#h-kap">H-Kap</a>, <a href="#s-kap">S-Kap</a> e <a href="#acquakap">Acquakap</a>. Sem cola e sem obra: levante o piso, lave com água e sabão neutro ou lavadora de pressão e coloque de volta.</p>
-    <a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20de%20%C3%A1rea%20molhada%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20para%20cozinha%20ou%20ind%C3%BAstria." target="_blank" rel="noopener" class="b-lar">Pedir orçamento para cozinha ou indústria</a>
+    <p class="cz-m"><b>Os mais indicados:</b> <a href="#h-kap">H-Kap</a> e <a href="#s-kap">S-Kap</a> na cor preta, os dois rolos mais altos, com 6&nbsp;mm. Sem cola e sem obra: levante o piso, lave com água e sabão neutro ou lavadora de pressão e coloque de volta.</p>
+    <a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20de%20%C3%A1rea%20molhada%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20para%20cozinha%20ou%20ind%C3%BAstria." target="_blank" rel="noopener" class="b-lar b-pre">Pedir orçamento para cozinha ou indústria</a>
     <p class="pp-n">Imagens ilustrativas.</p>
   </div>
 </section>
 
 <!-- ===== S-KAP ===== -->
 <section class="md" id="s-kap" data-modelo="S-Kap" aria-label="Piso S-Kap">
+  <!-- dobra 1: o vídeo -->
   <div class="wrap md-g">
-    <div class="md-f">
-      <div class="vq"><video data-base="video/skap-trama-v3" muted loop playsinline preload="none" poster="video/skap-trama-v3-capa.webp" width="1080" height="720" aria-label="Vídeo: a trama do S-Kap de perto, com fios retos e fios em onda, e o rolo azul se abrindo no entorno da piscina"></video>
-        <button type="button" class="vq-p" aria-label="Ver o vídeo do S-Kap"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja a trama de perto</b></button>
-        <span class="vq-c">Simulação do piso S-Kap azul.</span></div>
-      <div class="vq-cs" data-m="S-Kap" role="group" aria-label="Ver o vídeo do S-Kap em outra cor"><span>Vídeo em outra cor:</span><button type="button" data-v="video/skap-trama-v3" data-c="azul" aria-pressed="true"><i style="background:#0A57C8" aria-hidden="true"></i>Azul</button><button type="button" data-v="video/skap-bege-v1" data-c="bege" aria-pressed="false"><i style="background:#C3A68A" aria-hidden="true"></i>Bege</button><button type="button" data-v="video/skap-cinza-v1" data-c="cinza" aria-pressed="false"><i style="background:#9AA2AA" aria-hidden="true"></i>Cinza</button></div>
-      <div class="mc" data-fotos="s-kap" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso S-Kap">
-        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/skap-preto-instalado.webp" alt="S-Kap preto instalado, com borda de acabamento" width="680" height="510" loading="lazy"></button>
-        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
-        <span class="mc-i" hidden>Imagem ilustrativa</span>
-        <span class="mc-n" aria-live="polite"></span>
-      </div>
-    </div>
-    <div class="md-t">
+    <div class="md-t md-h">
         <p class="md-n">Piso S-Kap Kapazi</p>
         <h2 class="fr">O mais indicado para <em>piscina</em></h2>
-        <p>As ondas da trama deixam livre o circuito da água, que escoa com mais facilidade. Por isso é o modelo que mais indicamos para o entorno da piscina e da sauna. Também vai bem em clubes, vestiários, banheiros e lavanderias.</p>
+    </div>
+    <div class="md-f">
+      <div class="vq"><video data-base="video/skap-trama-v4" muted loop playsinline preload="none" poster="video/skap-trama-v4-capa.webp" width="1080" height="720" aria-label="Vídeo: a trama do S-Kap de perto, com fios retos e fios em onda, e o rolo azul se abrindo em todo o entorno da piscina"></video>
+        <button type="button" class="vq-p" aria-label="Assistir ao vídeo: a trama do S-Kap de perto, com fios retos e fios em onda, e o rolo azul se abrindo em todo o entorno da piscina"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja a trama de perto</b></button>
+        <span class="vq-c">Simulação do piso S-Kap azul.</span></div>
+      <div class="vq-cs" data-m="S-Kap" role="group" aria-label="Ver o vídeo do S-Kap em outra cor"><span>Vídeo em outra cor:</span><button type="button" data-v="video/skap-trama-v4" data-c="azul" aria-pressed="true"><i style="background:#0A57C8" aria-hidden="true"></i>Azul</button><button type="button" data-v="video/skap-bege-v2" data-c="bege" aria-pressed="false"><i style="background:#C3A68A" aria-hidden="true"></i>Bege</button><button type="button" data-v="video/skap-cinza-v2" data-c="cinza" aria-pressed="false"><i style="background:#9AA2AA" aria-hidden="true"></i>Cinza</button></div>
+    </div>
+    <div class="md-t md-b">
+        <p>As ondas da trama deixam livre o circuito da água, que escoa com mais facilidade. Por isso é o modelo que mais indicamos para o entorno da piscina e da sauna.</p>
+        <p>Também vai bem em clubes, vestiários, banheiros e lavanderias. Em preto, também é indicado para cozinha de restaurante e indústria.</p>
         <ul class="md-d">
           <li><b class="fr">6 mm</b><span>de espessura</span></li>
           <li><b class="fr">1,20 m</b><span>de largura, em rolo de 15&nbsp;m</span></li>
         </ul>
-        <p class="md-c">Toque na cor para ver a trama e pedir o orçamento</p>
+    </div>
+  </div>
+  <!-- dobra 2: fotos do piso instalado e as cores -->
+  <div class="wrap md-g2">
+      <div class="mc" data-fotos="s-kap" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso S-Kap">
+        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/skap-preto-instalado.webp" alt="S-Kap preto instalado, com borda de acabamento" width="1080" height="810" loading="lazy"></button>
+        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <span class="mc-i" hidden>Imagem ilustrativa</span>
+        <span class="mc-m">S-Kap</span>
+        <span class="mc-n" aria-live="polite"></span>
+      </div>
+      <div class="md-cor">
+        <p class="md-c">Escolha a cor para pedir o orçamento</p>
         <div class="md-p" role="group" aria-label="Cores do S-Kap">
-          <button type="button" data-cor="azul" aria-pressed="false"><img src="img/trama-skap-azul.webp" alt="" width="360" height="288" loading="lazy">Azul</button>
-          <button type="button" data-cor="bege" aria-pressed="false"><img src="img/trama-skap-bege.webp" alt="" width="360" height="288" loading="lazy">Bege</button>
-          <button type="button" data-cor="cinza" aria-pressed="false"><img src="img/trama-skap-cinza.webp" alt="" width="360" height="288" loading="lazy">Cinza</button>
-          <button type="button" data-cor="preto" aria-pressed="false"><img src="img/trama-skap-preto.webp" alt="" width="360" height="288" loading="lazy">Preto</button>
+            <button type="button" data-cor="azul" aria-pressed="false"><img src="img/trama-skap-azul.webp" alt="Trama do S-Kap azul" width="750" height="600" loading="lazy"><span>Azul</span></button>
+            <button type="button" data-cor="bege" aria-pressed="false"><img src="img/trama-skap-bege.webp" alt="Trama do S-Kap bege" width="750" height="600" loading="lazy"><span>Bege</span></button>
+            <button type="button" data-cor="cinza" aria-pressed="false"><img src="img/trama-skap-cinza.webp" alt="Trama do S-Kap cinza" width="750" height="600" loading="lazy"><span>Cinza</span></button>
+            <button type="button" data-cor="preto" aria-pressed="false"><img src="img/trama-skap-preto.webp" alt="Trama do S-Kap preto" width="750" height="600" loading="lazy"><span>Preto</span></button>
         </div>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20de%20%C3%A1rea%20molhada%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20S-Kap.">Pedir orçamento do S-Kap</a>
-    </div>
+      </div>
   </div>
 </section>
 
 <!-- ===== W-KAP ===== -->
 <section class="md" id="w-kap" data-modelo="W-Kap" aria-label="Piso W-Kap">
+  <!-- dobra 1: o vídeo -->
   <div class="wrap md-g">
-    <div class="md-f">
-      <div class="vq"><video data-base="video/wkap-trama-v1" muted loop playsinline preload="none" poster="video/wkap-trama-v1-capa.webp" width="1080" height="720" aria-label="Vídeo: a trama vazada do W-Kap de perto e o rolo bege se abrindo no entorno da piscina"></video>
-        <button type="button" class="vq-p" aria-label="Ver o vídeo do W-Kap"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja a trama de perto</b></button>
-        <span class="vq-c">Simulação do piso W-Kap bege.</span></div>
-      <div class="vq-cs" data-m="W-Kap" role="group" aria-label="Ver o vídeo do W-Kap em outra cor"><span>Vídeo em outra cor:</span><button type="button" data-v="video/wkap-trama-v1" data-c="bege" aria-pressed="true"><i style="background:#B89A6C" aria-hidden="true"></i>Bege</button><button type="button" data-v="video/wkap-cinza-v1" data-c="cinza" aria-pressed="false"><i style="background:#5F646B" aria-hidden="true"></i>Cinza</button></div>
-      <div class="mc" data-fotos="w-kap" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso W-Kap">
-        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/wkap-preto-piscina.webp" alt="W-Kap escuro no entorno de uma piscina" width="1080" height="810" loading="lazy"></button>
-        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
-        <span class="mc-i">Imagem ilustrativa</span>
-        <span class="mc-n" aria-live="polite"></span>
-      </div>
-    </div>
-    <div class="md-t">
+    <div class="md-t md-h">
         <p class="md-n">Piso W-Kap Kapazi</p>
-        <h2 class="fr">Trama vazada, que <em>não acumula água</em></h2>
-        <p>Antiderrapante e antifúngico, com vãos em forma de gota por onde a água passa. Fica bem em piscinas, saunas, spas, banheiros e áreas de serviço, em casas e hotéis, e em cozinhas industriais e de restaurantes.</p>
+        <h2 class="fr">Pisada mais confortável, <em>sem acumular água</em></h2>
+    </div>
+    <div class="md-f">
+      <div class="vq"><video data-base="video/wkap-trama-v2" muted loop playsinline preload="none" poster="video/wkap-trama-v2-capa.webp" width="1080" height="720" aria-label="Vídeo: a trama vazada do W-Kap de perto e o rolo bege se abrindo na frente e no fundo da piscina"></video>
+        <button type="button" class="vq-p" aria-label="Assistir ao vídeo: a trama vazada do W-Kap de perto e o rolo bege se abrindo na frente e no fundo da piscina"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja a trama de perto</b></button>
+        <span class="vq-c">Simulação do piso W-Kap bege.</span></div>
+      <div class="vq-cs" data-m="W-Kap" role="group" aria-label="Ver o vídeo do W-Kap em outra cor"><span>Vídeo em outra cor:</span><button type="button" data-v="video/wkap-trama-v2" data-c="bege" aria-pressed="true"><i style="background:#B89A6C" aria-hidden="true"></i>Bege</button><button type="button" data-v="video/wkap-cinza-v2" data-c="cinza" aria-pressed="false"><i style="background:#5F646B" aria-hidden="true"></i>Cinza</button></div>
+    </div>
+    <div class="md-t md-b">
+        <p>Pés descalços sentem a diferença: a trama vazada fica entre o pé e o piso frio, e a água passa pelos vãos em forma de gota.</p>
+        <p>Antiderrapante e antifúngico, fica bem em piscinas, saunas, spas, banheiros e áreas de serviço, em casas e hotéis, e em cozinhas industriais e de restaurantes.</p>
         <ul class="md-d">
           <li><b class="fr">4 mm</b><span>de espessura</span></li>
           <li><b class="fr">1,20 m</b><span>de largura, em rolo de 10&nbsp;m</span></li>
           <li><b class="fr">1 ano</b><span>de garantia</span></li>
         </ul>
-        <p class="md-c">Toque na cor para ver a trama e pedir o orçamento</p>
+    </div>
+  </div>
+  <!-- dobra 2: fotos do piso instalado e as cores -->
+  <div class="wrap md-g2">
+      <div class="mc" data-fotos="w-kap" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso W-Kap">
+        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/wkap-preto-piscina.webp" alt="Pessoas descalças sobre o W-Kap no entorno de uma piscina" width="1080" height="810" loading="lazy"></button>
+        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m">W-Kap</span>
+        <span class="mc-n" aria-live="polite"></span>
+      </div>
+      <div class="md-cor">
+        <p class="md-c">Escolha a cor para pedir o orçamento</p>
         <div class="md-p" role="group" aria-label="Cores do W-Kap">
-          <button type="button" data-cor="azul" aria-pressed="false"><img src="img/trama-wkap-azul.webp" alt="" width="360" height="288" loading="lazy">Azul</button>
-          <button type="button" data-cor="bege" aria-pressed="false"><img src="img/trama-wkap-bege.webp" alt="" width="360" height="288" loading="lazy">Bege</button>
-          <button type="button" data-cor="cinza" aria-pressed="false"><img src="img/trama-wkap-cinza.webp" alt="" width="360" height="288" loading="lazy">Cinza</button>
-          <button type="button" data-cor="preto" aria-pressed="false"><img src="img/trama-wkap-preto.webp" alt="" width="360" height="288" loading="lazy">Preto</button>
+            <button type="button" data-cor="azul" aria-pressed="false"><img src="img/trama-wkap-azul.webp" alt="Trama do W-Kap azul" width="750" height="600" loading="lazy"><span>Azul</span></button>
+            <button type="button" data-cor="bege" aria-pressed="false"><img src="img/trama-wkap-bege.webp" alt="Trama do W-Kap bege" width="750" height="600" loading="lazy"><span>Bege</span></button>
+            <button type="button" data-cor="cinza" aria-pressed="false"><img src="img/trama-wkap-cinza.webp" alt="Trama do W-Kap cinza" width="750" height="600" loading="lazy"><span>Cinza</span></button>
+            <button type="button" data-cor="preto" aria-pressed="false"><img src="img/trama-wkap-preto.webp" alt="Trama do W-Kap preto" width="750" height="600" loading="lazy"><span>Preto</span></button>
         </div>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20de%20%C3%A1rea%20molhada%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20W-Kap.">Pedir orçamento do W-Kap</a>
-    </div>
+      </div>
   </div>
 </section>
 
 <!-- ===== H-KAP ===== -->
 <section class="md" id="h-kap" data-modelo="H-Kap" aria-label="Piso H-Kap">
+  <!-- dobra 1: o vídeo -->
   <div class="wrap md-g">
+    <div class="md-t md-h">
+        <p class="md-n">Piso H-Kap Kapazi</p>
+        <h2 class="fr">O mais versátil: <em>da piscina ao vestiário, do restaurante à indústria</em></h2>
+    </div>
     <div class="md-f">
       <div class="vq"><video data-base="video/hkap-trama-v1" muted loop playsinline preload="none" poster="video/hkap-trama-v1-capa.webp" width="1080" height="720" aria-label="Vídeo: a trama em colmeia do H-Kap de perto e o rolo preto se abrindo em um vestiário"></video>
-        <button type="button" class="vq-p" aria-label="Ver o vídeo do H-Kap"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja a trama de perto</b></button>
+        <button type="button" class="vq-p" aria-label="Assistir ao vídeo: a trama em colmeia do H-Kap de perto e o rolo preto se abrindo em um vestiário"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja a trama de perto</b></button>
         <span class="vq-c">Simulação do piso H-Kap preto.</span></div>
       <div class="vq-cs" data-m="H-Kap" role="group" aria-label="Ver o vídeo do H-Kap em outra cor"><span>Vídeo em outra cor:</span><button type="button" data-v="video/hkap-trama-v1" data-c="preto" aria-pressed="true"><i style="background:#26282B" aria-hidden="true"></i>Preto</button><button type="button" data-v="video/hkap-bege-v1" data-c="bege" aria-pressed="false"><i style="background:#CDB98C" aria-hidden="true"></i>Bege</button><button type="button" data-v="video/hkap-cinza-v1" data-c="cinza" aria-pressed="false"><i style="background:#B9BCBC" aria-hidden="true"></i>Cinza</button></div>
-      <div class="mc" data-fotos="h-kap" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso H-Kap">
-        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/hkap-preto-chuveiros.webp" alt="H-Kap preto na área dos chuveiros" width="1080" height="810" loading="lazy"></button>
-        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
-        <span class="mc-i" hidden>Imagem ilustrativa</span>
-        <span class="mc-n" aria-live="polite"></span>
-      </div>
     </div>
-    <div class="md-t">
-        <p class="md-n">Piso H-Kap Kapazi</p>
-        <h2 class="fr">Mais resistente, para locais com <em>muito mais movimento</em></h2>
+    <div class="md-t md-b">
         <p class="md-sl fr"><b>Pensou tapete na hora H?</b> H-Kap, a solução para áreas molhadas e úmidas.</p>
-        <p>Feito para receber muito mais gente todos os dias. A trama em colmeia resiste mais ao rasgo do que a do <span class="nw">S-Kap</span>, segundo a Kapazi. É a escolha para vestiários de hospitais, clínicas e academias, piscinas e saunas de uso intenso, cozinhas industriais e áreas de fábrica, dentro ou fora do prédio.</p>
+        <p>Mais resistente, para locais com muito mais movimento. A trama em colmeia resiste mais ao rasgo do que a do <span class="nw">S-Kap</span>, segundo a Kapazi. Atende vestiários de hospitais, clínicas e academias, piscinas e saunas de uso intenso, da cozinha do restaurante à cozinha industrial, dentro ou fora do prédio.</p>
         <ul class="md-d">
           <li><b class="fr">6 mm</b><span>de espessura</span></li>
           <li><b class="fr">1,20 m</b><span>de largura, em rolo de 15&nbsp;m</span></li>
           <li><b class="fr">1 ano</b><span>de garantia</span></li>
         </ul>
-        <p class="md-c">Toque na cor para ver a trama e pedir o orçamento</p>
+    </div>
+  </div>
+  <!-- dobra 2: fotos do piso instalado e as cores -->
+  <div class="wrap md-g2">
+      <div class="mc" data-fotos="h-kap" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso H-Kap">
+        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/hkap-cinza-piscina.webp" alt="H-Kap no entorno de uma piscina" width="1080" height="810" loading="lazy"></button>
+        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m">H-Kap</span>
+        <span class="mc-n" aria-live="polite"></span>
+      </div>
+      <div class="md-cor">
+        <p class="md-c">Escolha a cor para pedir o orçamento</p>
         <div class="md-p" role="group" aria-label="Cores do H-Kap">
-          <button type="button" data-cor="azul" aria-pressed="false"><img src="img/trama-hkap-azul.webp" alt="" width="360" height="288" loading="lazy">Azul</button>
-          <button type="button" data-cor="bege" aria-pressed="false"><img src="img/trama-hkap-bege.webp" alt="" width="360" height="288" loading="lazy">Bege</button>
-          <button type="button" data-cor="cinza" aria-pressed="false"><img src="img/trama-hkap-cinza.webp" alt="" width="360" height="288" loading="lazy">Cinza</button>
-          <button type="button" data-cor="preto" aria-pressed="false"><img src="img/trama-hkap-preto.webp" alt="" width="360" height="288" loading="lazy">Preto</button>
+            <button type="button" data-cor="azul" aria-pressed="false"><img src="img/trama-hkap-azul-v2.webp" alt="Trama do H-Kap azul" width="750" height="600" loading="lazy"><span>Azul</span></button>
+            <button type="button" data-cor="bege" aria-pressed="false"><img src="img/trama-hkap-bege.webp" alt="Trama do H-Kap bege" width="750" height="600" loading="lazy"><span>Bege</span></button>
+            <button type="button" data-cor="cinza" aria-pressed="false"><img src="img/trama-hkap-cinza.webp" alt="Trama do H-Kap cinza" width="750" height="600" loading="lazy"><span>Cinza</span></button>
+            <button type="button" data-cor="preto" aria-pressed="false"><img src="img/trama-hkap-preto.webp" alt="Trama do H-Kap preto" width="750" height="600" loading="lazy"><span>Preto</span></button>
         </div>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20de%20%C3%A1rea%20molhada%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20H-Kap.">Pedir orçamento do H-Kap</a>
-    </div>
+      </div>
   </div>
 </section>
 
 <!-- ===== ACQUAKAP ===== -->
 <section class="md" id="acquakap" data-modelo="Acquakap" aria-label="Piso Acquakap">
+  <!-- dobra 1: o vídeo -->
   <div class="wrap md-g">
-    <div class="md-f">
-      <div class="vq"><video data-base="video/acquakap-encaixe-v6" muted loop playsinline preload="none" poster="video/acquakap-encaixe-v5-capa.webp" width="1080" height="720" aria-label="Vídeo: o encaixe das placas do Acquakap azul, de perto, e depois o entorno da piscina fechado"></video>
-        <button type="button" class="vq-p" aria-label="Assistir ao vídeo do Acquakap fechando o entorno da piscina"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja como encaixa</b></button>
-        <span class="vq-c">Simulação. Imagens ilustrativas.</span></div>
-      <div class="mc" data-fotos="acquakap" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso Acquakap">
-        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/acquakap-preto-deck.webp" alt="Acquakap preto ao lado de um deck de madeira" width="872" height="654" loading="lazy"></button>
-        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
-        <span class="mc-i" hidden>Imagem ilustrativa</span>
-        <span class="mc-n" aria-live="polite"></span>
-      </div>
-    </div>
-    <div class="md-t">
+    <div class="md-t md-h">
         <p class="md-n">Piso Acquakap Kapazi</p>
         <h2 class="fr">Em placas, para montar <em>no formato do espaço</em></h2>
-        <p>São placas maleáveis e flexíveis, que se encaixam umas nas outras e acompanham o formato do lugar. Se uma estragar, você troca só aquela. Boa opção para piscinas, saunas, vestiários e banheiros.</p>
+    </div>
+    <div class="md-f">
+      <div class="vq"><video data-base="video/acquakap-encaixe-v7" muted loop playsinline preload="none" poster="video/acquakap-encaixe-v7-capa.webp" width="1080" height="720" aria-label="Vídeo: os pinos da placa do Acquakap bege entrando nas argolas da placa vizinha, de perto, e depois o entorno da piscina fechado"></video>
+        <button type="button" class="vq-p" aria-label="Assistir ao vídeo: os pinos da placa do Acquakap bege entrando nas argolas da placa vizinha, de perto, e depois o entorno da piscina fechado"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja como encaixa</b></button>
+        <span class="vq-c">Simulação do piso Acquakap bege.</span></div>
+    </div>
+    <div class="md-t md-b">
+        <p>São placas maleáveis e flexíveis, que se encaixam umas nas outras e acompanham o formato do lugar. A superfície macia deixa a caminhada descalça mais confortável, segundo a Kapazi.</p>
+        <p>Se uma placa estragar, você troca só aquela. Boa opção para piscinas, saunas, vestiários e banheiros.</p>
         <ul class="md-d">
           <li><b class="fr">30 x 30</b><span>centímetros cada placa</span></li>
           <li><b class="fr">6 placas</b><span>por kit; 2 kits cobrem cerca de 1&nbsp;m²</span></li>
           <li><b class="fr">1 ano</b><span>de garantia</span></li>
         </ul>
-        <p class="md-c">Toque na cor para ver a trama e pedir o orçamento</p>
-        <div class="md-p" role="group" aria-label="Cores do Acquakap">
-          <button type="button" data-cor="azul" aria-pressed="false"><img src="img/trama-acquakap-azul.webp" alt="" width="360" height="288" loading="lazy">Azul</button>
-          <button type="button" data-cor="bege" aria-pressed="false"><img src="img/trama-acquakap-bege.webp" alt="" width="360" height="288" loading="lazy">Bege</button>
-          <button type="button" data-cor="preto" aria-pressed="false"><img src="img/trama-acquakap-preto.webp" alt="" width="360" height="288" loading="lazy">Preto</button>
-        </div>
-        <p class="md-x">Também existe em cinza: peça a foto no WhatsApp.</p>
-        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20de%20%C3%A1rea%20molhada%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Acquakap.">Pedir orçamento do Acquakap</a>
     </div>
+  </div>
+  <!-- dobra 2: fotos do piso instalado e as cores -->
+  <div class="wrap md-g2">
+      <div class="mc" data-fotos="acquakap" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso Acquakap">
+        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/acquakap-escuro-piscina.webp" alt="Acquakap escuro em volta de uma piscina" width="1080" height="810" loading="lazy"></button>
+        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <span class="mc-i" hidden>Imagem ilustrativa</span>
+        <span class="mc-m">Acquakap</span>
+        <span class="mc-n" aria-live="polite"></span>
+      </div>
+      <div class="md-cor">
+        <p class="md-c">Escolha a cor para pedir o orçamento</p>
+        <div class="md-p" role="group" aria-label="Cores do Acquakap">
+            <button type="button" data-cor="azul" aria-pressed="false"><img src="img/trama-acquakap-azul-v2.webp" alt="Trama do Acquakap azul" width="750" height="600" loading="lazy"><span>Azul</span></button>
+            <button type="button" data-cor="bege" aria-pressed="false"><img src="img/trama-acquakap-bege-v2.webp" alt="Trama do Acquakap bege" width="750" height="600" loading="lazy"><span>Bege</span></button>
+            <button type="button" data-cor="cinza" aria-pressed="false"><img src="img/trama-acquakap-cinza-v2.webp" alt="Trama do Acquakap cinza" width="750" height="600" loading="lazy"><span>Cinza</span></button>
+            <button type="button" data-cor="preto" aria-pressed="false"><img src="img/trama-acquakap-preto-v2.webp" alt="Trama do Acquakap preto" width="750" height="600" loading="lazy"><span>Preto</span></button>
+        </div>
+        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20de%20%C3%A1rea%20molhada%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Acquakap.">Pedir orçamento do Acquakap</a>
+      </div>
   </div>
 </section>
 
 <!-- ===== DECK MODULAR ===== -->
-<section class="md" id="deck-modular" data-modelo="Deck Modular" aria-label="Piso Deck Modular">
-  <div class="wrap md-g">
-    <div class="md-f">
-      <div class="vq"><video data-base="video/deck-garras-v3" muted loop playsinline preload="none" poster="video/deck-garras-v3-capa.webp" width="1080" height="720" aria-label="Vídeo: as garras em volta da placa do Deck Modular se encaixando, de perto, depois o entorno de uma piscina e o piso de uma varanda"></video>
-        <button type="button" class="vq-p" aria-label="Assistir ao vídeo do Deck Modular na piscina e na varanda"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja como encaixa</b></button>
-        <span class="vq-c">Simulação. Imagens ilustrativas.</span></div>
-      <div class="mc" data-fotos="deck-modular" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso Deck Modular">
-        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/deck-marrom-jardim-v2.webp" alt="Deck Modular marrom em um jardim com cadeiras e plantas" width="960" height="720" loading="lazy"></button>
-        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
-        <span class="mc-i">Imagem ilustrativa</span>
-        <span class="mc-n" aria-live="polite"></span>
-      </div>
-    </div>
-    <div class="md-t">
+<section class="md md-dk" id="deck-modular" data-modelo="Deck Modular" aria-label="Piso Deck Modular">
+  <!-- dobra 1: o vídeo -->
+  <div class="wrap">
+    <div class="md-t md-h">
         <p class="md-n">Deck Modular Kapazi</p>
         <h2 class="fr">O visual da madeira, <em>pronto para a água</em></h2>
-        <p>As placas em ripas se encaixam como um quebra-cabeça, sem cola nem parafuso, e a água desce pelos vãos. Antiderrapante e impermeável, resiste ao sol, à umidade e aos cupins. Mudou de endereço? É só desmontar e levar.</p>
-        <p style="margin-top:12px"><b>Nas áreas molhadas:</b> entorno da piscina e da sauna, banheiros e vestiários.</p>
-        <p style="margin-top:12px"><b>Nas áreas secas e externas:</b> varandas, sacadas, terraços, quintais e jardins. Também serve para criar caminhos na área externa da casa, inclusive nos trechos que molham com a chuva.</p>
-        <ul class="md-d">
+    </div>
+    <div class="vq2">
+      <div><div class="vq"><video data-base="video/deck-piscina-v1" muted loop playsinline preload="none" poster="video/deck-piscina-v1-capa.webp" width="1080" height="720" aria-label="Vídeo: as garras em volta da placa do Deck Modular cinza se encaixando, de perto, e o entorno de uma piscina sendo coberto"></video>
+        <button type="button" class="vq-p" aria-label="Assistir ao vídeo: as garras em volta da placa do Deck Modular cinza se encaixando, de perto, e o entorno de uma piscina sendo coberto"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja como encaixa</b></button>
+        <span class="vq-c">Simulação do Deck Modular cinza.</span></div><p class="vq-t"><b>Na área molhada:</b> entorno da piscina e da sauna, banheiros e vestiários.</p></div>
+      <div><div class="vq"><video data-base="video/deck-varanda-v1" muted loop playsinline preload="none" poster="video/deck-varanda-v1-capa.webp" width="1080" height="720" aria-label="Vídeo: o piso de uma varanda sendo coberto com o Deck Modular marrom"></video>
+        <button type="button" class="vq-p" aria-label="Assistir ao vídeo: o piso de uma varanda sendo coberto com o Deck Modular marrom"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Veja na varanda</b></button>
+        <span class="vq-c">Simulação do Deck Modular marrom.</span></div><p class="vq-t"><b>Na área seca e externa:</b> varandas, sacadas, terraços, quintais, jardins e caminhos, inclusive nos trechos que molham com a chuva.</p></div>
+    </div>
+    <div class="md-t md-l">
+      <div><p>As placas em ripas se encaixam como um quebra-cabeça, sem cola nem parafuso, e a água desce pelos vãos. Antiderrapante e impermeável, resiste ao sol, à umidade e aos cupins. Mudou de endereço? É só desmontar e levar.</p></div>
+      <ul class="md-d">
           <li><b class="fr">30 x 30</b><span>centímetros cada placa, com 20&nbsp;mm de espessura</span></li>
           <li><b class="fr">11 placas</b><span>por kit, que cobre 1&nbsp;m²</span></li>
           <li><b class="fr">1 ano</b><span>de garantia</span></li>
         </ul>
-        <p class="md-c">Toque na cor para ver de perto e pedir o orçamento</p>
-        <div class="md-p" role="group" aria-label="Cores do Deck Modular">
-          <button type="button" data-cor="marrom" aria-pressed="false"><img src="img/trama-deck-marrom.webp" alt="" width="360" height="288" loading="lazy">Marrom</button>
-          <button type="button" data-cor="cinza" aria-pressed="false"><img src="img/trama-deck-cinza.webp" alt="" width="360" height="288" loading="lazy">Cinza</button>
+    </div>
+  </div>
+  <!-- dobra 2: fotos do piso instalado e as cores -->
+  <div class="wrap md-g2">
+      <div class="mc" data-fotos="deck-modular" role="group" aria-roledescription="carrossel" aria-label="Fotos do piso Deck Modular">
+        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/deck-marrom-jardim-v2.webp" alt="Deck Modular marrom em um jardim com cadeiras e plantas" width="1080" height="810" loading="lazy"></button>
+        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <span class="mc-i">Imagem ilustrativa</span>
+        <span class="mc-m">Deck Modular</span>
+        <span class="mc-n" aria-live="polite"></span>
+      </div>
+      <div class="md-cor">
+        <p class="md-c">Escolha a cor para pedir o orçamento</p>
+        <div class="md-p md-p2" role="group" aria-label="Cores do Deck Modular">
+            <button type="button" data-cor="marrom" aria-pressed="false"><img src="img/trama-deck-marrom-v2.webp" alt="Trama do Deck Modular marrom" width="750" height="600" loading="lazy"><span>Marrom</span></button>
+            <button type="button" data-cor="cinza" aria-pressed="false"><img src="img/trama-deck-cinza-v2.webp" alt="Trama do Deck Modular cinza" width="750" height="600" loading="lazy"><span>Cinza</span></button>
         </div>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20de%20%C3%A1rea%20molhada%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Deck%20Modular.">Pedir orçamento do Deck Modular</a>
-    </div>
+      </div>
   </div>
 </section>
 
@@ -1290,7 +1390,7 @@ function piizuLead(extra){
         </details>
         <details class="oi">
           <summary><h5><i>07</i><span>Serve para cozinha de restaurante e indústria?</span></h5></summary>
-          <p>Serve. A Kapazi indica o <span class="nw">W-Kap</span>, o <span class="nw">H-Kap</span>, o <span class="nw">S-Kap</span> e o Acquakap para cozinhas industriais. Conte para a gente o que cai no chão (água, gordura, produto de limpeza) e como é feita a lavagem: um dos nossos consultores técnicos indica o modelo certo para o seu local.</p>
+          <p>Serve. Os que mais indicamos são o <span class="nw">H-Kap</span> e o <span class="nw">S-Kap</span> na cor preta, os rolos mais altos. A Kapazi indica o <span class="nw">W-Kap</span>, o <span class="nw">H-Kap</span>, o <span class="nw">S-Kap</span> e o Acquakap para cozinhas industriais. Conte para a gente o que cai no chão (água, gordura, produto de limpeza) e como é feita a lavagem: um dos nossos consultores técnicos indica o modelo certo para o seu local.</p>
         </details>
         <details class="oi">
           <summary><h5><i>08</i><span>Pode ficar no sol e na chuva?</span></h5></summary>
@@ -1500,55 +1600,73 @@ if(document.fonts && document.fonts.ready) document.fonts.ready.then(cabeProva);
 /* fotos de cada carrossel; "ilustra" marca as imagens de catálogo, que não são de um local real */
 var FOTOS_MODELOS = {
   "topo": [
-    {src:"img/skap-azul-piscina.webp", alt:"S-Kap azul no entorno de uma piscina"},
-    {src:"img/wkap-bege-banheiro.webp", alt:"W-Kap bege no box de um banheiro", ilustra:true},
-    {src:"img/wkap-cinza-cozinha.webp", alt:"W-Kap cinza em uma cozinha industrial", ilustra:true},
-    {src:"img/hkap-preto-vestiario.webp", alt:"H-Kap preto em um vestiário com armários"},
-    {src:"img/acquakap-azul-box.webp", alt:"Acquakap azul no box de um banheiro"},
-    {src:"img/deck-marrom-jardim-v2.webp", alt:"Deck Modular marrom em um jardim com cadeiras e plantas", ilustra:true},
-    {src:"img/skap-preto-instalado.webp", alt:"S-Kap preto instalado, com borda de acabamento"}
+    {src:"img/skap-azul-piscina.webp", m:"S-Kap", alt:"S-Kap azul no entorno de uma piscina"},
+    {src:"img/wkap-bege-banheiro.webp", m:"W-Kap", alt:"W-Kap bege no box de um banheiro", ilustra:true},
+    {src:"img/hkap-preto-vestiario.webp", m:"H-Kap", alt:"H-Kap preto em um vestiário com armários"},
+    {src:"img/acquakap-escuro-piscina.webp", m:"Acquakap", alt:"Acquakap escuro em volta de uma piscina"},
+    {src:"img/deck-marrom-jardim-v2.webp", m:"Deck Modular", alt:"Deck Modular marrom em um jardim com cadeiras e plantas", ilustra:true},
+    {src:"img/skap-azul-passarela.webp", m:"S-Kap", alt:"S-Kap azul estendido ao lado da piscina"},
+    {src:"img/hkap-preto-cozinha.webp", m:"H-Kap", alt:"Botas de trabalho sobre o H-Kap preto em uma cozinha industrial", ilustra:true},
+    {src:"img/wkap-azul-piscina.webp", m:"W-Kap", alt:"W-Kap azul no entorno de uma piscina"},
+    {src:"img/hkap-preto-armarios.webp", m:"H-Kap", alt:"H-Kap preto no corredor de um vestiário com armários brancos"},
+    {src:"img/acquakap-azul-box.webp", m:"Acquakap", alt:"Acquakap azul no box de um banheiro"},
+    {src:"img/wkap-preto-piscina.webp", m:"W-Kap", alt:"Pessoas descalças sobre o W-Kap no entorno de uma piscina", ilustra:true},
+    {src:"img/skap-cinza-vestiario.webp", m:"S-Kap", alt:"S-Kap cinza no corredor de um vestiário"},
+    {src:"img/deck-marrom-molhado.webp", m:"Deck Modular", alt:"Bota sobre o Deck Modular marrom molhado, com a água descendo pelos vãos", ilustra:true},
+    {src:"img/hkap-cinza-box.webp", m:"H-Kap", alt:"H-Kap cinza no box de um banheiro"}
   ],
   "s-kap": [
-    {src:"img/skap-preto-instalado.webp", alt:"S-Kap preto instalado, com borda de acabamento"},
-    {src:"img/skap-azul-entorno.webp", alt:"S-Kap azul estendido ao lado da piscina"},
-    {src:"img/skap-cinza-piscina.webp", alt:"S-Kap no entorno de uma piscina", ilustra:true},
-    {src:"img/skap-preto-ducha.webp", alt:"Pé descalço sobre o S-Kap preto em um piso molhado, junto ao ralo", ilustra:true}
+    {src:"img/skap-preto-instalado.webp", m:"S-Kap", alt:"S-Kap preto instalado, com borda de acabamento"},
+    {src:"img/skap-azul-passarela.webp", m:"S-Kap", alt:"S-Kap azul estendido ao lado da piscina"},
+    {src:"img/skap-cinza-piscina.webp", m:"S-Kap", alt:"Pés descalços sobre o S-Kap no entorno de uma piscina", ilustra:true},
+    {src:"img/skap-azul-piscina.webp", m:"S-Kap", alt:"S-Kap azul no entorno de uma piscina"},
+    {src:"img/skap-cinza-vestiario.webp", m:"S-Kap", alt:"S-Kap cinza no corredor de um vestiário"},
+    {src:"img/skap-preto-industria.webp", m:"S-Kap", alt:"Calçado de trabalho sobre o S-Kap preto, com o chão molhado ao lado", ilustra:true},
+    {src:"img/skap-preto-ducha.webp", m:"S-Kap", alt:"Pé descalço sobre o S-Kap preto em um piso molhado, junto ao ralo", ilustra:true}
   ],
   "w-kap": [
-    {src:"img/wkap-preto-piscina.webp", alt:"W-Kap escuro no entorno de uma piscina", ilustra:true},
-    {src:"img/wkap-azul-piscina.webp", alt:"W-Kap azul no entorno de uma piscina"},
-    {src:"img/wkap-bege-banheiro.webp", alt:"W-Kap bege no box de um banheiro", ilustra:true},
-    {src:"img/wkap-cinza-cozinha.webp", alt:"W-Kap cinza em uma cozinha industrial", ilustra:true},
-    {src:"img/wkap-azul-banheiro.webp", alt:"W-Kap azul em um banheiro", ilustra:true},
-    {src:"img/wkap-cinza-piscina.webp", alt:"W-Kap cinza no entorno de uma piscina", ilustra:true}
+    {src:"img/wkap-preto-piscina.webp", m:"W-Kap", alt:"Pessoas descalças sobre o W-Kap no entorno de uma piscina", ilustra:true},
+    {src:"img/wkap-azul-piscina.webp", m:"W-Kap", alt:"W-Kap azul no entorno de uma piscina"},
+    {src:"img/wkap-bege-banheiro.webp", m:"W-Kap", alt:"W-Kap bege no box de um banheiro", ilustra:true},
+    {src:"img/wkap-cinza-cozinha.webp", m:"W-Kap", alt:"W-Kap cinza em uma cozinha industrial", ilustra:true},
+    {src:"img/wkap-azul-banheiro.webp", m:"W-Kap", alt:"Pé descalço sobre o W-Kap azul em um banheiro", ilustra:true},
+    {src:"img/wkap-bege-lavanderia.webp", m:"W-Kap", alt:"W-Kap bege em uma lavanderia, com o piso molhado ao lado", ilustra:true},
+    {src:"img/wkap-cinza-piscina.webp", m:"W-Kap", alt:"W-Kap cinza no entorno de uma piscina", ilustra:true}
   ],
   "h-kap": [
-    {src:"img/hkap-preto-chuveiros.webp", alt:"H-Kap preto na área dos chuveiros"},
-    {src:"img/hkap-cinza-piscina.webp", alt:"H-Kap no entorno de uma piscina", ilustra:true},
-    {src:"img/hkap-cinza-industria.webp", alt:"H-Kap cinza no corredor de uma indústria", ilustra:true},
-    {src:"img/hkap-lavanderia.webp", alt:"H-Kap em uma lavanderia", ilustra:true},
-    {src:"img/hkap-preto-vestiario.webp", alt:"H-Kap preto em um vestiário com armários"},
-    {src:"img/hkap-preto-banheiro.webp", alt:"H-Kap preto em um banheiro"}
+    {src:"img/hkap-cinza-piscina.webp", m:"H-Kap", alt:"H-Kap no entorno de uma piscina", ilustra:true},
+    {src:"img/hkap-lavanderia.webp", m:"H-Kap", alt:"H-Kap em uma lavanderia", ilustra:true},
+    {src:"img/hkap-preto-industria.webp", m:"H-Kap", alt:"H-Kap preto no corredor de uma indústria", ilustra:true},
+    {src:"img/hkap-preto-vestiario.webp", m:"H-Kap", alt:"H-Kap preto em um vestiário com armários"},
+    {src:"img/hkap-preto-banheiro.webp", m:"H-Kap", alt:"H-Kap preto em um banheiro"},
+    {src:"img/hkap-preto-cozinha.webp", m:"H-Kap", alt:"Botas de trabalho sobre o H-Kap preto em uma cozinha industrial", ilustra:true},
+    {src:"img/hkap-preto-armarios.webp", m:"H-Kap", alt:"H-Kap preto no corredor de um vestiário com armários brancos"},
+    {src:"img/hkap-cinza-box.webp", m:"H-Kap", alt:"H-Kap cinza no box de um banheiro"},
+    {src:"img/hkap-preto-chuveiros.webp", m:"H-Kap", alt:"H-Kap preto na área dos chuveiros"}
   ],
   "acquakap": [
-    {src:"img/acquakap-preto-deck.webp", alt:"Acquakap preto ao lado de um deck de madeira"},
-    {src:"img/acquakap-azul-escada-v2.webp", alt:"Acquakap azul junto à escada da piscina"},
-    {src:"img/acquakap-banheiro.webp", alt:"Acquakap preto em um banheiro", ilustra:true},
-    {src:"img/acquakap-azul-box.webp", alt:"Acquakap azul no box de um banheiro"},
-    {src:"img/acquakap-escuro-piscina.webp", alt:"Acquakap escuro em volta de uma piscina"},
-    {src:"img/acquakap-azul-degraus.webp", alt:"Acquakap azul em uma escada"}
+    {src:"img/acquakap-escuro-piscina.webp", m:"Acquakap", alt:"Acquakap escuro em volta de uma piscina"},
+    {src:"img/acquakap-banheiro.webp", m:"Acquakap", alt:"Acquakap preto em um banheiro", ilustra:true},
+    {src:"img/acquakap-azul-escada-v2.webp", m:"Acquakap", alt:"Acquakap azul junto à escada da piscina"},
+    {src:"img/acquakap-azul-degraus.webp", m:"Acquakap", alt:"Acquakap azul em uma escada"},
+    {src:"img/acquakap-azul-box.webp", m:"Acquakap", alt:"Acquakap azul no box de um banheiro"},
+    {src:"img/acquakap-preto-deck-v2.webp", m:"Acquakap", alt:"Acquakap preto ao lado de um deck de madeira"}
   ],
   "deck-modular": [
-    {src:"img/deck-marrom-jardim-v2.webp", alt:"Deck Modular marrom em um jardim com cadeiras e plantas", ilustra:true},
-    {src:"img/deck-marrom-molhado.webp", alt:"Deck Modular marrom molhado, com a água descendo pelos vãos", ilustra:true}
+    {src:"img/deck-marrom-jardim-v2.webp", m:"Deck Modular", alt:"Deck Modular marrom em um jardim com cadeiras e plantas", ilustra:true},
+    {src:"img/deck-cinza-placa.webp", m:"Deck Modular", alt:"Placa do Deck Modular cinza, com as garras do encaixe em volta", ilustra:true},
+    {src:"img/deck-marrom-molhado.webp", m:"Deck Modular", alt:"Bota sobre o Deck Modular marrom molhado, com a água descendo pelos vãos", ilustra:true},
+    {src:"img/deck-cinza-perto.webp", m:"Deck Modular", alt:"Placas do Deck Modular cinza de perto", ilustra:true},
+    {src:"img/deck-marrom-montado.webp", m:"Deck Modular", alt:"Placas do Deck Modular marrom montadas", ilustra:true},
+    {src:"img/deck-marrom-encaixe.webp", m:"Deck Modular", alt:"Placas do Deck Modular marrom com as garras do encaixe em volta", ilustra:true}
   ]
 };
 document.querySelectorAll('.mc').forEach(function(q){
-  var fotos = FOTOS_MODELOS[q.dataset.fotos], im = q.querySelector('img'), n = q.querySelector('.mc-n'), il = q.querySelector('.mc-i'), i = 0, x = null, arrastou = false;
+  var fotos = FOTOS_MODELOS[q.dataset.fotos], im = q.querySelector('img'), n = q.querySelector('.mc-n'), il = q.querySelector('.mc-i'), mm = q.querySelector('.mc-m'), i = 0, x = null, arrastou = false;
   function vai(p){
     i = (p + fotos.length) % fotos.length;
     if(im.getAttribute('src') !== fotos[i].src) im.src = fotos[i].src;
-    im.alt = fotos[i].alt;
+    im.alt = fotos[i].alt; mm.textContent = fotos[i].m;
     il.hidden = !fotos[i].ilustra;
     n.textContent = (i + 1) + ' / ' + fotos.length;
   }
@@ -1581,9 +1699,6 @@ document.querySelectorAll('.md').forEach(function(s){
       document.getElementById('fEsp').value = nome;
       wa.textContent = 'Pedir orçamento do ' + nome + ' ' + cor;
       wa.href = WA_BASE + encodeURIComponent(ORIGEM + ' do piso ' + nome + ' ' + cor + '.');
-      /* mostra a trama da cor no lugar da foto grande */
-      var im = s.querySelector('.mc-ab img');
-      im.src = b.querySelector('img').getAttribute('src'); im.alt = 'Trama do ' + nome + ' ' + cor;
       s.querySelector('.mc-i').hidden = true;
       s.querySelector('.mc-n').textContent = nome + ' ' + cor;
     });
