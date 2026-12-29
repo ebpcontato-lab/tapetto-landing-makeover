@@ -1,0 +1,12 @@
+/* Botão "Voltar ao topo": um só desenho em todas as páginas, no computador e no celular
+   (pedido do cliente 29/12). Sempre a seta com as palavras. Não estilizar dentro da página:
+   cada página só decide quando ele aparece (classe "mostra"). A cor do texto acompanha a página. */
+.topo-float{position:fixed;z-index:89;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--bg2,#F7F4EE);color:var(--lar2,#6F1B00);border:1px solid var(--lin2,#CDC2B0);box-shadow:0 6px 18px rgba(0,0,0,.12);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s,background .15s;text-decoration:none}
+.topo-float.mostra{opacity:1;transform:none;pointer-events:auto}
+html body .topo-float.topo-float{right:22px;bottom:94px;height:38px;padding:0 14px 0 11px;gap:6px}
+html body .topo-float.topo-float svg{width:16px;height:16px;flex:none}
+html body .topo-float.topo-float span{display:inline;font-size:.72rem;font-weight:600;line-height:1;white-space:nowrap}
+@media(max-width:860px){
+  html body .topo-float.topo-float{right:16px;bottom:88px;height:36px;padding:0 12px 0 9px}
+  html body .topo-float.topo-float span{font-size:.68rem}
+}
