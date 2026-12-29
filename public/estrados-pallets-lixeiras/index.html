@@ -184,7 +184,7 @@ function piizuLead(extra){
 </script>
 <!-- End Meta Pixel Code -->
 <link rel="stylesheet" href="/piizu/assets/rodape.css?v=1">
-<link rel="stylesheet" href="/piizu/assets/setas.css?v=1">
+<link rel="stylesheet" href="/piizu/assets/setas.css?v=2" media="(min-width:861px)">
 </head><body>
 <header><div class="w"><a href="#topo" aria-label="pii-zü Pisos, início"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></a><a class="bt" href="#orcamento">Orçamento</a></div></header>
 <main>
@@ -390,6 +390,7 @@ if(DO_INSTAGRAM){
   document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', 'Vim%20pelo%20Instagram%20para%20a'); });
 }
 /* carrossel de cada segmento: tocar no produto troca a foto, o botão e o produto do formulário */
+var largo = matchMedia('(min-width:861px)'); /* no computador as fotos dão a volta; no celular param nas pontas */
 document.querySelectorAll('.sg').forEach(function(q){
   var t = q.querySelector('.tr'), b = [].slice.call(q.querySelectorAll('.ls button')), e = q.querySelector('.st.e'), d = q.querySelector('.st.d'), z = q.querySelector('.bt'), ct = q.querySelector('.ct');
   var n = t.children.length, f = 0, sel = 0, tm;
@@ -397,10 +398,10 @@ document.querySelectorAll('.sg').forEach(function(q){
     b.forEach(function(x, i){ x.setAttribute('aria-pressed', i === sel); });
     z.textContent = 'Pedir orçamento: ' + b[sel].dataset.p;
     z.href = WA_BASE + encodeURIComponent(ORIGEM + ' de ' + b[sel].dataset.p + '.');
-    ct.textContent = (f + 1) + ' de ' + n;
+    e.disabled = !largo.matches && f === 0; d.disabled = !largo.matches && f === n - 1; ct.textContent = (f + 1) + ' de ' + n;
   }
   function vai(i, seco){
-    f = (i + n) % n;
+    f = largo.matches ? (i + n) % n : Math.max(0, Math.min(n - 1, i));
     t.scrollTo({left: f * t.clientWidth, behavior: seco || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth'});
   }
   function foto(){ if(+b[sel].dataset.foto !== f) sel = b.findIndex(function(x){ return +x.dataset.foto === f; }); pinta(); }
@@ -409,7 +410,7 @@ document.querySelectorAll('.sg').forEach(function(q){
   d.addEventListener('click', function(){ vai(f + 1); foto(); });
   t.addEventListener('scroll', function(){ clearTimeout(tm); tm = setTimeout(function(){ var k = Math.round(t.scrollLeft / t.clientWidth); if(k !== f){ f = k; foto(); } }, 120); });
   t.addEventListener('keydown', function(v){ var k = {ArrowLeft:-1, ArrowRight:1}[v.key]; if(k){ v.preventDefault(); vai(f + k); foto(); } });
-  addEventListener('resize', function(){ vai(f, true); });
+  addEventListener('resize', function(){ vai(f, true); pinta(); });
   pinta();
 });
 
