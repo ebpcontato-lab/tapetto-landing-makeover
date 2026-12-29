@@ -466,3 +466,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: no S-Kap, "a água segue o curso" no lugar de "ciclo da água".
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: quarta rodada. Segunda dobra com "Aplicável em" e "Indicado para"; "Mantas de 1,20 m de largura" com os comprimentos; cartões do deck sem as 2 cores e com foto maior; "Na cozinha industrial e na indústria alimentícia"; nome das cores fora das peças; deck "grafite" em toda a página.
 - 28/12 23h58 (publicado a pedido do cliente) — `/playkap/`: "The Game" em roxo #54277A, DECIDIDO pelo cliente.
+- 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: "Mantas em rolo de 1,20 m de largura" e slogan "Acquakap: o piso que se encaixa no seu espaço.", com o mesmo destaque do slogan do H-Kap.
