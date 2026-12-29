@@ -22,6 +22,8 @@ export const PRODUCTS = {
   'capa-elevador': 'Capa de proteção para elevador de serviço',
   // Only on its own page (public/estrados-pallets-lixeiras), not in the NICHOS list.
   'estrados-lixeiras': 'Estrados, pallets e lixeiras',
+  // Only on public/linha-home.
+  'linha-home': 'Linha Home Kapazi (Tapetes, Passadeiras e toalhas de mesa)',
 } as const;
 export type ProductId = keyof typeof PRODUCTS;
 const productIds = Object.keys(PRODUCTS) as [ProductId, ...ProductId[]];
