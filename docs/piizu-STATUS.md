@@ -8,6 +8,8 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 4. Fotos: a conversa **Fotos** trata e organiza; a conversa **Landing page** decide onde cada foto entra. Nenhuma das duas troca foto do site sem registrar aqui.
 5. Pacote estático (ZIP): sempre gerado a partir do `main` atualizado, com o próximo número (c6, c7…).
 
+- **29/12 (0h16), RASCUNHO, publicar só em 31/12 de manhã:** fecho de `/piizu/` no modelo de `/pisos-areas-molhadas/`: dúvidas e orçamento lado a lado em faixa laranja (`#CC4E00`), outras linhas e rodapé escuro (`#22262A`) logo abaixo. Logo clara do rodapé: `piizu-pisos-horizontal-vinil-cobre-claro.webp`.
+
 ## Situação em 10/11/2026
 
 ### Conversa Fotos
@@ -469,5 +471,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 28/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: "Mantas em rolo de 1,20 m de largura" e slogan "Acquakap: o piso que se encaixa no seu espaço.", com o mesmo destaque do slogan do H-Kap.
 - 29/12 0h20 (publicado a pedido do cliente) — `/playkap/`: no computador, as dobras do playground e das escolas no formato da dobra da quadra (vídeo à esquerda, faixa do dedo na largura exata das fotos, .us-fx); rodapé em preto #22262A, igual aos estrados, com logo claro novo (piizu-pisos-horizontal-rosa-colorido-claro.webp).
 - 29/12 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: dobra nova "Mantas em rolo: é só desenrolar" (`#em-rolo`) com 8 fotos de S-Kap, H-Kap e W-Kap, quatro delas do Google Fotos do cliente, e W-Kap azul ao lado da banheira no carrossel do W-Kap.
-
-- **29/12 (0h16), RASCUNHO, publicar só em 31/12 de manhã:** fecho de `/piizu/` no modelo de `/pisos-areas-molhadas/`: dúvidas e orçamento lado a lado em faixa laranja (`#CC4E00`), outras linhas e rodapé escuro (`#22262A`) logo abaixo. Logo clara do rodapé: `piizu-pisos-horizontal-vinil-cobre-claro.webp`.
+- 29/12 0h30 (publicado a pedido do cliente) — `/playkap/`: rodapé no roxo do THE GAME, #54277A, no lugar do preto.
+- 29/12 (publicado, pedido do cliente) — `/capa-de-elevador/`: final da página em grafite, a cor da capa: dúvidas e orçamento lado a lado no computador, e rodapé escuro (#22262A) com a logo laranja e letras claras, no modelo de `/pisos-areas-molhadas/`.
