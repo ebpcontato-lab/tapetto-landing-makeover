@@ -490,3 +490,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 29/12 14h (publicado a pedido do cliente) — `/piso-vinilico/`: vídeo novo da manta (`video/manta-piso-gasto-v1`): rolo de 2 m se abre sobre uma cerâmica gasta, três faixas cobrem a sala e entram poucos móveis. Simulação em 3D, cor Olmo.
 - 29/12 15h (publicado a pedido do cliente) — `/piso-vinilico/`: vídeos coloridos: placa no Personalizado (`video/placa-colorida-v1`: Aquarela, Floral, Renda) e régua no Strongkap (`video/regua-colorida-v1`: Zurique, Vernonia, Marrakech). Simulações em 3D.
 - 29/12 23h49 (publicado a pedido do cliente) — /piizu/: logo da Hummm! Pizzas no carrossel dos clientes (`assets/img/clientes/cliente-hummm-pizzas.webp`), primeiro da lista.
+- 30/12 00h03 (publicado a pedido do cliente) — /piizu/: logo da Hummm! Pizzas trocado para as cores do tapete entregue, fundo preto com desenho amarelo e língua e PIZZAS em vermelho (`cliente-hummm-pizzas-preto.webp`).
