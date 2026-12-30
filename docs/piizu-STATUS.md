@@ -496,3 +496,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 30/12 12h40 (publicado a pedido do cliente) — tapetes: "Tempo de vida útil" nas fichas da linha Dupla Função (Cleankap 6 anos ou mais; Waterkap, Waterkap Elite e Duo 4 anos ou mais) e "tempo de vida útil" no lugar de "dura" em /piizu/, /site/ e /condominios/. O slogan "seu investimento dura mais" ficou.
 
 - 30/12 (publicado a pedido do cliente) — `/grama-sintetica/`: etiqueta "Foto real" em cada foto de verdade e "Imagem ilustrativa" nas de catálogo ou montadas (galeria, ambientes e esportes); "Vídeo ilustrativo" no vídeo do rolo; aviso do rodapé diz quais são (texto em `scripts/rodape.py`). Foto nova que não for real leva `il:true`.
+
+- 30/12 (publicado a pedido do cliente) — `/grama-sintetica/`: a etiqueta das fotos de verdade passa a "Fotos reais", no plural, para não parecer que só aquela é real. As ilustrativas seguem iguais.
