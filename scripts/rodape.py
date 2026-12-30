@@ -12,7 +12,7 @@ PAGINAS = {
     'piizu': ('piizu-pisos-horizontal-vinil-cobre-claro.webp', '#CC4E00', 'Sua marca conversa melhor com a pii-zü Pisos',
               'Fora da promoção, valores sob consulta, conforme medida, material e arte. Algumas imagens são ilustrativas.', 'Tapetes e Capachos personalizados'),
     'grama-sintetica': ('piizu-pisos-horizontal-grama-claro.webp', '#4C9A2A', 'Seja você o vizinho da grama verde',
-              'Preços por m² no Pix, no rolo fechado. Algumas imagens são ilustrativas.', 'Grama sintética'),
+              'Preços por m² no Pix, no rolo fechado. O vídeo do rolo e as fotos com o aviso “Imagem ilustrativa” são ilustrativos.', 'Grama sintética'),
     'playkap': ('piizu-pisos-horizontal-rosa-colorido-claro.webp', '#8E5BC4', 'Placas modulares com 10 anos de garantia',
               'Fotos de instalações com piso modular Kapazi.', 'Piso modular Playkap'),
     'capa-de-elevador': ('piizu-pisos-horizontal-laranja-claro.svg', '#F07A28', 'A proteção do seu elevador de serviço em nossas mãos',
