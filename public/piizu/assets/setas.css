@@ -1,0 +1,28 @@
+/* Setinhas das fotos, iguais em todas as páginas (Zeca 29/12): círculo branco de 44 px,
+   uma de cada lado da foto, no meio da altura. SÓ NO COMPUTADOR: o link usa
+   media="(min-width:861px)"; no celular cada página fica como está (pedido do cliente 29/12).
+   Mudou aqui, muda em todas. Não estilizar seta dentro da página. */
+html body :not(.sem-setas)>.seta.seta.seta.seta,html body .md-s.md-s.md-s,html body .mc-s.mc-s.mc-s button,html body .cr .st.st.st{
+  display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box;
+  width:44px!important;height:44px!important;min-width:0;padding:0!important;border:0!important;border-radius:50%!important;
+  background:rgba(255,255,255,.94)!important;color:#1F1813!important;opacity:1;
+  box-shadow:0 2px 10px rgba(0,0,0,.32)!important;cursor:pointer;z-index:7;
+  position:absolute!important;top:50%!important;bottom:auto!important;margin:0!important;
+  transform:translateY(-50%)!important;transition:background .2s,transform .2s!important;pointer-events:auto}
+html body :is(.seta.seta.seta.seta,.md-s.md-s.md-s,.mc-s.mc-s.mc-s button,.cr .st.st.st) svg{width:20px!important;height:20px!important;stroke-width:2.2!important;fill:none;stroke:currentColor}
+html body :is(.seta.seta.seta.seta,.md-s.md-s.md-s,.mc-s.mc-s.mc-s button,.cr .st.st.st):hover{background:#fff!important;transform:translateY(-50%) scale(1.06)!important}
+html body :is(.seta,.md-s,.mc-s button,.cr .st):focus-visible{outline:3px solid #1F1813!important;outline-offset:2px!important}
+html body :is(.seta.seta.seta.seta.esq,.md-s.md-s.md-s.ant,.mc-s.mc-s.mc-s button.esq,.cr .st.st.st.e){left:10px!important;right:auto!important}
+html body :is(.seta.seta.seta.seta.dir,.md-s.md-s.md-s.prox,.mc-s.mc-s.mc-s button.dir,.cr .st.st.st.d){right:10px!important;left:auto!important}
+
+/* foto da abertura (tapetes, grama, Playkap): a seta entra por cima da foto, sem ocupar largura */
+html body .qd-linha.qd-linha.qd-linha{gap:0!important}
+html body .qd-linha.qd-linha.qd-linha .seta.seta.seta{position:relative!important;left:auto!important;right:auto!important;top:auto!important;flex:none!important;transform:none!important}
+html body .qd-linha.qd-linha.qd-linha .seta.seta.seta:hover{transform:scale(1.06)!important}
+html body .qd-linha.qd-linha.qd-linha .seta.seta.seta.esq{margin:0 -54px 0 10px!important}
+html body .qd-linha.qd-linha.qd-linha .seta.seta.seta.dir{margin:0 10px 0 -54px!important}
+
+/* carrossel com a barra .mc-s (Liftkap e áreas molhadas) */
+html body .mc.mc{position:relative}
+html body .mc.mc .mc-s.mc-s{position:absolute!important;inset:0!important;margin:0!important;display:block!important;pointer-events:none;z-index:6}
+html body .mc-s .mc-n{position:absolute;right:10px;bottom:10px;padding:3px 11px;border-radius:20px;background:rgba(0,0,0,.62);color:#fff;font-size:14px;font-weight:500;line-height:1.5}
