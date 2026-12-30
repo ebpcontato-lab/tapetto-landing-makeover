@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-export const QUOTE_RECIPIENT = 'comercial.piizu@gmail.com';
+export const QUOTE_RECIPIENT = 'comercial@piizu.com.br';
 
 // Product lines offered on the landing page. To add a niche, add its ids here and in
 // the NICHOS list of public/piizu/index.html (a test checks both lists match).

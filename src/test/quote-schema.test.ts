@@ -4,7 +4,7 @@ import { PRODUCTS, QUOTE_RECIPIENT, quoteSchema, toStoredQuote } from '@/lib/quo
 const quote = { id: '268f6bb7-fbf7-41ed-a25f-41cb230857b0', name: 'Cliente Teste', phone: '(21) 90000-0000', city: 'Rio de Janeiro', place: 'Condomínio', timeframe: 'Nas próximas semanas', details: 'Tapete com logotipo', solution: 'cas', material: 'per' };
 
 describe('pii-zu quote requests', () => {
-  it('uses the corrected business email', () => { expect(QUOTE_RECIPIENT).toBe('comercial.piizu@gmail.com'); });
+  it('uses the corrected business email', () => { expect(QUOTE_RECIPIENT).toBe('comercial@piizu.com.br'); });
   it('accepts a complete personalized rug quote', () => { expect(quoteSchema.safeParse(quote).success).toBe(true); });
   it('accepts every product line offered on the page', () => {
     for (const product of Object.keys(PRODUCTS)) expect(quoteSchema.safeParse({ ...quote, product }).success).toBe(true);

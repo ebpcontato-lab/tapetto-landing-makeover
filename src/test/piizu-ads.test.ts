@@ -34,7 +34,7 @@ describe('piizu Google Ads tag (AW-17662893947)', () => {
   it('links a privacy policy page naming the data and recipients', () => {
     const policy = readFileSync('public/piizu/privacidade.html', 'utf8');
     expect(policy).toContain('Google Ads');
-    expect(policy).toContain('comercial.piizu@gmail.com');
+    expect(policy).toContain('comercial@piizu.com.br');
     expect(policy).not.toMatch(/tapetto/i);
     expect(policy).toContain('Preferências de cookies');
   });
