@@ -1157,7 +1157,7 @@ function piizuLead(extra){
         <button type="button" class="seta esq" id="qdAnt" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         <div class="quadro" id="quadro" aria-roledescription="carrossel" aria-label="Fotos de grama sintética">
           <div class="qd-tela"><img id="qdImg" src="img/grama-piscina-muro-de-pedra.webp" alt="Grama sintética em volta de piscina com muro de pedra" width="864" height="1080"></div>
-          <div class="ft-re" id="qdTag">Foto real</div>
+          <div class="ft-re" id="qdTag">Fotos reais</div>
           <div class="qd-cont" id="qdCont" aria-live="polite">1 / 52</div>
         </div>
         <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg" src="img/grama-parquinho-amarelinha.webp"></div>
@@ -1276,9 +1276,9 @@ function piizuLead(extra){
     <h2 class="fr">Ambientes com <em>grama sintética</em></h2>
     <p class="pv-l">O verde é o ano todo, e o vizinho também aprecia. Você não tem mais trabalho: sem cortar, sem regar e sem pagar jardineiro.</p>
     <ul class="gr-us">
-      <li><div class="us-f"><img src="img/grama-quintal-cerca-branca.webp" alt="Quintal com grama sintética e cerca branca" width="864" height="1080" loading="lazy"><span class="ft-re">Foto real</span></div><h3 class="fr">Quintal e jardim</h3><p>Verde o ano todo, sem lama e sem depender de jardineiro.</p></li>
-      <li><div class="us-f"><img src="img/grama-piscina-noite.webp" alt="Piscina à noite com grama sintética em volta" width="864" height="1080" loading="lazy"><span class="ft-re">Foto real</span></div><h3 class="fr">Entorno de piscina</h3><p>A água escoa pela base, sem formar poças nem lama.</p></li>
-      <li><div class="us-f"><img src="img/grama-parquinho-amarelinha.webp" alt="Parquinho de condomínio com grama sintética" width="864" height="1080" loading="lazy"><span class="ft-re">Foto real</span></div><h3 class="fr">Parquinhos e condomínios</h3><p>A chuva parou, a brincadeira volta.</p></li>
+      <li><div class="us-f"><img src="img/grama-quintal-cerca-branca.webp" alt="Quintal com grama sintética e cerca branca" width="864" height="1080" loading="lazy"><span class="ft-re">Fotos reais</span></div><h3 class="fr">Quintal e jardim</h3><p>Verde o ano todo, sem lama e sem depender de jardineiro.</p></li>
+      <li><div class="us-f"><img src="img/grama-piscina-noite.webp" alt="Piscina à noite com grama sintética em volta" width="864" height="1080" loading="lazy"><span class="ft-re">Fotos reais</span></div><h3 class="fr">Entorno de piscina</h3><p>A água escoa pela base, sem formar poças nem lama.</p></li>
+      <li><div class="us-f"><img src="img/grama-parquinho-amarelinha.webp" alt="Parquinho de condomínio com grama sintética" width="864" height="1080" loading="lazy"><span class="ft-re">Fotos reais</span></div><h3 class="fr">Parquinhos e condomínios</h3><p>A chuva parou, a brincadeira volta.</p></li>
       <li><div class="us-f"><img src="img/grama-parede-corredor.webp" alt="Corredor com parede de grama sintética e quadros" width="533" height="666" loading="lazy"><span class="ft-il">Imagem ilustrativa</span></div><h3 class="fr">Paisagismo e decoração</h3><p>Paredes, varandas, jardins e ambientes internos com o verde da grama, em casas, empresas, hospitais e clínicas.</p></li>
     </ul>
     <ul class="gr-van">
@@ -1313,7 +1313,7 @@ function piizuLead(extra){
 <section id="esportiva" aria-label="Grama para campo e quadra de futebol">
   <div class="wrap esp">
     <div class="esp-f">
-      <figure class="esp-r"><img src="img/grama-campo-profissional.webp" alt="Campo de futebol society com grama sintética" width="864" height="1080" loading="lazy"><span class="ft-re">Foto real</span></figure>
+      <figure class="esp-r"><img src="img/grama-campo-profissional.webp" alt="Campo de futebol society com grama sintética" width="864" height="1080" loading="lazy"><span class="ft-re">Fotos reais</span></figure>
       <figure><img src="img/grama-quadra-antes.webp" alt="Antes: quadra com o piso desgastado. Imagem ilustrativa" width="1240" height="692" loading="lazy"><figcaption>Antes</figcaption><span class="ft-il">Imagem ilustrativa</span></figure>
       <figure><img src="img/grama-quadra-depois.webp" alt="Depois: a mesma quadra com grama sintética esportiva. Imagem ilustrativa" width="1240" height="692" loading="lazy"><figcaption class="dep">Depois</figcaption><span class="ft-il">Imagem ilustrativa</span></figure>
       <figure><img src="img/grama-campo-linhas.webp" alt="Campo com grama sintética de 50 mm e linhas brancas. Imagem ilustrativa" width="1080" height="1080" loading="lazy"><span class="ft-il">Imagem ilustrativa</span></figure>
@@ -1648,7 +1648,7 @@ var FOTOS_GRAMA = [
 ];
 var img = document.getElementById('qdImg'), cont = document.getElementById('qdCont'), peek = document.getElementById('qdPeekImg'), quadro = document.getElementById('quadro'), k = 0;
 var lista = FOTOS_GRAMA, tag = document.getElementById('qdTag');
-function tipo(f){ return f.il ? 'Imagem ilustrativa' : 'Foto real'; }
+function tipo(f){ return f.il ? 'Imagem ilustrativa' : 'Fotos reais'; }
 function foto(n){ return lista[(n + lista.length) % lista.length]; }
 function ir(n){
   k = (n + lista.length) % lista.length;
@@ -1691,7 +1691,7 @@ img.addEventListener('click', function(){ window.piizuLb(lista.map(function(f){ 
 
 /* fotos de campo e quadra: tocar amplia */
 var campo = Array.prototype.slice.call(document.querySelectorAll('.esp-f img'));
-campo.forEach(function(im, n){ im.addEventListener('click', function(){ window.piizuLb(campo.map(function(f){ return {src:f.getAttribute('src'), alt:f.alt + (/ilustrativa/.test(f.alt) ? '' : ' · Foto real')}; }), n); }); });
+campo.forEach(function(im, n){ im.addEventListener('click', function(){ window.piizuLb(campo.map(function(f){ return {src:f.getAttribute('src'), alt:f.alt + (/ilustrativa/.test(f.alt) ? '' : ' · Fotos reais')}; }), n); }); });
 
 /* tocar numa espessura já deixa ela marcada no formulário */
 document.querySelectorAll('[data-esp]').forEach(function(a){
