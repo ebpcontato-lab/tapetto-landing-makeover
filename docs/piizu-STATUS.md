@@ -492,3 +492,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 29/12 23h49 (publicado a pedido do cliente) — /piizu/: logo da Hummm! Pizzas no carrossel dos clientes (`assets/img/clientes/cliente-hummm-pizzas.webp`), primeiro da lista.
 - 30/12 00h03 (publicado a pedido do cliente) — /piizu/: logo da Hummm! Pizzas trocado para as cores do tapete entregue, fundo preto com desenho amarelo e língua e PIZZAS em vermelho (`cliente-hummm-pizzas-preto.webp`).
 - 30/12 00h49 (correção pedida pelo cliente) — /piizu/: a foto do Residencial La Défense não é Cleankap; saiu do quadro Cleankap e ficou só no carrossel do topo, sem nome de modelo (lista SO_TOPO), até o modelo ser confirmado.
+- 30/12 09h34 (publicado a pedido do cliente) — /piizu/: foto do tapete da Hummm! Pizzas no carrossel do topo (8ª) e no quadro Tapetes Vinil Gold (7ª), `galeria/cli-hummm-pizzas.webp`, cortada para não mostrar o rosto de quem está na loja.
