@@ -3138,7 +3138,6 @@ var COMPARA = [
      {src:'assets/img/galeria/cli-otica-aura.webp', alt:'Tapete Cleankap Ótica Aura'},
      {src:'assets/img/galeria/sel-134.webp', alt:'Tapete Cleankap sob medida Lagune Barra Hotel'},
      {src:'assets/img/galeria/sel-135.webp', alt:'Tapete Cleankap O Boticário'},
-     {src:'assets/img/galeria/sel-141.webp', alt:'Tapete Cleankap Residencial La Défense'},
      {src:'assets/img/galeria/tratada-T13.webp', alt:'Tapete Cleankap Vasto Restaurante na porta giratória'},
      {src:'assets/img/galeria/cli-casa-prata.webp', alt:'Tapete Cleankap Casa Prata na porta de vidro'},
      {src:'assets/img/galeria/sel-137.webp', alt:'Tapete Cleankap Flamboyant no elevador'},
@@ -3273,10 +3272,14 @@ var TOPO = [
   'galeria/sel-148', 'conectado/conectado-detalhe-etiqueta', 'conectado/conectado-perfil-aluminio', 'conectado/conectado-textura', 'conectado/conectado-enrolado',
   'galeria/sel-149', 'galeria/sel-150', 'galeria/waterkap-passadeira-grafite', 'galeria/sel-191', 'galeria/sel-190'
 ];
+/* fotos com o modelo ainda não confirmado: só no topo, sem nome de modelo; confirmado, passar para COMPARA */
+var SO_TOPO = [
+  {src:'assets/img/galeria/sel-141.webp', alt:'Tapete personalizado, Residencial La Défense'}
+];
 /* lista pronta para o carrossel do topo (script no fim da página) */
 window.piizuTopo = (function(){
   function lugar(f){ var i = TOPO.indexOf(f.src.replace('assets/img/', '').replace('.webp', '')); return i < 0 ? TOPO.length : i; }
-  var todas = [];
+  var todas = SO_TOPO.slice();
   COMPARA.forEach(function(X){ X.modelos.forEach(function(M){ todas = todas.concat(M.fotos); }); });
   return todas.sort(function(a, b){ return lugar(a) - lugar(b); }).map(function(f){ return {s:f.src, a:f.alt}; });
 })();
