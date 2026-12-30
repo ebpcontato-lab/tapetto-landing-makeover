@@ -2747,9 +2747,9 @@ navl.addEventListener('click', function(e){
   if(e.target.tagName === 'A'){ navl.classList.remove('open'); tog.setAttribute('aria-expanded','false'); }
 });
 var waBtn = document.querySelector('.wa-float');
-function bateSeta(el, mais){
+function bateSeta(el){
   var w = el.getBoundingClientRect(), bate = false;
-  document.querySelectorAll('.gal .seta, .pj-foto .seta, .hero-f .seta' + (mais || '')).forEach(function(sx){
+  document.querySelectorAll('.gal .seta, .pj-foto .seta, .hero-f .seta').forEach(function(sx){
     var r = sx.getBoundingClientRect();
     if(r.width && !(r.right < w.left - 8 || r.left > w.right + 8 || r.bottom < w.top - 8 || r.top > w.bottom + 8)) bate = true;
   });
@@ -2761,7 +2761,7 @@ function waSetas(){
   if(topoBtn){
     var fq = document.getElementById('fotos'); var lim = fq ? fq.getBoundingClientRect().bottom + window.scrollY : window.innerHeight * 0.6;
     topoBtn.classList.toggle('mostra', window.scrollY > Math.max(window.innerHeight * 0.6, lim - window.innerHeight * 0.4));
-    topoBtn.classList.toggle('recua', bateSeta(topoBtn, ', #promocao a, form [type="submit"]'));
+    topoBtn.classList.toggle('recua', bateSeta(topoBtn));
   }
 }
 if(topoBtn) topoBtn.addEventListener('click', function(e){
