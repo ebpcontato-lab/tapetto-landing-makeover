@@ -2101,7 +2101,7 @@ function piizuLead(extra){
       <div class="tl-h">
         <h2 class="fr">Tapete liso, Vinil Gold, <em>linha profissional</em></h2>
         <p class="tl-p">a partir de <b class="fr">R$&nbsp;59,90</b> 60x40 cm</p>
-        <p class="tl-s">Borda rebaixada, cortesia da casa: aumenta a vida útil do Tapete.</p>
+        <p class="tl-s">Borda rebaixada, cortesia da casa: aumenta o tempo de vida útil do Tapete.</p>
       </div>
       <div>
         <p class="tl-n">23 cores, todas pelo mesmo preço. <span>Toque e veja o nome: <b id="tlN" aria-live="polite">Vermelho Ferrari</b></span></p>
@@ -2196,7 +2196,7 @@ function piizuLead(extra){
 <section id="autoridade" class="aut aut3" aria-label="Por que a pii-zü">
   <h2 class="wrap aut-slogan fr"><span class="nw">pii-zü</span> Pisos: <em>aqui cuidamos melhor do seu piso</em></h2>
   <p class="wrap aut-conf"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 L3.6 31.5 L7.1 29.4 L9.6 32.4 L12 19.6 Z" fill="var(--lar2)"/><path d="M17.8 17.5 L20.4 31.5 L16.9 29.4 L14.4 32.4 L12 19.6 Z" fill="var(--lar2)"/><polygon points="23.50,12.00 21.81,13.95 22.62,16.40 20.31,17.56 20.13,20.13 17.56,20.31 16.40,22.62 13.95,21.81 12.00,23.50 10.05,21.81 7.60,22.62 6.44,20.31 3.87,20.13 3.69,17.56 1.38,16.40 2.19,13.95 0.50,12.00 2.19,10.05 1.38,7.60 3.69,6.44 3.87,3.87 6.44,3.69 7.60,1.38 10.05,2.19 12.00,0.50 13.95,2.19 16.40,1.38 17.56,3.69 20.13,3.87 20.31,6.44 22.62,7.60 21.81,10.05" fill="var(--lar)"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pode confiar: somos <b>distribuidor autorizado e licenciado, Indústria Kapazi, Cooperkap RJ</b>. Você tem <b>100% de garantia</b> de comprar e receber matéria-prima Kapazi.</span></p>
-  <p class="wrap aut-dif"><b>Nosso diferencial:</b> linhas <b>Extra Forte, Alto Padrão e Premium</b>, direto da Indústria Kapazi. Aqui seu Tapete ou Capacho dura muito mais.</p>
+  <p class="wrap aut-dif"><b>Nosso diferencial:</b> linhas <b>Extra Forte, Alto Padrão e Premium</b>, direto da Indústria Kapazi. Aqui seu Tapete ou Capacho tem muito mais tempo de vida útil.</p>
   <ul class="wrap selos">
     <li><div><img src="assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem, Indústria Kapazi" width="400" height="432" loading="lazy"></div><span>Tapete original da Indústria Kapazi, há mais de 48 anos no mercado</span></li>
     <li><div><img src="assets/img/marca/selo-garantia-12-meses-sem-fita.webp" alt="Selo 12 meses de garantia" width="400" height="348" loading="lazy"><sup>*</sup></div><span>Contra defeitos de fabricação</span></li>
@@ -3119,7 +3119,7 @@ function escolheProduto(id){
    Para acrescentar fotos, inclua {src, alt} em fotos.
    ========================================================= */
 var COMPARA = [
-  {id:'dupla', nome:'Dupla Função', frase:'Retém sólidos e líquidos. Dura bem mais.',
+  {id:'dupla', nome:'Dupla Função', frase:'Retém sólidos e líquidos. Mais tempo de vida útil.',
    modelos:[
     {nome:'Cleankap', destaque:'Com a sua logo', texto:'27 cores. Fica rente ao chão e não enrosca na porta.', capa:'assets/img/galeria/cli-condominio-royal.webp', pos:'50% 100%', fotos:[
      {src:'assets/img/galeria/cli-condominio-royal.webp', alt:'Tapete Cleankap Condomínio Royal na entrada envidraçada'},
@@ -3285,7 +3285,7 @@ window.piizuTopo = (function(){
   return todas.sort(function(a, b){ return lugar(a) - lugar(b); }).map(function(f){ return {s:f.src, a:f.alt}; });
 })();
 /* cartão: foto grande (abre as fotos do modelo), nome, um destaque e uma frase */
-var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos as duas linhas de maior resistência: <b class="nw">Vinil Gold</b>, médio tráfego, e <b class="nw">Vinil A/T</b>, alto tráfego, produzidos com matéria-prima virgem. Alguns fornecedores costumam oferecer a linha Vinil Silver, que só serve para tráfego leve. Custa menos, mas dura bem menos.</p></details>';
+var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos as duas linhas de maior resistência: <b class="nw">Vinil Gold</b>, médio tráfego, e <b class="nw">Vinil A/T</b>, alto tráfego, produzidos com matéria-prima virgem. Alguns fornecedores costumam oferecer a linha Vinil Silver, que só serve para tráfego leve. Custa menos, mas tem bem menos tempo de vida útil.</p></details>';
 /* anota a escolha na mensagem do formulário, sem apagar o que a pessoa escreveu */
 window.anotaPedido = function(txt){
   var o = document.getElementById('fObs'), v = o.value.trim();
@@ -3293,10 +3293,10 @@ window.anotaPedido = function(txt){
 };
 /* fichas técnicas (fontes: fichas Kapazi e Tabela Cooperkap 11/2026) */
 var FICHAS = [
-  {nome:'Cleankap', linha:'Dupla Função', itens:[['Material','Superfície 100% poliamida, base 100% PVC antiderrapante'],['Espessura','8 mm'],['Peso','3,5 kg/m²'],['Cores','27 cores, com a sua logo'],['Onde usar','Halls, corredores e acessos de edifícios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Garantia','12 meses']]},
-  {nome:'Waterkap', linha:'Dupla Função', itens:[['Material','70% borracha e 30% polipropileno'],['Espessura','6 mm'],['Peso','2,5 kg/m²'],['Cores','12 cores lisas'],['Onde usar','Recepções de condomínios e comércios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Garantia','3 meses']]},
-  {nome:'Waterkap Elite', linha:'Dupla Função', itens:[['Material','79% PVC e 21% poliéster'],['Espessura','8 mm'],['Peso','4,4 kg/m²'],['Cores','Preto, grafite e marrom'],['Onde usar','Recepções de condomínios e comércios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Garantia','12 meses']]},
-  {nome:'Tapete Duo', linha:'Dupla Função', itens:[['Material','Superfície em polipropileno, base 100% PVC antiderrapante'],['Espessura','6 mm'],['Peso','3,5 kg/m²'],['Cor','Única: cinza risca de giz'],['Onde usar','Ambientes internos: hotéis, hospitais, bancos e shoppings'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Garantia','12 meses']]},
+  {nome:'Cleankap', linha:'Dupla Função', itens:[['Material','Superfície 100% poliamida, base 100% PVC antiderrapante'],['Espessura','8 mm'],['Peso','3,5 kg/m²'],['Cores','27 cores, com a sua logo'],['Onde usar','Halls, corredores e acessos de edifícios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Tempo de vida útil','6 anos ou mais'],['Garantia','12 meses']]},
+  {nome:'Waterkap', linha:'Dupla Função', itens:[['Material','70% borracha e 30% polipropileno'],['Espessura','6 mm'],['Peso','2,5 kg/m²'],['Cores','12 cores lisas'],['Onde usar','Recepções de condomínios e comércios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Tempo de vida útil','4 anos ou mais'],['Garantia','3 meses']]},
+  {nome:'Waterkap Elite', linha:'Dupla Função', itens:[['Material','79% PVC e 21% poliéster'],['Espessura','8 mm'],['Peso','4,4 kg/m²'],['Cores','Preto, grafite e marrom'],['Onde usar','Recepções de condomínios e comércios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Tempo de vida útil','4 anos ou mais'],['Garantia','12 meses']]},
+  {nome:'Tapete Duo', linha:'Dupla Função', itens:[['Material','Superfície em polipropileno, base 100% PVC antiderrapante'],['Espessura','6 mm'],['Peso','3,5 kg/m²'],['Cor','Única: cinza risca de giz'],['Onde usar','Ambientes internos: hotéis, hospitais, bancos e shoppings'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Tempo de vida útil','4 anos ou mais'],['Garantia','12 meses']]},
   {nome:'Vinil Gold', linha:'Médio tráfego', itens:[['Material','100% PVC, base antiderrapante'],['Espessura','10 mm de trama (12 mm no total)'],['Peso','4,3 kg/m²'],['Onde usar','Áreas internas e externas'],['Limpeza','Sacudir ou aspirar; lavar com sabão neutro'],['Garantia','12 meses']]},
   {nome:'Vinil A/T', linha:'Alto tráfego', itens:[['Material','100% PVC, base antiderrapante'],['Espessura','14 mm'],['Peso','6 kg/m²'],['Cores','Preto, grafite, cinza, vermelho e azul royal'],['Onde usar','Locais com alto fluxo de pessoas'],['Limpeza','Sacudir ou aspirar; lavar com sabão neutro'],['Garantia','12 meses']]},
   {nome:'Capacho de Fibra de Coco', linha:'Fibra natural', itens:[['Material','Fibra de coco com base em PVC antiderrapante'],['Espessura','15 mm'],['Peso','6 kg/m²'],['Cores','Natural, com até 3 cores no layout'],['Limpeza','Lavar à mão com água e sabão neutro'],['Garantia','12 meses']]},
