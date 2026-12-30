@@ -18,6 +18,7 @@
 - [ ] Colar os rótulos das conversões (AW-17662893947/...) criadas no Google Ads em window.__PIIZU_ADS — aguardando o usuário.
 - [x] Renomear a marca para pii-zu na página, na política de privacidade e no e-mail de aviso (página agora em public/piizu/).
 - [x] Trocar o e-mail de contato e destinatário dos pedidos para comercial.piizu@gmail.com.
+- [x] Trocar o e-mail do site e dos pedidos para comercial@piizu.com.br (30/12/2026; chega na caixa ebpcontato pela Cloudflare).
 - [ ] Trocar o domínio de envio dos avisos (notify.tapetto.com) quando a pii-zu tiver domínio próprio — aguardando o usuário.
 - [ ] Regenerar o pacote estático com a tag do Google Ads inclusa — a pedido do usuário.
 - [x] Organizar a página por nichos (tapetes, grama sintética, piso para piscina e áreas molhadas, piso para quadra poliesportiva) a partir de uma lista única, com campo "O que você procura" no formulário.

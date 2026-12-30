@@ -55,7 +55,7 @@ def rodape(pasta, whats):
       </div>
         <ul>
           <li><a href="{whats}" target="_blank" rel="noopener">WhatsApp (21) 99814-6495</a></li>
-          <li><a href="mailto:comercial.piizu@gmail.com">comercial.piizu@gmail.com</a></li>
+          <li><a href="mailto:comercial@piizu.com.br">comercial@piizu.com.br</a></li>
           <li>{INSTA}<a href="https://www.instagram.com/piizu_pisos/" target="_blank" rel="noopener">Instagram @piizu_pisos</a></li>
           <li><a href="https://maps.app.goo.gl/jkLHsukCuMakfaU7A" target="_blank" rel="noopener">Nosso perfil no Google</a></li>
           <li>Freguesia, Jacarepaguá, Rio de Janeiro</li>
