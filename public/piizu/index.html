@@ -1935,7 +1935,7 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
 #promocao .pr-t .tl-p{justify-content:center;margin:6px 0 0}#promocao .pr-t .tl-p b{color:#b80c0e}
 .pr-d{color:#463b32;font-weight:400;line-height:1.48;text-align:center}
 .pr-q{margin-top:16px;font-size:1.45rem;line-height:1.25;color:var(--tinta);text-wrap:balance}
-.pr-d .tl-n{margin:12px 0 8px}.pr-d .tl-c{grid-template-columns:repeat(12,1fr);gap:5px}
+.pr-d .tl-n{margin:8px 0 0}
 #promocao .pr-c .pv-g{display:grid;grid-template-columns:1fr;gap:6px;align-content:start}
 #promocao .pr-c .pv-g a{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:14px;padding:6px 16px;min-height:44px}
 #promocao .pr-c .pv-g b{font-size:1.35rem;line-height:1.1}
@@ -1955,15 +1955,21 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
   #promocao .vr-t{padding:14px 18px 16px}
   #promocao .vr-t h3{font-size:clamp(1.1rem,5.2vw,1.4rem)}#promocao .vr-t h3 b{font-size:min(14vw,3.9rem)}
   #promocao .vr-s{width:min(25vw,128px);height:min(25vw,128px);top:12px;margin-top:0;right:12px}
-  .pr-d .tl-c{grid-template-columns:repeat(8,1fr);gap:7px}
   .vr-r{font-size:clamp(.92rem,4.1vw,1.1rem)}
 }
 #promocao .tl-casa{margin-top:8px;font-weight:600;color:var(--brown,#8f2a12)}
+/* as 23 cores, entre uma promoção e a outra */
+.pr-k{align-self:start;min-width:0;padding:18px 14px;border:1px solid #f3c667;border-radius:14px;background:#fff;text-align:center}
+#promocao .pr-k h3{margin-bottom:12px;font-size:1.25rem;line-height:1.2;color:var(--tinta);text-wrap:balance}#promocao .pr-k h3 b{display:block;font-weight:inherit;font-size:1.9rem;line-height:1.1;color:#b80c0e}
+.pr-k .tl-c{grid-template-columns:repeat(4,1fr);gap:7px}.pr-k .tl-c button[aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--lar)}
+.pr-k .tl-n{margin:12px 0 0;font-size:.95rem;font-weight:400}.pr-k .tl-n b{display:block;color:#b80c0e}
+@media(min-width:861px){.pr-2{grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr);gap:0 18px}.pr-k{grid-row:1/-1;position:sticky;top:80px}.pr-c{grid-row:1/span 5}}
+@media(max-width:860px){.pr-k{padding:18px 16px}#promocao .pr-k h3 b{display:inline;font-size:inherit}.pr-k .tl-c{grid-template-columns:repeat(8,1fr)}.pr-k .tl-n b{display:inline}}
 /* computador: os dois cartões acompanham a altura da tela, para a dobra caber no notebook */
 @media(min-width:1001px){
   #promocao{padding-top:12px}
   #promocao .pr-h{margin-bottom:10px;font-size:clamp(1.5rem,2.3vw,2.1rem)}
-  .pr-2{grid-template-columns:repeat(2,clamp(350px,calc((100vh - 225px)*.77),440px));gap:0 40px}
+  .pr-2{--w:clamp(350px,calc((100vh - 225px)*.77),440px);grid-template-columns:var(--w) 196px var(--w);gap:0 24px}
   .pr-c{row-gap:10px}
   .tl-v #tlS,.vr-r{min-height:46px}
   #promocao .vr-t{padding-block:10px}#promocao .vr-t h3{font-size:1.15rem}#promocao .vr-t h3 b{font-size:3.1rem}
@@ -1980,6 +1986,7 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
   main.hero .hero-prova{margin-top:6px}
 }
 @media(min-width:1200px) and (max-height:800px){main.hero h1{font-size:clamp(2rem,2.6vw,2.5rem)}}
+@media(min-width:861px) and (max-width:1000px){#promocao .vr-s{width:84px;height:84px;margin-top:-70px;right:10px}#promocao .vr-t h3 b{font-size:3.1rem}.vr-r{font-size:.92rem}}
 /* telas estreitas: preço embaixo da medida, para caber nas duas colunas */
 @media(max-width:460px),(min-width:861px) and (max-width:1000px){#promocao .pr-c .tl-t li{flex-direction:column;justify-content:center;gap:0;padding:6px 8px;line-height:1.3}#promocao .pr-c .tl-t b{font-size:1.2rem}}
 </style>
@@ -2181,20 +2188,10 @@ function piizuLead(extra){
         <div class="pr-b"><a href="#orcamento" class="b-lar">Quero o meu Tapete da promoção</a></div>
       </article>
 
-      <!-- Tapete liso: o vídeo mostra os preços, trocar junto com a tabela -->
-      <article class="pr-c" id="tapete-liso">
-        <div class="tl-v"><div class="vp-q"><video id="tlV" muted loop playsinline preload="none" poster="assets/video/liso/tapete-liso-v5-capa.webp" width="720" height="936" aria-label="Vídeo: o rolo passa e o Tapete liso, sem logotipo, muda de cor"></video>
-          <button type="button" class="vp" id="tlP" aria-label="Assistir ao vídeo do Tapete liso, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
-          <button type="button" id="tlS" class="sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
-        <div class="pr-t">
-          <h3 class="fr">Tapete liso, <em>SEM LOGOTIPO</em></h3>
-          <p class="tl-p">a partir de <b class="fr">R$&nbsp;59,90</b> 60x40 cm</p>
-        </div>
-        <div class="pr-d">
-          <p>Vinil Gold, linha profissional, alta resistência. Somente opções de cores, sem logotipo. Borda rebaixada, alto padrão, cortesia da casa: aumenta o tempo de vida útil do Tapete.</p>
-          <p class="tl-casa">Agora você pode ter um Kapazi linha profissional no seu comércio e também na sua casa.</p>
-          <p class="tl-n">23 cores, todas pelo mesmo preço. <span>Toque e veja o nome: <b id="tlN" aria-live="polite">Vermelho Ferrari</b></span></p>
-          <div class="tl-c" id="tlC" role="group" aria-label="Cores do Tapete liso">
+      <!-- As 23 cores valem para as duas promoções: ficam no meio delas -->
+      <aside class="pr-k" aria-label="Cores">
+        <h3 class="fr"><b>23 cores</b> para escolher nas duas promoções</h3>
+        <div class="tl-c" id="tlC" role="group" aria-label="As 23 cores das duas promoções">
           <button type="button" style="--i:0" aria-label="Vermelho Ferrari" aria-pressed="true"></button>
           <button type="button" style="--i:1" aria-label="Amarelo" aria-pressed="false"></button>
           <button type="button" style="--i:2" aria-label="Azul Royal" aria-pressed="false"></button>
@@ -2219,6 +2216,22 @@ function piizuLead(extra){
           <button type="button" style="--i:21" aria-label="Verde Musgo" aria-pressed="false"></button>
           <button type="button" style="--i:22" aria-label="Branco" aria-pressed="false"></button>
         </div>
+        <p class="tl-n">Toque e veja o nome: <b id="tlN" aria-live="polite">Vermelho Ferrari</b></p>
+      </aside>
+
+      <!-- Tapete liso: o vídeo mostra os preços, trocar junto com a tabela -->
+      <article class="pr-c" id="tapete-liso">
+        <div class="tl-v"><div class="vp-q"><video id="tlV" muted loop playsinline preload="none" poster="assets/video/liso/tapete-liso-v7-capa.webp" width="720" height="936" aria-label="Vídeo: o rolo passa e o Tapete liso, sem logotipo, muda de cor"></video>
+          <button type="button" class="vp" id="tlP" aria-label="Assistir ao vídeo do Tapete liso, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
+          <button type="button" id="tlS" class="sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
+        <div class="pr-t">
+          <h3 class="fr">Tapete liso, <em>SEM LOGOTIPO</em></h3>
+          <p class="tl-p">a partir de <b class="fr">R$&nbsp;59,90</b> 60x40 cm</p>
+        </div>
+        <div class="pr-d">
+          <p>Vinil Gold, linha profissional, alta resistência. Somente opções de cores, sem logotipo. Borda rebaixada, alto padrão, cortesia da casa: aumenta o tempo de vida útil do Tapete.</p>
+          <p class="tl-casa">Agora você pode ter um Kapazi linha profissional no seu comércio e também na sua casa.</p>
+          <p class="tl-n">23 cores, todas pelo mesmo preço.</p>
         </div>
         <ul class="tl-t">
         <li><span>60x40 cm</span><b>R$&nbsp;59,90</b></li>
@@ -2290,7 +2303,7 @@ function piizuLead(extra){
 <!-- ===== COMO FUNCIONA ===== -->
 <section id="processo" aria-label="Como funciona">
   <div class="wrap">
-    <h2 class="fr cf-t">Como <em>funciona</em></h2>
+    <h2 class="fr cf-t">Como <em>funciona:</em></h2>
     <ol class="cf">
             <li><span><b>Você envia</b> a foto do local, as dimensões e o seu logotipo ou os textos a serem aplicados no seu Tapete.</span></li>
             <li><span><b>Um dos nossos consultores técnicos</b>, treinado pelos engenheiros da Indústria Kapazi, indica o material, cria o seu layout e envia para a sua aprovação.</span></li>
@@ -2326,7 +2339,7 @@ function piizuLead(extra){
   <div class="wrap">
     <div class="head rv">
       <p class="slog slog-e">A entrada é o cartão de visita do seu negócio e condomínio.</p>
-      <p class="slog-r">O seu Tapete está gasto, com buracos, e suja mais o sapato do cliente do que limpa? Está na hora de renovar!</p>
+      <p class="slog-r">O seu Tapete está gasto, com buracos e ainda causa risco do cliente tropeçar? Está na hora de renovar!</p>
       <p class="slog-p">Pensou em Tapete? <b>Pensou <span class="nw">pii-zü</span> Pisos e Kapazi.</b></p>
       <h2 class="fr">Escolha pelo tipo de <em>acesso</em></h2>
       <p class="md-aj">Na dúvida, a gente indica o ideal no orçamento. Retém líquidos também? <a href="#dupla-funcao">Veja a linha Dupla Função</a></p>
@@ -3754,7 +3767,7 @@ document.querySelectorAll('.df-v[data-video]').forEach(function(q){
   /* Igual ao vídeo da página da grama. Celular: capa com o play grande, só começa no toque.
      Computador: começa sozinho e mudo quando aparece na tela; se o navegador segurar, fica o play.
      O primeiro play começa do início e com som; depois disso, só continua de onde parou. */
-  var base = 'assets/video/liso/tapete-liso-v5', ua = navigator.userAgent, parado = false, ouviu = false;
+  var base = 'assets/video/liso/tapete-liso-v7', ua = navigator.userAgent, parado = false, ouviu = false;
   var cel = /Android|iPhone|iPad|Mobile/.test(ua) || matchMedia('(pointer: coarse)').matches;
   var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
   var bp = document.getElementById('tlP'), bs = document.getElementById('tlS');
