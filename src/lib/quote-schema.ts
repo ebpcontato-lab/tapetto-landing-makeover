@@ -24,6 +24,8 @@ export const PRODUCTS = {
   'estrados-lixeiras': 'Lixeiras, containers, estrados e pallets',
   // Only on public/linha-home.
   'linha-home': 'Linha Home Kapazi (Tapetes, Passadeiras e toalhas de mesa)',
+  // Only on public/fitas-e-seguranca.
+  'fitas-seguranca': 'Fitas de demarcação, fitas antiderrapantes, piso tátil e Firekap',
 } as const;
 export type ProductId = keyof typeof PRODUCTS;
 const productIds = Object.keys(PRODUCTS) as [ProductId, ...ProductId[]];
