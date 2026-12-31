@@ -23,7 +23,8 @@ var PRODUTOS = [
   {id:'estrados-lixeiras', url:'/estrados-pallets-lixeiras/', foto:'estrados-lixeiras', alt:'Lixeiras com pedal em amarelo, azul, vermelho e verde', nome:'Lixeiras, containers, estrados e pallets', texto:'Cada coisa no seu lugar, do escritório ao depósito.', botao:'Conhecer as lixeiras', cor:'#17181A'},
   {id:'emborrachados', url:'/pisos-emborrachados/', foto:'emborrachados', alt:'Rolo de piso emborrachado preto com relevo de moedas em uma academia', nome:'Pisos emborrachados Kapazi', texto:'Academia, oficina ou rampa: qual deles é o do seu espaço?', botao:'Conhecer os emborrachados', cor:'#0E5A63'},
   {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada-v2', alt:'Piso vazado cinza no entorno de uma piscina', nome:'Pisos para piscinas, saunas e demais áreas molhadas', texto:'A água passa pelo piso e a caminhada continua firme.', botao:'Conhecer os pisos', cor:'#0A57C8'},
-  {id:'playkap', url:'/playkap/',         foto:'playkap-v3', alt:'Amarelinha colorida de mãos e pés no piso Playkap verde', nome:'Piso modular Playkap Kapazi',        texto:'O piso colorido que se encaixa e convida para brincar.', botao:'Conhecer o Playkap', cor:'#54277A'}
+  {id:'playkap', url:'/playkap/',         foto:'playkap-v3', alt:'Amarelinha colorida de mãos e pés no piso Playkap verde', nome:'Piso modular Playkap Kapazi',        texto:'O piso colorido que se encaixa e convida para brincar.', botao:'Conhecer o Playkap', cor:'#54277A'},
+  {id:'rubberkap', url:'/rubberkap/', foto:'rubberkap', alt:'Playground colorido com escorregador sobre piso de borracha Rubberkap', nome:'Piso de borracha Rubberkap Kapazi', texto:'Playground, escola ou academia: já imaginou com o seu tema?', botao:'Conhecer o Rubberkap', cor:'#25348C'}
 ];
 var q = document.getElementById('outros-produtos');
 if(!q) return;

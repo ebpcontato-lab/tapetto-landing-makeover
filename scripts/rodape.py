@@ -25,6 +25,8 @@ PAGINAS = {
               'Imagens ilustrativas, exceto as marcadas como reais.', 'Carpetes Kapazi'),
     'pisos-emborrachados': ('piizu-pisos-horizontal-petroleo-claro.svg', '#3FA3AD', 'Aqui cuidamos melhor do seu piso',
               'Imagens ilustrativas, exceto as marcadas como fotos reais.', 'Pisos emborrachados'),
+    'rubberkap': ('piizu-pisos-horizontal-rubberkap-azul-claro.webp', '#7F95F0', 'Aqui cuidamos melhor do seu piso',
+              'Imagens ilustrativas dos pisos Kapazi, exceto as marcadas como fotos reais.', 'Piso de borracha Rubberkap'),
     'linha-home': ('piizu-pisos-horizontal-claro.svg', '#C2476F', 'pii-zü Pisos, cuidando também da sua casa',
               'Imagens ilustrativas do catálogo Kapazi 2026.', 'Linha Home Kapazi'),
     'fitas-e-seguranca': ('piizu-pisos-horizontal-claro.svg', '#FFC20E', 'Aqui cuidamos melhor do seu piso',
