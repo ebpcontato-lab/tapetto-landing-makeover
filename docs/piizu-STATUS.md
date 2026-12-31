@@ -517,3 +517,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 31/12 (publicado, aprovado pelo cliente) — /fitas-e-seguranca/: página nova de fitas de demarcação e antiderrapantes, placas sinalizadoras (piso tátil) e Firekap, sem preço. Ligada nos rodapés, no quadro das outras linhas (?v=18), no /catalogo/, em /links/ e no sitemap.
 - 31/12 (publicado a pedido do cliente) — /fitas-e-seguranca/: oferece também o orçamento de instalação das fitas e do piso tátil.
 - 31/12 14h07 (publicado a pedido do cliente) — quadro das outras linhas em duas filas no computador, em todas as páginas (com número ímpar, a fila de baixo fica no centro); selo verde "Produção Sustentável" em /pisos-areas-molhadas/, /linha-home/ e /fitas-e-seguranca/.
+- 31/12 (publicado a pedido do cliente) — /fitas-e-seguranca/: o piso tátil pode ser colado com cola de contato ou cola bicomponente para PVC.
