@@ -15,6 +15,8 @@ PAGINAS = {
               'Preços por m² no Pix, no rolo fechado. O vídeo do rolo e as fotos com o aviso “Imagem ilustrativa” são ilustrativos.', 'Grama sintética'),
     'playkap': ('piizu-pisos-horizontal-rosa-colorido-claro.webp', '#8E5BC4', 'Placas modulares com 10 anos de garantia',
               'Fotos de instalações com piso modular Kapazi.', 'Piso modular Playkap'),
+    'rubberkap': ('piizu-pisos-horizontal-rubberkap-azul-claro.webp', '#7F95F0', 'Aqui cuidamos melhor do seu piso',
+              'Imagens ilustrativas dos pisos Kapazi, exceto as marcadas como fotos reais.', 'Piso de borracha Rubberkap'),
     'capa-de-elevador': ('piizu-pisos-horizontal-laranja-claro.svg', '#F07A28', 'A proteção do seu elevador de serviço em nossas mãos',
               'Fotos de capas de elevador Kapazi.', 'Capa de elevador Liftkap'),
     'pisos-areas-molhadas': ('piizu-pisos-horizontal-azul-skap-claro.svg', '#3F86F0', 'Aqui cuidamos melhor do seu piso',

@@ -6,8 +6,7 @@
    aumentar o ?v= deste arquivo nas páginas. Nunca pôr produto cuja página não está no ar.
    texto = frase curta que desperta curiosidade (só no computador); botao = verbo e o nome do
    produto; cor = a cor da linha (tx: a cor da letra, se a branca não servir).
-   ORDEM ditada (31/12 15h41): tapetes, grama, Playkap (e o Rubberkap logo depois,
-   quando entrar), áreas molhadas, piso vinílico e carpetes, elevador, Linha Home,
+   ORDEM ditada (31/12 15h41): tapetes, grama, Playkap, Rubberkap, áreas molhadas, piso vinílico e carpetes, elevador, Linha Home,
    emborrachados, fitas e, sempre por último, lixeiras. */
 (function(){
 'use strict';
@@ -15,6 +14,7 @@ var PRODUTOS = [
   {id:'tapetes', url:'/piizu/',           foto:'tapetes', alt:'Tapete personalizado vinho com o logo da DentalUni na recepção', nome:'Tapetes e Capachos personalizados', texto:'Já imaginou o seu logotipo na porta do seu negócio?', botao:'Conhecer os Tapetes', cor:'#C24A00'},
   {id:'grama',   url:'/grama-sintetica/', foto:'grama',   alt:'Grama sintética em volta da piscina',                            nome:'Grama sintética Kapazi',             texto:'Verde o ano inteiro, do quintal ao campo.', botao:'Conhecer as gramas', cor:'#1F7A2E'},
   {id:'playkap', url:'/playkap/',         foto:'playkap-v3', alt:'Amarelinha colorida de mãos e pés no piso Playkap verde', nome:'Piso modular Playkap Kapazi',        texto:'O piso colorido que se encaixa e convida para brincar.', botao:'Conhecer o Playkap', cor:'#54277A'},
+  {id:'rubberkap', url:'/rubberkap/', foto:'rubberkap', alt:'Playground colorido com escorregador sobre piso de borracha Rubberkap', nome:'Piso de borracha Rubberkap Kapazi', texto:'Playground, escola ou academia: já imaginou com o seu tema?', botao:'Conhecer o Rubberkap', cor:'#25348C'},
   {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada-v2', alt:'Piso vazado cinza no entorno de uma piscina', nome:'Pisos para piscinas, saunas e demais áreas molhadas', texto:'A água passa pelo piso e a caminhada continua firme.', botao:'Conhecer os pisos', cor:'#0A57C8'},
   {id:'piso-vinilico', url:'/piso-vinilico/', foto:'piso-vinilico', alt:'Quarto claro com piso vinílico cara de madeira', nome:'Piso vinílico Kapazi', texto:'Parece madeira, mas é vinílico. Veja de perto.', botao:'Conhecer o piso vinílico', cor:'#85591C'},
   {id:'carpetes', url:'/carpetes/', foto:'carpetes', alt:'Sala de espera com carpete bege e poltronas laranja', nome:'Carpetes alto padrão Kapazi', texto:'A mesma sala em três cores. Qual combina com a sua?', botao:'Conhecer os carpetes', cor:'#6A5D4D'},

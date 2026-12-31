@@ -28,7 +28,7 @@ describe('Rubber flooring page', () => {
   });
 
   it('leaves Rubberkap out: it gets a page of its own', () => {
-    expect(html).not.toMatch(/rubberkap/i);
+    expect(html.slice(0, html.indexOf('id="outros-produtos"'))).not.toMatch(/rubberkap/i);
   });
 
   it('is live and linked from the other pages', () => {
