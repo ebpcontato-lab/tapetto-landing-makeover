@@ -24,6 +24,8 @@ export const PRODUCTS = {
   'estrados-lixeiras': 'Estrados, pallets e lixeiras',
   // Only on public/linha-home.
   'linha-home': 'Linha Home Kapazi (Tapetes, Passadeiras e toalhas de mesa)',
+  // Only on public/carpetes.
+  'carpete': 'Carpete Duo Ópera Kapazi',
 } as const;
 export type ProductId = keyof typeof PRODUCTS;
 const productIds = Object.keys(PRODUCTS) as [ProductId, ...ProductId[]];
