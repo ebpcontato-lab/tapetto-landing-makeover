@@ -31,6 +31,13 @@ describe('Rubber flooring page', () => {
     expect(html).not.toMatch(/rubberkap/i);
   });
 
+  it('is live and linked from the other pages', () => {
+    expect(html).not.toContain('noindex');
+    expect(readFileSync('public/sitemap.xml', 'utf8')).toContain('https://piizu.com.br/pisos-emborrachados/');
+    expect(readFileSync('public/piizu/assets/outros-produtos.js', 'utf8')).toContain("url:'/pisos-emborrachados/'");
+    expect(readFileSync('public/carpetes/index.html', 'utf8')).toContain('<a href="/pisos-emborrachados/">');
+  });
+
   it('shows no price', () => {
     expect(visible).not.toContain('R$');
   });
