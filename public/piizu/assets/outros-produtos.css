@@ -16,21 +16,21 @@
 .op-t b{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.3rem;line-height:1.2}
 .op-t span{margin:6px 0 14px;font-size:.95rem;line-height:1.5;color:#6B5F52}
 .op-t i{margin-top:auto;font-style:normal;font-weight:600;font-size:.95rem;color:#8A2A10;border-bottom:2px solid currentColor;padding-bottom:2px}
-/* no computador, todos os produtos na mesma linha */
+/* no computador, duas filas (Zeca 31/12): --op-col vem do outros-produtos.js, metade dos cartões
+   arredondada para cima; com número ímpar, a fila de baixo tem um a menos e fica no centro.
+   Vale sobre o estilo de cada página; as duas filas cabem na tela do notebook. */
 @media(min-width:1000px){
-  .op-l{flex-wrap:nowrap;gap:16px}
-  .op-c{flex:1 1 0;max-width:380px}
-  .op-t{padding:16px}
-  .op-t b{font-size:1.15rem}
-  .op-t span{font-size:.9rem}
+  #outros-produtos.op{padding-block:clamp(10px,2.2svh,34px)!important}
+  #outros-produtos.op h2{font-size:clamp(1.35rem,4svh,2.4rem);margin-bottom:2px}
+  #outros-produtos.op .op-s{font-size:clamp(.95rem,2.4svh,1.4rem);margin-bottom:clamp(8px,1.6svh,24px)}
+  #outros-produtos.op .op-l{--op-gap:14px;gap:var(--op-gap)}
+  #outros-produtos.op .op-c{flex:0 0 calc((100% - (var(--op-col,4) - 1)*var(--op-gap))/var(--op-col,4) - .1px);max-width:none}
+  #outros-produtos.op .op-f{aspect-ratio:auto;height:clamp(104px,19svh,230px)}
+  #outros-produtos.op .op-t{padding:clamp(8px,1.5svh,16px) 14px clamp(9px,1.6svh,16px)}
+  #outros-produtos.op .op-t b{font-size:clamp(1rem,2.4svh,1.2rem);line-height:1.18}
+  #outros-produtos.op .op-t span{display:block!important;font-size:clamp(.82rem,1.8svh,.95rem);line-height:1.35;margin:4px 0 8px}
+  #outros-produtos.op .op-t i{font-size:clamp(.84rem,1.9svh,.95rem);padding-bottom:1px}
 }
-/* computador: oito cartões na linha sem cortar palavra (vale sobre o estilo de cada página) */
-@media(min-width:1000px){
-  #outros-produtos.op .op-l{gap:10px}
-  #outros-produtos.op .op-t{padding-inline:9px}
-  #outros-produtos.op .op-t b{font-size:min(clamp(.88rem,2.3svh,1.08rem),1.27vw);letter-spacing:-.01em}
-}
-@media(min-width:1000px) and (max-width:1099px){#outros-produtos.op .op-t span,#outros-produtos.op .op-t i{font-size:.74rem}}
 /* no celular e no tablet, um embaixo do outro */
 @media(max-width:999px){
   .op-l{flex-direction:column;gap:14px;max-width:560px;margin:0 auto}
