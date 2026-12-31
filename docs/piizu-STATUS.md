@@ -506,3 +506,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 30/12 23h52 (publicado a pedido do cliente) — /piizu/: logo atual do Colégio Niterói (do site oficial), fundo branco.
 - 31/12 00h54 (publicado, vídeo aprovado pelo cliente) — /piizu/#dupla-funcao: vídeo do Cleankap v19 no lugar do v13; texto ao lado igual ao do vídeo (3 vezes mais tempo de vida útil que o vinil; menos limpeza no hall; acesso de condomínios, hotéis...); a dobra cabe na tela do notebook.
 - 31/12 01h01 (publicado a pedido do cliente) — /links/ (botões da bio): página no ar pela primeira vez, com um botão colorido e foto para cada linha com página, catálogo e WhatsApp geral. `?utm_source=facebook` troca a origem para Facebook.
+- 31/12 01h06 (temporário) — /arquivos-31-12/: vídeos do liso v7 e do Cleankap v19 e as capas, só para o notebook baixar e publicar nas redes. Sem link em nenhuma página. Remover depois da publicação.
