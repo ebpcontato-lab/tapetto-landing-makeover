@@ -1627,7 +1627,6 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
   .vr-s{width:min(25vw,136px);height:min(25vw,136px);right:12px;top:12px;margin-top:0}
 }
 /* 24/12: Tapete liso abaixo da Promoção de Verão; o vídeo só baixa quando vai tocar */
-#tapete-liso{padding:36px 0 40px;background:var(--bg2);border-top:1px solid var(--lin);border-bottom:1px solid var(--lin)}
 .tl{display:grid;grid-template-columns:minmax(0,400px) minmax(0,560px);gap:44px;align-items:center;justify-content:center}
 .tl-v{border-radius:14px;overflow:hidden;background:#E7D9C8;box-shadow:0 10px 30px rgba(31,24,19,.18)}
 .tl-v video{display:block;width:100%;height:auto;aspect-ratio:10/13;object-fit:cover;cursor:pointer}
@@ -1668,7 +1667,6 @@ main.hero h1 em{font-size:.8em;text-wrap:balance;line-height:1.15;display:block;
 .tl-t li b{color:var(--lar);font-size:1.15rem;font-weight:600;white-space:nowrap}
 .tl-t p{margin-top:12px;text-align:center;font-size:.92rem;line-height:1.5;color:var(--tx);font-weight:400}
 @media(max-width:860px){
-  #tapete-liso{padding:26px 0 28px}
   .tl{grid-template-columns:minmax(0,460px);gap:16px}
   .tl-d{display:contents}
   .tl-h{order:-1;text-align:center}.tl-p{justify-content:center}
@@ -1902,6 +1900,66 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
   footer.esc .ft-b{padding-top:clamp(7px,1.3svh,14px);font-size:.82rem}
 }
 @media(max-width:860px){footer.esc .ft{flex-direction:column}footer.esc{padding-bottom:110px}}
+/* 30/12: Dupla Função na segunda dobra (vídeo do Cleankap à esquerda) e as duas promoções lado a lado */
+.alem{display:flex;align-items:center;gap:12px;max-width:560px;margin:4px 0 8px;padding:8px 12px 8px 14px;border-left:3px solid var(--laranja);background:rgba(255,255,255,.55);border-radius:0 8px 8px 0;color:var(--tinta);font-size:.95rem;line-height:1.38;font-weight:400}
+.alem b{font-weight:600}.alem em{font-style:normal}.alem span{text-wrap:pretty}.alem u{text-underline-offset:3px;color:var(--lar2);font-weight:500}
+.alem i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--laranja);color:#fff;display:grid;place-items:center;animation:alem 2.6s ease-in-out infinite}
+.alem svg{width:18px;height:18px}.alem:hover{background:#fff}.alem:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+@keyframes alem{0%,55%,100%{transform:none}70%{transform:translateY(4px)}82%{transform:translateY(-1px)}}
+@media(prefers-reduced-motion:reduce){.alem i{animation:none}}
+#dupla-funcao{padding:clamp(24px,3vw,40px) 0 clamp(18px,2.4vw,30px)}
+.df{display:grid;grid-template-columns:minmax(0,430px) minmax(0,600px);gap:clamp(28px,4vw,56px);align-items:center;justify-content:center;margin-bottom:clamp(24px,3vw,36px)}
+.df-v{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#1F1813;box-shadow:0 10px 30px rgba(31,24,19,.22)}
+.df-v img,.df-v video{display:block;width:100%;height:100%;object-fit:contain}
+.df-t h2{font-size:clamp(1.75rem,3.2vw,2.7rem);line-height:1.12;text-wrap:balance}.df-t h2 em{display:block;color:var(--lar)}
+.df-p{margin:14px 0;font-size:1.12rem;line-height:1.5;color:#463b32;font-weight:400}.df-p b{display:block;font-weight:600;color:var(--tinta);margin-bottom:4px}
+.df-l{list-style:none;display:grid;gap:8px;margin:0 0 18px}
+.df-l li{position:relative;padding-left:26px;font-size:1.05rem;line-height:1.42;color:#463b32;font-weight:400}.df-l b{font-weight:600;color:var(--tinta)}
+.df-l li:before{content:"✓";position:absolute;left:0;color:var(--lar);font-weight:700}
+.df-b{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.df-b .b-lar{min-height:50px;padding:14px 22px;font-size:1rem}
+.df-b span{flex:1 1 220px;font-size:.95rem;line-height:1.4;color:var(--tx);font-weight:400}
+.df-n{margin-top:14px;font-size:.84rem;line-height:1.45;color:var(--tx);font-weight:400}
+#modDupla .md-g{margin-bottom:0}
+#materiais .md-aj a{color:var(--lar2);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+#promocao .pr-h{max-width:900px;margin:0 auto 22px;font-size:clamp(1.65rem,3.1vw,2.5rem);line-height:1.14;text-wrap:balance}#promocao .pr-h em{display:block}
+.pr-2{display:grid;grid-template-columns:repeat(2,minmax(0,460px));grid-template-rows:auto auto auto auto auto;gap:0 44px;justify-content:center}
+.pr-c{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 5;row-gap:14px;min-width:0;scroll-margin-top:16px}
+#promocao .vr-p{display:flex;flex-direction:column;min-width:0;border-radius:14px}
+#promocao .vr-t{flex:1;display:flex;align-items:center}
+#promocao .vr-t h3{position:relative;font-family:'Inter Verao','Inter',sans-serif;font-weight:900;font-size:1.4rem;line-height:1.08;letter-spacing:-.01em;color:#fff}
+#promocao .vr-t h3 b{display:block;margin-top:.1em;font-weight:900;font-size:3.9rem;line-height:.98;letter-spacing:-.03em;text-transform:uppercase;color:#ffd21f}
+#promocao .vr-t h3 b span{position:absolute;opacity:0}#promocao .vr-t h3 em{font-style:normal;color:#fff}
+#promocao .vr-s{width:128px;height:128px;margin-top:-64px;right:18px}
+.vr-r{display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 14px;background:#8f0709;color:#fff;font-size:1.1rem;font-weight:700;text-align:center}
+#promocao .pr-t{text-align:center}#promocao .pr-t h3{font-size:clamp(1.4rem,2.2vw,1.75rem);line-height:1.15;color:var(--tinta)}#promocao .pr-t h3 em{display:block;color:#b80c0e}
+#promocao .pr-t .tl-p{justify-content:center;margin:6px 0 0}#promocao .pr-t .tl-p b{color:#b80c0e}
+.pr-d{color:#463b32;font-weight:400;line-height:1.48;text-align:center}
+.pr-q{margin-top:16px;font-size:1.45rem;line-height:1.25;color:var(--tinta);text-wrap:balance}
+.pr-d .tl-n{margin:12px 0 8px}.pr-d .tl-c{grid-template-columns:repeat(12,1fr);gap:5px}
+#promocao .pr-c .pv-g{display:grid;grid-template-columns:1fr;gap:6px;align-content:start}
+#promocao .pr-c .pv-g a{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:14px;padding:6px 16px;min-height:44px}
+#promocao .pr-c .pv-g b{font-size:1.35rem;line-height:1.1}
+#promocao .pr-c .tl-t{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(7,auto);gap:6px;align-content:start}
+#promocao .pr-c .tl-t li{grid-column:auto;display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:6px;min-height:46px;padding:4px 12px;border-color:#f3c667;font-size:.98rem;white-space:nowrap}
+#promocao .pr-c .tl-t b{color:#b80c0e;font-size:1.12rem}
+#promocao .pr-b{align-self:end}#promocao .pr-b .b-lar{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;font-size:1rem;text-align:center;background:#c90d10}#promocao .pr-b .b-lar:hover{background:#a5080b}
+#promocao .pv-c li b{font-weight:600;color:var(--tinta)}
+@supports not (grid-template-rows:subgrid){.pr-c{grid-template-rows:auto auto auto 1fr auto}}
+@media(max-width:860px){
+  .alem{margin:4px auto 8px;font-size:.95rem}.alem em{display:none}.alem u{display:block}
+  .df{grid-template-columns:minmax(0,460px);gap:16px}
+  .df-t{display:contents}.df-t h2{order:-1;text-align:center;font-size:clamp(1.55rem,6.6vw,2rem)}.df-t>*{min-width:0}.df-p,.df-l,.df-n{margin:0}
+  .df-b .b-lar{width:100%}.df-b span{text-align:center}
+  .pr-2{grid-template-columns:minmax(0,460px);grid-template-rows:none;gap:38px}
+  .pr-c{grid-row:auto;grid-template-rows:none}
+  #promocao .vr-t{padding:14px 18px 16px}
+  #promocao .vr-t h3{font-size:clamp(1.1rem,5.2vw,1.4rem)}#promocao .vr-t h3 b{font-size:min(14vw,3.9rem)}
+  #promocao .vr-s{width:min(25vw,128px);height:min(25vw,128px);top:12px;margin-top:0;right:12px}
+  .pr-d .tl-c{grid-template-columns:repeat(8,1fr);gap:7px}
+  .vr-r{font-size:clamp(.92rem,4.1vw,1.1rem)}
+}
+/* telas estreitas: preço embaixo da medida, para caber nas duas colunas */
+@media(max-width:460px),(min-width:861px) and (max-width:1000px){#promocao .pr-c .tl-t li{flex-direction:column;justify-content:center;gap:0;padding:6px 8px;line-height:1.3}#promocao .pr-c .tl-t b{font-size:1.2rem}}
 </style>
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
@@ -2000,19 +2058,21 @@ function piizuLead(extra){
   </div>
 </header>
 
-<!-- ===== PROMOÇÃO DE VERÃO: faixa (para encerrar a promoção, apagar esta faixa e a seção #promocao) ===== -->
-<a class="promo-fx" href="#promocao"><b>Promoção de Verão:</b> Tapete personalizado a partir de R$ 89. <u>Ver medidas e preços</u></a>
+<!-- ===== FAIXA: leva ao vídeo do Cleankap, na segunda dobra ===== -->
+<a class="promo-fx" href="#dupla-funcao"><b>Projetos de contenção de sólidos e líquidos</b> para condomínios e empresas. <u>Assista ao vídeo</u></a>
 
 <!-- ===== 01 HERO ===== -->
 <main class="hero" id="topo">
   <div class="wrap hero-g">
     <div>
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro</span><svg class="pill-aviao" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><span>para todo o Brasil</span></span></div>
-      <h1 class="fr rise d1">Tapetes e Capachos personalizados <em>com a sua logo, para o acesso à sua loja, condomínio, hospital, clínica, escola, igreja ou escritório.</em></h1>
+      <h1 class="fr rise d1">Tapetes e Capachos personalizados <em>com o seu logotipo, para o acesso ao seu condomínio, escola, comércio, escritório, igreja, hospital ou clínica.</em></h1>
       <div class="hero-dif2 rise d1">
         <p class="hd-t">Sob medida, produzidos na <b>Kapazi, a maior fábrica de Tapetes personalizados da América Latina</b>. Layout grátis e visita técnica.</p>
       </div>
       <div class="hero-cta rise d2"><button type="button" class="b-lar" data-montar>Monte o seu próprio pedido</button><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Estou%20vindo%20da%20p%C3%A1gina%20de%20tapetes%20da%20pii-z%C3%BC%20Pisos%20e%20tenho%20interesse%20em%20um%20tapete." target="_blank" rel="noopener" class="b-lar cta-wa">Pedir orçamento no WhatsApp</a><a href="#promocao" class="hero-lk">Ver medidas e preços da promoção</a></div>
+      <!-- aviso das outras linhas: leva ao quadro do fim da página -->
+      <a class="alem rise d2" href="#outros-produtos"><span><b>Somos muito além do tapete.</b> <em>Do elevador ao playground, da piscina ao jardim.</em> <u>Conheça as nossas soluções para pisos</u></span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5.500 12.500l6.500 6.500 6.500-6.500"/></svg></i></a>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
       <div class="selos-topo"><span><img src="assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem, Indústria Kapazi" width="400" height="432" loading="lazy"></span><span><img src="assets/img/marca/selo-garantia-12-meses-sem-fita.webp" alt="Selo 12 meses de garantia" width="400" height="348" loading="lazy"><sup>*</sup></span><span><img src="assets/img/marca/selo-producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="400" height="348" loading="lazy"></span><span><img src="assets/img/marca/selo-licenciado-cooperkap.webp" alt="Selo Distribuidor licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="400" height="432" loading="lazy"></span></div>
       <p class="selos-topo-n">*Waterkap Clássico e Tapete Antifadiga: 3 meses.</p>
@@ -2028,31 +2088,66 @@ function piizuLead(extra){
         <div class="qd-peek" id="qdPeek" aria-hidden="true"><img alt="" id="qdPeekImg"></div>
         <button type="button" class="seta dir" id="qdProx" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
-      <h2 class="fr gal-h2 qd-leg">Tapetes e Capachos Kapazi <em>para o seu negócio e condomínio</em></h2>
+      <h2 class="fr gal-h2 qd-leg">Tapetes e Capachos Kapazi <em>para o seu condomínio e negócio</em></h2>
     </div>
 
   </div>
 
 </main>
 
-<!-- ===== PROMOÇÃO DE VERÃO ===== -->
-<section id="promocao" aria-label="Promoção de Verão">
+<!-- ===== 02 DUPLA FUNÇÃO: vídeo do Cleankap e modelos =====
+     Para trocar o vídeo: pôr os arquivos novos em assets/video/cleankap/ (nome.mp4, nome-capa.webp e a pasta nome/ com a versão do iPhone)
+     e mudar o nome em data-video e na capa, logo abaixo. O vídeo só baixa no toque. -->
+<section id="dupla-funcao" aria-label="Linha Dupla Função">
   <div class="wrap">
-    <div class="vr">
-    <div class="vr-p">
-      <div class="vr-t">
-        <svg class="vr-s" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="50"/><g><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(0.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(22.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(45.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(67.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(90.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(112.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(135.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(157.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(180.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(202.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(225.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(247.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(270.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(292.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(315.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(337.5)"/></g></svg>
-        <h2>Promoção de <b>Verão<span>:</span></b> <em>Tapete com a sua marca</em></h2>
+    <div class="df">
+      <div class="df-v" data-video="assets/video/cleankap/cleankap-v12" data-titulo="Vídeo do Tapete Cleankap, com o seu logotipo">
+        <img src="assets/video/cleankap/cleankap-v12-capa.webp" alt="Hall de um prédio em dia de chuva, com a passadeira Cleankap azul-marinho escrita Seu Logotipo Aqui" width="720" height="900" loading="lazy">
+        <button type="button" class="vp" aria-label="Assistir ao vídeo do Cleankap, 35 segundos, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button>
       </div>
-      <div class="vr-c">
-        <img src="assets/img/verao/toldo-vermelho.webp" alt="Tapete vermelho escrito Sua Marca Aqui na porta de um comércio com toldo vermelho, a partir de R$ 89 no tamanho 60x40 cm" width="1080" height="928" loading="lazy">
-        <img src="assets/img/verao/toldo-preto.webp" alt="O mesmo Tapete na cor preta, com toldo preto" width="1080" height="928" loading="lazy">
+      <div class="df-t">
+        <h2 class="fr">Projetos de contenção de sólidos e líquidos <em>para acessos de condomínios e empresas</em></h2>
+        <p class="df-p"><b>Em dia de chuva, qual é a primeira impressão de quem chega?</b> A linha Dupla Função retém a sujeira e a água logo no acesso. A chuva segue lá fora. O hall permanece impecável.*</p>
+        <ul class="df-l">
+          <li><b>Seu logotipo recebe cada visitante:</b> no Cleankap, em mais de 25 cores.</li>
+          <li><b>Alta absorção:</b> em dias de chuva, até 4 litros de água por m².</li>
+          <li><b>Tempo de vida útil do Cleankap:</b> aproximadamente 6 anos.**</li>
+        </ul>
+        <div class="df-b"><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Estou%20vindo%20da%20p%C3%A1gina%20de%20tapetes%20da%20pii-z%C3%BC%20Pisos%20e%20tenho%20interesse%20em%20um%20tapete." target="_blank" rel="noopener" class="b-lar">Agendar visita técnica gratuita</a><span>Atendimento no Rio e Grande Rio, com um dos nossos consultores técnicos.</span></div>
+        <p class="df-n">*Na dimensão indicada por um dos nossos consultores técnicos, de acordo com o fluxo de pessoas do local.<br>**Seguindo as orientações de limpeza da fábrica, sem produtos abrasivos ou químicos.</p>
       </div>
     </div>
-    <div class="vr-d">
-    <p class="pv-ch fr">Ainda recepciona seu cliente com papelão ou saco de pano?</p>
-    <p class="pv-l">Vinil Gold, linha profissional Kapazi para médio tráfego. Borda pintada e borda rebaixada, cortesia da casa. Criação de layout grátis.</p>
-    <ul class="pv-g">
+    <!-- modelos da linha Dupla Função: gerados pela lista COMPARA do script -->
+    <div id="modDupla"></div>
+  </div>
+</section>
+
+<!-- ===== 03 PROMOÇÕES, lado a lado: Promoção de Verão e Tapete liso (#promocao e #tapete-liso são usados por anúncios e outras páginas) ===== -->
+<section id="promocao" aria-label="Promoções: Tapete com a sua marca e Tapete liso">
+  <div class="wrap">
+    <h2 class="fr pr-h">Duas promoções para renovar o seu acesso: <em>com a sua marca ou somente a cor</em></h2>
+    <div class="pr-2">
+      <article class="pr-c" id="promocao-verao">
+        <div class="vr-p">
+          <div class="vr-t">
+            <svg class="vr-s" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="50"/><g><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(0.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(22.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(45.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(67.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(90.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(112.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(135.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(157.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(180.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(202.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(225.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(247.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(270.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(292.5)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(315.0)"/><path d="M-7 -62 L0 -96 L7 -62Z" transform="rotate(337.5)"/></g></svg>
+            <h3>Promoção de <b>Verão<span>:</span></b> <em>Tapete com a sua marca</em></h3>
+          </div>
+          <div class="vr-c">
+            <img src="assets/img/verao/toldo-vermelho.webp" alt="Tapete vermelho escrito Sua Marca Aqui na porta de um comércio com toldo vermelho, a partir de R$ 89 no tamanho 60x40 cm" width="1080" height="928" loading="lazy">
+            <img src="assets/img/verao/toldo-preto.webp" alt="O mesmo Tapete na cor preta, com toldo preto" width="1080" height="928" loading="lazy">
+          </div>
+          <p class="vr-r"><span>Traga a sua marca para a <span class="nw">pii-zü Pisos</span></span></p>
+        </div>
+        <div class="pr-t">
+          <h3 class="fr">Tapete personalizado, <em>com a sua marca</em></h3>
+          <p class="tl-p">a partir de <b class="fr">R$&nbsp;89</b> 60x40 cm</p>
+        </div>
+        <div class="pr-d">
+          <p>Vinil Gold, linha profissional Kapazi para médio tráfego. Borda pintada e borda rebaixada, cortesia da casa. Criação de layout grátis.</p>
+          <p class="pr-q fr">Ainda recepciona seu cliente com papelão ou saco de pano?</p>
+        </div>
+        <ul class="pv-g">
       <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 60x40 cm (R$ 89)"><span>60x40 cm</span><b class="fr">R$ 89</b><i>Pedir este</i></a></li>
       <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 80x40 cm (R$ 118)"><span>80x40 cm</span><b class="fr">R$ 118</b><i>Pedir este</i></a></li>
       <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 80x60 cm (R$ 178)"><span>80x60 cm</span><b class="fr">R$ 178</b><i>Pedir este</i></a></li>
@@ -2061,51 +2156,22 @@ function piizuLead(extra){
       <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 100x80 cm (R$ 296)"><span>100x80 cm</span><b class="fr">R$ 296</b><i>Pedir este</i></a></li>
       <li><a href="#orcamento" data-promo="Promoção de Verão: Tapete 140x80 cm (R$ 415)"><span>140x80 cm</span><b class="fr">R$ 415</b><i>Pedir este</i></a></li>
     </ul>
-    <div class="pv-b"><a href="#orcamento" class="b-lar">Quero o meu Tapete da promoção</a></div>
-    <p class="slog pv-tr">Traga a sua marca para a <span class="nw">pii-zü</span> Pisos</p>
-    </div>
-    </div>
-    <div class="pv-c">
-      <div>
-        <h3>Condições da promoção</h3>
-        <ul>
-          <li>Borda pintada e borda rebaixada (borda de proteção), cortesia da casa</li>
-          <li>12 meses de garantia</li>
-          <li>A partir de 3x sem juros no cartão (parcela mínima de R$ 100) ou 5% de desconto no Pix, pagando 100% à vista</li>
-          <li>Produção e entrega em aproximadamente 10 dias úteis após a aprovação do layout e o pagamento do sinal</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Frete grátis</h3>
-        <ul>
-          <li>Frete grátis com pedido mínimo de R$&nbsp;200 até 15 km da <span class="nw">pii-zü</span> Pisos (Freguesia, Jacarepaguá)</li>
-          <li>Outras regiões do Rio e Grande Rio: pedido mínimo a partir de R$&nbsp;300, consulte seu CEP</li>
-          <li>Região Serrana, Região dos Lagos e Sul Fluminense: entregamos por transportadora, consulte o frete</li>
-        </ul>
-        <p class="pv-n" style="text-align:left">Somos distribuidora, não temos loja. Não oferecemos retirada, só entrega.</p>
-      </div>
-    </div>
-    <p class="pv-n">Preços válidos só para as medidas anunciadas. Outras medidas: peça o orçamento.</p>
-    <div class="gr-tempo"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h46M9 59h46M14 5v5c0 8 12 10 12 16S14 36 14 46v13M50 5v5c0 8-12 10-12 16s12 10 12 20v13"/><path d="M21 13.500h22M25.500 18.500h13M32 24v5" stroke-width="2.400"/><path d="M37 40.500c-1-1.500-2.900-2.300-5-2.300-2.900 0-5 1.300-5 3.500 0 4.800 10.400 2.300 10.400 7 0 2.200-2.300 3.500-5.400 3.500-2.300 0-4.400-.9-5.400-2.600M32 35.500v2.700M32 52.200v2.600" stroke-width="2.600"/></svg></div>
-    <p class="slog">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais</p>
-  </div>
-</section>
+        <div class="pr-b"><a href="#orcamento" class="b-lar">Quero o meu Tapete da promoção</a></div>
+      </article>
 
-<!-- ===== TAPETE LISO (para encerrar, apagar esta seção; o vídeo mostra os preços: trocar junto com a tabela) ===== -->
-<section id="tapete-liso" aria-label="Tapete liso">
-  <div class="wrap tl">
-    <div class="tl-v"><div class="vp-q"><video id="tlV" muted loop playsinline preload="none" poster="assets/video/liso/tapete-liso-capa.webp" width="720" height="936" aria-label="Vídeo: o rolo passa e o Tapete liso muda de cor"></video>
-      <button type="button" class="vp" id="tlP" aria-label="Assistir ao vídeo do Tapete liso, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
-      <button type="button" id="tlS" class="sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
-    <div class="tl-d">
-      <div class="tl-h">
-        <h2 class="fr">Tapete liso, Vinil Gold, <em>linha profissional</em></h2>
-        <p class="tl-p">a partir de <b class="fr">R$&nbsp;59,90</b> 60x40 cm</p>
-        <p class="tl-s">Borda rebaixada, cortesia da casa: aumenta o tempo de vida útil do Tapete.</p>
-      </div>
-      <div>
-        <p class="tl-n">23 cores, todas pelo mesmo preço. <span>Toque e veja o nome: <b id="tlN" aria-live="polite">Vermelho Ferrari</b></span></p>
-        <div class="tl-c" id="tlC" role="group" aria-label="Cores do Tapete liso">
+      <!-- Tapete liso: o vídeo mostra os preços, trocar junto com a tabela -->
+      <article class="pr-c" id="tapete-liso">
+        <div class="tl-v"><div class="vp-q"><video id="tlV" muted loop playsinline preload="none" poster="assets/video/liso/tapete-liso-v5-capa.webp" width="720" height="936" aria-label="Vídeo: o rolo passa e o Tapete liso, sem logotipo, muda de cor"></video>
+          <button type="button" class="vp" id="tlP" aria-label="Assistir ao vídeo do Tapete liso, com som"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3v18l16-9z"/></svg></i><b>Dê o play.</b></button></div>
+          <button type="button" id="tlS" class="sem"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg><span>Assistir com som</span></button></div>
+        <div class="pr-t">
+          <h3 class="fr">Tapete liso, <em>SEM LOGOTIPO</em></h3>
+          <p class="tl-p">a partir de <b class="fr">R$&nbsp;59,90</b> 60x40 cm</p>
+        </div>
+        <div class="pr-d">
+          <p>Vinil Gold, linha profissional. Somente opções de cores, sem logotipo. Borda rebaixada, cortesia da casa: aumenta o tempo de vida útil do Tapete.</p>
+          <p class="tl-n">23 cores, todas pelo mesmo preço. <span>Toque e veja o nome: <b id="tlN" aria-live="polite">Vermelho Ferrari</b></span></p>
+          <div class="tl-c" id="tlC" role="group" aria-label="Cores do Tapete liso">
           <button type="button" style="--i:0" aria-label="Vermelho Ferrari" aria-pressed="true"></button>
           <button type="button" style="--i:1" aria-label="Amarelo" aria-pressed="false"></button>
           <button type="button" style="--i:2" aria-label="Azul Royal" aria-pressed="false"></button>
@@ -2130,14 +2196,8 @@ function piizuLead(extra){
           <button type="button" style="--i:21" aria-label="Verde Musgo" aria-pressed="false"></button>
           <button type="button" style="--i:22" aria-label="Branco" aria-pressed="false"></button>
         </div>
-      </div>
-      <div class="tl-b">
-        <button type="button" id="tlB" aria-expanded="false" aria-controls="tlT">Ver dimensões e preços</button>
-        <a class="b-lar" href="https://api.whatsapp.com/send?phone=5521998146495&amp;text=Quero%20um%20tapete%20liso%20da%20linha%20profissional%20para%20o%20meu%20com%C3%A9rcio" target="_blank" rel="noopener">Pedir no WhatsApp</a>
-      </div>
-    </div>
-    <div class="tl-t" id="tlT" hidden>
-      <ul>
+        </div>
+        <ul class="tl-t">
         <li><span>60x40 cm</span><b>R$&nbsp;59,90</b></li>
         <li><span>80x40 cm</span><b>R$&nbsp;79,90</b></li>
         <li><span>80x60 cm</span><b>R$&nbsp;119,90</b></li>
@@ -2153,8 +2213,32 @@ function piizuLead(extra){
         <li><span>250x80 cm</span><b>R$&nbsp;489,90</b></li>
         <li><span>300x120 cm</span><b>R$&nbsp;879,90</b></li>
       </ul>
-      <p>Garantia de 12 meses. Produção e entrega em aproximadamente 10 dias úteis.<br>Cartão, Pix e frete: as mesmas condições da Promoção de Verão, logo acima.</p>
+        <div class="pr-b"><a class="b-lar" href="https://api.whatsapp.com/send?phone=5521998146495&amp;text=Quero%20um%20tapete%20liso%20da%20linha%20profissional%20para%20o%20meu%20com%C3%A9rcio" target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+      </article>
     </div>
+    <div class="pv-c">
+      <div>
+        <h3>Condições das promoções</h3>
+        <ul>
+          <li>12 meses de garantia</li>
+          <li>A partir de 3x sem juros no cartão (parcela mínima de R$ 100) ou 5% de desconto no Pix, pagando 100% à vista</li>
+          <li><b>Com a sua marca:</b> borda pintada e borda rebaixada (borda de proteção), cortesia da casa. Produção e entrega em aproximadamente 10 dias úteis após a aprovação do layout e o pagamento do sinal</li>
+          <li><b>Liso, sem logotipo:</b> borda rebaixada, cortesia da casa. Produção e entrega em aproximadamente 10 dias úteis</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Frete grátis</h3>
+        <ul>
+          <li>Frete grátis com pedido mínimo de R$&nbsp;200 até 15 km da <span class="nw">pii-zü</span> Pisos (Freguesia, Jacarepaguá)</li>
+          <li>Outras regiões do Rio e Grande Rio: pedido mínimo a partir de R$&nbsp;300, consulte seu CEP</li>
+          <li>Região Serrana, Região dos Lagos e Sul Fluminense: entregamos por transportadora, consulte o frete</li>
+        </ul>
+        <p class="pv-n" style="text-align:left">Somos distribuidora, não temos loja. Não oferecemos retirada, só entrega.</p>
+      </div>
+    </div>
+    <p class="pv-n">Preços válidos só para as medidas anunciadas. Outras medidas: peça o orçamento.</p>
+    <div class="gr-tempo"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h46M9 59h46M14 5v5c0 8 12 10 12 16S14 36 14 46v13M50 5v5c0 8-12 10-12 16s12 10 12 20v13"/><path d="M21 13.500h22M25.500 18.500h13M32 24v5" stroke-width="2.400"/><path d="M37 40.500c-1-1.500-2.900-2.300-5-2.300-2.900 0-5 1.300-5 3.500 0 4.800 10.400 2.300 10.400 7 0 2.200-2.300 3.500-5.400 3.500-2.300 0-4.400-.9-5.400-2.600M32 35.500v2.700M32 52.200v2.600" stroke-width="2.600"/></svg></div>
+    <p class="slog">Aqui na <span class="nw">pii-zü</span> Pisos, seu investimento dura mais</p>
   </div>
 </section>
 
@@ -2222,7 +2306,7 @@ function piizuLead(extra){
       <p class="slog-r">O seu Tapete está gasto, com buracos, e suja mais o sapato do cliente do que limpa? Está na hora de renovar!</p>
       <p class="slog-p">Pensou em Tapete? <b>Pensou <span class="nw">pii-zü</span> Pisos e Kapazi.</b></p>
       <h2 class="fr">Escolha pelo tipo de <em>acesso</em></h2>
-      <p class="md-aj">Na dúvida, a gente indica o ideal no orçamento.</p>
+      <p class="md-aj">Na dúvida, a gente indica o ideal no orçamento. Retém líquidos também? <a href="#dupla-funcao">Veja a linha Dupla Função</a></p>
     </div>
 
     <!-- Modelos por grupo: gerados pela lista COMPARA do script -->
@@ -2316,7 +2400,7 @@ function piizuLead(extra){
           <p>Não. A segurança é prioridade, principalmente em halls de mármore, porcelanato e em dias de chuva: nossos Tapetes e Capachos têm costado (base) antiderrapante, em borracha ou PVC, conforme o modelo. E as bordas Rebaixada e Flex (rampinha) ajudam a evitar tropeços.</p>
         </details>
         <details class="oi">
-          <summary><h5><i>03</i><span>Fazem sob medida? Qual o tamanho ideal para o acesso à minha loja, condomínio, hospital, clínica, escola, igreja ou escritório?</span></h5></summary>
+          <summary><h5><i>03</i><span>Fazem sob medida? Qual o tamanho ideal para o acesso ao meu condomínio, escola, comércio, escritório, igreja, hospital ou clínica?</span></h5></summary>
           <p>Fazemos. Como vãos de portas comerciais e halls variam muito, oferecemos cortes personalizados, inclusive formatos especiais, e indicamos a metragem certa para reter a sujeira antes que as pessoas pisem no piso interno. Se preferir, fazemos visita técnica para medir.</p>
         </details>
         <details class="oi">
@@ -2419,7 +2503,7 @@ function piizuLead(extra){
           <label for="fObs">Mensagem <small>(opcional)</small></label>
           <textarea id="fObs" maxlength="2000" placeholder="Ex.: Capacho com o nosso logotipo para o acesso da loja, mais ou menos 1 m de largura"></textarea>
         </div>
-        <div class="anexo"><span class="an-ic" aria-hidden="true">📎</span><p><b>Tem logo ou fotos?</b> Ao enviar, o WhatsApp abre com o seu pedido: envie por lá o <b>logo</b>, a <b>foto da frente da loja</b> ou um <b>modelo de Tapete</b> de que você gostou. A gente sugere o ideal.</p></div>
+        <div class="anexo"><span class="an-ic" aria-hidden="true">📎</span><p><b>Tem logo ou fotos?</b> Ao enviar, o WhatsApp abre com o seu pedido: envie por lá o <b>logo</b>, a <b>foto do local</b> ou um <b>modelo de Tapete</b> de que você gostou. A gente sugere o ideal.</p></div>
         <div class="sb"><button type="submit" class="b-lar">Pedir orçamento</button></div>
         <p class="lg">Seu pedido fica registrado para atendimento. Não fazemos disparos em massa.</p>
         <p class="lg" id="fStatus" role="status" aria-live="polite"></p>
@@ -3252,10 +3336,11 @@ var COMPARA = [
    entrar lá sem estar nesta ordem vai para o fim.
    ========================================================= */
 var TOPO = [
-  'galeria/cli-dentaluni', 'galeria/tratada-T01', 'galeria/cli-t-car-imports', 'conectado/conectado-mercado-catracas', 'galeria/loja-bhs-passarela',
-  'galeria/tratada-F103', 'galeria/tratada-F022', 'galeria/cli-hummm-pizzas', 'galeria/cli-condominio-royal', 'galeria/tratada-T13', 'galeria/tratada-F010',
-  'galeria/sel-134', 'galeria/portfolio-153', 'galeria/sel-76', 'galeria/duo-elevador', 'galeria/tratada-T04',
-  'galeria/cli-dalpet', 'galeria/sel-141', 'galeria/elite-marrom-entrada', 'galeria/portfolio-162', 'galeria/sel-58',
+  'galeria/cli-dentaluni', 'galeria/cli-t-car-imports', 'galeria/loja-bhs-passarela', 'galeria/cli-condominio-royal', 'galeria/portfolio-153',
+  'galeria/tratada-T04', 'galeria/cli-dalpet', 'galeria/tratada-F103', 'galeria/tratada-F022', 'galeria/cli-hummm-pizzas',
+  'conectado/conectado-mercado-catracas', 'galeria/tratada-T13', 'galeria/tratada-F010',
+  'galeria/sel-134', 'galeria/sel-76', 'galeria/duo-elevador',
+  'galeria/sel-141', 'galeria/elite-marrom-entrada', 'galeria/portfolio-162', 'galeria/sel-58',
   'galeria/tratada-F100', 'galeria/cli-cabeludo-embalagens', 'galeria/sel-73', 'galeria/sel-135', 'galeria/sel-188',
   'galeria/tratada-T03', 'conectado/conectado-mercado-caixa-eletronico', 'galeria/cli-otica-aura', 'galeria/sel-183', 'galeria/sel-46',
   'galeria/tratada-F111', 'galeria/sel-202', 'galeria/tratada-F030', 'galeria/tratada-F059', 'galeria/sel-63',
@@ -3280,9 +3365,11 @@ var SO_TOPO = [
 /* lista pronta para o carrossel do topo (script no fim da página) */
 window.piizuTopo = (function(){
   function lugar(f){ var i = TOPO.indexOf(f.src.replace('assets/img/', '').replace('.webp', '')); return i < 0 ? TOPO.length : i; }
+  /* Condomínio Rio Tejo (elevador): fora do topo a pedido do cliente, segue em Vinil Gold */
+  var FORA_TOPO = ['assets/img/galeria/tratada-T01.webp'];
   var todas = SO_TOPO.slice();
   COMPARA.forEach(function(X){ X.modelos.forEach(function(M){ todas = todas.concat(M.fotos); }); });
-  return todas.sort(function(a, b){ return lugar(a) - lugar(b); }).map(function(f){ return {s:f.src, a:f.alt}; });
+  return todas.filter(function(f){ return FORA_TOPO.indexOf(f.src) < 0; }).sort(function(a, b){ return lugar(a) - lugar(b); }).map(function(f){ return {s:f.src, a:f.alt}; });
 })();
 /* cartão: foto grande (abre as fotos do modelo), nome, um destaque e uma frase */
 var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos as duas linhas de maior resistência: <b class="nw">Vinil Gold</b>, médio tráfego, e <b class="nw">Vinil A/T</b>, alto tráfego, produzidos com matéria-prima virgem. Alguns fornecedores costumam oferecer a linha Vinil Silver, que só serve para tráfego leve. Custa menos, mas tem bem menos tempo de vida útil.</p></details>';
@@ -3293,7 +3380,7 @@ window.anotaPedido = function(txt){
 };
 /* fichas técnicas (fontes: fichas Kapazi e Tabela Cooperkap 11/2026) */
 var FICHAS = [
-  {nome:'Cleankap', linha:'Dupla Função', itens:[['Material','Superfície 100% poliamida, base 100% PVC antiderrapante'],['Espessura','8 mm'],['Peso','3,5 kg/m²'],['Cores','27 cores, com a sua logo'],['Onde usar','Halls, corredores e acessos de edifícios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Tempo de vida útil','6 anos ou mais'],['Garantia','12 meses']]},
+  {nome:'Cleankap', linha:'Dupla Função', itens:[['Material','Superfície 100% poliamida, base 100% PVC antiderrapante'],['Espessura','8 mm'],['Peso','3,5 kg/m²'],['Cores','27 cores, com a sua logo'],['Onde usar','Halls, corredores e acessos de edifícios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Tempo de vida útil','Aproximadamente 6 anos, seguindo as orientações de limpeza da fábrica, sem produtos abrasivos ou químicos'],['Garantia','12 meses']]},
   {nome:'Waterkap', linha:'Dupla Função', itens:[['Material','70% borracha e 30% polipropileno'],['Espessura','6 mm'],['Peso','2,5 kg/m²'],['Cores','12 cores lisas'],['Onde usar','Recepções de condomínios e comércios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Tempo de vida útil','4 anos ou mais'],['Garantia','3 meses']]},
   {nome:'Waterkap Elite', linha:'Dupla Função', itens:[['Material','79% PVC e 21% poliéster'],['Espessura','8 mm'],['Peso','4,4 kg/m²'],['Cores','Preto, grafite e marrom'],['Onde usar','Recepções de condomínios e comércios'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Tempo de vida útil','4 anos ou mais'],['Garantia','12 meses']]},
   {nome:'Tapete Duo', linha:'Dupla Função', itens:[['Material','Superfície em polipropileno, base 100% PVC antiderrapante'],['Espessura','6 mm'],['Peso','3,5 kg/m²'],['Cor','Única: cinza risca de giz'],['Onde usar','Ambientes internos: hotéis, hospitais, bancos e shoppings'],['Limpeza','Aspirador; lavagem à mão com sabão neutro'],['Tempo de vida útil','4 anos ou mais'],['Garantia','12 meses']]},
@@ -3322,27 +3409,32 @@ function passaFoto(v, d){
   f.querySelector('img').src = F.src;
   new Image().src = M.fotos[(i + d + n) % n].src;
 }
-modelos.innerHTML = COMPARA.map(function(X, g){
+var modDupla = document.getElementById('modDupla');
+var grupos = COMPARA.map(function(X, g){
   return '<div class="md-g md-' + X.id + '"><h3>' + esc(X.nome) + '</h3>' + (X.frase ? '<p>' + esc(X.frase) + '</p>' : '') + '<div class="md-l">' + X.modelos.map(function(M, k){
     var n = M.fotos.length;
     return '<article class="md-c"><div class="md-v"><button type="button" class="md-f" data-g="' + g + '" data-k="' + k + '" data-i="' + Math.max(0, M.fotos.findIndex(function(F){ return F.src === M.capa; })) + '" aria-label="Ampliar fotos: ' + esc(M.nome) + '"' + (M.pos ? ' style="--pos:' + M.pos + '"' : '') + '><img src="' + esc(M.capa) + '" alt="" loading="lazy"><span>' + LUPA + '</span></button>' +
       (n > 1 ? '<button type="button" class="md-s ant" data-passo="-1" aria-label="Foto anterior: ' + esc(M.nome) + '">' + SETA('M15 18l-6-6 6-6') + '</button><button type="button" class="md-s prox" data-passo="1" aria-label="Próxima foto: ' + esc(M.nome) + '">' + SETA('M9 6l6 6-6 6') + '</button>' : '') + '</div>' +
       '<div class="md-t"><h4>' + esc(M.nome) + '</h4><strong>' + esc(M.destaque) + '</strong><p>' + esc(M.texto) + '</p><a href="#orcamento" class="b-lar" data-linha="' + esc(M.linha || M.nome) + '">Quero este</a></div></article>';
   }).join('') + '</div>' + (X.id === 'vinil' ? NOTA_VINIL : '') + '</div>';
-}).join('');
+});
+/* a Dupla Função abre a página, logo depois do topo; os outros grupos ficam em #materiais */
+modDupla.innerHTML = grupos.filter(function(h, g){ return COMPARA[g].id === 'dupla'; }).join('');
+modelos.innerHTML = grupos.filter(function(h, g){ return COMPARA[g].id !== 'dupla'; }).join('');
 /* no celular, o dedo também passa a foto */
 var toqueX = null, toqueY = 0, arrastou = false;
-modelos.addEventListener('touchstart', function(e){
+[modelos, modDupla].forEach(function(caixa){
+caixa.addEventListener('touchstart', function(e){
   arrastou = false;
   toqueX = e.touches.length === 1 && e.target.closest('.md-v') ? e.touches[0].clientX : null; toqueY = e.touches[0].clientY;
 }, {passive:true});
-modelos.addEventListener('touchend', function(e){
+caixa.addEventListener('touchend', function(e){
   if(toqueX === null) return;
   var dx = e.changedTouches[0].clientX - toqueX, dy = e.changedTouches[0].clientY - toqueY;
   toqueX = null;
   if(Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)){ arrastou = true; passaFoto(e.target.closest('.md-v'), dx < 0 ? 1 : -1); }
 }, {passive:true});
-modelos.addEventListener('click', function(e){
+caixa.addEventListener('click', function(e){
   var s = e.target.closest('.md-s');
   if(s){ passaFoto(s.parentNode, +s.getAttribute('data-passo')); return; }
   var f = e.target.closest('.md-f'), a = e.target.closest('[data-linha]');
@@ -3356,6 +3448,7 @@ modelos.addEventListener('click', function(e){
     [].some.call(fl.options, function(o){ if(o.text === nome || o.text.indexOf(nome + ' (') === 0){ fl.value = o.text; return true; } });
     anotaPedido('Quero: ' + nome);
   }
+});
 });
 document.addEventListener('click', function(e){
   var a = e.target.closest && e.target.closest('[data-produto]');
@@ -3591,6 +3684,23 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     .catch(function(){ finish(true, false); });
 })();
 
+/* ===== Vídeo do Cleankap: nada é baixado antes do toque (o nome do arquivo está em data-video) ===== */
+document.querySelectorAll('.df-v[data-video]').forEach(function(q){
+  var capa = q.innerHTML;
+  q.addEventListener('click', function(e){
+    if(!e.target.closest('.vp')) return;
+    var v = document.createElement('video'), base = q.getAttribute('data-video'), ua = navigator.userAgent;
+    var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
+    v.src = base + (safari ? '/lista.m3u8' : '.mp4');
+    v.controls = true; v.playsInline = true; v.setAttribute('playsinline','');
+    v.poster = base + '-capa.webp'; v.setAttribute('aria-label', q.getAttribute('data-titulo'));
+    v.addEventListener('ended', function(){ if(document.fullscreenElement !== v) q.innerHTML = capa; });
+    q.replaceChildren(v); v.focus();
+    var p = v.play(); if(p && p.catch) p.catch(function(){});
+  });
+  document.addEventListener('play', function(e){ var v = q.querySelector('video'); if(v && e.target !== v) v.pause(); }, true);
+});
+
 /* ===== Vídeo da Kapazi: nada é baixado antes do toque =====
    O Safari (iPhone) só toca MP4 se o servidor entregar o arquivo em partes, e o Cloudflare entrega
    inteiro: por isso ele recebe a versão dividida (lista.m3u8). Os outros navegadores usam o MP4. */
@@ -3616,7 +3726,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
   /* Igual ao vídeo da página da grama. Celular: capa com o play grande, só começa no toque.
      Computador: começa sozinho e mudo quando aparece na tela; se o navegador segurar, fica o play.
      O primeiro play começa do início e com som; depois disso, só continua de onde parou. */
-  var base = 'assets/video/liso/tapete-liso', ua = navigator.userAgent, parado = false, ouviu = false;
+  var base = 'assets/video/liso/tapete-liso-v5', ua = navigator.userAgent, parado = false, ouviu = false;
   var cel = /Android|iPhone|iPad|Mobile/.test(ua) || matchMedia('(pointer: coarse)').matches;
   var safari = /AppleWebKit/.test(ua) && !/Chrome|Chromium|Android/.test(ua);
   var bp = document.getElementById('tlP'), bs = document.getElementById('tlS');
@@ -3652,7 +3762,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
   /* um vídeo por vez na página */
   document.addEventListener('play', function(e){
     if(e.target !== v){ parado = true; v.pause(); }
-    else document.querySelectorAll('.vk-q video').forEach(function(o){ o.pause(); });
+    else document.querySelectorAll('.vk-q video,.df-v video').forEach(function(o){ o.pause(); });
   }, true);
   if(cel || matchMedia('(prefers-reduced-motion: reduce)').matches) parado = true;
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){
@@ -3664,11 +3774,6 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     var b = e.target.closest('button'); if(!b) return;
     this.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x === b); });
     document.getElementById('tlN').textContent = b.getAttribute('aria-label');
-  });
-  document.getElementById('tlB').addEventListener('click', function(){
-    var t = document.getElementById('tlT'); t.hidden = !t.hidden;
-    this.setAttribute('aria-expanded', !t.hidden);
-    this.textContent = t.hidden ? 'Ver dimensões e preços' : 'Fechar dimensões e preços';
   });
 })();
 
@@ -3817,6 +3922,6 @@ img.src=fs[0].s;img.alt=fs[0].a;etq();pk()})();
   }).observe(document.body, {subtree:true, childList:true, attributes:true, attributeFilter:['src']});
 })();
 </script>
-<script src="assets/montador.js?v=8" defer></script>
+<script src="assets/montador.js?v=9" defer></script>
 </body>
 </html>

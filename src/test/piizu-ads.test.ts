@@ -41,7 +41,7 @@ describe('piizu Google Ads tag (AW-17662893947)', () => {
 
   it('keeps the default WhatsApp message in the HTML and swaps it only for Instagram visitors', () => {
     const padrao = encodeURIComponent('Olá! Estou vindo da página de tapetes da pii-zü Pisos e tenho interesse em um tapete.').replace('!', '%21');
-    expect(html.split(`href="https://wa.me/5521998146495?text=${padrao}"`).length - 1).toBe(3);
+    expect(html.split(`href="https://wa.me/5521998146495?text=${padrao}"`).length - 1).toBe(4);
     expect((html.match(/if\(DO_INSTAGRAM\)/g) || []).length).toBe(2);
     expect(html).toContain('(gclid|gbraid|wbraid)');
   });
