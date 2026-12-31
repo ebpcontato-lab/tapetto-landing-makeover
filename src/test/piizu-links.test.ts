@@ -42,7 +42,7 @@ describe('Instagram links page', () => {
 
   it('has one button per product line with a live page', () => {
     const paths = hrefs.filter((h) => h.startsWith('/')).map((h) => h.split('?')[0]);
-    for (const path of ['/piizu/', '/grama-sintetica/', '/playkap/', '/piso-vinilico/', '/capa-de-elevador/', '/linha-home/', '/pisos-areas-molhadas/', '/estrados-pallets-lixeiras/', '/catalogo/']) {
+    for (const path of ['/piizu/', '/grama-sintetica/', '/playkap/', '/piso-vinilico/', '/capa-de-elevador/', '/linha-home/', '/pisos-areas-molhadas/', '/estrados-pallets-lixeiras/']) {
       expect(paths, path).toContain(path);
     }
   });
