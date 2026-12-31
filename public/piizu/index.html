@@ -1901,9 +1901,9 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
 }
 @media(max-width:860px){footer.esc .ft{flex-direction:column}footer.esc{padding-bottom:110px}}
 /* 30/12: Dupla Função na segunda dobra (vídeo do Cleankap à esquerda) e as duas promoções lado a lado */
-.alem{display:flex;align-items:center;gap:12px;max-width:560px;margin:4px 0 8px;padding:8px 12px 8px 14px;border-left:3px solid var(--laranja);background:rgba(255,255,255,.55);border-radius:0 8px 8px 0;color:var(--tinta);font-size:.95rem;line-height:1.38;font-weight:400}
-.alem b{font-weight:600}.alem em{font-style:normal}.alem span{text-wrap:pretty}.alem u{text-underline-offset:3px;color:var(--lar2);font-weight:500}
-.alem i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--laranja);color:#fff;display:grid;place-items:center;animation:alem 2.6s ease-in-out infinite}
+.alem{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px 10px;max-width:560px;margin:4px 0 8px;padding:8px 12px 8px 14px;border-left:3px solid var(--laranja);background:rgba(255,255,255,.55);border-radius:0 8px 8px 0;color:var(--tinta);font-size:.95rem;line-height:1.38;font-weight:400}
+.alem b{font-weight:600}.alem em{font-style:normal}.alem span{grid-column:1/-1;text-wrap:pretty}.alem u{text-underline-offset:3px;color:var(--lar2);font-weight:500}
+.alem i{width:30px;height:30px;border-radius:50%;background:var(--laranja);color:#fff;display:grid;place-items:center;animation:alem 2.6s ease-in-out infinite}
 .alem svg{width:18px;height:18px}.alem:hover{background:#fff}.alem:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
 @keyframes alem{0%,55%,100%{transform:none}70%{transform:translateY(4px)}82%{transform:translateY(-1px)}}
 @media(prefers-reduced-motion:reduce){.alem i{animation:none}}
@@ -1946,7 +1946,7 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
 #promocao .pv-c li b{font-weight:600;color:var(--tinta)}
 @supports not (grid-template-rows:subgrid){.pr-c{grid-template-rows:auto auto auto 1fr auto}}
 @media(max-width:860px){
-  .alem{margin:4px auto 8px;font-size:.95rem}.alem em{display:none}.alem u{display:block}
+  .alem{margin:4px auto 8px;font-size:.95rem}.alem em{display:none}
   .df{grid-template-columns:minmax(0,460px);gap:16px}
   .df-t{display:contents}.df-t h2{order:-1;text-align:center;font-size:clamp(1.55rem,6.6vw,2rem)}.df-t>*{min-width:0}.df-p,.df-l,.df-n{margin:0}
   .df-b .b-lar{width:100%}.df-b span{text-align:center}
@@ -1959,6 +1959,27 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
   .vr-r{font-size:clamp(.92rem,4.1vw,1.1rem)}
 }
 #promocao .tl-casa{margin-top:8px;font-weight:600;color:var(--brown,#8f2a12)}
+/* computador: os dois cartões acompanham a altura da tela, para a dobra caber no notebook */
+@media(min-width:1001px){
+  #promocao{padding-top:12px}
+  #promocao .pr-h{margin-bottom:10px;font-size:clamp(1.5rem,2.3vw,2.1rem)}
+  .pr-2{grid-template-columns:repeat(2,clamp(350px,calc((100vh - 225px)*.77),440px));gap:0 40px}
+  .pr-c{row-gap:10px}
+  .tl-v #tlS,.vr-r{min-height:46px}
+  #promocao .vr-t{padding-block:10px}#promocao .vr-t h3{font-size:1.15rem}#promocao .vr-t h3 b{font-size:3.1rem}
+  #promocao .vr-s{width:104px;height:104px;margin-top:-52px}
+  .pr-d{font-size:.95rem}.pr-q{margin-top:10px;font-size:1.25rem}
+  #promocao .pr-c .pv-g a{min-height:38px;padding-block:3px}#promocao .pr-c .pv-g b{font-size:1.2rem}
+  #promocao .pr-c .tl-t li{min-height:38px;padding:3px 8px;font-size:.84rem;gap:4px}#promocao .pr-c .tl-t b{font-size:.95rem}
+}
+/* notebook: a primeira dobra inteira, com o aviso das outras linhas, cabe na tela */
+@media(min-width:861px) and (max-height:800px){
+  main.hero .hero-g>div:first-child{padding-top:10px}
+  main.hero .hero-dif2{margin-top:10px}main.hero .hero-cta{margin-top:14px;row-gap:8px}
+  main.hero .alem{margin-top:0;padding-block:6px;row-gap:3px;font-size:.9rem;line-height:1.3}main.hero .alem i{width:26px;height:26px}
+  main.hero .hero-prova{margin-top:6px}
+}
+@media(min-width:1200px) and (max-height:800px){main.hero h1{font-size:clamp(2rem,2.6vw,2.5rem)}}
 /* telas estreitas: preço embaixo da medida, para caber nas duas colunas */
 @media(max-width:460px),(min-width:861px) and (max-width:1000px){#promocao .pr-c .tl-t li{flex-direction:column;justify-content:center;gap:0;padding:6px 8px;line-height:1.3}#promocao .pr-c .tl-t b{font-size:1.2rem}}
 </style>
@@ -2069,11 +2090,11 @@ function piizuLead(extra){
       <div class="rise"><span class="pill"><i></i><span>Rio de Janeiro</span><svg class="pill-aviao" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><span>para todo o Brasil</span></span></div>
       <h1 class="fr rise d1">Tapetes e Capachos personalizados <em>com o seu logotipo, para o acesso ao seu condomínio, escola, comércio, escritório, igreja, hospital ou clínica.</em></h1>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t">Sob medida, produzidos na <b>Kapazi, a maior fábrica de Tapetes personalizados da América Latina</b>. Layout grátis e visita técnica.</p>
+        <p class="hd-t">Sob medida, produzidos na <b>Kapazi, a maior fábrica de Tapetes personalizados da América Latina</b>. Layout e visita técnica gratuita.</p>
       </div>
       <div class="hero-cta rise d2"><button type="button" class="b-lar" data-montar>Monte o seu próprio pedido</button><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Estou%20vindo%20da%20p%C3%A1gina%20de%20tapetes%20da%20pii-z%C3%BC%20Pisos%20e%20tenho%20interesse%20em%20um%20tapete." target="_blank" rel="noopener" class="b-lar cta-wa">Pedir orçamento no WhatsApp</a><a href="#promocao" class="hero-lk">Ver medidas e preços da promoção</a></div>
       <!-- aviso das outras linhas: leva ao quadro do fim da página -->
-      <a class="alem rise d2" href="#outros-produtos"><span><b>Somos muito além do tapete.</b> <em>Do elevador ao playground, da piscina ao jardim.</em> <u>Conheça as nossas soluções para pisos</u></span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5.500 12.500l6.500 6.500 6.500-6.500"/></svg></i></a>
+      <a class="alem rise d2" href="#outros-produtos"><span><b>Somos muito além do tapete.</b> <em>Do elevador ao playground, da piscina ao jardim.</em></span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5.500 12.500l6.500 6.500 6.500-6.500"/></svg></i><u>Clique aqui e conheça as nossas soluções para pisos</u></a>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
       <div class="selos-topo"><span><img src="assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem, Indústria Kapazi" width="400" height="432" loading="lazy"></span><span><img src="assets/img/marca/selo-garantia-12-meses-sem-fita.webp" alt="Selo 12 meses de garantia" width="400" height="348" loading="lazy"><sup>*</sup></span><span><img src="assets/img/marca/selo-producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="400" height="348" loading="lazy"></span><span><img src="assets/img/marca/selo-licenciado-cooperkap.webp" alt="Selo Distribuidor licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="400" height="432" loading="lazy"></span></div>
       <p class="selos-topo-n">*Waterkap Clássico e Tapete Antifadiga: 3 meses.</p>
@@ -2110,8 +2131,8 @@ function piizuLead(extra){
         <h2 class="fr">Projetos de contenção de sólidos e líquidos <em>para acessos de condomínios e empresas</em></h2>
         <p class="df-p"><b>Em dia de chuva, o acesso do condomínio é seguro?</b> Piso molhado traz aparência de sujo e risco de escorregões. A linha Dupla Função retém a sujeira e a água logo no acesso, e o hall permanece impecável.*</p>
         <ul class="df-l">
-          <li><b>Seu logotipo recebe cada visitante:</b> no Cleankap, em mais de 25 cores.</li>
-          <li><b>Alta absorção:</b> em dias de chuva, até 4 litros de água por m².</li>
+          <li><b>O modelo indicado no vídeo é o nosso Cleankap personalizável,</b> com mais de 25 cores e alto poder de absorção de líquidos.</li>
+          <li><b>Em dias de chuva:</b> absorve até 4 litros de água por m².</li>
           <li><b>Tempo de vida útil do Cleankap:</b> aproximadamente 6 anos.**</li>
         </ul>
         <div class="df-b"><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Estou%20vindo%20da%20p%C3%A1gina%20de%20tapetes%20da%20pii-z%C3%BC%20Pisos%20e%20tenho%20interesse%20em%20um%20tapete." target="_blank" rel="noopener" class="b-lar">Agendar visita técnica gratuita</a><span>Atendimento no Rio e Grande Rio, com um dos nossos consultores técnicos.</span></div>
@@ -2126,7 +2147,7 @@ function piizuLead(extra){
 <!-- ===== 03 PROMOÇÕES, lado a lado: Promoção de Verão e Tapete liso (#promocao e #tapete-liso são usados por anúncios e outras páginas) ===== -->
 <section id="promocao" aria-label="Promoções: Tapete com a sua marca e Tapete liso">
   <div class="wrap">
-    <h2 class="fr pr-h">Duas promoções para renovar os seus tapetes: <em>com o seu logotipo ou somente a cor</em></h2>
+    <h2 class="fr pr-h">Duas promoções para renovar os seus tapetes: <em>com o seu logotipo ou liso, sem logotipo</em></h2>
     <div class="pr-2">
       <article class="pr-c" id="promocao-verao">
         <div class="vr-p">
@@ -3364,6 +3385,9 @@ var TOPO = [
 var SO_TOPO = [
   {src:'assets/img/galeria/sel-141.webp', alt:'Tapete personalizado, Residencial La Défense'}
 ];
+/* 30/12, a pedido do cliente: no topo só as 7 primeiras de TOPO, para a pessoa seguir a página.
+   As outras continuam nos quadros dos modelos. Para voltar todas, trocar 7 por 999. */
+var TOPO_MAX = 7;
 /* lista pronta para o carrossel do topo (script no fim da página) */
 window.piizuTopo = (function(){
   function lugar(f){ var i = TOPO.indexOf(f.src.replace('assets/img/', '').replace('.webp', '')); return i < 0 ? TOPO.length : i; }
@@ -3371,7 +3395,7 @@ window.piizuTopo = (function(){
   var FORA_TOPO = ['assets/img/galeria/tratada-T01.webp'];
   var todas = SO_TOPO.slice();
   COMPARA.forEach(function(X){ X.modelos.forEach(function(M){ todas = todas.concat(M.fotos); }); });
-  return todas.filter(function(f){ return FORA_TOPO.indexOf(f.src) < 0; }).sort(function(a, b){ return lugar(a) - lugar(b); }).map(function(f){ return {s:f.src, a:f.alt}; });
+  return todas.filter(function(f){ return FORA_TOPO.indexOf(f.src) < 0; }).sort(function(a, b){ return lugar(a) - lugar(b); }).slice(0, TOPO_MAX).map(function(f){ return {s:f.src, a:f.alt}; });
 })();
 /* cartão: foto grande (abre as fotos do modelo), nome, um destaque e uma frase */
 var NOTA_VINIL = '<details class="vin-nota"><summary>Por que só trabalhamos com Vinil Gold e Vinil A/T?</summary><p>Oferecemos as duas linhas de maior resistência: <b class="nw">Vinil Gold</b>, médio tráfego, e <b class="nw">Vinil A/T</b>, alto tráfego, produzidos com matéria-prima virgem. Alguns fornecedores costumam oferecer a linha Vinil Silver, que só serve para tráfego leve. Custa menos, mas tem bem menos tempo de vida útil.</p></details>';
