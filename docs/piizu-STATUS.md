@@ -512,3 +512,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 31/12 09h04 — /arquivos-31-12/ (temporária, vídeos 4x5) retirada do ar.
 - 31/12 12h28 (publicado, aprovado pelo cliente) — /links/: botão verde no alto, "Fale com a gente agora / Conversa rápida pelo WhatsApp", com a mensagem "Olá! Vim pelo Instagram da pii-zü e quero conversar com vocês."
 - 31/12 12h40 (publicado a pedido do cliente) — /links/: nova ordem (Dupla Função, Verão, liso, grama, Playkap, áreas molhadas, vinílico, elevador, estrados, Linha Home), sem o botão do catálogo (a Linha Home já leva a ele); cores do liso, áreas molhadas e estrados trocadas para vizinhos não se parecerem.
+- 31/12 13h26 (publicado a pedido do cliente) — o cartão de estrados passa a se chamar "Lixeiras, containers, estrados e pallets" no quadro das outras linhas, nos rodapés, no /catalogo/ e em /links/. Endereço, foto e título da própria página iguais.
