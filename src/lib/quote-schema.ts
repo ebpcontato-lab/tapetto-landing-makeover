@@ -21,7 +21,7 @@ export const PRODUCTS = {
   'fita-demarcacao': 'Fita de demarcação',
   'capa-elevador': 'Capa de proteção para elevador de serviço',
   // Only on its own page (public/estrados-pallets-lixeiras), not in the NICHOS list.
-  'estrados-lixeiras': 'Estrados, pallets e lixeiras',
+  'estrados-lixeiras': 'Lixeiras, containers, estrados e pallets',
   // Only on public/linha-home.
   'linha-home': 'Linha Home Kapazi (Tapetes, Passadeiras e toalhas de mesa)',
   // Only on public/fitas-e-seguranca.
