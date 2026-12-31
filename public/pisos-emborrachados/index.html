@@ -980,8 +980,7 @@ footer.esc .ft-b{border-top:1px solid #55595e!important;padding-top:16px;margin:
 @media(max-width:999px){.rl{grid-template-columns:1fr 1fr;grid-auto-flow:row;gap:10px}.rl li:last-child:nth-child(odd){grid-column:1/-1}}
 /* só dos emborrachados */
 #dentro{background:#fff!important}#ficha{background:var(--bg2)}.fi tbody tr:nth-child(odd){background:#fff}
-.md-p{grid-template-columns:repeat(5,minmax(0,1fr))}.md-p img{aspect-ratio:3/2;border:1px solid rgba(31,24,19,.22)}
-@media(max-width:600px){.md-p{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.md-p{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.md-p img{aspect-ratio:2/1;object-fit:cover;border-radius:8px;border:1px solid rgba(31,24,19,.22)}.md-p span{font-size:1rem;font-weight:600}
 .cp{grid-template-columns:repeat(5,minmax(0,1fr))}.cp img{aspect-ratio:6/5}
 @media(max-width:999px){.cp{grid-template-columns:repeat(2,minmax(0,1fr))}.cp li:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}}
 .gr-selos{grid-template-columns:repeat(4,1fr)}
@@ -1134,7 +1133,7 @@ function piizuLead(extra){
       <li><a href="#moeda"><img src="img/moeda-36.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Moeda</b><span>Para academia, rampa e garagem</span><small>Relevo em círculos, 2 mm</small></a></li>
       <li><a href="#bus"><img src="img/bus-61-perto.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Bus</b><span>Para oficina, corredor e muito movimento</span><small>Relevo de piso de ônibus, 2 mm</small></a></li>
       <li><a href="#liso"><img src="img/liso-09.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Liso</b><span>Para oficina, bancada e indústria</span><small>Sem relevo, de 2 a 5 mm</small></a></li>
-      <li><a href="#colmeia"><img src="img/colmeia-89.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Colmeia</b><span>Para indústria, alimentação e laboratório</span><small>Relevo em hexágonos</small></a></li>
+      <li><a href="#colmeia"><img src="img/colmeia-87-perto.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Colmeia</b><span>Para indústria, alimentação e laboratório</span><small>Relevo em hexágonos</small></a></li>
       <li><a href="#terra"><img src="img/terra-78.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Terra</b><span>Para entrada de obra, galpão e oficina</span><small>Relevo alto de 7 mm, retém barro</small></a></li>
     </ul>
   </div>
@@ -1164,8 +1163,8 @@ function piizuLead(extra){
         <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Cor do piso Moeda</p>
         <div class="md-p" role="group" aria-label="Cor do piso Moeda">
-          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/moeda-preto.webp" aria-pressed="false"><img src="img/cores/moeda-preto-p.webp" alt="" width="240" height="160" loading="lazy"><span>Preto</span></button>
-          <button type="button" data-cor="Cinza" data-forma="em rolo" data-img="img/cores/moeda-cinza.webp" aria-pressed="false"><img src="img/cores/moeda-cinza-p.webp" alt="" width="240" height="160" loading="lazy"><span>Cinza</span></button>
+          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/moeda-preto.webp" aria-pressed="false"><img src="img/cores/moeda-preto-p.webp" alt="" width="600" height="300" loading="lazy"><span>Preto</span></button>
+          <button type="button" data-cor="Cinza" data-forma="em rolo" data-img="img/cores/moeda-cinza.webp" aria-pressed="false"><img src="img/cores/moeda-cinza-p.webp" alt="" width="600" height="300" loading="lazy"><span>Cinza</span></button>
         </div>
         <p class="md-x">Preto em rolo de 1,30 x 15 m ou de 2 x 10 m; cinza em rolo de 1,30 x 15 m. A partir de 3 metros lineares. A cor escolhida já vai escrita no seu pedido.</p>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20emborrachados%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Moeda.">Pedir orçamento: Moeda</a>
@@ -1197,8 +1196,8 @@ function piizuLead(extra){
         <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Cor do piso Bus</p>
         <div class="md-p" role="group" aria-label="Cor do piso Bus">
-          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/bus-preto.webp" aria-pressed="false"><img src="img/cores/bus-preto-p.webp" alt="" width="240" height="160" loading="lazy"><span>Preto</span></button>
-          <button type="button" data-cor="Cinza" data-forma="em rolo" data-img="img/cores/bus-cinza.webp" aria-pressed="false"><img src="img/cores/bus-cinza-p.webp" alt="" width="240" height="160" loading="lazy"><span>Cinza</span></button>
+          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/bus-preto.webp" aria-pressed="false"><img src="img/cores/bus-preto-p.webp" alt="" width="600" height="300" loading="lazy"><span>Preto</span></button>
+          <button type="button" data-cor="Cinza" data-forma="em rolo" data-img="img/cores/bus-cinza.webp" aria-pressed="false"><img src="img/cores/bus-cinza-p.webp" alt="" width="600" height="300" loading="lazy"><span>Cinza</span></button>
         </div>
         <p class="md-x">Preto em rolo de 1,30 x 15 m ou de 2 x 10 m; cinza em rolo de 1,30 x 15 m. A partir de 3 metros lineares. A cor escolhida já vai escrita no seu pedido.</p>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20emborrachados%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Bus.">Pedir orçamento: Bus</a>
@@ -1230,7 +1229,7 @@ function piizuLead(extra){
         <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Cor do piso Liso</p>
         <div class="md-p" role="group" aria-label="Cor do piso Liso">
-          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/liso-preto.webp" aria-pressed="false"><img src="img/cores/liso-preto-p.webp" alt="" width="240" height="160" loading="lazy"><span>Preto</span></button>
+          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/liso-preto.webp" aria-pressed="false"><img src="img/cores/liso-preto-p.webp" alt="" width="600" height="300" loading="lazy"><span>Preto</span></button>
         </div>
         <p class="md-x">De 2 mm em rolo de 1,30 x 15 m; de 3,5 mm e 5 mm em rolo de 1 x 10 m. A partir de 3 metros lineares.</p>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20emborrachados%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Liso.">Pedir orçamento: Liso</a>
@@ -1262,8 +1261,8 @@ function piizuLead(extra){
         <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Cor do piso Colmeia</p>
         <div class="md-p" role="group" aria-label="Cor do piso Colmeia">
-          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/colmeia-preto.webp" aria-pressed="false"><img src="img/cores/colmeia-preto-p.webp" alt="" width="240" height="160" loading="lazy"><span>Preto</span></button>
-          <button type="button" data-cor="Cinza" data-forma="em rolo" data-img="img/cores/colmeia-cinza.webp" aria-pressed="false"><img src="img/cores/colmeia-cinza-p.webp" alt="" width="240" height="160" loading="lazy"><span>Cinza</span></button>
+          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/colmeia-preto.webp" aria-pressed="false"><img src="img/cores/colmeia-preto-p.webp" alt="" width="600" height="300" loading="lazy"><span>Preto</span></button>
+          <button type="button" data-cor="Cinza" data-forma="em rolo" data-img="img/cores/colmeia-cinza.webp" aria-pressed="false"><img src="img/cores/colmeia-cinza-p.webp" alt="" width="600" height="300" loading="lazy"><span>Cinza</span></button>
         </div>
         <p class="md-x">Rolo de 1,20 x 15 m. A espessura e a metragem mínima vão confirmadas no seu orçamento. A cor escolhida já vai escrita no seu pedido.</p>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20emborrachados%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Colmeia.">Pedir orçamento: Colmeia</a>
@@ -1295,7 +1294,7 @@ function piizuLead(extra){
         <p class="cha2"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique na cor <em>e veja o piso de perto</em></span></p>
         <p class="md-c">Cor do piso Terra</p>
         <div class="md-p" role="group" aria-label="Cor do piso Terra">
-          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/terra-preto.webp" aria-pressed="false"><img src="img/cores/terra-preto-p.webp" alt="" width="240" height="160" loading="lazy"><span>Preto</span></button>
+          <button type="button" data-cor="Preto" data-forma="em rolo" data-img="img/cores/terra-preto.webp" aria-pressed="false"><img src="img/cores/terra-preto-p.webp" alt="" width="600" height="300" loading="lazy"><span>Preto</span></button>
         </div>
         <p class="md-x">Rolo de 1,30 x 10 m, com 65 kg. A metragem mínima vai confirmada no seu orçamento.</p>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20pisos%20emborrachados%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20do%20piso%20Terra.">Pedir orçamento: Terra</a>
@@ -1303,7 +1302,21 @@ function piizuLead(extra){
   </div>
 </section>
 
-<!-- ===== COLOCAÇÃO E FOTOS REAIS ===== -->
+<!-- ===== SÓ FOTOS REAIS: nunca dizer que a obra é nossa ===== -->
+<section id="reais" aria-label="Fotos reais">
+  <div class="wrap">
+    <h2 class="fr">Fotos reais <em>de instalações</em></h2>
+    <p class="cp-l">Oficina, academia, escola, rampas e escadas, em fotos tiradas por distribuidores depois da colocação.</p>
+    <div class="mc" data-fotos="reais" role="group" aria-roledescription="carrossel" aria-label="Fotos reais dos pisos emborrachados">
+      <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/moeda-19.webp" alt="Oficina com piso Moeda e máquinas de pneu" width="1200" height="1000" loading="lazy"></button>
+      <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+      <span class="mc-i">Foto real</span>
+      <span class="mc-m" hidden></span>
+      <span class="mc-n" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+<!-- ===== COLOCAÇÃO ===== -->
 <section id="dentro" aria-label="Como é a colocação">
   <div class="wrap">
     <div class="dt">
@@ -1318,20 +1331,6 @@ function piizuLead(extra){
           <li><b>Precisa de instalação?</b>Nós incluímos o orçamento da instalação junto com o do piso.</li>
         </ul>
       </div>
-    </div>
-  </div>
-</section>
-<!-- ===== SÓ FOTOS REAIS: nunca dizer que a obra é nossa ===== -->
-<section id="reais" aria-label="Fotos reais">
-  <div class="wrap">
-    <h2 class="fr">Fotos reais: <em>o piso no dia a dia</em></h2>
-    <p class="cp-l">Oficina, academia, escola, rampas e escadas com os emborrachados Kapazi.</p>
-    <div class="mc" data-fotos="reais" role="group" aria-roledescription="carrossel" aria-label="Fotos reais dos pisos emborrachados">
-      <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/moeda-19.webp" alt="Oficina com piso Moeda e máquinas de pneu" width="1200" height="1000" loading="lazy"></button>
-      <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
-      <span class="mc-i">Foto real</span>
-      <span class="mc-m" hidden></span>
-      <span class="mc-n" aria-live="polite"></span>
     </div>
   </div>
 </section>
@@ -1696,12 +1695,12 @@ var FOTOS_MODELOS = {
     {src:"img/moeda-25.webp", m:"Moeda", alt:"Rampa e patamar cinza, acesso com vidro (piso Moeda)", real:true},
     {src:"img/bus-51.webp", m:"Bus", alt:"Escada com piso Bus preto e frisos de alumínio, vista de cima", real:true},
     {src:"img/liso-03.webp", m:"Liso", alt:"Sala de treino com esteira e kettlebells (piso Liso)", real:true},
+    {src:"img/moeda-22.webp", m:"Moeda", alt:"Patamar e rampa com piso Moeda", real:true, fundo:true},
     {src:"img/bus-46.webp", m:"Bus", alt:"As duas rampas da escola (piso Bus)", real:true},
     {src:"img/moeda-27.webp", m:"Moeda", alt:"Rampa com corrimão de inox, entrada de prédio (piso Moeda)", real:true},
-    {src:"img/bus-55.webp", m:"Bus", alt:"Sala de bike com degraus (piso Bus)", real:true},
-    {src:"img/bus-47.webp", m:"Bus", alt:"Bus cinza de perto, na rampa (piso Bus)", real:true},
-    {src:"img/bus-53.webp", m:"Bus", alt:"Patamar preto com friso de alumínio (piso Bus)", real:true},
     {src:"img/bus-50.webp", m:"Bus", alt:"Degraus cinza de perto, com frisos (piso Bus)", real:true},
+    {src:"img/moeda-23.webp", m:"Moeda", alt:"Rampa vista de cima com piso Moeda preto", real:true, fundo:true},
+    {src:"img/bus-53.webp", m:"Bus", alt:"Patamar preto com friso de alumínio (piso Bus)", real:true},
     {src:"img/bus-45.webp", m:"Bus", alt:"Rampa de escola com piso Bus cinza e faixa amarela", real:true}
   ],
   "moeda": [
@@ -1709,58 +1708,37 @@ var FOTOS_MODELOS = {
     {src:"img/moeda-94.webp", m:"Moeda", alt:"Kettlebell sobre o piso em um galpão de treino (piso Moeda)", ilustra:true},
     {src:"img/moeda-37.webp", m:"Moeda", alt:"Cachorro sobre o piso em casa (piso Moeda)", ilustra:true},
     {src:"img/moeda-30.webp", m:"Moeda", alt:"Academia com piso emborrachado Moeda preto", ilustra:true},
-    {src:"img/moeda-21.webp", m:"Moeda", alt:"Rampa com corrimão e parede de tijolo (piso Moeda)", real:true},
-    {src:"img/moeda-29.webp", m:"Moeda", alt:"Academia com halteres e aparelhos (piso Moeda)", ilustra:true},
-    {src:"img/moeda-27.webp", m:"Moeda", alt:"Rampa com corrimão de inox, entrada de prédio (piso Moeda)", real:true},
     {src:"img/moeda-33.webp", m:"Moeda", alt:"Mulher treinando sobre o piso (piso Moeda)", ilustra:true},
-    {src:"img/moeda-25.webp", m:"Moeda", alt:"Rampa e patamar cinza, acesso com vidro (piso Moeda)", real:true},
-    {src:"img/moeda-34.webp", m:"Moeda", alt:"Corredor de garagem com carro ao fundo (piso Moeda)", ilustra:true},
-    {src:"img/moeda-23.webp", m:"Moeda", alt:"Rampa vista de cima com piso Moeda preto", ilustra:true},
+    {src:"img/moeda-29.webp", m:"Moeda", alt:"Academia com halteres e aparelhos (piso Moeda)", ilustra:true},
     {src:"img/moeda-36.webp", m:"Moeda", alt:"Botas de trabalho sobre o piso (piso Moeda)", ilustra:true},
-    {src:"img/moeda-22.webp", m:"Moeda", alt:"Patamar e rampa com piso Moeda", ilustra:true},
     {src:"img/moeda-31.webp", m:"Moeda", alt:"Relevo de perto, academia ao fundo (piso Moeda)", ilustra:true},
-    {src:"img/moeda-19.webp", m:"Moeda", alt:"Oficina com piso Moeda e máquinas de pneu", real:true},
-    {src:"img/moeda-35.webp", m:"Moeda", alt:"Aeroporto, com reflexo no piso (piso Moeda)", ilustra:true},
-    {src:"img/moeda-42.webp", m:"Moeda", alt:"Amostra cinza (piso Moeda)", real:true},
+    {src:"img/moeda-34.webp", m:"Moeda", alt:"Corredor de garagem com carro ao fundo (piso Moeda)", ilustra:true},
     {src:"img/moeda-38.webp", m:"Moeda", alt:"Rolo preto em fundo claro (piso Moeda)", ilustra:true},
+    {src:"img/moeda-35.webp", m:"Moeda", alt:"Aeroporto, com reflexo no piso (piso Moeda)", ilustra:true},
     {src:"img/moeda-43.webp", m:"Moeda", alt:"Textura cinza (piso Moeda)", ilustra:true},
     {src:"img/moeda-41.webp", m:"Moeda", alt:"Relevo bem de perto (piso Moeda)", ilustra:true}
   ],
   "bus": [
     {src:"img/bus-61.webp", m:"Bus", alt:"Corredor com botas de trabalho (piso Bus)", ilustra:true},
-    {src:"img/bus-44.webp", m:"Bus", alt:"Rampa de escola com piso Bus cinza", real:true},
     {src:"img/bus-64.webp", m:"Bus", alt:"Tênis pisando no relevo (piso Bus)", ilustra:true},
-    {src:"img/bus-49.webp", m:"Bus", alt:"Escadaria com piso Bus cinza e frisos de alumínio", real:true},
     {src:"img/bus-63.webp", m:"Bus", alt:"Halteres e anilhas sobre o piso (piso Bus)", ilustra:true},
-    {src:"img/bus-45.webp", m:"Bus", alt:"Rampa de escola com piso Bus cinza e faixa amarela", real:true},
     {src:"img/bus-60.webp", m:"Bus", alt:"Oficina com carrinho de ferramentas (piso Bus)", ilustra:true},
-    {src:"img/bus-52.webp", m:"Bus", alt:"Degraus pretos em curva (piso Bus)", real:true},
     {src:"img/bus-47.webp", m:"Bus", alt:"Bus cinza de perto, na rampa (piso Bus)", real:true},
     {src:"img/bus-65.webp", m:"Bus", alt:"Esteiras de academia (piso Bus)", ilustra:true},
-    {src:"img/bus-50.webp", m:"Bus", alt:"Degraus cinza de perto, com frisos (piso Bus)", real:true},
-    {src:"img/bus-51.webp", m:"Bus", alt:"Escada com piso Bus preto e frisos de alumínio, vista de cima", real:true},
-    {src:"img/bus-46.webp", m:"Bus", alt:"As duas rampas da escola (piso Bus)", real:true},
-    {src:"img/bus-53.webp", m:"Bus", alt:"Patamar preto com friso de alumínio (piso Bus)", real:true},
-    {src:"img/bus-68.webp", m:"Bus", alt:"Rolo cinza em fundo branco (piso Bus)", ilustra:true},
-    {src:"img/bus-55.webp", m:"Bus", alt:"Sala de bike com degraus (piso Bus)", real:true},
     {src:"img/bus-66.webp", m:"Bus", alt:"Rolo preto, de perto (piso Bus)", ilustra:true},
     {src:"img/bus-69.webp", m:"Bus", alt:"Piso dobrado, frente e verso (piso Bus)", real:true},
     {src:"img/bus-67.webp", m:"Bus", alt:"Rolo em fundo branco (piso Bus)", ilustra:true},
     {src:"img/bus-70.webp", m:"Bus", alt:"Relevo bem de perto (piso Bus)", ilustra:true},
-    {src:"img/bus-71.webp", m:"Bus", alt:"Relevo em perspectiva (piso Bus)", ilustra:true},
-    {src:"img/bus-48.webp", m:"Bus", alt:"Rampa cinza com jardim e roseira (piso Bus)", real:true}
+    {src:"img/bus-71.webp", m:"Bus", alt:"Relevo em perspectiva (piso Bus)", ilustra:true}
   ],
   "liso": [
     {src:"img/liso-10.webp", m:"Liso", alt:"Bancada com ferramentas (piso Liso)", ilustra:true},
     {src:"img/liso-13.webp", m:"Liso", alt:"Rolo aberto no chão da oficina (piso Liso)", ilustra:true},
-    {src:"img/liso-01.webp", m:"Liso", alt:"Academia com espelhos e anilhas (piso Liso)", real:true},
     {src:"img/liso-16.webp", m:"Liso", alt:"Folha dobrada, mostra a flexibilidade (piso Liso)", ilustra:true},
     {src:"img/liso-08.webp", m:"Liso", alt:"Bota e respingos de óleo na oficina (piso Liso)", ilustra:true},
-    {src:"img/liso-05.webp", m:"Liso", alt:"Amostras lado a lado: 3,5 mm e 5 mm (piso Liso)", real:true},
     {src:"img/liso-09.webp", m:"Liso", alt:"Bota pisando no piso da oficina (piso Liso)", ilustra:true},
     {src:"img/liso-07.webp", m:"Liso", alt:"Vestiário com armários (piso Liso)", ilustra:true},
     {src:"img/liso-12.webp", m:"Liso", alt:"Folha sobre bancada de madeira, com paquímetro (piso Liso)", ilustra:true},
-    {src:"img/liso-03.webp", m:"Liso", alt:"Sala de treino com esteira e kettlebells (piso Liso)", real:true},
     {src:"img/liso-11.webp", m:"Liso", alt:"Bancada de metal protegida (piso Liso)", ilustra:true},
     {src:"img/liso-06.webp", m:"Liso", alt:"As duas espessuras na mão, vistas pela borda (piso Liso)", real:true},
     {src:"img/liso-18.webp", m:"Liso", alt:"Canto do piso visto de cima (piso Liso)", ilustra:true},
@@ -1795,7 +1773,7 @@ document.querySelectorAll('.mc').forEach(function(q){
     i = (p + fotos.length) % fotos.length;
     if(im.getAttribute('src') !== fotos[i].src) im.src = fotos[i].src;
     im.alt = fotos[i].alt;
-    il.textContent = fotos[i].real ? 'Foto real' : 'Imagem ilustrativa'; mm.hidden = !fotos[i].m; mm.textContent = fotos[i].m || '';
+    il.textContent = fotos[i].fundo ? 'Foto real, fundo retocado' : fotos[i].real ? 'Foto real' : 'Imagem ilustrativa'; mm.hidden = !fotos[i].m; mm.textContent = fotos[i].m || '';
     n.textContent = (i + 1) + ' / ' + fotos.length; n.hidden = fotos.length < 2; naCor = null;
   }
   function passa(d){ vai(i + d); new Image().src = fotos[(i + d + fotos.length) % fotos.length].src; }
