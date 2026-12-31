@@ -31,7 +31,7 @@ describe('piizu personalized-only catalog', () => {
   it('offers in the page exactly the products the quote form accepts, with the same names', () => {
     const nichos = catalog('NICHOS') as unknown as Array<{ id: string; itens: Array<{ id: string; rotulo: string }> }>;
     const itens = nichos.flatMap((nicho) => nicho.itens);
-    expect(itens.map((item) => item.id).sort()).toEqual(Object.keys(PRODUCTS).filter((id) => !['estrados-lixeiras', 'linha-home'].includes(id)).sort());
+    expect(itens.map((item) => item.id).sort()).toEqual(Object.keys(PRODUCTS).filter((id) => !['estrados-lixeiras', 'linha-home', 'fitas-seguranca'].includes(id)).sort());
     for (const item of itens) expect(item.rotulo).toBe(PRODUCTS[item.id as keyof typeof PRODUCTS]);
   });
 
