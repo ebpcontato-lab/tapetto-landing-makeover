@@ -47,6 +47,15 @@ describe('Instagram links page', () => {
     }
   });
 
+  it('opens and closes the list with a WhatsApp button, each with its own message', () => {
+    const wa = hrefs.filter((h) => h.startsWith('https://wa.me/'));
+    expect(wa).toHaveLength(2);
+    expect(decodeURIComponent(wa[0])).toContain('Olá! Vim pelo Instagram da pii-zü e quero conversar com vocês.');
+    expect(decodeURIComponent(wa[1])).toContain('Olá! Vim pelo Instagram da pii-zü e quero um orçamento.');
+    expect(hrefs[0]).toBe(wa[0]);
+    expect(hrefs.at(-1)).toBe(wa[1]);
+  });
+
   it('only references images that exist', () => {
     for (const [, src] of html.matchAll(/<img src="([^"]+)"/g)) {
       const file = src.startsWith('/') ? `public${src}` : `public/links/${src}`;
