@@ -4,7 +4,7 @@ import { PRODUCTS, SOLUTIONS } from '../lib/quote-schema';
 
 const html = readFileSync('public/pisos-emborrachados/index.html', 'utf8');
 const visible = html.slice(html.indexOf('<body>'), html.indexOf('<script>', html.indexOf('<body>')));
-const MODELS = [['moeda', 'Moeda'], ['bus', 'Bus'], ['liso', 'Liso'], ['rubberkap', 'Rubberkap']];
+const MODELS = [['liso', 'Liso'], ['moeda', 'Moeda'], ['bus', 'Bus'], ['colmeia', 'Colmeia'], ['terra', 'Terra']];
 
 describe('Rubber flooring page', () => {
   it('carries the shared Google tag and Meta Pixel', () => {
@@ -14,8 +14,8 @@ describe('Rubber flooring page', () => {
   });
 
   it('saves quotes under products and segments the server accepts', () => {
-    const [, a, b] = html.match(/product:\(espaco === 'Rubberkap' \? '([\w-]+)' : '([\w-]+)'\)/)!;
-    for (const p of [a, b]) expect(Object.keys(PRODUCTS)).toContain(p);
+    const [, product] = html.match(/product:'([\w-]+)'/)!;
+    expect(Object.keys(PRODUCTS)).toContain(product);
     const map = html.match(/var SOLUCAO = \{([^}]+)\}/)![1];
     for (const [, id] of map.matchAll(/:'(\w+)'/g)) expect(Object.keys(SOLUTIONS)).toContain(id);
   });
@@ -25,6 +25,10 @@ describe('Rubber flooring page', () => {
       expect(html).toContain(`id="${id}" data-modelo="${name}"`);
       expect(html).toContain(`<option>${name}</option>`);
     }
+  });
+
+  it('leaves Rubberkap out: it gets a page of its own', () => {
+    expect(html).not.toMatch(/rubberkap/i);
   });
 
   it('shows no price', () => {
