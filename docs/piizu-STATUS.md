@@ -508,3 +508,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 31/12 01h01 (publicado a pedido do cliente) — /links/ (botões da bio): página no ar pela primeira vez, com um botão colorido e foto para cada linha com página, catálogo e WhatsApp geral. `?utm_source=facebook` troca a origem para Facebook.
 - 31/12 01h06 (temporário) — /arquivos-31-12/: vídeos do liso v7 e do Cleankap v19 e as capas, só para o notebook baixar e publicar nas redes. Sem link em nenhuma página. Remover depois da publicação.
 - 31/12 01h24 — /arquivos-31-12/ (temporária) retirada do ar: vídeos já publicados no Instagram e no Facebook.
+- 31/12 08h56 (temporário) — /arquivos-31-12/: versões 4x5 do liso v7 e do Cleankap v19, para o feed do Facebook. Sem link em nenhuma página. Remover depois da publicação.
