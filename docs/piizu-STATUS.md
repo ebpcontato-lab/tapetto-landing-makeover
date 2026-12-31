@@ -519,3 +519,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 31/12 14h07 (publicado a pedido do cliente) — quadro das outras linhas em duas filas no computador, em todas as páginas (com número ímpar, a fila de baixo fica no centro); selo verde "Produção Sustentável" em /pisos-areas-molhadas/, /linha-home/ e /fitas-e-seguranca/.
 - 31/12 (publicado a pedido do cliente) — /fitas-e-seguranca/: o piso tátil pode ser colado com cola de contato ou cola bicomponente para PVC.
 - 31/12 14h28 (publicado a pedido do cliente) — quadro das outras linhas, em todas as páginas: nome maior na cor da linha, frase curta, botão colorido "Conhecer ..." com seta e a frase "Cada linha tem a sua própria página"; no celular, dois cartões por fila.
+- 31/12 (publicado a pedido do cliente) — /fitas-e-seguranca/: carrossel de 8 fotos de chão real na primeira dobra (3 antiderrapante, 3 piso tátil, 2 demarcação), com o nome do produto na foto levando à parte dele na página.
