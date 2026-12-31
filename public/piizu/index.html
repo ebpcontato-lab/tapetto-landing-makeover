@@ -213,9 +213,9 @@ section{padding:58px 0}
 .cli{padding:30px 0 6px}
 .cli-t{text-align:center;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--tx2);margin-bottom:16px}
 .cli-mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.cli-tr{display:flex;align-items:center;gap:56px;width:max-content;will-change:transform}
-.cli-tr img{height:56px;width:auto;max-width:170px;object-fit:contain;border-radius:6px;filter:none;opacity:1;box-shadow:none}
-@media(max-width:860px){.cli-tr{gap:28px}.cli-tr img{height:46px}}
+.cli-tr{display:flex;align-items:center;gap:36px;width:max-content;will-change:transform}
+.cli-tr img{height:84px;width:auto;max-width:none;object-fit:contain;border-radius:6px;filter:none;opacity:1;box-shadow:none}
+@media(max-width:860px){.cli-tr{gap:20px}.cli-tr img{height:66px}}
 
 /* ============ zoom de fotos + setas ============ */
 .ph.zm{cursor:zoom-in}
@@ -1901,12 +1901,17 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
 }
 @media(max-width:860px){footer.esc .ft{flex-direction:column}footer.esc{padding-bottom:110px}}
 /* 30/12: Dupla Função na segunda dobra (vídeo do Cleankap à esquerda) e as duas promoções lado a lado */
-.alem{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px 10px;max-width:560px;margin:4px 0 8px;padding:8px 12px 8px 14px;border-left:3px solid var(--laranja);background:rgba(255,255,255,.55);border-radius:0 8px 8px 0;color:var(--tinta);font-size:.95rem;line-height:1.38;font-weight:400}
-.alem b{font-weight:600}.alem em{font-style:normal}.alem span{grid-column:1/-1;text-wrap:pretty}.alem u{text-underline-offset:3px;color:var(--lar2);font-weight:500}
-.alem i{width:30px;height:30px;border-radius:50%;background:var(--laranja);color:#fff;display:grid;place-items:center;animation:alem 2.6s ease-in-out infinite}
-.alem svg{width:18px;height:18px}.alem:hover{background:#fff}.alem:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
-@keyframes alem{0%,55%,100%{transform:none}70%{transform:translateY(4px)}82%{transform:translateY(-1px)}}
-@media(prefers-reduced-motion:reduce){.alem i{animation:none}}
+/* convite para as outras linhas: cápsula com a borda cobre, um brilho que dá a volta e a setinha que balança */
+@property --al{syntax:"<angle>";inherits:false;initial-value:0deg}
+.alem{display:grid;justify-items:center;gap:7px;width:fit-content;max-width:100%;margin:4px 0 8px;padding:10px 22px 11px;border:2px solid transparent;border-radius:999px;background:linear-gradient(#fffaf4,#fffaf4) padding-box,conic-gradient(from var(--al),#b8562c 0 62%,#ffcf9a 78%,#fff3df 84%,#ffcf9a 90%,#b8562c) border-box;box-shadow:0 6px 18px rgba(143,42,18,.14);color:var(--tinta);font-size:.95rem;line-height:1.38;font-weight:400;text-align:center;text-decoration:none;transition:box-shadow .25s,translate .25s}
+.alem.rise{animation:rs 1.05s cubic-bezier(.16,1,.3,1) .24s forwards,alem-luz 6s linear infinite}
+.alem b{font-weight:700;font-size:1.08em;color:var(--lar2)}.alem em{display:block;font-style:normal}.alem span{text-wrap:balance}
+.alem strong{display:flex;align-items:center;gap:9px;padding:4px 16px 4px 5px;border-radius:999px;background:#f8dfcd;color:var(--lar2);font-weight:600;text-align:left;line-height:1.25;transition:background .25s,color .25s}.alem u{text-decoration:none}
+.alem i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--laranja);color:#fff;display:grid;place-items:center;animation:alem 2.6s ease-in-out infinite}
+.alem svg{width:18px;height:18px}.alem:hover{translate:0 -2px;box-shadow:0 10px 26px rgba(143,42,18,.24)}.alem:hover strong{background:var(--lar2);color:#fff}.alem:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+@keyframes alem{0%,55%,100%{transform:none}70%{transform:translateY(3px)}82%{transform:translateY(-1px)}}
+@keyframes alem-luz{to{--al:360deg}}
+@media(prefers-reduced-motion:reduce){.alem.rise,.alem i{animation:none}.alem{transition:none}}
 #dupla-funcao{padding:clamp(24px,3vw,40px) 0 clamp(18px,2.4vw,30px)}
 .df{display:grid;grid-template-columns:minmax(0,430px) minmax(0,600px);gap:clamp(28px,4vw,56px);align-items:center;justify-content:center;margin-bottom:clamp(24px,3vw,36px)}
 .df-v{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#1F1813;box-shadow:0 10px 30px rgba(31,24,19,.22)}
@@ -1946,7 +1951,7 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
 #promocao .pv-c li b{font-weight:600;color:var(--tinta)}
 @supports not (grid-template-rows:subgrid){.pr-c{grid-template-rows:auto auto auto 1fr auto}}
 @media(max-width:860px){
-  .alem{margin:4px auto 8px;font-size:.95rem}.alem em{display:none}
+  .alem{margin:4px auto 8px;padding:10px 22px 12px;font-size:.95rem}.alem em{display:none}
   .df{grid-template-columns:minmax(0,460px);gap:16px}
   .df-t{display:contents}.df-t h2{order:-1;text-align:center;font-size:clamp(1.55rem,6.6vw,2rem)}.df-t>*{min-width:0}.df-p,.df-l,.df-n{margin:0}
   .df-b .b-lar{width:100%}.df-b span{text-align:center}
@@ -1982,7 +1987,7 @@ footer.esc .ft-b{border-top:1px solid #55595e;padding-top:16px;margin:0;font-siz
 @media(min-width:861px) and (max-height:800px){
   main.hero .hero-g>div:first-child{padding-top:10px}
   main.hero .hero-dif2{margin-top:10px}main.hero .hero-cta{margin-top:14px;row-gap:8px}
-  main.hero .alem{margin-top:0;padding-block:6px;row-gap:3px;font-size:.9rem;line-height:1.3}main.hero .alem i{width:26px;height:26px}
+  main.hero .alem{margin-top:0;padding-block:6px 7px;row-gap:4px;font-size:.88rem;line-height:1.3}main.hero .alem i{width:26px;height:26px}main.hero .alem strong{padding-block:3px}
   main.hero .hero-prova{margin-top:6px}
 }
 @media(min-width:1200px) and (max-height:800px){main.hero h1{font-size:clamp(2rem,2.6vw,2.5rem)}}
@@ -2101,7 +2106,7 @@ function piizuLead(extra){
       </div>
       <div class="hero-cta rise d2"><button type="button" class="b-lar" data-montar>Monte o seu próprio pedido</button><a href="https://wa.me/5521998146495?text=Ol%C3%A1%21%20Estou%20vindo%20da%20p%C3%A1gina%20de%20tapetes%20da%20pii-z%C3%BC%20Pisos%20e%20tenho%20interesse%20em%20um%20tapete." target="_blank" rel="noopener" class="b-lar cta-wa">Pedir orçamento no WhatsApp</a><a href="#promocao" class="hero-lk">Ver medidas e preços da promoção</a></div>
       <!-- aviso das outras linhas: leva ao quadro do fim da página -->
-      <a class="alem rise d2" href="#outros-produtos"><span><b>Somos muito além do tapete.</b> <em>Do elevador ao playground, da piscina ao jardim.</em></span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5.500 12.500l6.500 6.500 6.500-6.500"/></svg></i><u>Clique aqui e conheça as nossas soluções para pisos</u></a>
+      <a class="alem rise d2" href="#outros-produtos"><span><b>Somos muito além do tapete.</b> <em>Do elevador ao playground, da piscina ao jardim.</em></span><strong><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5.500 12.500l6.500 6.500 6.500-6.500"/></svg></i><u>Clique aqui e conheça as nossas soluções para pisos</u></strong></a>
       <p class="hero-prova rise d2"><span class="str" aria-hidden="true">★★★★★</span> <b>Kapazi</b>, mais bem avaliada no <b>ReclameAqui</b> e <b>Google</b>.</p>
       <div class="selos-topo"><span><img src="assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem, Indústria Kapazi" width="400" height="432" loading="lazy"></span><span><img src="assets/img/marca/selo-garantia-12-meses-sem-fita.webp" alt="Selo 12 meses de garantia" width="400" height="348" loading="lazy"><sup>*</sup></span><span><img src="assets/img/marca/selo-producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="400" height="348" loading="lazy"></span><span><img src="assets/img/marca/selo-licenciado-cooperkap.webp" alt="Selo Distribuidor licenciado Cooperkap RJ, CNPJ 50.639.581/0001-84" width="400" height="432" loading="lazy"></span></div>
       <p class="selos-topo-n">*Waterkap Clássico e Tapete Antifadiga: 3 meses.</p>
@@ -3108,20 +3113,20 @@ matRender();
 
 /* clientes — logos genéricos de teste: troque src e alt pelos logos reais */
 var CLIENTES = [
-  {src:'assets/img/clientes/cliente-art-pao.webp', alt:'Art-Pão Confeitaria'},
-  {src:'assets/img/clientes/cliente-balbinos.webp', alt:"Balbino's Delícia de Costela"},
-  {src:'assets/img/clientes/cliente-rede-jb.webp', alt:'Rede JB'},
-  {src:'assets/img/clientes/cliente-maravista.webp', alt:'Supermercado Maravista'},
-  {src:'assets/img/clientes/cliente-papizzo.webp', alt:'Papizzo'},
-  {src:'assets/img/clientes/cliente-vadico.webp', alt:'Vadico Veículos'},
-  {src:'assets/img/clientes/cliente-atos.webp', alt:'Atos Brazilian Jiu-Jitsu Freguesia'},
-  {src:'assets/img/clientes/cliente-hummm-pizzas-preto.webp', alt:'Hummm! Pizzas'},
-  {src:'assets/img/clientes/cliente-brazza-rei.webp', alt:'Brazza Rei'},
-  {src:'assets/img/clientes/cliente-colegio-niteroi.webp', alt:'Colégio Niterói'},
-  {src:'assets/img/clientes/cliente-boomway.webp', alt:'BoomWay fast market'},
-  {src:'assets/img/clientes/cliente-lavish-concept.webp', alt:'Lavish Concept'},
-  {src:'assets/img/clientes/cliente-casafruti.webp', alt:'CasaFruti'},
-  {src:'assets/img/clientes/cliente-cabeludo.webp', alt:'Cabeludo Embalagens'},
+  {src:'assets/img/clientes/cliente-art-pao-2.webp', alt:'Art-Pão Confeitaria'},
+  {src:'assets/img/clientes/cliente-balbinos-2.webp', alt:"Balbino's Delícia de Costela"},
+  {src:'assets/img/clientes/cliente-rede-jb-2.webp', alt:'Rede JB'},
+  {src:'assets/img/clientes/cliente-maravista-2.webp', alt:'Supermercado Maravista'},
+  {src:'assets/img/clientes/cliente-papizzo-2.webp', alt:'Papizzo'},
+  {src:'assets/img/clientes/cliente-vadico-2.webp', alt:'Vadico Veículos'},
+  {src:'assets/img/clientes/cliente-atos-2.webp', alt:'Atos Brazilian Jiu-Jitsu Freguesia'},
+  {src:'assets/img/clientes/cliente-hummm-pizzas-preto-2.webp', alt:'Hummm! Pizzas'},
+  {src:'assets/img/clientes/cliente-brazza-rei-2.webp', alt:'Brazza Rei'},
+  {src:'assets/img/clientes/cliente-colegio-niteroi-2.webp', alt:'Colégio Niterói'},
+  {src:'assets/img/clientes/cliente-boomway-2.webp', alt:'BoomWay fast market'},
+  {src:'assets/img/clientes/cliente-lavish-concept-2.webp', alt:'Lavish Concept'},
+  {src:'assets/img/clientes/cliente-casafruti-2.webp', alt:'CasaFruti'},
+  {src:'assets/img/clientes/cliente-cabeludo-2.webp', alt:'Cabeludo Embalagens'},
 ];
 /* faixa de clientes: corre sempre (computador e celular), sem buracos mesmo com poucas logos */
 var cliT = document.getElementById('cliT');
@@ -3375,34 +3380,35 @@ var COMPARA = [
    ========================================================= */
 var TOPO = [
   'galeria/cli-dentaluni', 'galeria/cli-t-car-imports', 'galeria/loja-bhs-passarela', 'galeria/cli-condominio-royal', 'galeria/portfolio-153',
-  'galeria/tratada-T04', 'galeria/cli-dalpet', 'galeria/tratada-F103', 'galeria/tratada-F022', 'galeria/cli-hummm-pizzas',
-  'conectado/conectado-mercado-catracas', 'galeria/tratada-T13', 'galeria/tratada-F010',
-  'galeria/sel-134', 'galeria/sel-76', 'galeria/duo-elevador',
-  'galeria/sel-141', 'galeria/elite-marrom-entrada', 'galeria/portfolio-162', 'galeria/sel-58',
-  'galeria/tratada-F100', 'galeria/cli-cabeludo-embalagens', 'galeria/sel-73', 'galeria/sel-135', 'galeria/sel-188',
-  'galeria/tratada-T03', 'conectado/conectado-mercado-caixa-eletronico', 'galeria/cli-otica-aura', 'galeria/sel-183', 'galeria/sel-46',
-  'galeria/tratada-F111', 'galeria/sel-202', 'galeria/tratada-F030', 'galeria/tratada-F059', 'galeria/sel-63',
-  'galeria/cli-conquista-supermercados', 'galeria/duo-entrada-predio', 'galeria/sel-179', 'galeria/sel-207', 'galeria/sel-136',
-  'galeria/sel-28', 'galeria/sel-215', 'galeria/cli-casa-prata', 'galeria/cli-boomway', 'antifadiga/antifadiga-fabrica', 'galeria/sel-68',
-  'galeria/sel-192', 'galeria/portfolio-170', 'galeria/sel-137', 'galeria/sel-31', 'galeria/sel-151',
-  'galeria/sel-66', 'galeria/tratada-F128', 'galeria/sel-35', 'galeria/sel-193', 'conectado/conectado-hall-porcelanato',
+  'galeria/cli-dalpet', 'galeria/sel-134', 'galeria/cli-hummm-pizzas', 'galeria/sel-58', 'galeria/portfolio-162',
+  'galeria/cli-conquista-supermercados', 'galeria/tratada-T13', 'galeria/sel-63', 'galeria/cli-cabeludo-embalagens', 'galeria/tratada-F059',
+  'galeria/sel-135', 'galeria/tratada-F100', 'galeria/sel-68', 'galeria/cli-casa-prata', 'galeria/sel-28',
+  'galeria/sel-136', 'galeria/sel-51', 'galeria/sel-143', 'galeria/sel-179', 'galeria/tratada-F022',
+  'galeria/sel-71', 'galeria/sel-145', 'galeria/sel-73', 'galeria/sel-66', 'galeria/sel-147',
+  'galeria/sel-206', 'conectado/conectado-mercado-catracas',
+  /* daqui para baixo, fora do topo (escolha do cliente em 30/12) */
+  'galeria/tratada-T04', 'galeria/tratada-F103', 'galeria/tratada-F010', 'galeria/sel-76', 'galeria/duo-elevador',
+  'galeria/sel-141', 'galeria/elite-marrom-entrada', 'galeria/sel-188', 'galeria/tratada-T03', 'conectado/conectado-mercado-caixa-eletronico',
+  'galeria/cli-otica-aura', 'galeria/sel-183', 'galeria/sel-46', 'galeria/tratada-F111', 'galeria/sel-202',
+  'galeria/tratada-F030', 'galeria/duo-entrada-predio', 'galeria/sel-207', 'galeria/sel-215', 'galeria/cli-boomway',
+  'antifadiga/antifadiga-fabrica', 'galeria/sel-192', 'galeria/portfolio-170', 'galeria/sel-137', 'galeria/sel-31',
+  'galeria/sel-151', 'galeria/tratada-F128', 'galeria/sel-35', 'galeria/sel-193', 'conectado/conectado-hall-porcelanato',
   'galeria/sel-70', 'galeria/fibra-coco-mg-brasil-recorte', 'galeria/sel-146', 'galeria/sel-138', 'galeria/sel-184',
-  'galeria/sel-71', 'galeria/sel-186', 'galeria/duo-entrada-loja', 'conectado/conectado-passadeira-emporio', 'galeria/cli-rosan',
-  'galeria/elite-grafite-auditorio', 'galeria/sel-51', 'galeria/sel-145', 'conectado/conectado-porta-vidro', 'galeria/sel-72',
-  'galeria/sel-139', 'galeria/sel-204', 'galeria/sel-147', 'galeria/sel-47', 'antifadiga/antifadiga-industria',
-  'galeria/sel-9', 'galeria/sel-143', 'galeria/sel-189', 'antifadiga/antifadiga-mecanica', 'antifadiga/antifadiga-recepcao',
+  'galeria/sel-186', 'galeria/duo-entrada-loja', 'conectado/conectado-passadeira-emporio', 'galeria/cli-rosan', 'galeria/elite-grafite-auditorio',
+  'conectado/conectado-porta-vidro', 'galeria/sel-72', 'galeria/sel-139', 'galeria/sel-204', 'galeria/sel-47',
+  'antifadiga/antifadiga-industria', 'galeria/sel-9', 'galeria/sel-189', 'antifadiga/antifadiga-mecanica', 'antifadiga/antifadiga-recepcao',
   'galeria/sel-14', 'galeria/sel-59', 'galeria/sel-60', 'galeria/sel-11', 'galeria/sel-12',
-  'galeria/sel-54', 'galeria/sel-140', 'galeria/sel-206',
-  'galeria/sel-148', 'conectado/conectado-detalhe-etiqueta', 'conectado/conectado-perfil-aluminio', 'conectado/conectado-textura', 'conectado/conectado-enrolado',
-  'galeria/sel-149', 'galeria/sel-150', 'galeria/waterkap-passadeira-grafite', 'galeria/sel-191', 'galeria/sel-190'
+  'galeria/sel-54', 'galeria/sel-140', 'galeria/sel-148', 'conectado/conectado-detalhe-etiqueta', 'conectado/conectado-perfil-aluminio',
+  'conectado/conectado-textura', 'conectado/conectado-enrolado', 'galeria/sel-149', 'galeria/sel-150', 'galeria/waterkap-passadeira-grafite',
+  'galeria/sel-191', 'galeria/sel-190'
 ];
 /* fotos com o modelo ainda não confirmado: só no topo, sem nome de modelo; confirmado, passar para COMPARA */
 var SO_TOPO = [
   {src:'assets/img/galeria/sel-141.webp', alt:'Tapete personalizado, Residencial La Défense'}
 ];
-/* 30/12, a pedido do cliente: no topo só as 7 primeiras de TOPO, para a pessoa seguir a página.
-   As outras continuam nos quadros dos modelos. Para voltar todas, trocar 7 por 999. */
-var TOPO_MAX = 7;
+/* 30/12, a pedido do cliente: no topo só as 32 primeiras de TOPO, as escolhidas por ele em duas rodadas.
+   As outras continuam nos quadros dos modelos. Para voltar todas, trocar 32 por 999. */
+var TOPO_MAX = 32;
 /* lista pronta para o carrossel do topo (script no fim da página) */
 window.piizuTopo = (function(){
   function lugar(f){ var i = TOPO.indexOf(f.src.replace('assets/img/', '').replace('.webp', '')); return i < 0 ? TOPO.length : i; }
