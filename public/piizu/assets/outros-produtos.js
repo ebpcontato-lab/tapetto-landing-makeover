@@ -17,7 +17,7 @@ var PRODUTOS = [
   {id:'linha-home', url:'/linha-home/',   foto:'catalogo', alt:'Capacho colorido na porta de uma casa', nome:'Linha Home Kapazi', texto:'Tapetes, Passadeiras e toalhas de mesa para a sua casa.', botao:'Conheça a Linha Home'},
   {id:'playkap', url:'/playkap/',         foto:'playkap-v3', alt:'Amarelinha colorida de mãos e pés no piso Playkap verde', nome:'Piso modular Playkap Kapazi',        texto:'Para playgrounds, áreas kids e pátios de escolas e condomínios.', botao:'Conheça o Playkap'},
   {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada-v2', alt:'Piso vazado cinza no entorno de uma piscina', nome:'Pisos para piscinas, saunas e demais áreas molhadas', texto:'Para entorno de piscina, vestiário, sauna e banheiro.', botao:'Conheça os pisos'},
-  {id:'estrados-lixeiras', url:'/estrados-pallets-lixeiras/', foto:'estrados-lixeiras', alt:'Lixeiras com pedal em amarelo, azul, vermelho e verde', nome:'Estrados, pallets e lixeiras', texto:'Para condomínios, comércios, cozinhas e depósitos.', botao:'Conheça a linha'}
+  {id:'estrados-lixeiras', url:'/estrados-pallets-lixeiras/', foto:'estrados-lixeiras', alt:'Lixeiras com pedal em amarelo, azul, vermelho e verde', nome:'Lixeiras, containers, estrados e pallets', texto:'Para condomínios, comércios, cozinhas e depósitos.', botao:'Conheça a linha'}
 ];
 var q = document.getElementById('outros-produtos');
 if(!q) return;
