@@ -21,6 +21,16 @@ var PRODUTOS = [
 ];
 var q = document.getElementById('outros-produtos');
 if(!q) return;
+/* opcional, por página: data-ordem="id,id" põe esses primeiro, nessa ordem (os outros seguem
+   depois); data-fotos="id:nome:descrição" troca a foto de um produto só naquela página */
+var ordem = (q.getAttribute('data-ordem') || '').split(',').filter(Boolean);
+if(ordem.length){
+  var pos = function(p){ var i = ordem.indexOf(p.id); return i < 0 ? ordem.length + PRODUTOS.indexOf(p) : i; };
+  PRODUTOS = PRODUTOS.map(function(p){ return [pos(p), p]; }).sort(function(a, b){ return a[0] - b[0]; }).map(function(x){ return x[1]; });
+}
+(q.getAttribute('data-fotos') || '').split(',').forEach(function(x){
+  x = x.split(':'); PRODUTOS.forEach(function(p){ if(p.id === x[0]){ p.foto = x[1]; p.alt = x[2] || p.alt; } });
+});
 /* quem veio do Instagram continua com a mensagem própria do WhatsApp na página seguinte */
 var insta = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
 q.setAttribute('aria-label', 'Nossas outras linhas de atuação');
