@@ -116,8 +116,8 @@ footer .fi{flex:1 0 100%;border-top:1px solid #55595e;padding-top:18px;font-size
 /* ===== só das fitas ===== */
 .nw{white-space:nowrap}.lz{position:absolute;left:12px;top:12px;max-width:calc(100% - 120px);background:rgba(0,0,0,.72);color:#fff;border-radius:20px;padding:3px 13px;font-size:15px;line-height:1.35}.lz[hidden]{display:none}
 .lg{display:flex;align-items:center;gap:14px}.lg .kz,.lg .sl{height:44px;width:auto;padding-left:14px;border-left:1px solid #d8d8dc;box-sizing:content-box}
-#topo{background:#E9EAEE}#topo .tr img{aspect-ratio:4/3}#topo .lz{top:auto;bottom:12px;max-width:calc(100% - 24px)}
-.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}.gr button{border:2px solid var(--c);background:#fff;color:#1F1813;border-radius:12px;padding:10px 6px;min-height:46px;font-size:17px;font-weight:600;line-height:1.2}.gr [aria-pressed=true]{background:var(--c);color:var(--t)}.gr button:focus-visible{outline:3px solid #1F1813;outline-offset:2px}
+#topo{background:#E9EAEE}#topo .tr img{aspect-ratio:4/3}
+.ls.um{grid-template-columns:minmax(0,1fr)}.ls.um button{min-height:0;flex-direction:row;align-items:baseline;justify-content:space-between;gap:10px}.ls.um span{margin:0}
 .np{position:absolute;left:12px;top:12px;max-width:calc(100% - 100px);background:var(--c);color:var(--t);border-radius:20px;padding:6px 16px;font-size:17px;font-weight:600;line-height:1.35;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.3)}.np:after{content:" ↓"}.np:hover{text-decoration:underline}
 #topo .w{gap:44px;padding-block:34px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}h1{font-size:clamp(2.1rem,4.2vw,3.5rem)}#topo p{max-width:42ch}
 .sel{display:flex;gap:18px;margin-top:24px}.sel img{width:92px;height:auto}
@@ -139,7 +139,7 @@ form{color:#1F1813;border:0}
 .dv summary{cursor:pointer;list-style:none;padding:14px 34px 14px 0;font-weight:600;position:relative}.dv summary::-webkit-details-marker{display:none}
 .dv summary:after{content:"+";position:absolute;right:6px;top:8px;font-size:1.5rem;font-weight:400}.dv [open] summary:after{content:"–"}
 #orcamento .dv p{margin:0 0 16px;font-size:1rem;max-width:none}
-@media(max-width:860px){.gr{gap:6px;grid-template-columns:1.35fr 1.15fr .95fr}.gr button{font-size:15px;padding:9px 2px}#topo .lz{max-width:calc(100% - 140px);bottom:20px}.lg{gap:9px}.lg img,.lg .kz,.lg .sl{height:32px}.lg .kz,.lg .sl{padding-left:9px}header .w{gap:8px}header .bt{padding:8px 12px;font-size:14px}
+@media(max-width:860px){.lg{gap:9px}.lg img,.lg .kz,.lg .sl{height:32px}.lg .kz,.lg .sl{padding-left:9px}header .w{gap:8px}header .bt{padding:8px 12px;font-size:14px}
 #topo .w{gap:22px;padding-block:24px;grid-template-columns:minmax(0,1fr)}.sel{margin-top:18px}.sel img{width:78px}nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav a{font-size:16px}nav a:last-child{grid-column:auto}
 .am:not(.tres) button{padding:5px 5px 9px}.am.tres{max-width:none}.am b{font-size:15px}.am.quatro{grid-template-columns:repeat(2,minmax(0,1fr))}.quatro img{aspect-ratio:5/2;object-fit:cover}#lugares{padding:40px 0}#lugares dl>div{grid-template-columns:minmax(0,1fr)}#orcamento .w{grid-template-columns:minmax(0,1fr);gap:36px}}
 </style>
@@ -221,40 +221,17 @@ function piizuLead(extra){
 <main>
 <div id="topo"><div class="w"><div><h1>Segurança e sinalização para o seu piso</h1><p>Fitas antiderrapantes, fitas de demarcação e placas sinalizadoras de piso tátil Kapazi para condomínios, empresas, comércios, escolas, hospitais, clínicas e hotéis.</p><div class="ac"><a class="bt" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20fitas%20e%20seguran%C3%A7a%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .2-3.2-.7-2.7-1.1-4.400-3.900-4.500-4.100-.1-.2-1.100-1.400-1.100-2.700s.7-1.900.9-2.200c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.900c.1.2.1.3 0 .5l-.6.8c-.1.2-.3.3-.1.6.2.3.7 1.200 1.500 1.900 1 .9 1.900 1.200 2.200 1.300.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.800.9c.3.1.5.2.5.3.1.1.1.7-.3 1.300z"/></svg>Pedir orçamento no WhatsApp</a></div>
 <div class="sel"><img src="/piizu/assets/img/marca/selo-origem-kapazi.webp" alt="Selo Garantia de Origem Indústria Kapazi" width="600" height="648"><img src="/piizu/assets/img/marca/selo-producao-sustentavel-sem-fita.webp" alt="Selo Produção Sustentável Kapazi" width="400" height="348"><img src="/piizu/assets/img/marca/selo-licenciado-cooperkap.webp" alt="Selo Distribuidor Licenciado Cooperkap RJ" width="600" height="648"></div></div>
-<div class="fu"><div class="gr" role="group" aria-label="Fotos dos produtos em uso"><button type="button" aria-pressed="true" data-s="antiderrapante" style="--c:#22262A;--t:#fff">Antiderrapante</button><button type="button" aria-pressed="false" data-s="demarcacao" style="--c:#FFC20E;--t:#1F1813">Demarcação</button><button type="button" aria-pressed="false" data-s="piso-tatil" style="--c:#1557A8;--t:#fff">Piso tátil</button></div>
 <div class="cr" role="group" aria-label="Fotos dos produtos em uso"><div class="tr" tabindex="0">
 <img src="img/antiderrapante-granito-preta.webp" alt="Escadaria de granito com faixas antiderrapantes pretas" data-s="antiderrapante" width="1000" height="1000" fetchpriority="high">
-<img src="img/antiderrapante-escadaria-preta.webp" alt="Escadaria externa clara com fita antiderrapante preta em todos os degraus" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-predio-preta.webp" alt="Escada de prédio com fita antiderrapante preta na borda dos degraus" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-madeira-preta.webp" alt="Escada com degraus de madeira clara e faixas antiderrapantes pretas" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-escada-preta.webp" alt="Escada de mármore claro com fita antiderrapante preta nos degraus" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-degrau-preta.webp" alt="Degrau de mármore com fita antiderrapante preta, de perto" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-rampa-preta.webp" alt="Rampa de acesso com faixas antiderrapantes pretas" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
 <img src="img/antiderrapante-piscina-preta.webp" alt="Piso em volta da piscina com faixas antiderrapantes pretas" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-patio-preta.webp" alt="Piso externo com faixas antiderrapantes pretas em desenho" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-desenho-preta.webp" alt="Faixas antiderrapantes pretas acompanhando a curva do piso externo" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-sapato-preta.webp" alt="Sapato sobre faixas antiderrapantes pretas, de perto" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-madeira-transparente.webp" alt="Escada de madeira com fita antiderrapante transparente nos degraus" data-s="antiderrapante" data-l="Fita transparente: combina com a madeira" width="1000" height="1000" loading="lazy">
-<img src="img/antiderrapante-escada-zebrada.webp" alt="Escada com fita antiderrapante zebrada na borda dos degraus" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-escadaria-preta.webp" alt="Escadaria externa clara com fita antiderrapante preta em todos os degraus" data-s="antiderrapante" width="1000" height="1000" loading="lazy">
 <img src="img/demarcacao-fila-azul.webp" alt="Fita azul no piso marcando a fila dos caixas eletrônicos" data-s="demarcacao" width="1000" height="1000" loading="lazy">
 <img src="img/demarcacao-corredor-amarela.webp" alt="Fita amarela no piso de um corredor movimentado" data-s="demarcacao" width="1000" height="1000" loading="lazy">
-<img src="img/demarcacao-fila-amarela.webp" alt="Fita amarela em ângulo organizando uma fila de pessoas" data-s="demarcacao" width="1000" height="1000" loading="lazy">
-<img src="img/demarcacao-escola-vermelha.webp" alt="Fita vermelha no piso orientando a fila de alunos na escola" data-s="demarcacao" width="1000" height="1000" loading="lazy">
 <img src="img/demarcacao-malas-vermelha.webp" alt="Pessoa com malas ao lado de fita de demarcação vermelha no piso" data-s="demarcacao" width="1000" height="1000" loading="lazy">
-<img src="img/demarcacao-fila-verde.webp" alt="Fila de passageiros organizada por uma faixa verde no piso" data-s="demarcacao" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
-<img src="img/demarcacao-galpao-zebrada.webp" alt="Galpão com áreas marcadas no piso com fita zebrada em amarelo e preto" data-s="demarcacao" width="1000" height="1000" loading="lazy">
 <img src="img/tatil-metro.webp" alt="Piso tátil alerta amarelo na plataforma do metrô" data-s="piso-tatil" width="1000" height="1000" loading="lazy">
 <img src="img/tatil-cruzamento.webp" alt="Cruzamento de piso tátil amarelo sobre granito" data-s="piso-tatil" width="1000" height="1000" loading="lazy">
-<img src="img/tatil-caminho.webp" alt="Caminho de piso tátil amarelo com placas de alerta e direcionais" data-s="piso-tatil" width="1000" height="1000" loading="lazy">
 <img src="img/tatil-mala.webp" alt="Faixa de piso tátil amarelo no piso, ao lado de uma mala" data-s="piso-tatil" width="1000" height="1000" loading="lazy">
-<img src="img/tatil-escola.webp" alt="Rampa de escola com piso tátil alerta amarelo no início e no fim" data-s="piso-tatil" width="1000" height="1000" loading="lazy">
-<img src="img/tatil-elevadores.webp" alt="Pessoa com bengala seguindo o piso tátil amarelo no hall dos elevadores" data-s="piso-tatil" width="1000" height="1000" loading="lazy">
-<img src="img/tatil-pe-da-escada.webp" alt="Pé de escada com piso tátil alerta e direcional amarelo" data-s="piso-tatil" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
-<img src="img/tatil-estacao-azul.webp" alt="Estação com piso tátil direcional azul e alerta amarelo" data-s="piso-tatil" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
-<img src="img/tatil-hall-azul.webp" alt="Hall amplo com piso tátil direcional azul e alerta amarelo" data-s="piso-tatil" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
-<img src="img/tatil-topo-azul.webp" alt="Topo de escada com piso tátil alerta azul" data-s="piso-tatil" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
-<img src="img/tatil-topo-preto.webp" alt="Topo de escada com piso tátil alerta preto" data-s="piso-tatil" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
-</div><button type="button" class="st e" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="st d" aria-label="Próxima foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button><span class="ct">1 de 13</span><a class="np" href="#antiderrapante" style="--c:#22262A;--t:#fff">Fita antiderrapante</a><span class="lz" hidden></span></div></div></div></div>
+</div><button type="button" class="st e" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="st d" aria-label="Próxima foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button><span class="ct">1 de 9</span><a class="np" href="#antiderrapante" style="--c:#22262A;--t:#fff">Fita antiderrapante</a></div></div></div>
 <nav aria-label="Produtos">
 <a href="#antiderrapante" style="--c:#22262A;--t:#fff">Fita antiderrapante</a>
 <a href="#demarcacao" style="--c:#FFC20E;--t:#1F1813">Fita de demarcação</a>
@@ -321,6 +298,37 @@ function piizuLead(extra){
 <button type="button" aria-pressed="true" data-foto="0" data-p="tapete Firekap para área de extintor"><b>Firekap</b><span>1&nbsp;x&nbsp;1&nbsp;m. Centro vermelho de 70&nbsp;cm e contorno amarelo de 15&nbsp;cm</span></button>
 </div>
 <p class="nt">Em PVC, com 6,5&nbsp;mm de espessura e base antiderrapante. Não propaga fogo e segue as normas NBR 12.693 e NPT 20. Para áreas internas e externas, sobre piso seco.</p><a class="bt" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20fitas%20e%20seguran%C3%A7a%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%3A%20tapete%20Firekap%20para%20%C3%A1rea%20de%20extintor." target="_blank" rel="noopener">Pedir orçamento: tapete Firekap para área de extintor</a></div></div></div></section>
+<section class="sg esc" id="em-uso" style="--c:#E9EAEE;--t:#1F1813"><div class="w">
+<div class="cr" role="group" aria-label="Fotos do produto em uso"><div class="tr" tabindex="0">
+<img src="img/antiderrapante-predio-preta.webp" alt="Escada de prédio com fita antiderrapante preta na borda dos degraus" data-b="0" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-madeira-preta.webp" alt="Escada com degraus de madeira clara e faixas antiderrapantes pretas" data-b="0" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-escada-preta.webp" alt="Escada de mármore claro com fita antiderrapante preta nos degraus" data-b="0" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-degrau-preta.webp" alt="Degrau de mármore com fita antiderrapante preta, de perto" data-b="0" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-rampa-preta.webp" alt="Rampa de acesso com faixas antiderrapantes pretas" data-b="0" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-patio-preta.webp" alt="Piso externo com faixas antiderrapantes pretas em desenho" data-b="0" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-desenho-preta.webp" alt="Faixas antiderrapantes pretas acompanhando a curva do piso externo" data-b="0" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-sapato-preta.webp" alt="Sapato sobre faixas antiderrapantes pretas, de perto" data-b="0" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-madeira-transparente.webp" alt="Escada de madeira com fita antiderrapante transparente nos degraus" data-b="0" data-l="Fita transparente: combina com a madeira" width="1000" height="1000" loading="lazy">
+<img src="img/antiderrapante-escada-zebrada.webp" alt="Escada com fita antiderrapante zebrada na borda dos degraus" data-b="0" width="1000" height="1000" loading="lazy">
+<img src="img/demarcacao-fila-amarela.webp" alt="Fita amarela em ângulo organizando uma fila de pessoas" data-b="1" width="1000" height="1000" loading="lazy">
+<img src="img/demarcacao-escola-vermelha.webp" alt="Fita vermelha no piso orientando a fila de alunos na escola" data-b="1" width="1000" height="1000" loading="lazy">
+<img src="img/demarcacao-fila-verde.webp" alt="Fila de passageiros organizada por uma faixa verde no piso" data-b="1" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
+<img src="img/demarcacao-galpao-zebrada.webp" alt="Galpão com áreas marcadas no piso com fita zebrada em amarelo e preto" data-b="1" width="1000" height="1000" loading="lazy">
+<img src="img/tatil-caminho.webp" alt="Caminho de piso tátil amarelo com placas de alerta e direcionais" data-b="2" width="1000" height="1000" loading="lazy">
+<img src="img/tatil-escola.webp" alt="Rampa de escola com piso tátil alerta amarelo no início e no fim" data-b="2" width="1000" height="1000" loading="lazy">
+<img src="img/tatil-elevadores.webp" alt="Pessoa com bengala seguindo o piso tátil amarelo no hall dos elevadores" data-b="2" width="1000" height="1000" loading="lazy">
+<img src="img/tatil-pe-da-escada.webp" alt="Pé de escada com piso tátil alerta e direcional amarelo" data-b="2" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
+<img src="img/tatil-estacao-azul.webp" alt="Estação com piso tátil direcional azul e alerta amarelo" data-b="2" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
+<img src="img/tatil-hall-azul.webp" alt="Hall amplo com piso tátil direcional azul e alerta amarelo" data-b="2" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
+<img src="img/tatil-topo-azul.webp" alt="Topo de escada com piso tátil alerta azul" data-b="2" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
+<img src="img/tatil-topo-preto.webp" alt="Topo de escada com piso tátil alerta preto" data-b="2" data-l="Imagem ilustrativa" width="1000" height="1000" loading="lazy">
+</div><button type="button" class="st e" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="st d" aria-label="Próxima foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button><span class="ct">1 de 22</span><span class="lz" hidden></span></div>
+<div class="tx"><div class="a"><h2>Fotos do produto em uso</h2><p class="in">Veja como cada um fica no piso. Escolha o produto e passe as fotos.</p></div><div class="b"><div class="ls um" role="group" aria-label="Escolha o produto">
+<button type="button" aria-pressed="true" data-foto="0" data-p="fita antiderrapante"><b>Fita antiderrapante</b><span>10 fotos</span></button>
+<button type="button" aria-pressed="false" data-foto="10" data-p="fita de demarcação"><b>Fita de demarcação</b><span>4 fotos</span></button>
+<button type="button" aria-pressed="false" data-foto="14" data-p="placas de piso tátil"><b>Piso tátil</b><span>8 fotos</span></button>
+</div>
+<a class="bt" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20fitas%20e%20seguran%C3%A7a%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%3A%20fita%20antiderrapante." target="_blank" rel="noopener">Pedir orçamento: fita antiderrapante</a></div></div></div></section>
 <section id="lugares"><div class="w"><h2>O que usar em cada lugar</h2><dl><div><dt>Escadas, rampas e passarelas</dt><dd><a href="#antiderrapante">Fita antiderrapante</a> nos degraus e na descida e <a href="#piso-tatil">piso tátil alerta</a> no início e no fim.</dd></div><div><dt>Calçada e entorno de piscina</dt><dd><a href="#antiderrapante">Fita antiderrapante</a> nos trechos em que o piso liso pede mais firmeza.</dd></div><div><dt>Hall e elevador</dt><dd><a href="#piso-tatil">Piso tátil direcional</a> no caminho e alerta em frente à porta.</dd></div><div><dt>Garagem e depósito</dt><dd><a href="#demarcacao">Fita de demarcação</a> em vagas, corredores e áreas de carga, no piso liso e seco.</dd></div><div><dt>Recepção, bancos e filas</dt><dd><a href="#demarcacao">Fita de demarcação</a> para mostrar onde esperar e por onde seguir.</dd></div><div><dt>Quadras e escolas</dt><dd><a href="#demarcacao">Fita de demarcação</a> em quadras poliesportivas, corredores e filas de alunos.</dd></div><div><dt>Extintor e hidrante</dt><dd><a href="#extintor">Tapete Firekap</a>, para a área ficar visível e livre.</dd></div></dl></div></section>
 <section id="orcamento"><div class="w"><div class="dv"><h2>Dúvidas frequentes</h2><details name="duvidas"><summary>A fita antiderrapante pode ficar em área externa?</summary><p>Sim: em escadas, rampas, calçadas e entorno de piscina, aplicada com o piso limpo e seco. Só não é indicada para lugar submerso, sempre encharcado ou com gordura: para esses, veja os nossos <a href="/pisos-areas-molhadas/">pisos para áreas molhadas</a>.</p></details><details name="duvidas"><summary>Em que piso a fita adere bem?</summary><p>Em piso liso, limpo e seco, sem trincas. Em piso áspero ou irregular, a cola não segura.</p></details><details name="duvidas"><summary>Como o piso tátil é instalado?</summary><p>É colado sobre o piso que já existe, com cola de contato ou cola bicomponente para PVC, sem quebrar nada. O uso é liberado depois de 24 horas. A cola e a instalação são orçadas à parte: é só pedir junto com as placas.</p></details><details name="duvidas"><summary>De quantas placas de piso tátil eu preciso?</summary><p>Cada caixa tem 16 placas, que cobrem 1&nbsp;m² ou 4&nbsp;m de faixa simples. Envie as medidas ou a planta, e um dos nossos consultores técnicos calcula com você.</p></details><details name="duvidas"><summary>Onde cada placa de piso tátil deve ficar?</summary><p>Quem define é a norma NBR 16537, com o alerta e o direcional usados juntos. O responsável técnico do seu prédio ou da sua obra confirma o projeto.</p></details><details name="duvidas"><summary>Como limpar?</summary><p>Nas fitas, vassoura e pano levemente úmido. No piso tátil, sabão neutro, a partir de 72 horas depois da instalação. Nunca use solventes, nem água com alta pressão.</p></details><details name="duvidas"><summary>Qual é a garantia?</summary><p>Contra defeitos de fabricação: 1 ano no piso tátil e 3 meses nas fitas e no Firekap.</p></details><details name="duvidas"><summary>Quais são o preço, o frete e o prazo?</summary><p>Dependem do produto, da quantidade e do seu CEP. Tudo isso vai informado no orçamento.</p></details></div>
 <div class="or"><h2>Peça o seu orçamento</h2><p>Um dos nossos consultores técnicos responde pelo WhatsApp. Precisa de instalação? Fazemos o orçamento das fitas e do piso tátil já instalados.</p>
@@ -338,8 +346,8 @@ function piizuLead(extra){
 <a class="bt t" id="fContinue" target="_blank" rel="noopener" style="display:none">Continuar pelo WhatsApp</a>
 </form></div></div></section>
 </main>
-<section class="op" id="outros-produtos" data-pagina="fitas-seguranca" data-ordem="estrados-lixeiras,tapetes,liftkap,area-molhada,grama"></section>
-<script src="/piizu/assets/outros-produtos.js?v=21" defer></script>
+<section class="op" id="outros-produtos" data-pagina="fitas-seguranca" data-ordem="emborrachados,estrados-lixeiras,tapetes,liftkap,area-molhada,grama,linha-home,playkap"></section>
+<script src="/piizu/assets/outros-produtos.js?v=23" defer></script>
 <footer class="rdp" style="--rdp:#FFC20E">
   <!-- gerado por scripts/rodape.py: não editar aqui -->
   <div class="rdp-w">
@@ -368,6 +376,7 @@ function piizuLead(extra){
           <li><a href="/pisos-areas-molhadas/">Pisos para áreas molhadas</a></li>
           <li><a href="/piso-vinilico/">Piso vinílico</a></li>
           <li><a href="/carpetes/">Carpetes Kapazi</a></li>
+          <li><a href="/pisos-emborrachados/">Pisos emborrachados</a></li>
           <li><a href="/linha-home/">Linha Home Kapazi</a></li>
           <li><a href="/estrados-pallets-lixeiras/">Lixeiras, containers, estrados e pallets</a></li>
         </ul>
@@ -415,7 +424,7 @@ document.querySelectorAll('.sg').forEach(function(q){
     t.scrollTo({left: f * t.clientWidth, behavior: seco || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth'});
   }
   function foto(){ sel = +t.children[f].dataset.b; pinta(); } /* um modelo pode ter várias fotos */
-  b.forEach(function(x, i){ x.addEventListener('click', function(){ sel = i; vai(+x.dataset.foto); pinta(); document.getElementById('fProd').value = document.querySelector('nav a[href="#' + q.id + '"]').textContent; }); });
+  b.forEach(function(x, i){ x.addEventListener('click', function(){ sel = i; vai(+x.dataset.foto); pinta(); document.getElementById('fProd').value = (document.querySelector('nav a[href="#' + q.id + '"]') || x.querySelector('b')).textContent; }); });
   e.addEventListener('click', function(){ vai(f - 1); foto(); });
   d.addEventListener('click', function(){ vai(f + 1); foto(); });
   t.addEventListener('scroll', function(){ clearTimeout(tm); tm = setTimeout(function(){ var k = Math.round(t.scrollLeft / t.clientWidth); if(k !== f){ f = k; foto(); } }, 120); });
@@ -424,16 +433,14 @@ document.querySelectorAll('.sg').forEach(function(q){
   pinta();
 });
 
-/* carrossel da primeira dobra: fotos em uso, agrupadas por produto; os botões pulam para o grupo e o nome na foto leva à parte dele na página */
+/* carrossel da primeira dobra: três fotos de cada produto; o nome na foto leva à parte dele na página */
 (function(){
-  var q = document.querySelector('#topo .cr'), t = q.querySelector('.tr'), e = q.querySelector('.st.e'), d = q.querySelector('.st.d'), ct = q.querySelector('.ct'), np = q.querySelector('.np'), lz = q.querySelector('.lz');
-  var im = [].slice.call(t.children), g = [].slice.call(document.querySelectorAll('#topo .gr button')), n = im.length, f = 0, tm;
+  var q = document.querySelector('#topo .cr'), t = q.querySelector('.tr'), e = q.querySelector('.st.e'), d = q.querySelector('.st.d'), ct = q.querySelector('.ct'), np = q.querySelector('.np');
+  var n = t.children.length, f = 0, tm;
   function pinta(){
-    var s = im[f].dataset.s, a = document.querySelector('nav a[href="#' + s + '"]'), m = im.filter(function(x){ return x.dataset.s === s; });
+    var a = document.querySelector('nav a[href="#' + t.children[f].dataset.s + '"]');
     np.textContent = a.textContent; np.href = a.getAttribute('href'); np.style.cssText = a.style.cssText;
-    ct.textContent = (m.indexOf(im[f]) + 1) + ' de ' + m.length;
-    lz.textContent = im[f].dataset.l || ''; lz.hidden = !lz.textContent;
-    g.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.s === s); });
+    ct.textContent = (f + 1) + ' de ' + n;
     e.disabled = !largo.matches && f === 0; d.disabled = !largo.matches && f === n - 1;
   }
   function vai(i, seco){
@@ -441,7 +448,6 @@ document.querySelectorAll('.sg').forEach(function(q){
     t.scrollTo({left: f * t.clientWidth, behavior: seco || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth'});
     pinta();
   }
-  g.forEach(function(b){ b.addEventListener('click', function(){ vai(im.findIndex(function(x){ return x.dataset.s === b.dataset.s; }), true); }); });
   e.addEventListener('click', function(){ vai(f - 1); });
   d.addEventListener('click', function(){ vai(f + 1); });
   t.addEventListener('scroll', function(){ clearTimeout(tm); tm = setTimeout(function(){ var k = Math.round(t.scrollLeft / t.clientWidth); if(k !== f){ f = k; pinta(); } }, 120); });
