@@ -24,7 +24,7 @@ PAGINAS = {
     'linha-home': ('piizu-pisos-horizontal-claro.svg', '#C2476F', 'pii-zü Pisos, cuidando também da sua casa',
               'Imagens ilustrativas do catálogo Kapazi 2026.', 'Linha Home Kapazi'),
     'estrados-pallets-lixeiras': ('piizu-pisos-horizontal-claro.svg', '#A8653A', 'Aqui cuidamos melhor do seu piso',
-              'Imagens ilustrativas.', 'Estrados, pallets e lixeiras'),
+              'Imagens ilustrativas.', 'Lixeiras, containers, estrados e pallets'),
 }
 SEM_KAPAZI = {'estrados-pallets-lixeiras'}  # linha de outro fornecedor: sem logo nem credencial da Kapazi
 SELO = ('<svg viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 3.6 31.5l3.5-2.1 2.5 3 2.4-12.8zM17.8 17.5l2.6 14-3.5-2.1-2.5 3L12 19.6z" fill="#CC4E00"/>'
