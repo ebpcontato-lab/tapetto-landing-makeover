@@ -998,7 +998,10 @@ footer.esc .ft-b{border-top:1px solid #55595e!important;padding-top:16px;margin:
 .md-g>*{min-width:0}
 .f1{max-width:900px;margin:0 auto}.f1 tbody th{width:32%;white-space:normal}
 @media(max-width:860px){.f1 tbody tr{margin-bottom:10px}.f1 td{display:block}.f1 td:before{content:none}.f1 tbody th{width:auto;font-size:1rem;padding:7px 14px}}
-.ad img{aspect-ratio:1000/490}.ad p{margin-top:8px;text-align:center;font-weight:600;color:var(--tinta)}
+.ar{background:linear-gradient(var(--veu),var(--veu)),var(--tex) center/440px var(--cor);color:#fff;text-align:center;padding:26px 0;text-shadow:0 1px 3px rgba(0,0,0,.85),0 0 10px rgba(0,0,0,.55);scroll-margin-top:var(--nav-h)}
+.ar h2{font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.12;margin:0}.ar p{margin:6px 0 0;font-size:1.08rem;font-weight:500}
+.r3 img{aspect-ratio:3/4}@media(max-width:999px){.r3.r3 li:last-child:nth-child(odd){grid-column:auto}.rl.r3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.rl.r3{grid-template-columns:1fr 1fr}.r3.r3 li:last-child:nth-child(odd){grid-column:1/-1}}
+.ad img{aspect-ratio:1000/490}.rl p{margin-top:8px;text-align:center;font-weight:600;color:var(--tinta)}.ad p{margin-top:8px;text-align:center;font-weight:600;color:var(--tinta)}
 @media(max-width:600px){.rl.ad{grid-template-columns:1fr}}
 .inst{max-width:900px;margin:30px auto 0;background:var(--cor);color:#fff;border-radius:14px;padding:18px 24px;text-align:center;font-size:1.15rem;line-height:1.45;font-weight:400}.inst b{font-weight:700}
 </style>
@@ -1143,16 +1146,17 @@ function piizuLead(extra){
     <p class="cp-l">Um piso só, para lugares de muito movimento e impacto.</p>
     <p class="cha2" style="margin-left:auto;margin-right:auto"><i class="cha2-m" aria-hidden="true">👇</i><span>Clique no seu espaço <em>e veja mais fotos</em></span></p>
     <ul class="cp">
-      <li><a href="#criancas" data-onde="Playground"><img src="img/playground-madeira.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Playgrounds</b><span>Área de brincar com piso contínuo</span></a></li>
-      <li><a href="#criancas" data-onde="Creche ou escola"><img src="img/playground-colorido.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Escolas e creches</b><span>Pátio, recreio e área kids</span></a></li>
-      <li><a href="#criancas" data-onde="Condomínio"><img src="img/playground-condominio.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Condomínios</b><span>Playground, academia e rampas</span></a></li>
-      <li><a href="#academias" data-onde="Academia ou estúdio"><img src="img/academia-barra.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Academias</b><span>Peso livre, CrossFit e musculação</span></a></li>
-      <li><a href="#academias" data-onde="Pilates ou fisioterapia"><img src="img/pilates.webp" alt="" width="1200" height="1000" loading="lazy"><b class="fr">Pilates e fisioterapia</b><span>Conforto para exercícios no chão</span></a></li>
+      <li><a href="#area-kids" data-onde="Playground"><img src="img/playground-madeira-p.webp" alt="" width="540" height="450" loading="lazy"><b class="fr">Playgrounds</b><span>Área de brincar com piso contínuo</span></a></li>
+      <li><a href="#area-kids" data-onde="Creche ou escola"><img src="img/playground-colorido-p.webp" alt="" width="540" height="450" loading="lazy"><b class="fr">Escolas e creches</b><span>Pátio, recreio e área kids</span></a></li>
+      <li><a href="#area-kids" data-onde="Condomínio"><img src="img/playground-condominio-p.webp" alt="" width="540" height="450" loading="lazy"><b class="fr">Condomínios</b><span>Playground e área kids</span></a></li>
+      <li><a href="#area-academia" data-onde="Academia ou estúdio"><img src="img/academia-barra-p.webp" alt="" width="540" height="450" loading="lazy"><b class="fr">Academias</b><span>Peso livre, CrossFit e musculação</span></a></li>
+      <li><a href="#area-academia" data-onde="Pilates ou fisioterapia"><img src="img/pilates-p.webp" alt="" width="540" height="450" loading="lazy"><b class="fr">Pilates e fisioterapia</b><span>Conforto para exercícios no chão</span></a></li>
     </ul>
   </div>
 </section>
 
-<!-- ===== CRIANÇAS ===== -->
+<!-- ===== ÁREA: Playground e áreas kids ===== -->
+<div class="ar" id="area-kids"><div class="wrap"><h2 class="fr">Playground e áreas kids</h2><p>Escolas, creches, condomínios e casas de festas</p></div></div>
 <section class="md" id="criancas" data-modelo="" aria-label="Playgrounds, escolas, creches e condomínios">
   <div class="wrap md-g">
     <div class="md-f">
@@ -1179,7 +1183,31 @@ function piizuLead(extra){
   </div>
 </section>
 
-<!-- ===== PERSONALIZADO ===== -->
+<section class="md" id="kids-reais" data-modelo="" aria-label="Fotos reais: playground e áreas kids">
+  <div class="wrap md-g">
+    <div class="md-f">
+      <div class="mc" data-fotos="kids-reais" role="group" aria-roledescription="carrossel" aria-label="Fotos reais: playground e áreas kids com Rubberkap">
+        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/real-kids-04.webp" alt="Brinquedos e cama elástica sobre piso Rubberkap com desenhos em três cores" width="1200" height="1000" loading="lazy"></button>
+        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <span class="mc-i">Foto real</span>
+        <span class="mc-m" hidden></span>
+        <span class="mc-n" aria-live="polite"></span>
+      </div>
+    </div>
+    <div class="md-t">
+        <p class="md-n">Fotos reais: playground e áreas kids</p>
+        <h2 class="fr">O Rubberkap <em>onde a criança brinca</em></h2>
+        <p>Aqui, só fotos reais: o piso em volta do escorregador, da cama elástica, da casinha e dos brinquedos de escalar. Dá para combinar cores e formar caminhos, círculos e ondas.</p>
+        <p>Algumas fotos mostram cores de projetos já feitos. As seis cores do catálogo atual estão mais abaixo nesta página.</p>
+        <ul class="md-d">
+          <li><b class="fr">Impacto</b><span>alta absorção</span></li>
+          <li><b class="fr">Passo</b><span>antiderrapante</span></li>
+        </ul>
+        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20do%20Rubberkap%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20para%20playground.">Quero no meu playground</a>
+    </div>
+  </div>
+</section>
+
 <section class="md" id="personalizado" data-modelo="" aria-label="Rubberkap personalizado">
   <div class="wrap md-g">
     <div class="md-f">
@@ -1207,7 +1235,8 @@ function piizuLead(extra){
   </div>
 </section>
 
-<!-- ===== ACADEMIAS ===== -->
+<!-- ===== ÁREA: Academia e CrossFit ===== -->
+<div class="ar" id="area-academia"><div class="wrap"><h2 class="fr">Academia e CrossFit</h2><p>Musculação, treino funcional, pilates e fisioterapia</p></div></div>
 <section class="md" id="academias" data-modelo="" aria-label="Academias, CrossFit, pilates e fisioterapia">
   <div class="wrap md-g">
     <div class="md-f">
@@ -1230,6 +1259,31 @@ function piizuLead(extra){
           <li><b class="fr">Passo</b><span>antiderrapante</span></li>
         </ul>
         <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20do%20Rubberkap%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20para%20academia.">Pedir orçamento para academia</a>
+    </div>
+  </div>
+</section>
+
+<section class="md" id="academia-reais" data-modelo="" aria-label="Fotos reais: academia e CrossFit">
+  <div class="wrap md-g">
+    <div class="md-f">
+      <div class="mc" data-fotos="academia-reais" role="group" aria-roledescription="carrossel" aria-label="Fotos reais: academia e CrossFit com Rubberkap">
+        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/real-acad-28.webp" alt="Academia com aparelhos e esteiras sobre piso Rubberkap" width="1200" height="1000" loading="lazy"></button>
+        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <span class="mc-i">Foto real</span>
+        <span class="mc-m" hidden></span>
+        <span class="mc-n" aria-live="polite"></span>
+      </div>
+    </div>
+    <div class="md-t">
+        <p class="md-n">Fotos reais: academia e CrossFit</p>
+        <h2 class="fr">O Rubberkap <em>onde o peso cai</em></h2>
+        <p>Aqui, só fotos reais: o piso debaixo dos aparelhos, dos bancos e dos pesos, em academias e espaços de treino funcional.</p>
+        <p>Algumas mostram cores de projetos já feitos. As seis cores do catálogo atual estão logo abaixo.</p>
+        <ul class="md-d">
+          <li><b class="fr">Musculação</b><span>e peso livre</span></li>
+          <li><b class="fr">CrossFit</b><span>e funcional</span></li>
+        </ul>
+        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20do%20Rubberkap%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20para%20academia.">Quero na minha academia</a>
     </div>
   </div>
 </section>
@@ -1271,12 +1325,18 @@ function piizuLead(extra){
   </div>
 </section>
 
-<!-- ===== COLOCAÇÃO E FOTOS REAIS ===== -->
+<!-- ===== ÁREA: Instalação ===== -->
+<div class="ar" id="area-instalacao"><div class="wrap"><h2 class="fr">Instalação</h2><p>Do rolo ao chão, com o antes e o depois</p></div></div>
 <section id="dentro" aria-label="Como é a instalação">
   <div class="wrap">
     <div class="dt">
-      <div><img class="em-f" src="img/real-rolo.webp" alt="Rolo do piso Rubberkap nas mãos do instalador" width="1200" height="1000" loading="lazy">
-        <p class="sl-n">Foto real do rolo de Rubberkap preto e branco.</p></div>
+      <div><div class="mc" data-fotos="colocacao" role="group" aria-roledescription="carrossel" aria-label="Fotos reais: rolo e colocação do Rubberkap">
+        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/real-rolo.webp" alt="Rolo do piso Rubberkap nas mãos do instalador" width="1200" height="1000" loading="lazy"></button>
+        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <span class="mc-i">Foto real</span>
+        <span class="mc-m" hidden></span>
+        <span class="mc-n" aria-live="polite"></span>
+      </div></div>
       <div>
         <h2 class="fr">Do rolo ao chão, <em>em três passos</em></h2>
         <ul class="vt">
@@ -1288,36 +1348,17 @@ function piizuLead(extra){
     </div>
     <p class="inst"><b>Precisa de instalação?</b> Peça junto: enviamos também o orçamento da instalação do seu piso.</p>
     <!-- FOTOS REAIS: nunca dizer que a obra é nossa -->
+    <h3 class="fr rl-h">Fotos reais: <em>antes, durante e depois</em></h3>
+    <ul class="rl r3">
+      <li><button type="button" data-n="0" aria-label="Ampliar: antes"><img src="img/real-sala-antes.webp" alt="Antes: o piso branco ainda à vista ao lado da primeira faixa de Rubberkap" width="900" height="1200" loading="lazy"></button><p>Antes: o piso branco ainda aparece</p></li>
+      <li><button type="button" data-n="1" aria-label="Ampliar: durante"><img src="img/real-sala-durante.webp" alt="Durante: instalador cortando e colocando o Rubberkap" width="900" height="1200" loading="lazy"></button><p>Durante: corte e colocação</p></li>
+      <li><button type="button" data-n="2" aria-label="Ampliar: depois"><img src="img/real-sala-depois.webp" alt="Depois: sala inteira com o piso Rubberkap" width="900" height="1200" loading="lazy"></button><p>Depois: Rubberkap pronto</p></li>
+    </ul>
     <h3 class="fr rl-h">Fotos reais: <em>o antes e o depois de uma academia</em></h3>
     <ul class="rl ad">
-      <li><button type="button" data-n="0" aria-label="Ampliar: antes"><img src="img/real-antes.webp" alt="Antes: academia com piso de cerâmica clara" width="1000" height="490" loading="lazy"></button><p>Antes: cerâmica</p></li>
-      <li><button type="button" data-n="1" aria-label="Ampliar: depois"><img src="img/real-depois.webp" alt="Depois: a mesma academia com piso Rubberkap" width="1000" height="490" loading="lazy"></button><p>Depois: Rubberkap</p></li>
+      <li><button type="button" data-n="3" aria-label="Ampliar: antes"><img src="img/real-antes.webp" alt="Antes: academia com piso de cerâmica clara" width="1000" height="490" loading="lazy"></button><p>Antes: cerâmica</p></li>
+      <li><button type="button" data-n="4" aria-label="Ampliar: depois"><img src="img/real-depois.webp" alt="Depois: a mesma academia com piso Rubberkap" width="1000" height="490" loading="lazy"></button><p>Depois: Rubberkap</p></li>
     </ul>
-  </div>
-</section>
-
-<section class="md" id="reais" data-modelo="" aria-label="Fotos reais de instalação">
-  <div class="wrap md-g">
-    <div class="md-f">
-      <div class="mc" data-fotos="reais" role="group" aria-roledescription="carrossel" aria-label="Fotos reais do Rubberkap">
-        <button type="button" class="mc-ab" aria-label="Ampliar a foto"><img src="img/real-colagem.webp" alt="Instalador passando cola na base para colocar o piso Rubberkap" width="1200" height="1000" loading="lazy"></button>
-        <div class="mc-s"><button type="button" class="esq" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" class="dir" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
-        <span class="mc-i">Foto real</span>
-        <span class="mc-m" hidden></span>
-        <span class="mc-n" aria-live="polite"></span>
-      </div>
-    </div>
-    <div class="md-t">
-        <p class="md-n">Fotos reais de instalação</p>
-        <h2 class="fr">O Rubberkap <em>já instalado</em></h2>
-        <p>Aqui, só fotos de obras e do dia a dia: a cola, o rolo e o piso em uso no CrossFit e na academia.</p>
-        <ul class="md-d">
-          <li><b class="fr">CrossFit</b><span>e academias</span></li>
-          <li><b class="fr">Colado</b><span>ou apoiado</span></li>
-          <li><b class="fr">Rolo</b><span>de 1 x 10 m</span></li>
-        </ul>
-        <a class="b-lar md-wa" target="_blank" rel="noopener" href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20do%20Rubberkap%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento%20com%20instala%C3%A7%C3%A3o.">Quero um orçamento com instalação</a>
-    </div>
   </div>
 </section>
 
@@ -1667,27 +1708,27 @@ var FOTOS_MODELOS = {
    "ilustra": true
   },
   {
-   "src": "img/academia-barra.webp",
-   "m": "Academia",
-   "alt": "Barra com anilhas sobre o piso Rubberkap",
-   "ilustra": true
-  },
-  {
    "src": "img/playground-condominio.webp",
    "m": "Condomínio",
    "alt": "Playground de condomínio com piso Rubberkap",
    "ilustra": true
   },
   {
-   "src": "img/rolo.webp",
-   "m": "Rolo de 1 x 10 m",
-   "alt": "Rolo do piso Rubberkap azul",
+   "src": "img/playground-madeira.webp",
+   "m": "Playground",
+   "alt": "Playground de madeira com piso Rubberkap preto mesclado",
    "ilustra": true
   },
   {
-   "src": "img/piscina-corredor.webp",
-   "m": "Área da piscina",
-   "alt": "Corredor de piso Rubberkap ao lado de uma piscina",
+   "src": "img/academia-sala.webp",
+   "m": "Academia",
+   "alt": "Academia ampla com piso Rubberkap",
+   "ilustra": true
+  },
+  {
+   "src": "img/academia-barra.webp",
+   "m": "Academia",
+   "alt": "Barra com anilhas sobre o piso Rubberkap",
    "ilustra": true
   },
   {
@@ -1697,15 +1738,21 @@ var FOTOS_MODELOS = {
    "ilustra": true
   },
   {
-   "src": "img/amostras.webp",
-   "m": "5 mm",
-   "alt": "Mão segurando uma amostra do piso Rubberkap de 5 mm",
+   "src": "img/piscina-corredor.webp",
+   "m": "Área da piscina",
+   "alt": "Corredor de piso Rubberkap ao lado de uma piscina",
    "ilustra": true
   },
   {
-   "src": "img/academia-sala.webp",
-   "m": "Academia",
-   "alt": "Academia ampla com piso Rubberkap",
+   "src": "img/rolo.webp",
+   "m": "Rolo de 1 x 10 m",
+   "alt": "Rolo do piso Rubberkap azul",
+   "ilustra": true
+  },
+  {
+   "src": "img/amostras.webp",
+   "m": "5 mm",
+   "alt": "Mão segurando uma amostra do piso Rubberkap de 5 mm",
    "ilustra": true
   }
  ],
@@ -1727,12 +1774,110 @@ var FOTOS_MODELOS = {
    "m": "Playground",
    "alt": "Playground de madeira com piso Rubberkap preto mesclado",
    "ilustra": true
+  }
+ ],
+ "kids-reais": [
+  {
+   "src": "img/real-kids-04.webp",
+   "m": "Playground",
+   "alt": "Brinquedos e cama elástica sobre piso Rubberkap com desenhos em três cores",
+   "real": true
   },
   {
-   "src": "img/pers-pista.webp",
-   "m": "Tema",
-   "alt": "Exemplo de pista de carrinhos impressa no piso Rubberkap",
-   "ilustra": true
+   "src": "img/real-kids-05.webp",
+   "m": "Playground",
+   "alt": "Escorregador laranja e azul sobre piso Rubberkap quadriculado",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-parque.webp",
+   "m": "Área kids",
+   "alt": "Parquinho coberto com piso Rubberkap azul mesclado",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-07.webp",
+   "m": "Playground",
+   "alt": "Playground de madeira sobre piso Rubberkap em duas cores",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-03.webp",
+   "m": "Playground",
+   "alt": "Casinhas de brincar em pátio com piso Rubberkap",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-11.webp",
+   "m": "Playground",
+   "alt": "Pátio com brinquedos e ondas coloridas em piso Rubberkap",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-rede.webp",
+   "m": "Playground",
+   "alt": "Rede de corda e brinquedos de madeira sobre o piso Rubberkap",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-08.webp",
+   "m": "Playground",
+   "alt": "Gangorras e rampa de madeira sobre piso Rubberkap em faixas",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-09.webp",
+   "m": "Área kids",
+   "alt": "Amarelinha e círculo azul no piso Rubberkap de um pátio",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-13.webp",
+   "m": "Playground",
+   "alt": "Cama elástica e escorregadores sobre piso Rubberkap com círculos azuis",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-10.webp",
+   "m": "Playground",
+   "alt": "Playground de madeira visto de cima, com caminhos em piso Rubberkap",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-12.webp",
+   "m": "Playground",
+   "alt": "Escorregador roxo sobre piso Rubberkap",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-01.webp",
+   "m": "Área kids",
+   "alt": "Parquinho coberto com brinquedos de escalar e piso Rubberkap azul mesclado",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-16.webp",
+   "m": "Área kids",
+   "alt": "Desenho circular em três cores no piso Rubberkap de um pátio",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-14.webp",
+   "m": "Área kids",
+   "alt": "Casinha e balanço sobre piso Rubberkap em área coberta",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-brinquedos.webp",
+   "m": "Área kids",
+   "alt": "Brinquedos de escalar sobre o piso Rubberkap azul mesclado",
+   "real": true
+  },
+  {
+   "src": "img/real-kids-06.webp",
+   "m": "Área kids",
+   "alt": "Piso Rubberkap azul mesclado visto de perto em um parquinho",
+   "real": true
   }
  ],
  "personalizado": [
@@ -1769,12 +1914,6 @@ var FOTOS_MODELOS = {
    "ilustra": true
   },
   {
-   "src": "img/pilates.webp",
-   "m": "Pilates",
-   "alt": "Aluna e bola de pilates sobre o piso Rubberkap",
-   "ilustra": true
-  },
-  {
    "src": "img/academia-sala.webp",
    "m": "Academia",
    "alt": "Academia ampla com piso Rubberkap",
@@ -1785,6 +1924,110 @@ var FOTOS_MODELOS = {
    "m": "Academia",
    "alt": "Sala de musculação com piso Rubberkap",
    "ilustra": true
+  },
+  {
+   "src": "img/pilates.webp",
+   "m": "Pilates",
+   "alt": "Aluna e bola de pilates sobre o piso Rubberkap",
+   "ilustra": true
+  }
+ ],
+ "academia-reais": [
+  {
+   "src": "img/real-acad-28.webp",
+   "m": "Academia",
+   "alt": "Academia com aparelhos e esteiras sobre piso Rubberkap",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-26.webp",
+   "m": "Academia",
+   "alt": "Pesos sobre piso Rubberkap amarelo mesclado",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-27.webp",
+   "m": "Academia",
+   "alt": "Bancos e halteres sobre piso Rubberkap preto mesclado",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-24.webp",
+   "m": "Funcional",
+   "alt": "Box de treino funcional com piso Rubberkap em faixas coloridas",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-36.webp",
+   "m": "Academia",
+   "alt": "Aparelhos junto à janela sobre piso Rubberkap",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-29.webp",
+   "m": "Academia",
+   "alt": "Bancos amarelos sobre piso Rubberkap verde mesclado",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-35.webp",
+   "m": "Academia",
+   "alt": "Academia ampla com piso Rubberkap preto",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-31.webp",
+   "m": "Academia",
+   "alt": "Pés dos aparelhos apoiados no piso Rubberkap",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-34.webp",
+   "m": "Academia",
+   "alt": "Aparelhos de musculação sobre piso Rubberkap verde mesclado",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-38.webp",
+   "m": "Academia",
+   "alt": "Aparelhos brancos sobre piso Rubberkap preto",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-25.webp",
+   "m": "Academia",
+   "alt": "Sala de musculação com piso Rubberkap claro mesclado",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-32.webp",
+   "m": "Funcional",
+   "alt": "Salão com piso Rubberkap em faixas verdes",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-33.webp",
+   "m": "Academia",
+   "alt": "Bancos de treino sobre piso Rubberkap escuro",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-30.webp",
+   "m": "Academia",
+   "alt": "Sala de treino com espelho e piso Rubberkap",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-37.webp",
+   "m": "Academia",
+   "alt": "Piso Rubberkap mesclado visto de perto em uma academia",
+   "real": true
+  },
+  {
+   "src": "img/real-acad-23.webp",
+   "m": "CrossFit",
+   "alt": "Treino com barra e escada de agilidade sobre o piso Rubberkap",
+   "real": true
   }
  ],
  "cores": [
@@ -1813,29 +2056,17 @@ var FOTOS_MODELOS = {
    "ilustra": true
   }
  ],
- "reais": [
-  {
-   "src": "img/real-colagem.webp",
-   "m": "Colocação",
-   "alt": "Instalador passando cola na base para colocar o piso Rubberkap",
-   "real": true
-  },
-  {
-   "src": "img/real-equipamento.webp",
-   "m": "CrossFit",
-   "alt": "Equipamento de CrossFit sobre o piso Rubberkap preto e branco",
-   "real": true
-  },
-  {
-   "src": "img/real-anilha.webp",
-   "m": "CrossFit",
-   "alt": "Anilha apoiada no piso Rubberkap",
-   "real": true
-  },
+ "colocacao": [
   {
    "src": "img/real-rolo.webp",
    "m": "Rolo",
    "alt": "Rolo do piso Rubberkap nas mãos do instalador",
+   "real": true
+  },
+  {
+   "src": "img/real-colagem.webp",
+   "m": "Colocação",
+   "alt": "Instalador passando cola na base para colocar o piso Rubberkap",
    "real": true
   }
  ]
