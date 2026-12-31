@@ -1,0 +1,56 @@
+import { existsSync, readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+
+// Commented-out buttons (products whose page is not live yet) do not count.
+const html = readFileSync('public/links/index.html', 'utf8').replace(/<!--[\s\S]*?-->/g, '');
+const buttons = html.match(/<ul class="bts">([\s\S]*?)<\/ul>/)![1];
+const hrefs = [...buttons.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
+
+describe('Instagram links page', () => {
+  it('carries the shared Google tag, Meta Pixel and WhatsApp click conversion', () => {
+    expect(html).toContain("gtag('config','AW-17662893947')");
+    expect(html).toContain("fbq('init', '1688511512871069')");
+    expect(html).toContain('gtag_report_conversion(); piizuLead();');
+  });
+
+  it('keeps the Instagram origin on every button', () => {
+    expect(hrefs.length).toBeGreaterThan(0);
+    for (const href of hrefs) {
+      if (href.startsWith('https://wa.me/')) {
+        expect(decodeURIComponent(href)).toContain('Vim pelo Instagram da pii-zü');
+      } else {
+        const url = new URL(href, 'https://piizu.com.br');
+        expect(url.searchParams.get('utm_source')).toBe('instagram');
+        const target = `public${url.pathname}index.html`;
+        expect(existsSync(target), target).toBe(true);
+        if (url.hash) expect(readFileSync(target, 'utf8')).toContain(`id="${url.hash.slice(1)}"`);
+      }
+    }
+  });
+
+  it('shows the same prices as the page each button opens', () => {
+    const cards = [...buttons.matchAll(/href="(\/[^"?]+)[^"#]*#([\w-]+)"[\s\S]*?<\/li>/g)]
+      .filter(([card]) => card.includes('R$'));
+    expect(cards.length).toBe(4);
+    for (const [card, path, id] of cards) {
+      const price = card.match(/R\$&nbsp;[\d.,]+/)![0].replace('&nbsp;', ' ');
+      const section = readFileSync(`public${path}index.html`, 'utf8').split(`id="${id}"`)[1].split('</section>')[0].replaceAll('&nbsp;', ' ');
+      const prices = section.match(/R\$ [\d.,]*\d/g);
+      expect(prices, `${id}: ${price}`).toContain(price);
+    }
+  });
+
+  it('has one button per product line with a live page', () => {
+    const paths = hrefs.filter((h) => h.startsWith('/')).map((h) => h.split('?')[0]);
+    for (const path of ['/piizu/', '/grama-sintetica/', '/playkap/', '/piso-vinilico/', '/capa-de-elevador/', '/linha-home/', '/pisos-areas-molhadas/', '/estrados-pallets-lixeiras/', '/catalogo/']) {
+      expect(paths, path).toContain(path);
+    }
+  });
+
+  it('only references images that exist', () => {
+    for (const [, src] of html.matchAll(/<img src="([^"]+)"/g)) {
+      const file = src.startsWith('/') ? `public${src}` : `public/links/${src}`;
+      expect(existsSync(file), file).toBe(true);
+    }
+  });
+});
