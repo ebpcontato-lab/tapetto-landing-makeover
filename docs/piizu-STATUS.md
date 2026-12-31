@@ -503,3 +503,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 30/12 23h09 (publicado a pedido do cliente) — /piizu/: logos do Colégio Niterói e da Lavish Concept na faixa de clientes.
 - 30/12 23h30 (publicado a pedido do cliente) — /piizu/: as 23 cores no meio das duas promoções (.pr-k); "Como funciona:" (também em /condominios/); "com buracos e ainda causa risco do cliente tropeçar"; vídeo do Tapete liso v7 (aprovado).
 - 30/12 23h47 (publicado a pedido do cliente) — /piizu/: convite "Somos muito além do tapete" em cápsula com borda cobre (.alem); logos dos clientes com o mesmo peso (arquivos -2, faixa mais alta), Art-Pão em grafite; topo com as 32 fotos escolhidas (TOPO_MAX = 32).
+- 30/12 23h52 (publicado a pedido do cliente) — /piizu/: logo atual do Colégio Niterói (do site oficial), fundo branco.
