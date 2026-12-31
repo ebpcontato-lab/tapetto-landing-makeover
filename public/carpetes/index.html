@@ -908,13 +908,13 @@ footer.esc .ft-b{border-top:1px solid #55595e!important;padding-top:16px;margin:
 @media(max-width:860px){footer.esc .ft{flex-direction:column}footer.esc{padding-bottom:110px!important}}
 /* ===== cor própria do vinílico: ipê, a madeira escura. Para trocar, mudar só estas três cores ===== */
 /* frejó: tom do piso Freijó da Kapazi (#D6A660), fechado até a letra branca ler bem */
-.cor{--cor:#263F6B;--cor2:#182A4A;--areia:#C6D6F2;--lar:#263F6B;--lar2:#1C3157;--madeira:#6F8BBC}
+.cor{--cor:#574D41;--cor2:#40382F;--areia:#40382F;--lar:#6A5D4D;--lar2:#574D41;--madeira:#B5A993}
 .cor .promo-fx,.cor .b-lar,.cor .vq-p i{background:var(--cor);color:#fff}
 .cor .promo-fx:hover,.cor .b-lar:hover{background:var(--cor2)}
 .cor .promo-fx u,.cor .qd-leg em{color:var(--areia)!important}
 .cor .qd-leg{background:linear-gradient(135deg,var(--cor),var(--cor2));box-shadow:0 8px 22px rgba(60,40,16,.32)}
 .cor .md-d{background:var(--cor);border-radius:14px;padding:16px 20px;gap:14px 26px}
-.cor .md-d b{color:#fff}.cor .md-d span{color:#E6EDF9}
+.cor .md-d b{color:#fff}.cor .md-d span{color:#1F1813}
 .cor #processo{background:var(--cor);color:#fff}.cor #processo .cf-t em{color:var(--areia)}
 .cor #processo .cf li{border-color:transparent}.cor #processo .cf li:before{background:var(--cor)}
 .cor .duo-f .b-lar{background:var(--cor)}
@@ -987,6 +987,16 @@ footer.esc .ft-b{border-top:1px solid #55595e!important;padding-top:16px;margin:
 .rl button:focus-visible{outline:3px solid var(--lar);outline-offset:2px;border-radius:10px}
 @media(max-width:999px){.rl{grid-template-columns:1fr 1fr;grid-auto-flow:row;gap:10px}.rl li:last-child:nth-child(odd){grid-column:1/-1}}
 /* só dos carpetes */
+/* faixas com a textura real do carpete bege (scripts/textura.py) e letra escura */
+.cor .promo-fx,.cor .promo-fx:hover,.cor .md-d,.cor #processo,.cor .duo-f,.cor .qd-leg{background:linear-gradient(rgba(194,181,159,.4),rgba(194,181,159,.4)),url(img/textura-bege.webp) center/420px #B8AB95!important;color:#1F1813!important}
+.cor .duo-f #objecoes,.cor .duo-f #orcamento{background:none!important;color:#1F1813}
+.cor .promo-fx u,.cor .qd-leg em,.cor #processo .cf-t em{color:#33291F!important}
+.cor .promo-fx,.cor .duo-f .cta-l p{font-weight:500}
+.cor .md-d b{color:#1F1813}.cor .md-d span{font-weight:500}
+.cor .duo-f h2,.cor .duo-f h2 em,.cor .duo-f .cta-l h2,.cor .duo-f .cta-l h2 em,.cor .duo-f .oi summary,.cor .duo-f .oi summary *,.cor .duo-f .oi p,.cor .duo-f .oi p *,.cor .duo-f .oi a,.cor .duo-f .oi h5:after,.cor .duo-f .oi summary *:after,.cor .duo-f .cta-l,.cor .duo-f .cta-l p,.cor .duo-f .cta-l p *,.cor .duo-f .cta-l small{color:#1F1813!important}
+.cor .duo-f .oi p{font-weight:500}.cor .duo-f h2,.cor #processo h2{font-weight:400}
+.cor .duo-f .oi{border-color:rgba(31,24,19,.4)!important}
+.cor .duo-f .oi summary h5 i{background:rgba(247,244,238,.55)!important;border-color:rgba(31,24,19,.45)!important}
 .md-p.pal{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .md-p.pal button{font-size:1.05rem;font-weight:600;color:var(--tinta);text-align:center}
 .md-p.pal img{aspect-ratio:3/2;border:1px solid rgba(31,24,19,.18)}
@@ -1010,7 +1020,7 @@ html #cores.md:nth-of-type(n),html #reais,html #projeto{background:#fff}html #tr
   .fi-1 tr{display:grid;grid-template-columns:42% 1fr;border-radius:0;border:0;border-bottom:1px solid var(--lin);margin:0}
   .fi-1 tbody th{background:none;color:var(--tinta);font-size:1rem;width:auto;white-space:normal;border:0;padding:10px 8px 10px 4px}.fi-1 td{display:block;padding:10px 4px}.fi-1 td:before{content:none}}
 </style>
-<link rel="stylesheet" href="/piizu/assets/outros-produtos.css?v=7">
+<link rel="stylesheet" href="/piizu/assets/outros-produtos.css?v=8">
 <!-- Google Ads — tag básica + consentimento regional. Não remova. -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -1091,7 +1101,7 @@ function piizuLead(extra){
 <!-- ===== CABEÇALHO ===== -->
 <header class="nav">
   <div class="nav-in">
-    <a href="#topo" class="logo" aria-label="pii-zü, início"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></a>
+    <a href="#topo" class="logo" aria-label="pii-zü, início"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-bege.webp" alt="pii-zü Pisos" width="321" height="100"></a>
     <span class="nav-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span>
     <span class="nav-garantia" title="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Kapazi, Cooperkap RJ</span></span>
     <a href="#orcamento" class="b-lar sm nav-bt" style="flex:none"><span class="bt-lg">Solicite Aqui Seu Orçamento!</span><span class="bt-sm">Orçamento</span></a>
@@ -1105,7 +1115,7 @@ function piizuLead(extra){
     <div>
       <h1 class="fr rise d1 h10" id="chamada"><span class="h10-p">Carpetes alto padrão Kapazi</span> <span class="h10-f">Ambientes acolhedores <em>para quem trabalha e para quem visita.</em></span></h1>
       <div class="hero-dif2 rise d1">
-        <p class="hd-t"><b>Do escritório ao hospital, do hotel à igreja:</b> um ambiente leve, em que cada pessoa se sente acomodada e bem recebida. Veja a mesma sala mudar de cor e descubra qual combina com o seu projeto.</p>
+        <p class="hd-t"><b>Hotéis, escritórios, coworkings e igrejas</b> ganham um ambiente leve, em que cada pessoa se sente à vontade e bem recebida. Veja a mesma sala mudar de cor e descubra qual combina com o seu projeto.</p>
       </div>
       <p class="h10-d rise d1"><span><b>Duo Ópera:</b> 7 mm de espessura, alta resistência e 5 anos de garantia.</span> <span>Peça também o orçamento da instalação.</span></p>
       <div class="hero-cta rise d2"><a href="https://wa.me/5521998146495?text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20carpetes%20da%20pii-z%C3%BC%20Pisos%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="b-lar">Pedir orçamento no WhatsApp</a><a href="#cores" class="hero-lk">Ver a sala mudar de cor</a></div>
@@ -1314,7 +1324,7 @@ function piizuLead(extra){
   <div class="wrap">
     <div class="cta">
       <div class="cta-l">
-        <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-cobre.svg" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Kapazi, Cooperkap RJ</span></span></div>
+        <div class="ft-logos orc-logos"><div class="logo"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-bege.webp" alt="pii-zü Pisos" width="321" height="100"></div><span class="ft-parc"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi Cooperkap - RJ, distribuidor autorizado e licenciado" width="400" height="186"></span><span class="ft-garantia" title="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ" role="img" aria-label="Distribuidor autorizado e licenciado Kapazi, Cooperkap RJ"><svg class="selo-ic" viewBox="0 0 24 33" aria-hidden="true"><use href="#selo"/></svg><span>Distribuidor autorizado e licenciado <br>Kapazi, Cooperkap RJ</span></span></div>
         <p class="gr-fixo fr">Seu piso em nossas mãos</p>
         <h2 class="fr">Peça o orçamento do seu carpete <em>sem compromisso</em></h2>
         <p class="cta-visita">É arquiteto ou engenheiro? Envie a planta: <b>calculamos os rolos e orçamos a instalação</b>.</p>
@@ -1390,15 +1400,15 @@ function piizuLead(extra){
 
 <!-- ===== OUTROS PRODUTOS: a lista fica em /piizu/assets/outros-produtos.js ===== -->
 <section class="op" id="outros-produtos" data-pagina="carpetes" data-ordem="piso-vinilico,tapetes,grama,linha-home,area-molhada,estrados-lixeiras,liftkap,fitas-seguranca,playkap"></section>
-<script src="/piizu/assets/outros-produtos.js?v=19" defer></script>
+<script src="/piizu/assets/outros-produtos.js?v=21" defer></script>
 
 <!-- ===== RODAPÉ ===== -->
-<footer class="rdp" style="--rdp:#8AA6DC">
+<footer class="rdp" style="--rdp:#CDC2B0">
   <!-- gerado por scripts/rodape.py: não editar aqui -->
   <div class="rdp-w">
     <div class="rdp-c">
       <div class="rdp-m">
-        <div class="rdp-l"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-claro.svg" alt="pii-zü Pisos" width="321" height="100" loading="lazy"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi, Cooperkap RJ" width="400" height="186" loading="lazy"></div>
+        <div class="rdp-l"><img src="/piizu/assets/img/marca/piizu-pisos-horizontal-bege-claro.webp" alt="pii-zü Pisos" width="321" height="100" loading="lazy"><img src="/piizu/assets/img/marca/kapazi-cooperkap-rj-grafite.png" alt="Kapazi, Cooperkap RJ" width="400" height="186" loading="lazy"></div>
         <p class="rdp-s"><svg viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 3.6 31.5l3.5-2.1 2.5 3 2.4-12.8zM17.8 17.5l2.6 14-3.5-2.1-2.5 3L12 19.6z" fill="#CC4E00"/><circle cx="12" cy="12" r="11.2" fill="#CC4E00"/><circle cx="12" cy="12" r="7.9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Distribuidor autorizado e licenciado<br>Indústria Kapazi · Cooperkap RJ</span></p>
         <p class="rdp-f">Aqui cuidamos melhor do seu piso</p>
         <p class="rdp-f">Soluções para pisos</p>

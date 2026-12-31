@@ -21,6 +21,8 @@ PAGINAS = {
               'Imagens ilustrativas.', 'Pisos para áreas molhadas'),
     'piso-vinilico': ('piizu-pisos-horizontal-claro.svg', '#C58F3F', 'Aqui cuidamos melhor do seu piso',
               'Imagens ilustrativas dos pisos Kapazi, exceto as marcadas como fotos reais.', 'Piso vinílico'),
+    'carpetes': ('piizu-pisos-horizontal-bege-claro.webp', '#CDC2B0', 'Aqui cuidamos melhor do seu piso',
+              'Imagens ilustrativas, exceto as marcadas como reais.', 'Carpetes Kapazi'),
     'linha-home': ('piizu-pisos-horizontal-claro.svg', '#C2476F', 'pii-zü Pisos, cuidando também da sua casa',
               'Imagens ilustrativas do catálogo Kapazi 2026.', 'Linha Home Kapazi'),
     'fitas-e-seguranca': ('piizu-pisos-horizontal-claro.svg', '#FFC20E', 'Aqui cuidamos melhor do seu piso',
