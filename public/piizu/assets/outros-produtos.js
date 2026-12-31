@@ -40,4 +40,6 @@ q.innerHTML = '<div class="wrap"><h2>Já conhece as nossas <em>outras linhas de 
       '<div class="op-f"><picture><source media="(max-width:999px)" srcset="' + f + '-480x600.webp"><img src="' + f + '-768x576.webp" alt="' + p.alt + '" width="768" height="576" loading="lazy"></picture></div>' +
       '<div class="op-t"><b>' + p.nome + '</b><span>' + p.texto + '</span><i>' + p.botao + '</i></div></a>';
   }).join('') + '</div></div>';
+var lista = q.querySelector('.op-l');
+lista.style.setProperty('--op-col', Math.ceil(lista.children.length / 2));
 })();
