@@ -16,11 +16,20 @@ var PRODUTOS = [
   {id:'liftkap', url:'/capa-de-elevador/', foto:'liftkap-v3', alt:'Cabine de elevador com a capa Liftkap grafite nas paredes',      nome:'Capa de elevador Liftkap Kapazi',   texto:'Para condomínios, hospitais, clínicas e prédios corporativos.', botao:'Conheça a Liftkap'},
   {id:'linha-home', url:'/linha-home/',   foto:'catalogo', alt:'Capacho colorido na porta de uma casa', nome:'Linha Home Kapazi', texto:'Tapetes, Passadeiras e toalhas de mesa para a sua casa.', botao:'Conheça a Linha Home'},
   {id:'playkap', url:'/playkap/',         foto:'playkap-v3', alt:'Amarelinha colorida de mãos e pés no piso Playkap verde', nome:'Piso modular Playkap Kapazi',        texto:'Para playgrounds, áreas kids e pátios de escolas e condomínios.', botao:'Conheça o Playkap'},
+  {id:'fitas-seguranca', url:'/fitas-e-seguranca/', foto:'fitas-seguranca', alt:'Caminho de piso tátil amarelo sobre piso escuro', nome:'Fitas e segurança Kapazi', texto:'Fitas de demarcação, antiderrapantes e placas sinalizadoras.', botao:'Conheça a linha'},
   {id:'area-molhada', url:'/pisos-areas-molhadas/', foto:'area-molhada-v2', alt:'Piso vazado cinza no entorno de uma piscina', nome:'Pisos para piscinas, saunas e demais áreas molhadas', texto:'Para entorno de piscina, vestiário, sauna e banheiro.', botao:'Conheça os pisos'},
   {id:'estrados-lixeiras', url:'/estrados-pallets-lixeiras/', foto:'estrados-lixeiras', alt:'Lixeiras com pedal em amarelo, azul, vermelho e verde', nome:'Lixeiras, containers, estrados e pallets', texto:'Para condomínios, comércios, cozinhas e depósitos.', botao:'Conheça a linha'}
 ];
 var q = document.getElementById('outros-produtos');
 if(!q) return;
+/* opcional, por página: data-ordem="id,id" põe esses primeiro, nessa ordem (os outros seguem
+   depois). A foto de cada produto
+   é uma só, a mesma em todas as páginas (Zeca 31/12) */
+var ordem = (q.getAttribute('data-ordem') || '').split(',').filter(Boolean);
+if(ordem.length){
+  var pos = function(p){ var i = ordem.indexOf(p.id); return i < 0 ? ordem.length + PRODUTOS.indexOf(p) : i; };
+  PRODUTOS = PRODUTOS.map(function(p){ return [pos(p), p]; }).sort(function(a, b){ return a[0] - b[0]; }).map(function(x){ return x[1]; });
+}
 /* quem veio do Instagram continua com a mensagem própria do WhatsApp na página seguinte */
 var insta = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
 q.setAttribute('aria-label', 'Nossas outras linhas de atuação');

@@ -29,6 +29,11 @@ describe('Carpet page', () => {
     expect(existsSync('public/carpetes/video/duo-opera-perto-v1/lista.m3u8')).toBe(true);
   });
 
+  it('offers an installation quote, without calling it free', () => {
+    for (const o of ['Quero com instalação', 'Quero só o carpete']) expect(html).toContain(`<option>${o}</option>`);
+    expect(html).not.toMatch(/instala(ção|dor)\s+(gratuit|gr[áa]tis)/i);
+  });
+
   it('shows no price and nothing from the vinyl page it was built from', () => {
     expect(html).not.toMatch(/R\$|Ecokap|Strongkap|New Click|visita técnica/);
   });
