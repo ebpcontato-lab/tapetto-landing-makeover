@@ -509,3 +509,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 31/12 01h06 (temporário) — /arquivos-31-12/: vídeos do liso v7 e do Cleankap v19 e as capas, só para o notebook baixar e publicar nas redes. Sem link em nenhuma página. Remover depois da publicação.
 - 31/12 01h24 — /arquivos-31-12/ (temporária) retirada do ar: vídeos já publicados no Instagram e no Facebook.
 - 31/12 08h56 (temporário) — /arquivos-31-12/: versões 4x5 do liso v7 e do Cleankap v19, para o feed do Facebook. Sem link em nenhuma página. Remover depois da publicação.
+- 31/12 09h04 — /arquivos-31-12/ (temporária, vídeos 4x5) retirada do ar.
