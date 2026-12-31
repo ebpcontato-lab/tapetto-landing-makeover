@@ -520,3 +520,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 31/12 (publicado a pedido do cliente) — /fitas-e-seguranca/: o piso tátil pode ser colado com cola de contato ou cola bicomponente para PVC.
 - 31/12 14h28 (publicado a pedido do cliente) — quadro das outras linhas, em todas as páginas: nome maior na cor da linha, frase curta, botão colorido "Conhecer ..." com seta e a frase "Cada linha tem a sua própria página"; no celular, dois cartões por fila.
 - 31/12 (publicado a pedido do cliente) — /fitas-e-seguranca/: carrossel de 8 fotos de chão real na primeira dobra (3 antiderrapante, 3 piso tátil, 2 demarcação), com o nome do produto na foto levando à parte dele na página.
+- 31/12 (publicado a pedido do cliente) — `/carpetes/`: página nova do carpete Duo Ópera, com a mesma sala em três cores, vídeo real, ficha técnica e orçamento com instalação; ligada a rodapés, quadro das outras linhas, /links/, catálogo e sitemap.

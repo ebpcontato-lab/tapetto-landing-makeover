@@ -24,6 +24,8 @@ export const PRODUCTS = {
   'estrados-lixeiras': 'Lixeiras, containers, estrados e pallets',
   // Only on public/linha-home.
   'linha-home': 'Linha Home Kapazi (Tapetes, Passadeiras e toalhas de mesa)',
+  // Only on public/carpetes.
+  'carpete': 'Carpete Duo Ópera Kapazi',
   // Only on public/fitas-e-seguranca.
   'fitas-seguranca': 'Fitas de demarcação, fitas antiderrapantes, piso tátil e Firekap',
 } as const;
