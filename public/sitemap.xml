@@ -38,7 +38,13 @@
   </url>
   <url>
     <loc>https://piizu.com.br/estrados-pallets-lixeiras/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://piizu.com.br/fitas-e-seguranca/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>

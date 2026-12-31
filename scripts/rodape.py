@@ -23,6 +23,8 @@ PAGINAS = {
               'Imagens ilustrativas dos pisos Kapazi, exceto as marcadas como fotos reais.', 'Piso vinílico'),
     'linha-home': ('piizu-pisos-horizontal-claro.svg', '#C2476F', 'pii-zü Pisos, cuidando também da sua casa',
               'Imagens ilustrativas do catálogo Kapazi 2026.', 'Linha Home Kapazi'),
+    'fitas-e-seguranca': ('piizu-pisos-horizontal-claro.svg', '#FFC20E', 'Aqui cuidamos melhor do seu piso',
+              'Imagens ilustrativas dos produtos Kapazi.', 'Fitas e segurança'),
     'estrados-pallets-lixeiras': ('piizu-pisos-horizontal-claro.svg', '#A8653A', 'Aqui cuidamos melhor do seu piso',
               'Imagens ilustrativas.', 'Lixeiras, containers, estrados e pallets'),
 }

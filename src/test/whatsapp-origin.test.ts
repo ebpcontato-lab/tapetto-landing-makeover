@@ -11,6 +11,7 @@ const PAGES: Record<string, string> = {
   'estrados-pallets-lixeiras': 'página de estrados, pallets e lixeiras',
   'linha-home': 'página da Linha Home',
   'pisos-emborrachados': 'página de pisos emborrachados',
+  'fitas-e-seguranca': 'página de fitas e segurança',
   catalogo: 'Catálogo Linha Home',
   site: 'página principal',
   condominios: 'página de condomínios',
