@@ -1719,7 +1719,7 @@ function piizuLead(extra){
 
 <!-- ===== OUTROS PRODUTOS: a lista fica em /piizu/assets/outros-produtos.js ===== -->
 <section class="op" id="outros-produtos" data-pagina="piso-vinilico" data-ordem="carpetes"></section>
-<script src="/piizu/assets/outros-produtos.js?v=25" defer></script>
+<script src="/piizu/assets/outros-produtos.js?v=26" defer></script>
 
 <!-- ===== RODAPÉ ===== -->
 <footer class="rdp" style="--rdp:#C58F3F">
@@ -1789,11 +1789,13 @@ function piizuLead(extra){
 <script>
 /* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria; os outros, a de sempre. */
 var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
+/* CANAL: também trata quem vem do catálogo do WhatsApp (?utm_source=whatsapp). */
+var CANAL = DO_INSTAGRAM ? 'Instagram' : /[?&]utm_source=whatsapp(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search) ? 'catálogo do WhatsApp' : '';
 var WA_BASE = 'https://wa.me/5521998146495?text=';
-var ORIGEM = 'Olá! ' + (DO_INSTAGRAM ? 'Vim pelo Instagram para a ' : 'Estou vindo da ') + 'página de piso vinílico da pii-zü Pisos e quero um orçamento';
+var ORIGEM = 'Olá! ' + (CANAL ? 'Vim pelo ' + CANAL + ' para a ' : 'Estou vindo da ') + 'página de piso vinílico da pii-zü Pisos e quero um orçamento';
 var MSG_BASE = ORIGEM + '.';
-if(DO_INSTAGRAM){
-  document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', 'Vim%20pelo%20Instagram%20para%20a'); });
+if(CANAL){
+  document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', encodeURIComponent('Vim pelo ' + CANAL + ' para a')); });
 }
 
 (function(){
@@ -2028,7 +2030,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'Instalação: ' + g('fInst') + '\n' +
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou enviar aqui as fotos do local.';
-  var payload = {name:nome, phone:fone, city:bairro, place:(/^(Escritório|Hotel|Clínica)/.test(g('fFase')) ? 'Empresa ou comércio' : g('fFase')), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página do piso vinílico. Local: ' + g('fFase') + '. Modelo: ' + espaco + '. ' + (cores ? 'Cor: ' + cores + '. ' : '') + 'Dimensões: ' + (g('fArea') || 'não informadas') + '. Instalação: ' + g('fInst') + '. ' + g('fObs')).slice(0, 2000), solution:SOLUCAO[g('fFase')] || 'come', material:'per', product:(espaco === 'New Click' ? 'piso-vinilico-clicado' : (espaco === 'Personalizado' || (esc && esc.forma === 'em placa')) ? 'piso-vinilico-placa-colada' : 'piso-vinilico-regua-colada')};
+  var payload = {name:nome, phone:fone, city:bairro, place:(/^(Escritório|Hotel|Clínica)/.test(g('fFase')) ? 'Empresa ou comércio' : g('fFase')), timeframe:'Sem data definida', details:((CANAL ? 'Origem: ' + CANAL + '. ' : '') + 'Página do piso vinílico. Local: ' + g('fFase') + '. Modelo: ' + espaco + '. ' + (cores ? 'Cor: ' + cores + '. ' : '') + 'Dimensões: ' + (g('fArea') || 'não informadas') + '. Instalação: ' + g('fInst') + '. ' + g('fObs')).slice(0, 2000), solution:SOLUCAO[g('fFase')] || 'come', material:'per', product:(espaco === 'New Click' ? 'piso-vinilico-clicado' : (espaco === 'Personalizado' || (esc && esc.forma === 'em placa')) ? 'piso-vinilico-placa-colada' : 'piso-vinilico-regua-colada')};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;

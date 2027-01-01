@@ -56,6 +56,15 @@ describe('Instagram links page', () => {
     expect(hrefs.at(-1)).toBe(wa[1]);
   });
 
+  it('hands the WhatsApp catalog origin to every page it opens', () => {
+    expect(html).toContain('utm_source=(facebook|whatsapp)');
+    for (const href of hrefs.filter((h) => h.startsWith('/'))) {
+      const page = readFileSync(`public${href.split('?')[0]}index.html`, 'utf8');
+      expect(page, href).toContain("utm_source=whatsapp(&|$)");
+      expect(page, href).toContain("'catálogo do WhatsApp'");
+    }
+  });
+
   it('only references images that exist', () => {
     for (const [, src] of html.matchAll(/<img src="([^"]+)"/g)) {
       const file = src.startsWith('/') ? `public${src}` : `public/links/${src}`;
