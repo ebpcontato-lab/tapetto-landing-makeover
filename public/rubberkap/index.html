@@ -1589,7 +1589,7 @@ function piizuLead(extra){
 
 <!-- ===== OUTROS PRODUTOS: a lista fica em /piizu/assets/outros-produtos.js ===== -->
 <section class="op" id="outros-produtos" data-pagina="rubberkap"></section>
-<script src="/piizu/assets/outros-produtos.js?v=25" defer></script>
+<script src="/piizu/assets/outros-produtos.js?v=26" defer></script>
 
 <!-- ===== RODAPÉ ===== -->
 <footer class="rdp" style="--rdp:#7F95F0">
@@ -1659,11 +1659,13 @@ function piizuLead(extra){
 <script>
 /* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria; os outros, a de sempre. */
 var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
+/* CANAL: também trata quem vem do catálogo do WhatsApp (?utm_source=whatsapp). */
+var CANAL = DO_INSTAGRAM ? 'Instagram' : /[?&]utm_source=whatsapp(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search) ? 'catálogo do WhatsApp' : '';
 var WA_BASE = 'https://wa.me/5521998146495?text=';
-var ORIGEM = 'Olá! ' + (DO_INSTAGRAM ? 'Vim pelo Instagram para a ' : 'Estou vindo da ') + 'página do Rubberkap da pii-zü Pisos e quero um orçamento';
+var ORIGEM = 'Olá! ' + (CANAL ? 'Vim pelo ' + CANAL + ' para a ' : 'Estou vindo da ') + 'página do Rubberkap da pii-zü Pisos e quero um orçamento';
 var MSG_BASE = ORIGEM + '.';
-if(DO_INSTAGRAM){
-  document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', 'Vim%20pelo%20Instagram%20para%20a'); });
+if(CANAL){
+  document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', encodeURIComponent('Vim pelo ' + CANAL + ' para a')); });
 }
 
 (function(){
@@ -2215,7 +2217,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'Dimensões: ' + (g('fArea') || 'ainda não medi') + '\n' +
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou enviar aqui as fotos do local.';
-  var payload = {name:nome, phone:fone, city:bairro, place:(/^(Playground|Casa de festas|Academia|Pilates)/.test(g('fFase')) ? 'Empresa ou comércio' : g('fFase')), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página do Rubberkap. Local: ' + g('fFase') + '. Cor: ' + cor + '. ' + 'Dimensões: ' + (g('fArea') || 'não informadas') + '. ' + g('fObs')).slice(0, 2000), solution:SOLUCAO[g('fFase')] || 'come', material:'per', product:'piso-rubberkap'};
+  var payload = {name:nome, phone:fone, city:bairro, place:(/^(Playground|Casa de festas|Academia|Pilates)/.test(g('fFase')) ? 'Empresa ou comércio' : g('fFase')), timeframe:'Sem data definida', details:((CANAL ? 'Origem: ' + CANAL + '. ' : '') + 'Página do Rubberkap. Local: ' + g('fFase') + '. Cor: ' + cor + '. ' + 'Dimensões: ' + (g('fArea') || 'não informadas') + '. ' + g('fObs')).slice(0, 2000), solution:SOLUCAO[g('fFase')] || 'come', material:'per', product:'piso-rubberkap'};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;

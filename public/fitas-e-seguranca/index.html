@@ -347,7 +347,7 @@ function piizuLead(extra){
 </form></div></div></section>
 </main>
 <section class="op" id="outros-produtos" data-pagina="fitas-seguranca" data-ordem="emborrachados,estrados-lixeiras,tapetes,liftkap,area-molhada,grama"></section>
-<script src="/piizu/assets/outros-produtos.js?v=25" defer></script>
+<script src="/piizu/assets/outros-produtos.js?v=26" defer></script>
 <footer class="rdp" style="--rdp:#FFC20E">
   <!-- gerado por scripts/rodape.py: não editar aqui -->
   <div class="rdp-w">
@@ -402,11 +402,13 @@ function piizuLead(extra){
 <script>
 /* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria. */
 var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
+/* CANAL: também trata quem vem do catálogo do WhatsApp (?utm_source=whatsapp). */
+var CANAL = DO_INSTAGRAM ? 'Instagram' : /[?&]utm_source=whatsapp(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search) ? 'catálogo do WhatsApp' : '';
 var WA_BASE = 'https://wa.me/5521998146495?text=';
-var ORIGEM = 'Olá! ' + (DO_INSTAGRAM ? 'Vim pelo Instagram para a ' : 'Estou vindo da ') + 'página de fitas e segurança da pii-zü Pisos e quero um orçamento';
+var ORIGEM = 'Olá! ' + (CANAL ? 'Vim pelo ' + CANAL + ' para a ' : 'Estou vindo da ') + 'página de fitas e segurança da pii-zü Pisos e quero um orçamento';
 var MSG_BASE = ORIGEM + '.';
-if(DO_INSTAGRAM){
-  document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', 'Vim%20pelo%20Instagram%20para%20a'); });
+if(CANAL){
+  document.querySelectorAll('a[href^="' + WA_BASE + '"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', encodeURIComponent('Vim pelo ' + CANAL + ' para a')); });
 }
 /* carrossel de cada segmento: tocar no produto troca a foto, o botão e o produto do formulário */
 var largo = matchMedia('(min-width:861px)'); /* no computador as fotos dão a volta; no celular param nas pontas */
@@ -478,7 +480,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'WhatsApp: ' + fone + '\n' +
     'CEP ou bairro: ' + (bairro || 'não informado') + '\n' +
     'Para onde é: ' + g('fFase');
-  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página de fitas e segurança. Local: ' + g('fFase') + '. Produto: ' + g('fProd') + '. Quantidade: ' + (g('fQtd') || 'a definir') + '. ' + g('fObs')).slice(0, 2000), solution:'come', material:'per', product:'fitas-seguranca'};
+  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase'), timeframe:'Sem data definida', details:((CANAL ? 'Origem: ' + CANAL + '. ' : '') + 'Página de fitas e segurança. Local: ' + g('fFase') + '. Produto: ' + g('fProd') + '. Quantidade: ' + (g('fQtd') || 'a definir') + '. ' + g('fObs')).slice(0, 2000), solution:'come', material:'per', product:'fitas-seguranca'};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;

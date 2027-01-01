@@ -1493,7 +1493,7 @@ function piizuLead(extra){
 
 <!-- ===== OUTROS PRODUTOS: a lista fica em /piizu/assets/outros-produtos.js ===== -->
 <section class="op" id="outros-produtos" data-pagina="grama" data-ordem="piso-vinilico,carpetes"></section>
-<script src="/piizu/assets/outros-produtos.js?v=25" defer></script>
+<script src="/piizu/assets/outros-produtos.js?v=26" defer></script>
 
 <!-- ===== RODAPÉ ===== -->
 <footer class="rdp" style="--rdp:#4C9A2A">
@@ -1782,7 +1782,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
   var LUGAR = {'Condomínio':'cond', 'Creche ou escola':'esco', 'Empresa ou comércio':'come', 'Hospital ou clínica':'come', 'Minha casa ou apartamento':'resi'};
   var sel = document.getElementById('fEsp'), esp = sel.options[sel.selectedIndex].text;
   var msg =
-    'Olá! ' + (DO_INSTAGRAM ? 'Vim pelo Instagram para a ' : 'Estou vindo da ') + 'página de grama sintética da pii-zü Pisos e quero um orçamento.\n\n' +
+    'Olá! ' + (CANAL ? 'Vim pelo ' + CANAL + ' para a ' : 'Estou vindo da ') + 'página de grama sintética da pii-zü Pisos e quero um orçamento.\n\n' +
     'Produto: Grama sintética\n' +
     'Espessura: ' + esp + '\n' +
     'Nome: ' + nome + '\n' +
@@ -1792,7 +1792,7 @@ document.getElementById('fm').addEventListener('submit', async function(e){
     'Para onde é: ' + g('fFase') + '\n' +
     'Detalhes: ' + (g('fObs') || 'ainda estou definindo') + '\n\nVou mandar aqui as fotos do local.';
   /* O cadastro exige uma espessura: quem ainda não sabe entra como 20 mm, e a escolha real vai nos detalhes. */
-  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase') === 'Hospital ou clínica' ? 'Empresa ou comércio' : g('fFase'), timeframe:'Sem data definida', details:((DO_INSTAGRAM ? 'Origem: Instagram. ' : '') + 'Página da grama. Para onde é: ' + g('fFase') + '. Espessura: ' + esp + '. Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:LUGAR[g('fFase')] || 'come', material:'per', product:sel.value || 'grama-20'};
+  var payload = {name:nome, phone:fone, city:bairro, place:g('fFase') === 'Hospital ou clínica' ? 'Empresa ou comércio' : g('fFase'), timeframe:'Sem data definida', details:((CANAL ? 'Origem: ' + CANAL + '. ' : '') + 'Página da grama. Para onde é: ' + g('fFase') + '. Espessura: ' + esp + '. Área: ' + (g('fArea') || 'não informada') + '. ' + g('fObs')).slice(0, 2000), solution:LUGAR[g('fFase')] || 'come', material:'per', product:sel.value || 'grama-20'};
   var fingerprint = JSON.stringify(payload);
   if(fingerprint !== submissionPayload){ submissionId = crypto.randomUUID(); submissionPayload = fingerprint; }
   payload.id = submissionId;
@@ -1957,10 +1957,14 @@ document.querySelectorAll('.vk-q[data-video]').forEach(function(q){
 
 /* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria; os outros, a de sempre. */
 var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
+/* CANAL: também trata quem vem do catálogo do WhatsApp (?utm_source=whatsapp). */
+var CANAL = DO_INSTAGRAM ? 'Instagram' : /[?&]utm_source=whatsapp(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search) ? 'catálogo do WhatsApp' : '';
 if(DO_INSTAGRAM){
   document.querySelectorAll('a[href^="https://wa.me/5521998146495?text="]').forEach(function(a){
     a.href = 'https://wa.me/5521998146495?text=' + encodeURIComponent('Olá! Vim pelo Instagram da pii-zü e quero um orçamento de grama sintética.');
   });
+}else if(CANAL){
+  document.querySelectorAll('a[href^="https://wa.me/5521998146495?text="]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', encodeURIComponent('Vim pelo ' + CANAL + ' para a')); });
 }
 
 /* ============ conversão: clique nos botões que abrem o WhatsApp direto ============ */

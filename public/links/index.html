@@ -252,10 +252,16 @@ function piizuLead(extra){
 </div>
 
 <script>
-/* Link usado no Facebook: /links/?utm_source=facebook troca a origem dos botões e da mensagem do WhatsApp. */
-if(/[?&]utm_source=facebook(&|$)/i.test(location.search)) document.querySelectorAll('.bts a').forEach(function(a){
-  a.href = a.href.replace('utm_source=instagram', 'utm_source=facebook').replace('Instagram', 'Facebook');
-});
+/* Link usado no Facebook (/links/?utm_source=facebook) e no catálogo do WhatsApp (?utm_source=whatsapp):
+   troca a origem dos botões e da mensagem do WhatsApp. */
+(function(){
+  var m = /[?&]utm_source=(facebook|whatsapp)(&|$)/i.exec(location.search);
+  if(!m) return;
+  var origem = m[1].toLowerCase(), nome = encodeURIComponent(origem === 'facebook' ? 'Facebook' : 'catálogo do WhatsApp');
+  document.querySelectorAll('.bts a').forEach(function(a){
+    a.href = a.href.replace('utm_source=instagram', 'utm_source=' + origem).replace('Instagram', nome);
+  });
+})();
 </script>
 
 <script>

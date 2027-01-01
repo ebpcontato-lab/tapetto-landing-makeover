@@ -42,12 +42,12 @@ if(v >= 0 && PRODUTOS[v + 1] && PRODUTOS[v + 1].id === 'carpetes'){
   while((v % 2 || v + 1 === Math.ceil(PRODUTOS.length / 2)) && PRODUTOS[v + 2]) PRODUTOS.splice(v++, 0, PRODUTOS.splice(v + 1, 1)[0]);
 }
 /* quem veio do Instagram continua com a mensagem própria do WhatsApp na página seguinte */
-var insta = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
+var canal = /[?&](gclid|gbraid|wbraid)=/i.test(location.search) ? null : /[?&]utm_source=(instagram|whatsapp)(&|$)/i.exec(location.search);
 q.setAttribute('aria-label', 'Nossas outras linhas de atuação');
 q.innerHTML = '<div class="wrap"><h2>Já conhece as nossas <em>outras linhas de atuação?</em></h2><p class="op-s"><span class="op-n">pii-zü Pisos:</span> seu piso em nossas mãos</p><p class="op-p">Cada linha tem a sua própria página, com fotos e modelos. Escolha uma e entre.</p><div class="op-l">' +
   PRODUTOS.map(function(p){
     var f = '/piizu/assets/img/outros/' + p.foto;
-    return '<a class="op-c" style="--op-cor:' + p.cor + (p.tx ? ';--op-tx:' + p.tx + ';--op-nome:' + p.tx : '') + '" href="' + p.url + (insta ? '?utm_source=instagram' : '') + '">' +
+    return '<a class="op-c" style="--op-cor:' + p.cor + (p.tx ? ';--op-tx:' + p.tx + ';--op-nome:' + p.tx : '') + '" href="' + p.url + (canal ? '?utm_source=' + canal[1].toLowerCase() : '') + '">' +
       '<div class="op-f"><picture><source media="(max-width:999px)" srcset="' + f + '-480x600.webp"><img src="' + f + '-768x576.webp" alt="' + p.alt + '" width="768" height="576" loading="lazy"></picture></div>' +
       '<div class="op-t"><b>' + p.nome + '</b><span>' + p.texto + '</span><i>' + p.botao + '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></div></a>';
   }).join('') + '</div></div>';
