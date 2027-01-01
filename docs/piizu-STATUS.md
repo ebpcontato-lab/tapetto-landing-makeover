@@ -534,3 +534,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 31/12 21h44 (publicado a pedido do cliente) — /piizu/: descrição da foto do Waterkap Elite diz "trama chevron".
 - 01/01 00h11 (publicado a pedido do cliente) — /piizu/#dupla-funcao: vídeo do Cleankap v32 (47 s) no lugar do v25, com a capa nova e o texto ao lado igual ao do vídeo.
 - 01/01 00h21 (publicado a pedido do cliente) — /piizu/, fichas da Dupla Função: tempo de vida útil comparado ao tradicional vinil (PVC), 3 vezes mais no Cleankap e no Waterkap Elite, 2 vezes mais no Waterkap e no Duo (saíram os anos).
+- 01/01 01h28 (publicado a pedido do cliente) — /piizu/#dupla-funcao: vídeo do Cleankap v33 no lugar do v32; ao lado, "tapete adequado na matéria-prima e nas dimensões, para shopping centers, condomínios, escolas e hospitais".
