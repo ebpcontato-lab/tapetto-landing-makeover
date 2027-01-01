@@ -538,3 +538,5 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 01/01 01h48 (publicado a pedido do cliente) — /piizu/#dupla-funcao: vídeo do Cleankap v35 no lugar do v33 ("mercados" e "alto tráfego"), com a capa nova e o texto ao lado igual.
 - 01/01 11h22 (publicado a pedido do cliente) — /links/?utm_source=whatsapp (item do catálogo do WhatsApp): mensagens "Vim pelo catálogo do WhatsApp"; as 12 páginas de destino e o quadro das outras linhas levam a mesma origem. Instagram, Facebook e visita direta sem mudança; Tapete liso e Grama no Rolo seguem com a frase do anúncio.
 - 01/01 (publicado a pedido do cliente) — `/pisos-areas-molhadas/`: garantia de 1 ano também no S-Kap (bloco do modelo, legendas dos selos de 12 meses e dúvida 12).
+
+- 01/01/2027 (publicado a pedido do cliente) — `/piizu/`: logo do Colégio Niterói com prata no lugar do branco, como no Tapete entregue.
