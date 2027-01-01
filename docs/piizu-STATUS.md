@@ -531,3 +531,4 @@ Toda conversa que mexer no site ou nas fotos da pii-zü segue estas regras:
 - 31/12 16h15 (publicado a pedido do cliente) — /rubberkap/: página separada por espaço (playground e áreas kids, academia e CrossFit, instalação), 36 fotos reais escolhidas por ele, rostos desfocados, antes/durante/depois; imagens mais leves.
 - 31/12 16h45 (publicado a pedido do cliente) — /rubberkap/: foto do pilates reenquadrada, com a cabeça da moça inteira; no celular, setas nos lados da foto, longe do rosto.
 - 31/12 21h35 (publicado a pedido do cliente) — /piizu/#dupla-funcao: vídeo do Cleankap v25 (39 s) no lugar do v19, com a capa nova; ao lado, a linha "Muito mais que tapete" com links para vinílicos, carpetes e elevador.
+- 31/12 21h44 (publicado a pedido do cliente) — /piizu/: descrição da foto do Waterkap Elite diz "trama chevron".
