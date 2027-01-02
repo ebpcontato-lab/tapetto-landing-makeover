@@ -14,6 +14,7 @@ const PAGES: Record<string, string> = {
   rubberkap: 'página do Rubberkap',
   carpetes: 'página de carpetes',
   'fitas-e-seguranca': 'página de fitas e segurança',
+  conheca: 'página de apresentação',
   catalogo: 'Catálogo Linha Home',
   site: 'página principal',
   condominios: 'página de condomínios',
