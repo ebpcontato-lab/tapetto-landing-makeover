@@ -395,17 +395,18 @@ function piizuLead(extra){
 
 
 <script>
-/* CANAL: quem vem do Instagram ou do catálogo do WhatsApp leva a mensagem própria, aqui e nas páginas das linhas. */
+/* CANAL: quem vem do Instagram, do catálogo do WhatsApp ou do anúncio do Google leva a mensagem própria, aqui e nas páginas das linhas. */
 var CANAL = '';
 (function(){
   var s = location.search;
   if(!/[?&](gclid|gbraid|wbraid)=/i.test(s)){
     if(/[?&]utm_source=instagram(&|$)/i.test(s)) CANAL = 'Instagram';
     else if(/[?&]utm_source=whatsapp(&|$)/i.test(s)) CANAL = 'catálogo do WhatsApp';
-  }
+    if(!CANAL && /[?&]canal=google(&|$)/i.test(s)) CANAL = 'Google';
+  }else CANAL = 'Google';
   if(CANAL){
     document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', encodeURIComponent('Vim pelo ' + CANAL + ' para a')); });
-    document.querySelectorAll('.ln a').forEach(function(a){ a.href = a.getAttribute('href') + '?utm_source=' + (CANAL === 'Instagram' ? 'instagram' : 'whatsapp'); });
+    document.querySelectorAll('.ln a').forEach(function(a){ a.href = a.getAttribute('href') + (CANAL === 'Google' ? '?canal=google' : '?utm_source=' + (CANAL === 'Instagram' ? 'instagram' : 'whatsapp')); });
   }
   var nav = document.querySelector('.nav'), topo = document.querySelector('.topo-float'), ab = document.getElementById('abertura');
   function mede(){ document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px'); }
