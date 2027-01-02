@@ -21,11 +21,19 @@ const PAGES: Record<string, string> = {
   'site/areas-molhadas': 'página de áreas molhadas',
 };
 
-// Same messages as the ads: the WhatsApp assistant recognizes them word for word.
+// Same sentence as the ads, after the page name: the WhatsApp assistant recognizes it word for word.
 const AD_MESSAGES = [
   'Quero um tapete liso da linha profissional para o meu comércio',
   'Quero a grama sintética do vídeo para o meu espaço',
 ];
+
+const CHANNEL_PAGES = Object.keys(PAGES).filter((folder) => !['conheca', 'catalogo', 'site', 'condominios', 'site/areas-molhadas'].includes(folder));
+
+function linkTexts(folder: string) {
+  const html = readFileSync(`public/${folder}/index.html`, 'utf8');
+  return [...html.matchAll(/href="(https:\/\/(?:wa\.me|api\.whatsapp\.com)[^"]*)"/g)]
+    .map((m) => new URL(m[1].replace(/&amp;/g, '&')).searchParams.get('text'));
+}
 
 describe('WhatsApp messages say which page the client came from', () => {
   it.each(Object.entries(PAGES))('%s', (folder, origin) => {
@@ -34,13 +42,24 @@ describe('WhatsApp messages say which page the client came from', () => {
     expect(links.length).toBeGreaterThan(0);
     for (const link of links) {
       const text = new URL(link).searchParams.get('text') ?? '';
-      if (!AD_MESSAGES.includes(text)) expect(text).toContain(origin);
+      expect(text).toContain(origin);
     }
     expect(html).not.toContain('Quero um orçamento pelo site');
   });
 
-  it('keeps the ad messages untouched', () => {
-    expect(readFileSync('public/piizu/index.html', 'utf8')).toContain(encodeURIComponent(AD_MESSAGES[0]));
-    expect(readFileSync('public/grama-sintetica/index.html', 'utf8')).toContain(encodeURIComponent(AD_MESSAGES[1]));
+  it('keeps the ad sentence untouched after the page name', () => {
+    expect(linkTexts('piizu')).toContain(`Olá! Estou vindo da página de tapetes da pii-zü Pisos. ${AD_MESSAGES[0]}`);
+    expect(linkTexts('grama-sintetica')).toContain(`Olá! Estou vindo da página de grama sintética da pii-zü Pisos. ${AD_MESSAGES[1]}`);
+  });
+
+  it.each(['gclid=x', 'gbraid=x', 'canal=google', 'utm_source=instagram&gclid=x'])('recognizes Google visitors on every page: ?%s', (query) => {
+    const location = { search: `?${query}` };
+    for (const folder of CHANNEL_PAGES) {
+      const html = readFileSync(`public/${folder}/index.html`, 'utf8');
+      const code = html.match(/var DO_INSTAGRAM = .*\n(?:\/\*.*\*\/\n)?var CANAL = .*/)![0];
+      expect(new Function('location', `${code}; return CANAL;`)(location), folder).toBe('Google');
+      expect(new Function('location', `${code}; return CANAL;`)({ search: '' }), folder).toBe('');
+      expect(new Function('location', `${code}; return CANAL;`)({ search: '?utm_source=instagram' }), folder).toBe('Instagram');
+    }
   });
 });

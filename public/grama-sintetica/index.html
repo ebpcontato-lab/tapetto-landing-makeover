@@ -1189,7 +1189,7 @@ function piizuLead(extra){
           <li>Verde o ano todo, sem poda e sem precisar regar</li>
           <li>Antiderrapante e não propaga chamas</li>
         </ul>
-        <a class="gn-w" href="https://api.whatsapp.com/send?phone=5521998146495&amp;text=Quero%20a%20grama%20sint%C3%A9tica%20do%20v%C3%ADdeo%20para%20o%20meu%20espa%C3%A7o" target="_blank" rel="noopener">Pedir no WhatsApp</a><a class="gn-l" href="#precos">Ver espessuras e preços</a>
+        <a class="gn-w" href="https://api.whatsapp.com/send?phone=5521998146495&amp;text=Ol%C3%A1!%20Estou%20vindo%20da%20p%C3%A1gina%20de%20grama%20sint%C3%A9tica%20da%20pii-z%C3%BC%20Pisos.%20Quero%20a%20grama%20sint%C3%A9tica%20do%20v%C3%ADdeo%20para%20o%20meu%20espa%C3%A7o" target="_blank" rel="noopener">Pedir no WhatsApp</a><a class="gn-l" href="#precos">Ver espessuras e preços</a>
         <small>*Com instalação adequada, proporcionando eficiência na drenagem.</small>
       </div>
     </div>
@@ -1493,7 +1493,7 @@ function piizuLead(extra){
 
 <!-- ===== OUTROS PRODUTOS: a lista fica em /piizu/assets/outros-produtos.js ===== -->
 <section class="op" id="outros-produtos" data-pagina="grama" data-ordem="piso-vinilico,carpetes"></section>
-<script src="/piizu/assets/outros-produtos.js?v=28" defer></script>
+<script src="/piizu/assets/outros-produtos.js?v=29" defer></script>
 
 <!-- ===== RODAPÉ ===== -->
 <footer class="rdp" style="--rdp:#4C9A2A">
@@ -1957,14 +1957,18 @@ document.querySelectorAll('.vk-q[data-video]').forEach(function(q){
 
 /* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria; os outros, a de sempre. */
 var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
-/* CANAL: também trata quem vem do catálogo do WhatsApp (?utm_source=whatsapp). */
-var CANAL = DO_INSTAGRAM ? 'Instagram' : /[?&]utm_source=whatsapp(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search) ? 'catálogo do WhatsApp' : '';
+/* CANAL: também trata quem vem do catálogo do WhatsApp (?utm_source=whatsapp) e do anúncio do Google (gclid, ou canal=google vindo de outra página nossa). */
+var CANAL = DO_INSTAGRAM ? 'Instagram' : /[?&]utm_source=whatsapp(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search) ? 'catálogo do WhatsApp' : /[?&]((gclid|gbraid|wbraid)=|canal=google(&|$))/i.test(location.search) ? 'Google' : '';
 if(DO_INSTAGRAM){
   document.querySelectorAll('a[href^="https://wa.me/5521998146495?text="]').forEach(function(a){
     a.href = 'https://wa.me/5521998146495?text=' + encodeURIComponent('Olá! Vim pelo Instagram da pii-zü e quero um orçamento de grama sintética.');
   });
 }else if(CANAL){
   document.querySelectorAll('a[href^="https://wa.me/5521998146495?text="]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', encodeURIComponent('Vim pelo ' + CANAL + ' para a')); });
+}
+/* botão do anúncio (tapete liso ou grama no rolo): só troca o começo, a frase do produto fica igual */
+if(CANAL){
+  document.querySelectorAll('a[href^="https://api.whatsapp.com/send"]').forEach(function(a){ a.href = a.href.replace('Estou%20vindo%20da', encodeURIComponent('Vim pelo ' + CANAL + ' para a')); });
 }
 
 /* ============ conversão: clique nos botões que abrem o WhatsApp direto ============ */

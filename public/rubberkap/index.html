@@ -1589,7 +1589,7 @@ function piizuLead(extra){
 
 <!-- ===== OUTROS PRODUTOS: a lista fica em /piizu/assets/outros-produtos.js ===== -->
 <section class="op" id="outros-produtos" data-pagina="rubberkap"></section>
-<script src="/piizu/assets/outros-produtos.js?v=28" defer></script>
+<script src="/piizu/assets/outros-produtos.js?v=29" defer></script>
 
 <!-- ===== RODAPÉ ===== -->
 <footer class="rdp" style="--rdp:#7F95F0">
@@ -1659,8 +1659,8 @@ function piizuLead(extra){
 <script>
 /* Quem entra pelo link da bio do Instagram (?utm_source=instagram) leva uma mensagem própria; os outros, a de sempre. */
 var DO_INSTAGRAM = /[?&]utm_source=instagram(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search);
-/* CANAL: também trata quem vem do catálogo do WhatsApp (?utm_source=whatsapp). */
-var CANAL = DO_INSTAGRAM ? 'Instagram' : /[?&]utm_source=whatsapp(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search) ? 'catálogo do WhatsApp' : '';
+/* CANAL: também trata quem vem do catálogo do WhatsApp (?utm_source=whatsapp) e do anúncio do Google (gclid, ou canal=google vindo de outra página nossa). */
+var CANAL = DO_INSTAGRAM ? 'Instagram' : /[?&]utm_source=whatsapp(&|$)/i.test(location.search) && !/[?&](gclid|gbraid|wbraid)=/i.test(location.search) ? 'catálogo do WhatsApp' : /[?&]((gclid|gbraid|wbraid)=|canal=google(&|$))/i.test(location.search) ? 'Google' : '';
 var WA_BASE = 'https://wa.me/5521998146495?text=';
 var ORIGEM = 'Olá! ' + (CANAL ? 'Vim pelo ' + CANAL + ' para a ' : 'Estou vindo da ') + 'página do Rubberkap da pii-zü Pisos e quero um orçamento';
 var MSG_BASE = ORIGEM + '.';
