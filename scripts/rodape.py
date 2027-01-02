@@ -33,7 +33,10 @@ PAGINAS = {
               'Imagens ilustrativas dos produtos Kapazi.', 'Fitas e segurança'),
     'estrados-pallets-lixeiras': ('piizu-pisos-horizontal-claro.svg', '#A8653A', 'Aqui cuidamos melhor do seu piso',
               'Imagens ilustrativas.', 'Lixeiras, containers, estrados e pallets'),
+    'conheca': ('piizu-pisos-horizontal-vinil-cobre-claro.webp', '#CC4E00', 'Aqui cuidamos melhor do seu piso',
+              'Algumas imagens são ilustrativas.', 'Conheça a pii-zü Pisos'),
 }
+SEM_LINK = {'conheca'}  # página de apresentação: as outras ainda não apontam para ela
 SEM_KAPAZI = {'estrados-pallets-lixeiras'}  # linha de outro fornecedor: sem logo nem credencial da Kapazi
 SELO = ('<svg viewBox="0 0 24 33" aria-hidden="true"><path d="M6.2 17.5 3.6 31.5l3.5-2.1 2.5 3 2.4-12.8zM17.8 17.5l2.6 14-3.5-2.1-2.5 3L12 19.6z" fill="#CC4E00"/>'
         '<circle cx="12" cy="12" r="11.2" fill="#CC4E00"/><circle cx="12" cy="12" r="7.9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".7"/>'
@@ -46,7 +49,7 @@ def nw(t): return t.replace('pii-zü Pisos', '<span class="nw">pii-zü Pisos</sp
 def rodape(pasta, whats):
     logo, cor, frase, aviso, _ = PAGINAS[pasta]
     kapazi = pasta not in SEM_KAPAZI
-    links = [f'<li><a href="/{p}/">{v[4]}</a></li>' for p, v in PAGINAS.items() if p != pasta] + (['<li><a href="/catalogo/">Catálogo Kapazi Linha Home</a></li>'] if pasta == 'linha-home' else [])
+    links = [f'<li><a href="/{p}/">{v[4]}</a></li>' for p, v in PAGINAS.items() if p != pasta and p not in SEM_LINK] + (['<li><a href="/catalogo/">Catálogo Kapazi Linha Home</a></li>'] if pasta == 'linha-home' else [])
     marca = f'<img src="{MARCA}{logo}" alt="pii-zü Pisos" width="321" height="100" loading="lazy">'
     if kapazi: marca += f'<img src="{MARCA}kapazi-cooperkap-rj-grafite.png" alt="Kapazi, Cooperkap RJ" width="400" height="186" loading="lazy">'
     selo = f'\n        <p class="rdp-s">{SELO}<span>Distribuidor autorizado e licenciado<br>Indústria Kapazi · Cooperkap RJ</span></p>' if kapazi else ''
